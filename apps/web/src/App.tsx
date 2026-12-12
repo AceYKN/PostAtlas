@@ -100,6 +100,13 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
     if (tabs.includes(page as Tab)) go(page as Tab)
     init(true)
   }, [])
+  useEffect(() => {
+    if (detail && window.matchMedia('(max-width:790px)').matches) {
+      const open = document.querySelector('.row[aria-expanded=true]')
+      if (open && open.getBoundingClientRect().top > innerHeight * 0.48)
+        open.scrollIntoView({ block: 'start' })
+    }
+  }, [detail])
   const search = params.toString()
   useEffect(() => {
     if (!ready) return

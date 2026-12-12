@@ -49,17 +49,19 @@ export function bands(from: string, to: string): number[] {
   if (from === 'DE') return de.weights
   return from === 'GB' ? [gb.limit] : []
 }
-export function quote(
-  from: string,
-  to: string,
-  kind: Kind,
-  grams: number,
-  date = new Date().toISOString().slice(0, 10),
-): Result {
+export function quote(from: string, to: string, kind: Kind, grams: number, date?: string): Result {
   const rows: Row[] = []
   const reject = (error: Result['error']): Result => ({ rows: [], error })
   if (!origin(from) || !Object.hasOwn(areas, to)) return reject('unpriced')
-  if (operators[from].review === 'conflict' || (from === 'DE' && date > de.expiry))
+  const postingDate =
+    date ??
+    new Intl.DateTimeFormat('sv-SE', {
+      timeZone: { JP: 'Asia/Tokyo', DE: 'Europe/Berlin', GB: 'Europe/London' }[from],
+    }).format(new Date())
+  if (
+    operators[from].review === 'conflict' ||
+    (from === 'DE' && (postingDate < '2026-01-01' || postingDate > de.expiry))
+  )
     return reject('unpriced')
   const local = from === to,
     card = kind === 'card'

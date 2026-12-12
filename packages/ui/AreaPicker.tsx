@@ -68,7 +68,12 @@ export function AreaPicker({
         : [],
     [lang, opened],
   )
-  const hits = options.filter((item) => item.tokens.includes(normalize(search)))
+  const term = normalize(search)
+  const rank = (item: (typeof options)[number]) =>
+    item.key.toLowerCase() === term ? 0 : normalize(item.name).startsWith(term) ? 1 : 2
+  const hits = term
+    ? options.filter((item) => item.tokens.includes(term)).sort((a, b) => rank(a) - rank(b))
+    : options
   function choose(value: string) {
     set(value)
     dialog.current?.close()
@@ -83,6 +88,7 @@ export function AreaPicker({
           query('')
           open(true)
           dialog.current?.showModal()
+          dialog.current?.querySelector('input')?.focus()
         }}
       >
         <span className="caption">{label}</span>
@@ -115,12 +121,10 @@ export function AreaPicker({
               onChange={(e) => query(e.target.value)}
               onKeyDown={(e) => {
                 if (!e.nativeEvent.isComposing && e.key === 'Enter' && hits.length) choose(hits[0].key)
-                if (e.key === 'ArrowDown')
-                  dialog.current
-                    ?.querySelector('li button')
-                    ?.closest('li')
-                    ?.querySelector('button')
-                    ?.focus()
+                if (e.key === 'ArrowDown') {
+                  e.preventDefault()
+                  dialog.current?.querySelector<HTMLButtonElement>('li button')?.focus()
+                }
               }}
             />
           </label>

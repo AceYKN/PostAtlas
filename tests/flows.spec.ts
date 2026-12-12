@@ -1,4 +1,7 @@
 import { test, expect } from '@playwright/test'
+test.beforeEach(async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2026-12-13T09:00:00Z'))
+})
 test('rate boundaries, details, switching languages and route reversal', async ({ page }) => {
   await page.goto('/zh-cn/')
   await expect(page.locator('.row')).toHaveCount(3)
@@ -44,3 +47,14 @@ for (const lang of ['zh-cn', 'zh-tw', 'en', 'de', 'ja']) {
     expect(errors).toEqual([])
   })
 }
+
+test('exact code wins over name fragments and unknown routes stay unpriced', async ({ page }) => {
+  await page.goto('/en/')
+  await page.waitForURL(/from=JP/)
+  await page.locator('.country').first().click()
+  await page.keyboard.type('IN')
+  await page.keyboard.press('Enter')
+  await expect(page.locator('.country').first()).toContainText('India')
+  await expect(page.locator('.missing')).toContainText('No rates')
+  await expect(page.locator('.amount')).toHaveCount(0)
+})
