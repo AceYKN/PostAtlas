@@ -209,3 +209,22 @@ test('missing bands keep the remaining price in its own service column', async (
   await page.locator('.filters button').nth(2).click()
   await expect(last.locator('td')).toHaveText([/9\.00/])
 })
+
+test('shared weights require a recognized unit before pricing', async ({ page }) => {
+  for (const unit of ['stone', '']) {
+    await page.goto('/en/?from=JP&to=DE&w=26&unit=' + unit)
+    await expect(page.locator('.missing')).toContainText('Enter a valid weight')
+    await expect(page.locator('.amount')).toHaveCount(0)
+    await page.reload()
+    await expect(page.locator('.weight select')).toHaveAttribute('aria-invalid', 'true')
+    await expect(page.getByRole('spinbutton')).toHaveValue('26')
+    await page.locator('.weight select').selectOption('g')
+    await expect(page.locator('.amount').last()).toContainText('680')
+  }
+  await page.goto('/en/?from=JP&to=DE&unit=kg')
+  await page.waitForURL(/w=20&unit=g/)
+  await expect(page.locator('.amount').last()).toContainText('600')
+  await page.goto('/en/?from=JP&to=DE&w=26')
+  await page.waitForURL(/w=26&unit=g/)
+  await expect(page.locator('.amount').last()).toContainText('680')
+})
