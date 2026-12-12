@@ -1,0 +1,33 @@
+{
+  "BR": {
+    "notes": "Published retail correction effective Apr 12 2026. April rates for ordinary Carta e Cartão Postal, excluding Carta Comercial, social rates and SEDEX. Ordinary card uses first weight band of the shared letter/card price table. The PDF details tariff groups; explicit map, no rest-of-world extrapolation. Merged legacy labels or postal subregions without a unique ISO code (Azores/Madeira, Canary Islands, Netherlands Antilles, Ascension/Tristan, Wake/Midway, etc.) are not assigned to extra ISO destinations or used to override base-country display. Portugal and Spain are omitted until the query can distinguish mainland from differently priced islands. International registration, explicit transport, live acceptance not asserted; official product processes and preposting links are provided. Jan 12 is a project recheck cutoff, not a published expiry.",
+    "documents": [
+      {
+        "url": "https://www.correios.com.br/enviar/correspondencia/tarifas",
+        "locator": "Carta e Cartão Postal; Carta e Cartão Postal Internacional"
+      },
+      {
+        "url": "https://www.correios.com.br/enviar/correspondencia/arquivos/nacional/grupo_paises_carta_cartao_postal_internacional_2026.pdf",
+        "locator": "p. 1 groups I–V"
+      },
+      {
+        "url": "https://www.correios.com.br/enviar/correspondencia/correspondencias",
+        "locator": "Carta; Registro Nacional"
+      },
+      {
+        "url": "https://www.correios.com.br/enviar/correspondencia/imagens/internacional",
+        "locator": "Availability and branch guidance"
+      }
+    ],
+    "coverage": {
+      "namedExternal": 232,
+      "domesticModes": [
+        "ordinary",
+        "registered"
+      ],
+      "internationalModes": [
+        "ordinary"
+      ]
+    }
+  }
+}

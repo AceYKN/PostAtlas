@@ -1,0 +1,182 @@
+{
+  "KR": {
+    "notes": "KRW amounts in won. Domestic 2026-07-01 explicit NONSTANDARD letters only; usual standard letters 3–5g 470, >5–25g 500, >25–50g 520 not applied below mandatory minimum. Standard card 2–5g 470. Reg domestic +2400 since May 11. International 2026 operator PDF pp13–14 air, p16 surface, p20 zone names, explicit destinations intersected with last confirmed ordinary (not EMS) table of 2024-08-26. New 2026-11-16 surcharge notices 146/147: named products are EMS docs, K-Packet, air parcels/small packets and surface parcels, not ordinary letters/cards. International registered air letters: Korea Post notice 2026-14 §1(b), effective 2026-04-01 gives 4270 won on top of applicable letter rate. Not claiming real-time acceptance.",
+    "documents": [
+      {
+        "k": "KR0",
+        "url": "https://www.koreapost.go.kr/site/kpost/download/%EA%B5%AD%EB%82%B4%ED%86%B5%EC%83%81%EC%9A%B0%ED%8E%B8%EC%9A%94%EA%B8%88%EB%B0%8F%EC%9A%B0%ED%8E%B8%EC%9D%B4%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%EC%88%98%EC%88%98%EB%A3%8C.pdf#page=1",
+        "final": "https://www.koreapost.go.kr/site/kpost/download/%EA%B5%AD%EB%82%B4%ED%86%B5%EC%83%81%EC%9A%B0%ED%8E%B8%EC%9A%94%EA%B8%88%EB%B0%8F%EC%9A%B0%ED%8E%B8%EC%9D%B4%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%EC%88%98%EC%88%98%EB%A3%8C.pdf",
+        "sha256": "a252a757a9840d2e1f45170702165aea92c76b24c885b50bf10578f07f553a14",
+        "size": 103306,
+        "checked": "2026-12-12 18:28:48.293917+00:00",
+        "date": "Sat, 12 Dec 2026 18:28:47 GMT",
+        "modified": "Tue, 30 Jun 2026 09:30:30 GMT"
+      },
+      {
+        "k": "KRI",
+        "url": "https://ems.epost.go.kr/upFile/guide/2026emsPrice.pdf",
+        "final": "https://ems.epost.go.kr/upFile/guide/2026emsPrice.pdf",
+        "sha256": "e032a4b084f4619456390696732d25fdb6f81affa6b3ebdc9d012919e25888bc",
+        "size": 285442,
+        "checked": "2026-12-12 18:30:09.769453+00:00",
+        "date": "Sat, 12 Dec 2026 18:30:09 GMT",
+        "modified": "Sat, 18 Jul 2026 04:22:28 GMT"
+      },
+      {
+        "k": "KROld",
+        "url": "https://ems.epost.go.kr/front.EmsNewsDetail.postal?db=notice&page=1&seq=1246&taget=000&value=",
+        "final": "https://ems.epost.go.kr/front.EmsNewsDetail.postal?db=notice&page=1&seq=1246&taget=000&value=",
+        "sha256": "a4b9835b8e7c78cf23b34fdee4d3c34517097aaac36daacec6340ac7c61ba7c7",
+        "size": 214629,
+        "checked": "2026-12-12 18:45:29.878458+00:00",
+        "date": "Sat, 12 Dec 2026 18:45:29 GMT",
+        "modified": null
+      },
+      {
+        "k": "KRList",
+        "url": "https://ems.epost.go.kr/front.EmsNewsList.postal?db=notice&taget=000&value=&page=1",
+        "final": "https://ems.epost.go.kr/front.EmsNewsList.postal?db=notice&taget=000&value=&page=1",
+        "sha256": "bc572736dc1298228f7c91820ff98a30d24bd62742d4a7a1d28fe8ef9584d857",
+        "size": 117188,
+        "checked": "2026-12-12 18:46:09.811967+00:00",
+        "date": "Sat, 12 Dec 2026 18:46:09 GMT",
+        "modified": null
+      },
+      {
+        "k": "KRAIR",
+        "url": "https://www.epost.go.kr/files/notice/%EA%B5%AD%EC%A0%9C%ED%95%AD%EA%B3%B5%EC%9A%B0%ED%8E%B8%EB%AC%BC%20%EC%B6%94%EA%B0%80%EC%9A%B4%EC%86%A1%EC%88%98%EC%88%98%EB%A3%8C%20%EA%B3%B5%EA%B3%A0(%EC%A0%9C2026-146%ED%98%B8).pdf?extweb=true",
+        "final": "https://www.epost.go.kr/files/notice/%EA%B5%AD%EC%A0%9C%ED%95%AD%EA%B3%B5%EC%9A%B0%ED%8E%B8%EB%AC%BC%20%EC%B6%94%EA%B0%80%EC%9A%B4%EC%86%A1%EC%88%98%EC%88%98%EB%A3%8C%20%EA%B3%B5%EA%B3%A0(%EC%A0%9C2026-146%ED%98%B8).pdf?extweb=true",
+        "sha256": "6775864fd183adb9da6503ca7b819e0500f43cf61a79ee293febf4a44f6329a4",
+        "size": 119359,
+        "checked": "2026-12-12 18:47:52.498060+00:00",
+        "date": "Sat, 12 Dec 2026 18:47:52 GMT",
+        "modified": "Fri, 30 Oct 2026 04:13:53 GMT"
+      },
+      {
+        "k": "KRSEA",
+        "url": "https://www.epost.go.kr/files/notice/%EA%B5%AD%EC%A0%9C%EC%84%A0%ED%8E%B8%EC%9A%B0%ED%8E%B8%EB%AC%BC%20%EC%B6%94%EA%B0%80%EC%9A%B4%EC%86%A1%EC%88%98%EC%88%98%EB%A3%8C%20%EA%B3%B5%EA%B3%A0(%EC%A0%9C2026-147%ED%98%B8).pdf?extweb=true",
+        "final": "https://www.epost.go.kr/files/notice/%EA%B5%AD%EC%A0%9C%EC%84%A0%ED%8E%B8%EC%9A%B0%ED%8E%B8%EB%AC%BC%20%EC%B6%94%EA%B0%80%EC%9A%B4%EC%86%A1%EC%88%98%EC%88%98%EB%A3%8C%20%EA%B3%B5%EA%B3%A0(%EC%A0%9C2026-147%ED%98%B8).pdf?extweb=true",
+        "sha256": "354e2a1a60ad6576e5463b47d794e4086a84b9146235836fcf11fef45a109fe9",
+        "size": 71633,
+        "checked": "2026-12-12 18:47:52.256834+00:00",
+        "date": "Sat, 12 Dec 2026 18:47:51 GMT",
+        "modified": "Fri, 30 Oct 2026 04:13:57 GMT"
+      },
+      {
+        "k": "KRfee1",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163061807#page=1",
+        "final": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163061807",
+        "sha256": "bad2b5cee54428b9434f39ecd62679bd05bc389f0cde0f7899d6ecc86ea902bf",
+        "size": 94154,
+        "checked": "2026-12-12 18:49:46.646232+00:00",
+        "date": "Sat, 12 Dec 2026 18:49:46 GMT",
+        "modified": null
+      }
+    ]
+  },
+  "TH": {
+    "notes": "Domestic from 2025-01-01, only explicitly sourced first 10g. Air 2025-04-01 PDF zoning pp3–7 (Letter and Printed Matter, not packet or superseded registration zoning); pp8/14 bands through 100g only. Standard card p27 ≤105×148 mm THB55; larger picture card up to 130×180 mm THB60, listed in format. 2026-01-01 notice supersedes BOTH prior air and surface registered letter-post: registered documents up to 500g only +THB150 over air LETTER fee, even if contents are a card. Old registered and non-letter surface products not applied. SAL offered for parcels is not an ordinary letter. Selected explicit tariff zones, no real-time dispatch claim.",
+    "documents": [
+      {
+        "k": "THD0",
+        "url": "https://www.thailandpost.co.th/un/article_detail/article/11/32724",
+        "final": "https://www.thailandpost.co.th/un/article_detail/article/11/32724",
+        "sha256": "bfb763d27dbf0a9eac536f0ec53c96c6548385dc31966df23e6253cfd2385f7f",
+        "size": 189745,
+        "checked": "2026-12-12 18:36:23.895954+00:00",
+        "date": "Sat, 12 Dec 2026 18:36:23 GMT",
+        "modified": null
+      },
+      {
+        "k": "THI",
+        "url": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf",
+        "final": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf",
+        "sha256": "22b3945faf37364cebac28e8acecdb88993496ba7101f63b24b44ee0adb9f958",
+        "size": 13229750,
+        "checked": "2026-12-12 18:35:11.183342+00:00",
+        "date": "Sat, 12 Dec 2026 18:30:10 GMT",
+        "modified": "Fri, 28 Mar 2025 01:47:14 GMT"
+      },
+      {
+        "k": "THN1",
+        "url": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=1",
+        "final": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf",
+        "sha256": "398775a5ea0f2190156e3420328f9a854cb00001a21044d078a110a50cd7f24e",
+        "size": 924714,
+        "checked": "2026-12-12 18:42:28.305988+00:00",
+        "date": "Sat, 12 Dec 2026 18:42:07 GMT",
+        "modified": "Tue, 20 Jan 2026 06:04:07 GMT"
+      },
+      {
+        "k": "THA",
+        "url": "https://file.thailandpost.com/upload/content/_67e5ff9a73b50.pdf",
+        "final": "https://file.thailandpost.com/upload/content/_67e5ff9a73b50.pdf",
+        "sha256": "2f387ce804d13324102fca182a633fd4765d746d70247a7c497d92fca82a0680",
+        "size": 375771,
+        "checked": "2026-12-12 18:30:09.384536+00:00",
+        "date": "Sat, 12 Dec 2026 18:30:09 GMT",
+        "modified": "Fri, 28 Mar 2025 01:47:06 GMT"
+      }
+    ]
+  },
+  "BN": {
+    "notes": "PosBru Economy current undated operator tables, rows 1/6/7, confirmed against 2018 revised Post Office Rules CAP 52 R7 Schedule 1 PDF p142. International cards specifically surface under rule 15 p74; letter rule 12 does not name a mode, airmail priced separately under 33. Registration BND 2 per article where available (rule 60 p95); tariff eligibility does not guarantee acceptance. For flat letters only common dimensions retained; operator and Schedule differ re roll dimensions.",
+    "documents": [
+      {
+        "k": "BTND1",
+        "url": "https://www.aiti.gov.bn/media/jbnpzpb2/post-office-rules.pdf#page=74",
+        "final": "https://www.aiti.gov.bn/media/jbnpzpb2/post-office-rules.pdf",
+        "sha256": "22351352e939915f50a56c690dc4f859f196a79b18a788fd3c3ef42781fc9ee1",
+        "size": 3342002,
+        "checked": "2026-12-12 18:48:08.403021+00:00",
+        "date": "Sat, 12 Dec 2026 18:48:02 GMT",
+        "modified": "Fri, 20 Sep 2024 03:34:01 GMT"
+      }
+    ]
+  },
+  "NP": {
+    "notes": "Gazette 15 Jan 2022 effective pp1,3,6–7,11–12,15,18–20 (Proposed columns, not Previous). Domestic base + NPR5 each further 10 g or fraction, registered +30. Destination intersection with 24 Apr 2025 district letter list: 36, omitting Dubai-only; SAARC takes its named rate ahead of wider APPU; no surface inferred for HK/MO. Published route tariffs, not acceptance guarantees. No postcard inferred from ambiguous English “postal letter”. No international registered price: p15 fee 150 but p17 exceptional SDR terms require confirmation.",
+    "documents": [
+      {
+        "k": "NPLAL",
+        "url": "https://lalitpur.nepalpost.gov.np/content/12/postal-lake--nepali-language-/",
+        "final": "https://lalitpur.nepalpost.gov.np/content/12/postal-lake--nepali-language-/",
+        "sha256": "332e61da5a72b3a6d29f503e8593aff0261d8dc94b8fc7f301c1f2fb3793ba23",
+        "size": 160500,
+        "checked": "2026-12-12 18:49:48.183025+00:00",
+        "date": "Sat, 12 Dec 2026 18:49:29 GMT",
+        "modified": null
+      },
+      {
+        "k": "NPENG",
+        "url": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B9%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%95%20%E0%A4%AE%E0%A4%B9%E0%A4%B6%E0%A5%81%E0%A4%B2%20%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80_ozgsjky.pdf",
+        "final": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B9%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%95%20%E0%A4%AE%E0%A4%B9%E0%A4%B6%E0%A5%81%E0%A4%B2%20%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80_ozgsjky.pdf",
+        "sha256": "c3283f0d16f83ce196c0f63d2ec19cdb95db0da61595d0a32ee3df6e6733e8e5",
+        "size": 2759643,
+        "checked": "2026-12-12 18:50:27.763682+00:00",
+        "date": "Sat, 12 Dec 2026 18:50:25 GMT",
+        "modified": "Fri, 15 Nov 2024 10:58:42 GMT"
+      },
+      {
+        "k": "NP13",
+        "url": "https://lalitpur.nepalpost.gov.np/pages/destinations/",
+        "final": "https://lalitpur.nepalpost.gov.np/pages/destinations/",
+        "sha256": "bb4b5662a80400a602d7a99ac6a30233088d96030e453064bad52e2c875ee121",
+        "size": 227922,
+        "checked": "2026-12-12 18:29:07.826596+00:00",
+        "date": "Sat, 12 Dec 2026 18:28:48 GMT",
+        "modified": null
+      },
+      {
+        "k": "NPRB4",
+        "url": "https://panchthar.nepalpost.gov.np/pages/mail-services-21/",
+        "final": "https://panchthar.nepalpost.gov.np/pages/mail-services-21/",
+        "sha256": "15abc68b662544f3d4fefd6de708f463500bbcac1ad1054868064297951f04b8",
+        "size": 194078,
+        "checked": "2026-12-12 18:48:07.193094+00:00",
+        "date": "Sat, 12 Dec 2026 18:47:48 GMT",
+        "modified": null
+      }
+    ]
+  }
+}

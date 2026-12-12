@@ -950,5 +950,192 @@
       "minor": 4900,
       "reference": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24"
     }
+  },
+  "AZ": {
+    "currency": "AZN",
+    "domestic": {
+      "to": "AZ",
+      "service": "registered",
+      "grams": 50,
+      "minor": 100,
+      "reference": "https://www.azerpost.az/storage/pages/404/daxili-poct-gonderislerinin-azerbaycan-respublikasi-daxilinde-gonderilmesi-ucun-tarifler.pdf#page=1"
+    },
+    "international": {
+      "to": "CN",
+      "service": "registered",
+      "grams": 100,
+      "minor": 670,
+      "reference": "https://www.azerpost.az/storage/pages/404/daxili-poct-gonderislerinin-azerbaycan-respublikasi-daxilinde-gonderilmesi-ucun-tarifler.pdf#page=2"
+    }
+  },
+  "MK": {
+    "currency": "MKD",
+    "domestic": {
+      "to": "MK",
+      "service": "plain",
+      "grams": 50,
+      "minor": 4300,
+      "reference": "https://www.posta.com.mk/wp-content/uploads/2026/04/%D0%A6%D0%95%D0%9D%D0%9E%D0%92%D0%9D%D0%98%D0%9A-%D0%9D%D0%90-%D0%A3%D0%9D%D0%98%D0%92%D0%95%D0%A0%D0%97%D0%90%D0%9B%D0%9D%D0%90-%D0%9F%D0%9E%D0%A8%D0%A2%D0%95%D0%9D%D0%A1%D0%9A%D0%90-%D0%A3%D0%A1%D0%9B%D0%A3%D0%93%D0%90-%D0%92%D0%9E-%D0%92%D0%9D%D0%90%D0%A2%D0%A0%D0%95%D0%A8%D0%95%D0%9D-%D0%A1%D0%9E%D0%9E%D0%91%D0%A0%D0%90%D0%8C%D0%90%D0%88.pdf#page=1"
+    },
+    "international": {
+      "to": "AL",
+      "service": "registered",
+      "grams": 100,
+      "minor": 30300,
+      "reference": "https://www.posta.com.mk/wp-content/uploads/2026/07/%D0%A6%D0%95%D0%9D%D0%9E%D0%92%D0%9D%D0%98%D0%9A-%D0%9D%D0%90-%D0%A3%D0%9D%D0%98%D0%92%D0%95%D0%A0%D0%97%D0%90%D0%9B%D0%9D%D0%90-%D0%9F%D0%9E%D0%A8%D0%A2%D0%95%D0%9D%D0%A1%D0%9A%D0%90-%D0%A3%D0%A1%D0%9B%D0%A3%D0%93%D0%90-%D0%92%D0%9E-%D0%9C%D0%95%D0%83%D0%A3%D0%9D%D0%90%D0%A0%D0%9E%D0%94%D0%95%D0%9D-%D0%A1%D0%9E%D0%9E%D0%91%D0%A0%D0%90%D0%8C%D0%90%D0%88.pdf#page=1"
+    }
+  },
+  "KZ": {
+    "currency": "KZT",
+    "domestic": {
+      "to": "KZ",
+      "service": "registered",
+      "grams": 50,
+      "minor": 62000,
+      "reference": "https://website-backend.prod.qazpost.kz/uploads/2026_tarify_na_pismennuyu_korrespondencziyu_3bddfdfefa.pdf#page=1"
+    },
+    "international": {
+      "to": "CN",
+      "service": "air",
+      "grams": 100,
+      "minor": 220000,
+      "reference": "https://website-backend.prod.qazpost.kz/uploads/2026_tarify_na_pismennuyu_korrespondencziyu_3bddfdfefa.pdf#page=2"
+    }
+  },
+  "GY": {
+    "currency": "GYD",
+    "domestic": {
+      "to": "GY",
+      "service": "plain",
+      "grams": 100,
+      "minor": 12000,
+      "reference": "https://guypost.gy/rates/"
+    },
+    "international": {
+      "to": "CN",
+      "service": "air",
+      "grams": 250,
+      "minor": 104000,
+      "reference": "https://guypost.gy/rates/"
+    }
+  },
+  "JM": {
+    "currency": "JMD",
+    "domestic": {
+      "to": "JM",
+      "service": "plain",
+      "grams": 230,
+      "minor": 6000,
+      "reference": "https://jamaicapost.gov.jm/wp-content/uploads/2015/07/Local-Inland-Rates-new.pdf#page=1"
+    },
+    "international": {
+      "to": "CN",
+      "service": "air",
+      "grams": 20,
+      "minor": 36000,
+      "reference": "https://jamaicapost.gov.jm/wp-content/uploads/2014/10/Overseas-Rates-Airmail.pdf#page=1"
+    }
+  },
+  "GI": {
+    "currency": "GIP",
+    "domestic": {
+      "to": "GI",
+      "service": "plain",
+      "grams": 50,
+      "minor": 30,
+      "reference": "https://post.gi/postal-rates-updates-2/"
+    },
+    "international": {
+      "to": "GB",
+      "service": "air",
+      "grams": 20,
+      "minor": 90,
+      "reference": "https://post.gi/product/air-mail-to-uk-64p-sheet-of-10-stamps/"
+    }
+  },
+  "KR": {
+    "currency": "KRW",
+    "domestic": {
+      "to": "KR",
+      "service": "plain",
+      "grams": 50,
+      "minor": 590,
+      "reference": "https://www.koreapost.go.kr/site/kpost/download/%EA%B5%AD%EB%82%B4%ED%86%B5%EC%83%81%EC%9A%B0%ED%8E%B8%EC%9A%94%EA%B8%88%EB%B0%8F%EC%9A%B0%ED%8E%B8%EC%9D%B4%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%EC%88%98%EC%88%98%EB%A3%8C.pdf#page=1"
+    },
+    "international": {
+      "to": "CN",
+      "service": "air",
+      "grams": 20,
+      "minor": 610,
+      "reference": "https://ems.epost.go.kr/upFile/guide/2026emsPrice.pdf#page=13"
+    }
+  },
+  "TH": {
+    "currency": "THB",
+    "domestic": {
+      "to": "TH",
+      "service": "plain",
+      "grams": 10,
+      "minor": 500,
+      "reference": "https://www.thailandpost.co.th/un/article_detail/article/11/32724"
+    },
+    "international": {
+      "to": "CN",
+      "service": "air",
+      "grams": 20,
+      "minor": 4600,
+      "reference": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8"
+    }
+  },
+  "BN": {
+    "currency": "BND",
+    "domestic": {
+      "to": "BN",
+      "service": "plain",
+      "grams": 20,
+      "minor": 20,
+      "reference": "https://www.posbru.com.bn/shipping/local-mail-sending/"
+    },
+    "international": {
+      "to": "CN",
+      "service": "plain",
+      "grams": 20,
+      "minor": 50,
+      "reference": "https://www.posbru.com.bn/shipping/international-mail-sending/"
+    }
+  },
+  "NP": {
+    "currency": "NPR",
+    "domestic": {
+      "to": "NP",
+      "service": "plain",
+      "grams": 20,
+      "minor": 1000,
+      "reference": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B9%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%95%20%E0%A4%AE%E0%A4%B9%E0%A4%B6%E0%A5%81%E0%A4%B2%20%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80_ozgsjky.pdf#page=1"
+    },
+    "international": {
+      "to": "CN",
+      "service": "air",
+      "grams": 20,
+      "minor": 6000,
+      "reference": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B9%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%95%20%E0%A4%AE%E0%A4%B9%E0%A4%B6%E0%A5%81%E0%A4%B2%20%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80_ozgsjky.pdf#page=6"
+    }
+  },
+  "BR": {
+    "currency": "BRL",
+    "domestic": {
+      "to": "BR",
+      "service": "plain",
+      "grams": 20,
+      "minor": 265,
+      "reference": "https://www.correios.com.br/enviar/correspondencia/tarifas"
+    },
+    "international": {
+      "to": "CN",
+      "service": "plain",
+      "grams": 20,
+      "minor": 955,
+      "reference": "https://www.correios.com.br/enviar/correspondencia/tarifas"
+    }
   }
 }

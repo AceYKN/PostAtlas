@@ -87,3 +87,10 @@ The expanded ordinary letter lists include 192 destinations matched against the 
 
 - [European source and exception notes](../../docs/tariff-evidence/europe-extra-2026-12-13.json): RS, AL, SM, DK, CY, LV, BA, FO and IM; country coverage does not count FO or IM as states.
 - [Asian source and exception notes](../../docs/tariff-evidence/asia-extra-2026-12-13.json): IN, MY and PH. MY postcard prices use a separately published catalogue without a stated transport. PH national intra-province and inter-air are shown separately.
+
+## Additional operator tariffs · batch 3
+
+- [Official tables](../../docs/tariff-evidence/eurasia-2026-12-13.json): AZ, MK and KZ; AZ postcard dimensions and KZ 10 g postcard limit verified in the corresponding tables.
+- [Official tables](../../docs/tariff-evidence/caribbean-2026-12-13.json): JM, GY and GI. GI counts only as a postal area.
+- [Official tables](../../docs/tariff-evidence/asia-3-2026-12-13.json): KR, TH, BN and NP.
+- [Official tables](../../docs/tariff-evidence/brazil-2026-12-13.json): BR. Omit ambiguous postal regions and unverified international add-ons.

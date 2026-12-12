@@ -394,3 +394,19 @@ it('uses the separate Pos Malaysia postcard tariff, independent of letter weight
     'https://www.pos.com.my/send/mail/international/air-mail',
   )
 })
+
+it('uses the official five Correios international groups without guessing ambiguous areas', () => {
+  const rates = (to: string, kind: 'letter' | 'card', g: number) =>
+    quote('BR', to, kind, g, '2026-12-13').rows.map((r) => r.price)
+  expect(rates('BR', 'letter', 20)).toEqual([265, 1075])
+  expect(rates('BR', 'letter', 20.01)).toEqual([370, 1180])
+  expect(rates('BR', 'letter', 500.01)).toEqual([])
+  expect(rates('AR', 'card', 0)).toEqual([650])
+  expect(rates('CL', 'card', 0)).toEqual([675])
+  expect(rates('US', 'card', 0)).toEqual([745])
+  expect(rates('FR', 'card', 0)).toEqual([895])
+  expect(rates('CN', 'card', 0)).toEqual([955])
+  expect(rates('CN', 'letter', 20.01)).toEqual([1765])
+  expect(rates('CN', 'letter', 2000.01)).toEqual([])
+  expect(rates('PT', 'letter', 20)).toEqual([])
+})

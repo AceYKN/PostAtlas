@@ -1,0 +1,263 @@
+{
+  "baseline": {
+    "main": "0f2200c92b8b678d20fe2baf17c08f6a9f05ed8b",
+    "tree": "7cdc610bf36da0810e08e63d0b61ef4802766a07",
+    "existingISOOrigins": 32,
+    "existingUNMembers": 27
+  },
+  "checked": "2026-12-13",
+  "pricingScope": "Private single-piece counter retail, documents only. Positive integer minor units; date in posting origin. An air, SAL or surface null means no verified separate quote; neither Priority nor Economy asserts a transport mode. Unverified routes and services omitted; no acceptance confirmation. The safe last date of Dec 31 is a deliberate review ceiling, not a universal operator expiry.",
+  "origins": {
+    "AZ": {
+      "sources": {
+        "AZl": {
+          "url": "https://www.azerpost.az/storage/pages/404/daxili-poct-gonderislerinin-azerbaycan-respublikasi-daxilinde-gonderilmesi-ucun-tarifler.pdf",
+          "retrieval": "operator-download",
+          "sha256": "b9d9f3e9dce733fe8de622cc933a575049643f97e423dd413e8e52b36393a180",
+          "bytes": 113089
+        },
+        "AZ2": {
+          "url": "https://mincom.gov.az/storage/pages/3132/3-27-3-7-1-2024-universal-poct-rabitesi-xidmetlerinin-tariflerinin-tenzimlenmesi-haqqinda.pdf",
+          "retrieval": "operator-download",
+          "sha256": "13bebdedefc7689bbd5a0e33c8c8d4aa8df18281e0aaf65d173907a7bb17efe3",
+          "bytes": 612672
+        }
+      },
+      "scope": "Tariff decision No. 3-27/3-7-1/2024 of January 12 2024. §§ I & II, printed pp. 1–2: P format only; postcards 140 × 90 to 235 × 120 mm. Ordinary and registered totals.",
+      "tax": "VAT included (ƏDV ilə).",
+      "exceptions": "Letter zone footnote on p.2: CIS, Georgia, Ukraine, Baltic states, Türkiye, Iran and Pakistan in zone 1, remaining destinations in zone 2. Explicit subset only. No parcel zones; no G/E formats or historical backdating.",
+      "transport": {
+        "air": null,
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "EE",
+          "LT",
+          "LV",
+          "GE",
+          "UA",
+          "TR",
+          "PK",
+          "KZ",
+          "KG",
+          "UZ"
+        ],
+        "2": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CZ",
+          "DE",
+          "DK",
+          "ES",
+          "FI",
+          "FR",
+          "GB",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LU",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK",
+          "CN",
+          "HK",
+          "IN",
+          "ID",
+          "JP",
+          "KR",
+          "MY",
+          "PH",
+          "SG",
+          "TH",
+          "TW",
+          "VN",
+          "AR",
+          "AU",
+          "BR",
+          "CA",
+          "MX",
+          "NZ",
+          "US",
+          "ZA"
+        ]
+      },
+      "serviceCoverage": [
+        "plain",
+        "registered"
+      ]
+    },
+    "MK": {
+      "sources": {
+        "MKindex": {
+          "url": "https://www.posta.com.mk/",
+          "retrieval": "operator-download",
+          "sha256": "3cd67cacdf30f12b2079742ee1796ebc2576cc1fffb4c875bccefea3ba3cde4f",
+          "bytes": 675284
+        },
+        "MKd": {
+          "url": "https://www.posta.com.mk/wp-content/uploads/2026/04/%D0%A6%D0%95%D0%9D%D0%9E%D0%92%D0%9D%D0%98%D0%9A-%D0%9D%D0%90-%D0%A3%D0%9D%D0%98%D0%92%D0%95%D0%A0%D0%97%D0%90%D0%9B%D0%9D%D0%90-%D0%9F%D0%9E%D0%A8%D0%A2%D0%95%D0%9D%D0%A1%D0%9A%D0%90-%D0%A3%D0%A1%D0%9B%D0%A3%D0%93%D0%90-%D0%92%D0%9E-%D0%92%D0%9D%D0%90%D0%A2%D0%A0%D0%95%D0%A8%D0%95%D0%9D-%D0%A1%D0%9E%D0%9E%D0%91%D0%A0%D0%90%D0%8C%D0%90%D0%88.pdf",
+          "retrieval": "operator-download",
+          "sha256": "99ca77ce9eb25c730ed93e2db4f2d1bb113937e8198b42348a10bf4dce11958e",
+          "bytes": 3149810
+        },
+        "MKi": {
+          "url": "https://www.posta.com.mk/wp-content/uploads/2026/07/%D0%A6%D0%95%D0%9D%D0%9E%D0%92%D0%9D%D0%98%D0%9A-%D0%9D%D0%90-%D0%A3%D0%9D%D0%98%D0%92%D0%95%D0%A0%D0%97%D0%90%D0%9B%D0%9D%D0%90-%D0%9F%D0%9E%D0%A8%D0%A2%D0%95%D0%9D%D0%A1%D0%9A%D0%90-%D0%A3%D0%A1%D0%9B%D0%A3%D0%93%D0%90-%D0%92%D0%9E-%D0%9C%D0%95%D0%83%D0%A3%D0%9D%D0%90%D0%A0%D0%9E%D0%94%D0%95%D0%9D-%D0%A1%D0%9E%D0%9E%D0%91%D0%A0%D0%90%D0%8C%D0%90%D0%88.pdf",
+          "retrieval": "operator-download",
+          "sha256": "7027e0ccacd1026e6e22adb9ec104eae2384c746cc4a63493773f128a8e20f94",
+          "bytes": 5666885
+        }
+      },
+      "scope": "Both current universal books effective May 1 2026. Domestic pp.1 and international pp.1–2: zone 1 neighbours only. Both standard and nonstandard first prices agree, international air supplement is zero here.",
+      "tax": "Exempt from VAT (ДДВ).",
+      "exceptions": "Only the four ISO-coded zone 1 neighbours included, no assumption that a base price in zones 2–5 is the total. Kosovo not in current directory. No parcel classification or insured surcharge.",
+      "transport": {
+        "air": null,
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "supplementSchedule": {
+        "source": "https://www.posta.com.mk/wp-content/uploads/2026/07/%D0%A6%D0%95%D0%9D%D0%9E%D0%92%D0%9D%D0%98%D0%9A-%D0%9D%D0%90-%D0%A3%D0%9D%D0%98%D0%92%D0%95%D0%A0%D0%97%D0%90%D0%9B%D0%9D%D0%90-%D0%9F%D0%9E%D0%A8%D0%A2%D0%95%D0%9D%D0%A1%D0%9A%D0%90-%D0%A3%D0%A1%D0%9B%D0%A3%D0%93%D0%90-%D0%92%D0%9E-%D0%9C%D0%95%D0%83%D0%A3%D0%9D%D0%90%D0%A0%D0%9E%D0%94%D0%95%D0%9D-%D0%A1%D0%9E%D0%9E%D0%91%D0%A0%D0%90%D0%8C%D0%90%D0%88.pdf#page=2",
+        "scope": "air letters, not postcards",
+        "minorPer10gByZone": [
+          0,
+          500,
+          500,
+          700,
+          700
+        ],
+        "status": "Only zone 1 priced; the other four zones need service and format disambiguation."
+      },
+      "destinations": {
+        "1": [
+          "AL",
+          "BG",
+          "GR",
+          "RS"
+        ]
+      },
+      "serviceCoverage": [
+        "plain",
+        "registered"
+      ]
+    },
+    "KZ": {
+      "sources": {
+        "KZ": {
+          "url": "https://website-backend.prod.qazpost.kz/uploads/2026_tarify_na_pismennuyu_korrespondencziyu_3bddfdfefa.pdf",
+          "retrieval": "operator-download",
+          "sha256": "c038af25095d62fbc85fb1dafb81f19a34126dd623e3f2c96922aaef144ea1b9",
+          "bytes": 318851
+        }
+      },
+      "scope": "2026 retail schedule, §1.2 standard domestic tariff with state postage marks, ground transport; §1.6 international ordinary ground/combined, ordinary air and registered ground/combined. Postcards ≤10 g only.",
+      "tax": "VAT included (с учетом НДС).",
+      "exceptions": "Valid from observation only. No domestic rural universal rate, concessions, e-envelopes, hybrid, insured or corporate discounts. Combined may include aircraft and is neither pure surface nor a SAL claim. The pure-air postcard cells are empty.",
+      "transport": {
+        "air": "§1.6 standard tariffs, international letters up to 500g only.",
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "otherServices": {
+        "airRegistered": {
+          "source": "https://website-backend.prod.qazpost.kz/uploads/2026_tarify_na_pismennuyu_korrespondencziyu_3bddfdfefa.pdf#page=2",
+          "grams": [
+            50,
+            100,
+            250,
+            500
+          ],
+          "minor": [
+            300000,
+            340000,
+            560000,
+            790000
+          ],
+          "status": "not quoted: only one registered variant per destination"
+        }
+      },
+      "destinations": {
+        "1": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GB",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK",
+          "CN",
+          "HK",
+          "IN",
+          "ID",
+          "JP",
+          "KR",
+          "MY",
+          "PH",
+          "SG",
+          "TH",
+          "TW",
+          "VN",
+          "AR",
+          "AU",
+          "BR",
+          "CA",
+          "MX",
+          "NZ",
+          "US",
+          "ZA",
+          "AZ",
+          "GE",
+          "TR",
+          "UZ",
+          "KG"
+        ]
+      },
+      "serviceCoverage": [
+        "air",
+        "plain",
+        "registered"
+      ]
+    }
+  }
+}

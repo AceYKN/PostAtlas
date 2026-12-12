@@ -1,0 +1,331 @@
+{
+  "baseline": {
+    "main": "0f2200c92b8b678d20fe2baf17c08f6a9f05ed8b",
+    "tree": "7cdc610bf36da0810e08e63d0b61ef4802766a07",
+    "existingISOOrigins": 32,
+    "existingUNMembers": 27
+  },
+  "checked": "2026-12-13",
+  "pricingScope": "Private single-piece counter retail, documents only. Positive integer minor units; date in posting origin. An air, SAL or surface null means no verified separate quote; neither Priority nor Economy asserts a transport mode. Unverified routes and services omitted; no acceptance confirmation. The safe last date of Dec 31 is a deliberate review ceiling, not a universal operator expiry.",
+  "origins": {
+    "GY": {
+      "sources": {
+        "GY": {
+          "url": "https://guypost.gy/rates/",
+          "retrieval": "operator-via-search"
+        }
+      },
+      "scope": "Current operator rates, sections LOCAL/DOMESTIC RATES §§1–2, AIR MAIL RATES 1 and (d). Letters through 1 kg, postcards separately priced. Local date of observation only; published effective date unknown.",
+      "tax": "Retail table totals; no tax breakdown.",
+      "exceptions": "Uses the four letter zones only. GB separate. No Australia, mixed Caribbean/South America assignments or EMS zone assumptions. No registration or surface rate inferred.",
+      "transport": {
+        "air": "Air Mail Rates §§1, (d), distinct zones I–IV.",
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "AG",
+          "BB",
+          "DM",
+          "GD",
+          "JM",
+          "KN",
+          "LC",
+          "TT",
+          "VC"
+        ],
+        "2": [
+          "AR",
+          "BR",
+          "CA",
+          "CL",
+          "MX",
+          "PE",
+          "US"
+        ],
+        "3": [
+          "GB"
+        ],
+        "4": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK",
+          "CN",
+          "HK",
+          "IN",
+          "ID",
+          "JP",
+          "KR",
+          "MY",
+          "PH",
+          "SG",
+          "TH",
+          "TW",
+          "VN",
+          "ZA",
+          "KE",
+          "MA"
+        ]
+      },
+      "serviceCoverage": [
+        "air",
+        "plain"
+      ]
+    },
+    "JM": {
+      "sources": {
+        "JMpost": {
+          "url": "https://jamaicapost.gov.jm/postage-rates/",
+          "retrieval": "operator-download",
+          "sha256": "9fff3b669cf1c8f51b88e456df663eb1e90540d0e8cc49adbdbc180bbf2fb5ba",
+          "bytes": 218641
+        },
+        "JM": {
+          "url": "https://jamaicapost.gov.jm/ordinary-mail/",
+          "retrieval": "operator-download",
+          "sha256": "7a41f1eb2393fac5c1d1629a92fd0fc9f64aa415c4c3ee83bc9ef9ce1c9b202b",
+          "bytes": 222303
+        },
+        "JMr": {
+          "url": "https://jamaicapost.gov.jm/registered-mail/",
+          "retrieval": "operator-download",
+          "sha256": "5892010e48e2d9e145cdfedb2d9f5bf1019225c05172e91a5a5a290b7e2b820e",
+          "bytes": 231275
+        },
+        "JMdom": {
+          "url": "https://jamaicapost.gov.jm/wp-content/uploads/2015/07/Local-Inland-Rates-new.pdf",
+          "retrieval": "operator-download",
+          "sha256": "418e9e8ad934420d1537da86f2e357e6ceef62cd00a894b41f24ebf719940c2a",
+          "bytes": 341925
+        },
+        "JMint": {
+          "url": "https://jamaicapost.gov.jm/wp-content/uploads/2014/10/Overseas-Rates-Airmail.pdf",
+          "retrieval": "operator-download",
+          "sha256": "681a8de5e62783b62fe01d1db0a7835fe1c712054cdc9e5ba552316c2fc9a80b",
+          "bytes": 216068
+        }
+      },
+      "scope": "Current operator tariff index links the March 8 2010 books. Inland page 1 letters and pictorial postcards, overseas page 1 air §§1,2,4: every started 15g. Registration +JMD120 once on letters. Maximum document letter 2kg.",
+      "tax": "Published retail amounts; no independent tax breakdown.",
+      "exceptions": "USA omitted: Hawaii is a separate air letter tariff, not representable by US alone. Cyprus charged at Asia rate. SAL schedule page 2 is not for letters or cards. No goods/letter packets, stamps for sale, registration envelopes or Christmas discounts. Registered items require ID, and TRN unless using driver licence.",
+      "transport": {
+        "air": "p.1, every started 15 g. Last complete 15g step supported: 1,995g; 1,996–2,000 g final partial band held back.",
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "AG",
+          "BB",
+          "BS",
+          "CU",
+          "DM",
+          "DO",
+          "GD",
+          "HT",
+          "KN",
+          "LC",
+          "TT",
+          "VC",
+          "BZ",
+          "BM",
+          "GY",
+          "CA",
+          "MX",
+          "AR",
+          "BR",
+          "CL",
+          "CO",
+          "PE"
+        ],
+        "2": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GB",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ],
+        "3": [
+          "CN",
+          "HK",
+          "IN",
+          "ID",
+          "JP",
+          "KR",
+          "MY",
+          "PH",
+          "SG",
+          "TH",
+          "TW",
+          "VN",
+          "AU",
+          "NZ",
+          "CY",
+          "ZA"
+        ]
+      },
+      "serviceCoverage": [
+        "air",
+        "plain",
+        "registered"
+      ]
+    },
+    "GI": {
+      "sources": {
+        "GI": {
+          "url": "https://post.gi/postal-rates-updates-2/",
+          "retrieval": "operator-download",
+          "sha256": "0aa5efcd4a2ea9f025931660df67670b94f51c456a017c248b2a53d51269665f",
+          "bytes": 57989
+        },
+        "GI26": {
+          "url": "https://post.gi/table-of-fees/",
+          "retrieval": "operator-download",
+          "sha256": "be780cba774e638363f1bf9ffcb7bfde113da2f8246463b5e6a8cc4bebd1e7bb",
+          "bytes": 58198
+        },
+        "GIuk": {
+          "url": "https://post.gi/product/air-mail-to-uk-64p-sheet-of-10-stamps/",
+          "retrieval": "operator-download",
+          "sha256": "08fe41bf82a6b05f4a5426dfd3cf518c759463f5aa7ee5c54f96211154f153d2",
+          "bytes": 74492
+        },
+        "GIeu": {
+          "url": "https://post.gi/product/air-mail-to-eu-70p-sheet-of-10-stamps/",
+          "retrieval": "operator-download",
+          "sha256": "733a7b60e8e02d529cfadba66f7ca122f93c3615858e254ee6b50fa0b0ee83b4",
+          "bytes": 74385
+        }
+      },
+      "scope": "Separate postal territory, not a sovereign state. Operator current rates link effective June 1 2020, first weight step only. Current UK and EU stamp listings explicitly include letters and postcards ≤20 g.",
+      "tax": "Published retail rates, nominal Gibraltar pounds.",
+      "exceptions": "Spain special rate, not EU group. Non-EU European exceptions omitted. International and local registration +£4 and +£3 respectively once per letter. Do not extrapolate additional weight or local card rates.",
+      "transport": {
+        "air": "UK and EU excluding Spain only.",
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "ES"
+        ],
+        "2": [
+          "GB"
+        ],
+        "3": [
+          "AT",
+          "BE",
+          "BG",
+          "HR",
+          "CY",
+          "CZ",
+          "DK",
+          "EE",
+          "FI",
+          "FR",
+          "DE",
+          "GR",
+          "HU",
+          "IE",
+          "IT",
+          "LV",
+          "LT",
+          "LU",
+          "MT",
+          "NL",
+          "PL",
+          "PT",
+          "RO",
+          "SK",
+          "SI",
+          "SE"
+        ],
+        "4": [
+          "CN",
+          "HK",
+          "IN",
+          "ID",
+          "JP",
+          "KR",
+          "MY",
+          "PH",
+          "SG",
+          "TH",
+          "TW",
+          "VN",
+          "AR",
+          "AU",
+          "BR",
+          "CA",
+          "MX",
+          "NZ",
+          "US",
+          "ZA"
+        ]
+      },
+      "serviceCoverage": [
+        "air",
+        "plain",
+        "registered"
+      ]
+    }
+  }
+}

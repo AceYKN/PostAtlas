@@ -16403,5 +16403,7193 @@
         "format": "incl. surcharge"
       }
     ]
+  },
+  "AZ": {
+    "code": "AZ",
+    "operator": "Azərpoçt",
+    "currency": "AZN",
+    "zone": "Asia/Baku",
+    "checked": "2026-12-13",
+    "validFrom": "2026-12-12",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.azerpost.az/storage/pages/404/daxili-poct-gonderislerinin-azerbaycan-respublikasi-daxilinde-gonderilmesi-ucun-tarifler.pdf#page=1",
+    "international": "https://www.azerpost.az/storage/pages/404/daxili-poct-gonderislerinin-azerbaycan-respublikasi-daxilinde-gonderilmesi-ucun-tarifler.pdf#page=1",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Sadə məktub",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            30
+          ],
+          [
+            50,
+            40
+          ],
+          [
+            100,
+            50
+          ]
+        ],
+        "card": 30,
+        "format": "P · 140 × 90 – 245 × 165 × 5 mm",
+        "cardFormat": "140 × 90 – 235 × 120 mm"
+      },
+      {
+        "to": "domestic",
+        "name": "Sifarişli məktub",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            90
+          ],
+          [
+            50,
+            100
+          ],
+          [
+            100,
+            110
+          ]
+        ],
+        "card": 90,
+        "format": "P · 140 × 90 – 245 × 165 × 5 mm",
+        "cardFormat": "140 × 90 – 235 × 120 mm"
+      },
+      {
+        "to": "EE LT LV GE UA TR PK KZ KG UZ",
+        "name": "Sadə məktub",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            90
+          ],
+          [
+            50,
+            140
+          ],
+          [
+            100,
+            210
+          ]
+        ],
+        "card": 90,
+        "format": "P · 140 × 90 – 245 × 165 × 5 mm",
+        "cardFormat": "140 × 90 – 235 × 120 mm"
+      },
+      {
+        "to": "EE LT LV GE UA TR PK KZ KG UZ",
+        "name": "Sifarişli məktub",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            510
+          ],
+          [
+            50,
+            560
+          ],
+          [
+            100,
+            630
+          ]
+        ],
+        "card": 510,
+        "format": "P · 140 × 90 – 245 × 165 × 5 mm",
+        "cardFormat": "140 × 90 – 235 × 120 mm"
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK ES FI FR GB GR HR HU IE IS IT LI LU NL NO PL PT RO SE SI SK CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA",
+        "name": "Sadə məktub",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            100
+          ],
+          [
+            50,
+            160
+          ],
+          [
+            100,
+            250
+          ]
+        ],
+        "card": 100,
+        "format": "P · 140 × 90 – 245 × 165 × 5 mm",
+        "cardFormat": "140 × 90 – 235 × 120 mm"
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK ES FI FR GB GR HR HU IE IS IT LI LU NL NO PL PT RO SE SI SK CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA",
+        "name": "Sifarişli məktub",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            520
+          ],
+          [
+            50,
+            580
+          ],
+          [
+            100,
+            670
+          ]
+        ],
+        "card": 520,
+        "format": "P · 140 × 90 – 245 × 165 × 5 mm",
+        "cardFormat": "140 × 90 – 235 × 120 mm"
+      }
+    ]
+  },
+  "MK": {
+    "code": "MK",
+    "operator": "Пошта на Северна Македонија",
+    "currency": "MKD",
+    "zone": "Europe/Skopje",
+    "checked": "2026-12-13",
+    "validFrom": "2026-05-01",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.posta.com.mk/wp-content/uploads/2026/04/%D0%A6%D0%95%D0%9D%D0%9E%D0%92%D0%9D%D0%98%D0%9A-%D0%9D%D0%90-%D0%A3%D0%9D%D0%98%D0%92%D0%95%D0%A0%D0%97%D0%90%D0%9B%D0%9D%D0%90-%D0%9F%D0%9E%D0%A8%D0%A2%D0%95%D0%9D%D0%A1%D0%9A%D0%90-%D0%A3%D0%A1%D0%9B%D0%A3%D0%93%D0%90-%D0%92%D0%9E-%D0%92%D0%9D%D0%90%D0%A2%D0%A0%D0%95%D0%A8%D0%95%D0%9D-%D0%A1%D0%9E%D0%9E%D0%91%D0%A0%D0%90%D0%8C%D0%90%D0%88.pdf#page=1",
+    "international": "https://www.posta.com.mk/wp-content/uploads/2026/07/%D0%A6%D0%95%D0%9D%D0%9E%D0%92%D0%9D%D0%98%D0%9A-%D0%9D%D0%90-%D0%A3%D0%9D%D0%98%D0%92%D0%95%D0%A0%D0%97%D0%90%D0%9B%D0%9D%D0%90-%D0%9F%D0%9E%D0%A8%D0%A2%D0%95%D0%9D%D0%A1%D0%9A%D0%90-%D0%A3%D0%A1%D0%9B%D0%A3%D0%93%D0%90-%D0%92%D0%9E-%D0%9C%D0%95%D0%83%D0%A3%D0%9D%D0%90%D0%A0%D0%9E%D0%94%D0%95%D0%9D-%D0%A1%D0%9E%D0%9E%D0%91%D0%A0%D0%90%D0%8C%D0%90%D0%88.pdf#page=1",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Писмо",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            4300
+          ],
+          [
+            100,
+            5800
+          ],
+          [
+            250,
+            7200
+          ],
+          [
+            500,
+            9600
+          ],
+          [
+            1000,
+            12800
+          ],
+          [
+            2000,
+            17600
+          ]
+        ],
+        "card": 1900
+      },
+      {
+        "to": "domestic",
+        "name": "Препорачано писмо",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            50,
+            4300
+          ],
+          [
+            100,
+            5800
+          ],
+          [
+            250,
+            7200
+          ],
+          [
+            500,
+            9600
+          ],
+          [
+            1000,
+            12800
+          ],
+          [
+            2000,
+            17600
+          ]
+        ],
+        "card": 1900,
+        "extra": 6500,
+        "extraSource": "https://www.posta.com.mk/wp-content/uploads/2026/04/%D0%A6%D0%95%D0%9D%D0%9E%D0%92%D0%9D%D0%98%D0%9A-%D0%9D%D0%90-%D0%A3%D0%9D%D0%98%D0%92%D0%95%D0%A0%D0%97%D0%90%D0%9B%D0%9D%D0%90-%D0%9F%D0%9E%D0%A8%D0%A2%D0%95%D0%9D%D0%A1%D0%9A%D0%90-%D0%A3%D0%A1%D0%9B%D0%A3%D0%93%D0%90-%D0%92%D0%9E-%D0%92%D0%9D%D0%90%D0%A2%D0%A0%D0%95%D0%A8%D0%95%D0%9D-%D0%A1%D0%9E%D0%9E%D0%91%D0%A0%D0%90%D0%8C%D0%90%D0%88.pdf#page=1"
+      },
+      {
+        "to": "AL BG GR RS",
+        "name": "Писмо",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            8800
+          ],
+          [
+            100,
+            12600
+          ],
+          [
+            250,
+            25200
+          ],
+          [
+            500,
+            36000
+          ],
+          [
+            1000,
+            69000
+          ],
+          [
+            2000,
+            133800
+          ]
+        ],
+        "card": 8800
+      },
+      {
+        "to": "AL BG GR RS",
+        "name": "Препорачано писмо",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            50,
+            8800
+          ],
+          [
+            100,
+            12600
+          ],
+          [
+            250,
+            25200
+          ],
+          [
+            500,
+            36000
+          ],
+          [
+            1000,
+            69000
+          ],
+          [
+            2000,
+            133800
+          ]
+        ],
+        "card": 8800,
+        "extra": 17700,
+        "extraSource": "https://www.posta.com.mk/wp-content/uploads/2026/07/%D0%A6%D0%95%D0%9D%D0%9E%D0%92%D0%9D%D0%98%D0%9A-%D0%9D%D0%90-%D0%A3%D0%9D%D0%98%D0%92%D0%95%D0%A0%D0%97%D0%90%D0%9B%D0%9D%D0%90-%D0%9F%D0%9E%D0%A8%D0%A2%D0%95%D0%9D%D0%A1%D0%9A%D0%90-%D0%A3%D0%A1%D0%9B%D0%A3%D0%93%D0%90-%D0%92%D0%9E-%D0%9C%D0%95%D0%83%D0%A3%D0%9D%D0%90%D0%A0%D0%9E%D0%94%D0%95%D0%9D-%D0%A1%D0%9E%D0%9E%D0%91%D0%A0%D0%90%D0%8C%D0%90%D0%88.pdf#page=1"
+      }
+    ]
+  },
+  "KZ": {
+    "code": "KZ",
+    "operator": "Qazpost",
+    "currency": "KZT",
+    "zone": "Asia/Almaty",
+    "checked": "2026-12-13",
+    "validFrom": "2026-12-12",
+    "expiry": "2026-12-31",
+    "domestic": "https://website-backend.prod.qazpost.kz/uploads/2026_tarify_na_pismennuyu_korrespondencziyu_3bddfdfefa.pdf#page=1",
+    "international": "https://website-backend.prod.qazpost.kz/uploads/2026_tarify_na_pismennuyu_korrespondencziyu_3bddfdfefa.pdf#page=2",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Простое письмо · наземное · ГЗПО",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            40000
+          ],
+          [
+            100,
+            42000
+          ],
+          [
+            250,
+            44000
+          ]
+        ],
+        "card": 35000,
+        "cardMaxGrams": 10
+      },
+      {
+        "to": "domestic",
+        "name": "Заказное письмо · наземное · ГЗПО",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            50,
+            62000
+          ],
+          [
+            100,
+            68000
+          ],
+          [
+            250,
+            85000
+          ]
+        ],
+        "card": 55000,
+        "cardMaxGrams": 10
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA AZ GE TR UZ KG",
+        "name": "Наземным/комбинированным транспортом",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            130000
+          ],
+          [
+            100,
+            180000
+          ],
+          [
+            250,
+            330000
+          ],
+          [
+            500,
+            640000
+          ]
+        ],
+        "card": 40000,
+        "cardMaxGrams": 10
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA AZ GE TR UZ KG",
+        "name": "Воздушным транспортом",
+        "service": "air",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            150000
+          ],
+          [
+            100,
+            220000
+          ],
+          [
+            250,
+            420000
+          ],
+          [
+            500,
+            680000
+          ]
+        ]
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA AZ GE TR UZ KG",
+        "name": "Заказное · наземным/комбинированным транспортом",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            50,
+            280000
+          ],
+          [
+            100,
+            320000
+          ],
+          [
+            250,
+            500000
+          ],
+          [
+            500,
+            750000
+          ]
+        ],
+        "card": 130000,
+        "cardMaxGrams": 10
+      }
+    ]
+  },
+  "GY": {
+    "code": "GY",
+    "operator": "Guyana Post Office Corporation",
+    "currency": "GYD",
+    "zone": "America/Guyana",
+    "checked": "2026-12-13",
+    "validFrom": "2026-12-12",
+    "expiry": "2026-12-31",
+    "domestic": "https://guypost.gy/rates/",
+    "international": "https://guypost.gy/rates/",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Letter",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            8000
+          ],
+          [
+            100,
+            12000
+          ],
+          [
+            250,
+            18000
+          ],
+          [
+            500,
+            28000
+          ],
+          [
+            1000,
+            44000
+          ]
+        ],
+        "card": 8000
+      },
+      {
+        "to": "AG BB DM GD JM KN LC TT VC",
+        "name": "Air mail",
+        "service": "air",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            13000
+          ],
+          [
+            100,
+            26000
+          ],
+          [
+            250,
+            62000
+          ],
+          [
+            500,
+            118000
+          ],
+          [
+            1000,
+            210000
+          ]
+        ],
+        "card": 8000
+      },
+      {
+        "to": "AR BR CA CL MX PE US",
+        "name": "Air mail",
+        "service": "air",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            15000
+          ],
+          [
+            100,
+            34000
+          ],
+          [
+            250,
+            78000
+          ],
+          [
+            500,
+            146000
+          ],
+          [
+            1000,
+            268000
+          ]
+        ],
+        "card": 10000
+      },
+      {
+        "to": "GB",
+        "name": "Air mail",
+        "service": "air",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            16000
+          ],
+          [
+            100,
+            35000
+          ],
+          [
+            250,
+            80000
+          ],
+          [
+            500,
+            148000
+          ],
+          [
+            1000,
+            270000
+          ]
+        ],
+        "card": 10000
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GR HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK CN HK IN ID JP KR MY PH SG TH TW VN ZA KE MA",
+        "name": "Air mail",
+        "service": "air",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            20000
+          ],
+          [
+            100,
+            45000
+          ],
+          [
+            250,
+            104000
+          ],
+          [
+            500,
+            199000
+          ],
+          [
+            1000,
+            300000
+          ]
+        ],
+        "card": 12000
+      }
+    ]
+  },
+  "JM": {
+    "code": "JM",
+    "operator": "Jamaica Post",
+    "currency": "JMD",
+    "zone": "America/Jamaica",
+    "checked": "2026-12-13",
+    "validFrom": "2010-03-08",
+    "expiry": "2026-12-31",
+    "domestic": "https://jamaicapost.gov.jm/wp-content/uploads/2015/07/Local-Inland-Rates-new.pdf#page=1",
+    "international": "https://jamaicapost.gov.jm/wp-content/uploads/2014/10/Overseas-Rates-Airmail.pdf#page=1",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Inland letter",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            230,
+            6000
+          ],
+          [
+            450,
+            12000
+          ],
+          [
+            2000,
+            20000
+          ]
+        ],
+        "card": 5000
+      },
+      {
+        "to": "domestic",
+        "name": "Registered inland letter",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            230,
+            6000
+          ],
+          [
+            450,
+            12000
+          ],
+          [
+            2000,
+            20000
+          ]
+        ],
+        "extra": 12000,
+        "extraSource": "https://jamaicapost.gov.jm/wp-content/uploads/2015/07/Local-Inland-Rates-new.pdf#page=1"
+      },
+      {
+        "to": "AG BB BS CU DM DO GD HT KN LC TT VC BZ BM GY CA MX AR BR CL CO PE",
+        "name": "Airmail",
+        "service": "air",
+        "method": "branch",
+        "bands": [
+          [
+            15,
+            12000
+          ]
+        ],
+        "card": 10000,
+        "step": [
+          15,
+          12000,
+          1995
+        ]
+      },
+      {
+        "to": "AG BB BS CU DM DO GD HT KN LC TT VC BZ BM GY CA MX AR BR CL CO PE",
+        "name": "Registered airmail",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            15,
+            12000
+          ]
+        ],
+        "extra": 12000,
+        "extraSource": "https://jamaicapost.gov.jm/wp-content/uploads/2014/10/Overseas-Rates-Airmail.pdf#page=1",
+        "step": [
+          15,
+          12000,
+          1995
+        ]
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK",
+        "name": "Airmail",
+        "service": "air",
+        "method": "branch",
+        "bands": [
+          [
+            15,
+            14000
+          ]
+        ],
+        "card": 10000,
+        "step": [
+          15,
+          14000,
+          1995
+        ]
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK",
+        "name": "Registered airmail",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            15,
+            14000
+          ]
+        ],
+        "extra": 12000,
+        "extraSource": "https://jamaicapost.gov.jm/wp-content/uploads/2014/10/Overseas-Rates-Airmail.pdf#page=1",
+        "step": [
+          15,
+          14000,
+          1995
+        ]
+      },
+      {
+        "to": "CN HK IN ID JP KR MY PH SG TH TW VN AU NZ CY ZA",
+        "name": "Airmail",
+        "service": "air",
+        "method": "branch",
+        "bands": [
+          [
+            15,
+            18000
+          ]
+        ],
+        "card": 10000,
+        "step": [
+          15,
+          18000,
+          1995
+        ]
+      },
+      {
+        "to": "CN HK IN ID JP KR MY PH SG TH TW VN AU NZ CY ZA",
+        "name": "Registered airmail",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            15,
+            18000
+          ]
+        ],
+        "extra": 12000,
+        "extraSource": "https://jamaicapost.gov.jm/wp-content/uploads/2014/10/Overseas-Rates-Airmail.pdf#page=1",
+        "step": [
+          15,
+          18000,
+          1995
+        ]
+      }
+    ]
+  },
+  "GI": {
+    "code": "GI",
+    "operator": "Royal Gibraltar Post Office",
+    "currency": "GIP",
+    "zone": "Europe/Gibraltar",
+    "checked": "2026-12-13",
+    "validFrom": "2020-06-01",
+    "expiry": "2026-12-31",
+    "domestic": "https://post.gi/postal-rates-updates-2/",
+    "international": "https://post.gi/postal-rates-updates-2/",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Standard letter",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            30
+          ]
+        ]
+      },
+      {
+        "to": "domestic",
+        "name": "Registered letter",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            50,
+            30
+          ]
+        ],
+        "extra": 300,
+        "extraSource": "https://post.gi/postal-rates-updates-2/"
+      },
+      {
+        "to": "ES",
+        "name": "Standard letter",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            60
+          ]
+        ]
+      },
+      {
+        "to": "ES",
+        "name": "Registered letter",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            50,
+            60
+          ]
+        ],
+        "extra": 400,
+        "extraSource": "https://post.gi/postal-rates-updates-2/"
+      },
+      {
+        "to": "GB",
+        "name": "Air mail",
+        "service": "air",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            90
+          ]
+        ],
+        "card": 90,
+        "source": "https://post.gi/product/air-mail-to-uk-64p-sheet-of-10-stamps/"
+      },
+      {
+        "to": "GB",
+        "name": "Registered letter",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            90
+          ]
+        ],
+        "extra": 400,
+        "extraSource": "https://post.gi/postal-rates-updates-2/"
+      },
+      {
+        "to": "AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI SE",
+        "name": "Air mail",
+        "service": "air",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            100
+          ]
+        ],
+        "card": 100,
+        "source": "https://post.gi/product/air-mail-to-eu-70p-sheet-of-10-stamps/"
+      },
+      {
+        "to": "AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI SE",
+        "name": "Registered letter",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            100
+          ]
+        ],
+        "extra": 400,
+        "extraSource": "https://post.gi/postal-rates-updates-2/"
+      },
+      {
+        "to": "CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA",
+        "name": "Standard letter",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            115
+          ]
+        ]
+      },
+      {
+        "to": "CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA",
+        "name": "Registered letter",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            10,
+            115
+          ]
+        ],
+        "extra": 400,
+        "extraSource": "https://post.gi/postal-rates-updates-2/"
+      }
+    ]
+  },
+  "KR": {
+    "code": "KR",
+    "currency": "KRW",
+    "zone": "Asia/Seoul",
+    "operator": "Korea Post",
+    "checked": "2026-12-13",
+    "domestic": "https://www.koreapost.go.kr/site/kpost/download/%EA%B5%AD%EB%82%B4%ED%86%B5%EC%83%81%EC%9A%B0%ED%8E%B8%EC%9A%94%EA%B8%88%EB%B0%8F%EC%9A%B0%ED%8E%B8%EC%9D%B4%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%EC%88%98%EC%88%98%EB%A3%8C.pdf#page=1",
+    "international": "https://ems.epost.go.kr/upFile/guide/2026emsPrice.pdf#page=13",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "규격외 · Non-standard letters",
+        "bands": [
+          [
+            50,
+            590
+          ],
+          [
+            100,
+            710
+          ],
+          [
+            150,
+            830
+          ],
+          [
+            200,
+            950
+          ],
+          [
+            250,
+            1070
+          ],
+          [
+            300,
+            1190
+          ],
+          [
+            350,
+            1310
+          ],
+          [
+            400,
+            1430
+          ],
+          [
+            450,
+            1550
+          ],
+          [
+            500,
+            1670
+          ],
+          [
+            550,
+            1790
+          ],
+          [
+            600,
+            1910
+          ],
+          [
+            650,
+            2030
+          ],
+          [
+            700,
+            2150
+          ],
+          [
+            750,
+            2270
+          ],
+          [
+            800,
+            2390
+          ],
+          [
+            850,
+            2510
+          ],
+          [
+            900,
+            2630
+          ],
+          [
+            950,
+            2750
+          ],
+          [
+            1000,
+            2870
+          ],
+          [
+            1200,
+            2990
+          ],
+          [
+            1400,
+            3110
+          ],
+          [
+            1600,
+            3230
+          ],
+          [
+            1800,
+            3350
+          ],
+          [
+            2000,
+            3470
+          ],
+          [
+            3000,
+            3870
+          ],
+          [
+            4000,
+            4270
+          ],
+          [
+            5000,
+            4670
+          ],
+          [
+            6000,
+            5070
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 470,
+        "format": "규격외 · non-standard",
+        "cardFormat": "규격 · 2–5 g",
+        "cardMaxGrams": 5
+      },
+      {
+        "to": "domestic",
+        "name": "규격외 · Non-standard letters · Registered",
+        "bands": [
+          [
+            50,
+            590
+          ],
+          [
+            100,
+            710
+          ],
+          [
+            150,
+            830
+          ],
+          [
+            200,
+            950
+          ],
+          [
+            250,
+            1070
+          ],
+          [
+            300,
+            1190
+          ],
+          [
+            350,
+            1310
+          ],
+          [
+            400,
+            1430
+          ],
+          [
+            450,
+            1550
+          ],
+          [
+            500,
+            1670
+          ],
+          [
+            550,
+            1790
+          ],
+          [
+            600,
+            1910
+          ],
+          [
+            650,
+            2030
+          ],
+          [
+            700,
+            2150
+          ],
+          [
+            750,
+            2270
+          ],
+          [
+            800,
+            2390
+          ],
+          [
+            850,
+            2510
+          ],
+          [
+            900,
+            2630
+          ],
+          [
+            950,
+            2750
+          ],
+          [
+            1000,
+            2870
+          ],
+          [
+            1200,
+            2990
+          ],
+          [
+            1400,
+            3110
+          ],
+          [
+            1600,
+            3230
+          ],
+          [
+            1800,
+            3350
+          ],
+          [
+            2000,
+            3470
+          ],
+          [
+            3000,
+            3870
+          ],
+          [
+            4000,
+            4270
+          ],
+          [
+            5000,
+            4670
+          ],
+          [
+            6000,
+            5070
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 2400,
+        "extraSource": "https://www.koreapost.go.kr/site/kpost/download/%EA%B5%AD%EB%82%B4%ED%86%B5%EC%83%81%EC%9A%B0%ED%8E%B8%EC%9A%94%EA%B8%88%EB%B0%8F%EC%9A%B0%ED%8E%B8%EC%9D%B4%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%EC%88%98%EC%88%98%EB%A3%8C.pdf#page=1",
+        "format": "규격외 · non-standard"
+      },
+      {
+        "to": "CN HK JP TW",
+        "name": "항공서신 · Zone 1",
+        "bands": [
+          [
+            10,
+            570
+          ],
+          [
+            20,
+            610
+          ],
+          [
+            30,
+            690
+          ],
+          [
+            40,
+            830
+          ],
+          [
+            50,
+            960
+          ],
+          [
+            60,
+            1110
+          ],
+          [
+            70,
+            1250
+          ],
+          [
+            80,
+            1400
+          ],
+          [
+            90,
+            1540
+          ],
+          [
+            100,
+            1740
+          ],
+          [
+            150,
+            2280
+          ],
+          [
+            200,
+            2820
+          ],
+          [
+            250,
+            3360
+          ],
+          [
+            300,
+            3910
+          ],
+          [
+            350,
+            4450
+          ],
+          [
+            400,
+            4990
+          ],
+          [
+            450,
+            5530
+          ],
+          [
+            500,
+            6070
+          ],
+          [
+            550,
+            6630
+          ],
+          [
+            600,
+            7170
+          ],
+          [
+            650,
+            7710
+          ],
+          [
+            700,
+            8250
+          ],
+          [
+            750,
+            8790
+          ],
+          [
+            800,
+            9340
+          ],
+          [
+            850,
+            9880
+          ],
+          [
+            900,
+            10420
+          ],
+          [
+            950,
+            10960
+          ],
+          [
+            1000,
+            11440
+          ],
+          [
+            1050,
+            11910
+          ],
+          [
+            1100,
+            12400
+          ],
+          [
+            1150,
+            12890
+          ],
+          [
+            1200,
+            13370
+          ],
+          [
+            1250,
+            13840
+          ],
+          [
+            1300,
+            14330
+          ],
+          [
+            1350,
+            14820
+          ],
+          [
+            1400,
+            15290
+          ],
+          [
+            1450,
+            15770
+          ],
+          [
+            1500,
+            16260
+          ],
+          [
+            1550,
+            16750
+          ],
+          [
+            1600,
+            17210
+          ],
+          [
+            1650,
+            17700
+          ],
+          [
+            1700,
+            18190
+          ],
+          [
+            1750,
+            18680
+          ],
+          [
+            1800,
+            19140
+          ],
+          [
+            1850,
+            19630
+          ],
+          [
+            1900,
+            20120
+          ],
+          [
+            1950,
+            20600
+          ],
+          [
+            2000,
+            21080
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 430
+      },
+      {
+        "to": "CN HK JP TW",
+        "name": "항공서신 · Zone 1 · Registered",
+        "bands": [
+          [
+            10,
+            570
+          ],
+          [
+            20,
+            610
+          ],
+          [
+            30,
+            690
+          ],
+          [
+            40,
+            830
+          ],
+          [
+            50,
+            960
+          ],
+          [
+            60,
+            1110
+          ],
+          [
+            70,
+            1250
+          ],
+          [
+            80,
+            1400
+          ],
+          [
+            90,
+            1540
+          ],
+          [
+            100,
+            1740
+          ],
+          [
+            150,
+            2280
+          ],
+          [
+            200,
+            2820
+          ],
+          [
+            250,
+            3360
+          ],
+          [
+            300,
+            3910
+          ],
+          [
+            350,
+            4450
+          ],
+          [
+            400,
+            4990
+          ],
+          [
+            450,
+            5530
+          ],
+          [
+            500,
+            6070
+          ],
+          [
+            550,
+            6630
+          ],
+          [
+            600,
+            7170
+          ],
+          [
+            650,
+            7710
+          ],
+          [
+            700,
+            8250
+          ],
+          [
+            750,
+            8790
+          ],
+          [
+            800,
+            9340
+          ],
+          [
+            850,
+            9880
+          ],
+          [
+            900,
+            10420
+          ],
+          [
+            950,
+            10960
+          ],
+          [
+            1000,
+            11440
+          ],
+          [
+            1050,
+            11910
+          ],
+          [
+            1100,
+            12400
+          ],
+          [
+            1150,
+            12890
+          ],
+          [
+            1200,
+            13370
+          ],
+          [
+            1250,
+            13840
+          ],
+          [
+            1300,
+            14330
+          ],
+          [
+            1350,
+            14820
+          ],
+          [
+            1400,
+            15290
+          ],
+          [
+            1450,
+            15770
+          ],
+          [
+            1500,
+            16260
+          ],
+          [
+            1550,
+            16750
+          ],
+          [
+            1600,
+            17210
+          ],
+          [
+            1650,
+            17700
+          ],
+          [
+            1700,
+            18190
+          ],
+          [
+            1750,
+            18680
+          ],
+          [
+            1800,
+            19140
+          ],
+          [
+            1850,
+            19630
+          ],
+          [
+            1900,
+            20120
+          ],
+          [
+            1950,
+            20600
+          ],
+          [
+            2000,
+            21080
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 4270,
+        "extraSource": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163061807#page=1"
+      },
+      {
+        "to": "CN HK JP TW",
+        "name": "선편통상",
+        "bands": [
+          [
+            20,
+            470
+          ],
+          [
+            50,
+            950
+          ],
+          [
+            100,
+            1430
+          ],
+          [
+            250,
+            2400
+          ],
+          [
+            500,
+            4200
+          ],
+          [
+            1000,
+            6590
+          ],
+          [
+            2000,
+            10800
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "card": 310,
+        "source": "https://ems.epost.go.kr/upFile/guide/2026emsPrice.pdf#page=16"
+      },
+      {
+        "to": "MO",
+        "name": "항공서신 · Zone 1",
+        "bands": [
+          [
+            10,
+            570
+          ],
+          [
+            20,
+            610
+          ],
+          [
+            30,
+            690
+          ],
+          [
+            40,
+            830
+          ],
+          [
+            50,
+            960
+          ],
+          [
+            60,
+            1110
+          ],
+          [
+            70,
+            1250
+          ],
+          [
+            80,
+            1400
+          ],
+          [
+            90,
+            1540
+          ],
+          [
+            100,
+            1740
+          ],
+          [
+            150,
+            2280
+          ],
+          [
+            200,
+            2820
+          ],
+          [
+            250,
+            3360
+          ],
+          [
+            300,
+            3910
+          ],
+          [
+            350,
+            4450
+          ],
+          [
+            400,
+            4990
+          ],
+          [
+            450,
+            5530
+          ],
+          [
+            500,
+            6070
+          ],
+          [
+            550,
+            6630
+          ],
+          [
+            600,
+            7170
+          ],
+          [
+            650,
+            7710
+          ],
+          [
+            700,
+            8250
+          ],
+          [
+            750,
+            8790
+          ],
+          [
+            800,
+            9340
+          ],
+          [
+            850,
+            9880
+          ],
+          [
+            900,
+            10420
+          ],
+          [
+            950,
+            10960
+          ],
+          [
+            1000,
+            11440
+          ],
+          [
+            1050,
+            11910
+          ],
+          [
+            1100,
+            12400
+          ],
+          [
+            1150,
+            12890
+          ],
+          [
+            1200,
+            13370
+          ],
+          [
+            1250,
+            13840
+          ],
+          [
+            1300,
+            14330
+          ],
+          [
+            1350,
+            14820
+          ],
+          [
+            1400,
+            15290
+          ],
+          [
+            1450,
+            15770
+          ],
+          [
+            1500,
+            16260
+          ],
+          [
+            1550,
+            16750
+          ],
+          [
+            1600,
+            17210
+          ],
+          [
+            1650,
+            17700
+          ],
+          [
+            1700,
+            18190
+          ],
+          [
+            1750,
+            18680
+          ],
+          [
+            1800,
+            19140
+          ],
+          [
+            1850,
+            19630
+          ],
+          [
+            1900,
+            20120
+          ],
+          [
+            1950,
+            20600
+          ],
+          [
+            2000,
+            21080
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 430
+      },
+      {
+        "to": "MO",
+        "name": "항공서신 · Zone 1 · Registered",
+        "bands": [
+          [
+            10,
+            570
+          ],
+          [
+            20,
+            610
+          ],
+          [
+            30,
+            690
+          ],
+          [
+            40,
+            830
+          ],
+          [
+            50,
+            960
+          ],
+          [
+            60,
+            1110
+          ],
+          [
+            70,
+            1250
+          ],
+          [
+            80,
+            1400
+          ],
+          [
+            90,
+            1540
+          ],
+          [
+            100,
+            1740
+          ],
+          [
+            150,
+            2280
+          ],
+          [
+            200,
+            2820
+          ],
+          [
+            250,
+            3360
+          ],
+          [
+            300,
+            3910
+          ],
+          [
+            350,
+            4450
+          ],
+          [
+            400,
+            4990
+          ],
+          [
+            450,
+            5530
+          ],
+          [
+            500,
+            6070
+          ],
+          [
+            550,
+            6630
+          ],
+          [
+            600,
+            7170
+          ],
+          [
+            650,
+            7710
+          ],
+          [
+            700,
+            8250
+          ],
+          [
+            750,
+            8790
+          ],
+          [
+            800,
+            9340
+          ],
+          [
+            850,
+            9880
+          ],
+          [
+            900,
+            10420
+          ],
+          [
+            950,
+            10960
+          ],
+          [
+            1000,
+            11440
+          ],
+          [
+            1050,
+            11910
+          ],
+          [
+            1100,
+            12400
+          ],
+          [
+            1150,
+            12890
+          ],
+          [
+            1200,
+            13370
+          ],
+          [
+            1250,
+            13840
+          ],
+          [
+            1300,
+            14330
+          ],
+          [
+            1350,
+            14820
+          ],
+          [
+            1400,
+            15290
+          ],
+          [
+            1450,
+            15770
+          ],
+          [
+            1500,
+            16260
+          ],
+          [
+            1550,
+            16750
+          ],
+          [
+            1600,
+            17210
+          ],
+          [
+            1650,
+            17700
+          ],
+          [
+            1700,
+            18190
+          ],
+          [
+            1750,
+            18680
+          ],
+          [
+            1800,
+            19140
+          ],
+          [
+            1850,
+            19630
+          ],
+          [
+            1900,
+            20120
+          ],
+          [
+            1950,
+            20600
+          ],
+          [
+            2000,
+            21080
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 4270,
+        "extraSource": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163061807#page=1"
+      },
+      {
+        "to": "BD ID MY PH SG TH VN",
+        "name": "항공서신 · Zone 2",
+        "bands": [
+          [
+            10,
+            610
+          ],
+          [
+            20,
+            690
+          ],
+          [
+            30,
+            840
+          ],
+          [
+            40,
+            990
+          ],
+          [
+            50,
+            1120
+          ],
+          [
+            60,
+            1270
+          ],
+          [
+            70,
+            1410
+          ],
+          [
+            80,
+            1570
+          ],
+          [
+            90,
+            1710
+          ],
+          [
+            100,
+            1860
+          ],
+          [
+            150,
+            2730
+          ],
+          [
+            200,
+            3590
+          ],
+          [
+            250,
+            4470
+          ],
+          [
+            300,
+            5340
+          ],
+          [
+            350,
+            6210
+          ],
+          [
+            400,
+            7080
+          ],
+          [
+            450,
+            7960
+          ],
+          [
+            500,
+            8830
+          ],
+          [
+            550,
+            9700
+          ],
+          [
+            600,
+            10570
+          ],
+          [
+            650,
+            11450
+          ],
+          [
+            700,
+            12310
+          ],
+          [
+            750,
+            13190
+          ],
+          [
+            800,
+            14060
+          ],
+          [
+            850,
+            14940
+          ],
+          [
+            900,
+            15790
+          ],
+          [
+            950,
+            16670
+          ],
+          [
+            1000,
+            17550
+          ],
+          [
+            1050,
+            18260
+          ],
+          [
+            1100,
+            19000
+          ],
+          [
+            1150,
+            19730
+          ],
+          [
+            1200,
+            20450
+          ],
+          [
+            1250,
+            21180
+          ],
+          [
+            1300,
+            21900
+          ],
+          [
+            1350,
+            22630
+          ],
+          [
+            1400,
+            23360
+          ],
+          [
+            1450,
+            24080
+          ],
+          [
+            1500,
+            24810
+          ],
+          [
+            1550,
+            25540
+          ],
+          [
+            1600,
+            26270
+          ],
+          [
+            1650,
+            27000
+          ],
+          [
+            1700,
+            27720
+          ],
+          [
+            1750,
+            28450
+          ],
+          [
+            1800,
+            29170
+          ],
+          [
+            1850,
+            29900
+          ],
+          [
+            1900,
+            30620
+          ],
+          [
+            1950,
+            31340
+          ],
+          [
+            2000,
+            32080
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 430
+      },
+      {
+        "to": "BD ID MY PH SG TH VN",
+        "name": "항공서신 · Zone 2 · Registered",
+        "bands": [
+          [
+            10,
+            610
+          ],
+          [
+            20,
+            690
+          ],
+          [
+            30,
+            840
+          ],
+          [
+            40,
+            990
+          ],
+          [
+            50,
+            1120
+          ],
+          [
+            60,
+            1270
+          ],
+          [
+            70,
+            1410
+          ],
+          [
+            80,
+            1570
+          ],
+          [
+            90,
+            1710
+          ],
+          [
+            100,
+            1860
+          ],
+          [
+            150,
+            2730
+          ],
+          [
+            200,
+            3590
+          ],
+          [
+            250,
+            4470
+          ],
+          [
+            300,
+            5340
+          ],
+          [
+            350,
+            6210
+          ],
+          [
+            400,
+            7080
+          ],
+          [
+            450,
+            7960
+          ],
+          [
+            500,
+            8830
+          ],
+          [
+            550,
+            9700
+          ],
+          [
+            600,
+            10570
+          ],
+          [
+            650,
+            11450
+          ],
+          [
+            700,
+            12310
+          ],
+          [
+            750,
+            13190
+          ],
+          [
+            800,
+            14060
+          ],
+          [
+            850,
+            14940
+          ],
+          [
+            900,
+            15790
+          ],
+          [
+            950,
+            16670
+          ],
+          [
+            1000,
+            17550
+          ],
+          [
+            1050,
+            18260
+          ],
+          [
+            1100,
+            19000
+          ],
+          [
+            1150,
+            19730
+          ],
+          [
+            1200,
+            20450
+          ],
+          [
+            1250,
+            21180
+          ],
+          [
+            1300,
+            21900
+          ],
+          [
+            1350,
+            22630
+          ],
+          [
+            1400,
+            23360
+          ],
+          [
+            1450,
+            24080
+          ],
+          [
+            1500,
+            24810
+          ],
+          [
+            1550,
+            25540
+          ],
+          [
+            1600,
+            26270
+          ],
+          [
+            1650,
+            27000
+          ],
+          [
+            1700,
+            27720
+          ],
+          [
+            1750,
+            28450
+          ],
+          [
+            1800,
+            29170
+          ],
+          [
+            1850,
+            29900
+          ],
+          [
+            1900,
+            30620
+          ],
+          [
+            1950,
+            31340
+          ],
+          [
+            2000,
+            32080
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 4270,
+        "extraSource": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163061807#page=1"
+      },
+      {
+        "to": "BD ID MY PH SG TH VN",
+        "name": "선편통상",
+        "bands": [
+          [
+            20,
+            470
+          ],
+          [
+            50,
+            950
+          ],
+          [
+            100,
+            1430
+          ],
+          [
+            250,
+            2400
+          ],
+          [
+            500,
+            4200
+          ],
+          [
+            1000,
+            6590
+          ],
+          [
+            2000,
+            10800
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "card": 310,
+        "source": "https://ems.epost.go.kr/upFile/guide/2026emsPrice.pdf#page=16"
+      },
+      {
+        "to": "BN KH LA MM MN TL",
+        "name": "항공서신 · Zone 2",
+        "bands": [
+          [
+            10,
+            610
+          ],
+          [
+            20,
+            690
+          ],
+          [
+            30,
+            840
+          ],
+          [
+            40,
+            990
+          ],
+          [
+            50,
+            1120
+          ],
+          [
+            60,
+            1270
+          ],
+          [
+            70,
+            1410
+          ],
+          [
+            80,
+            1570
+          ],
+          [
+            90,
+            1710
+          ],
+          [
+            100,
+            1860
+          ],
+          [
+            150,
+            2730
+          ],
+          [
+            200,
+            3590
+          ],
+          [
+            250,
+            4470
+          ],
+          [
+            300,
+            5340
+          ],
+          [
+            350,
+            6210
+          ],
+          [
+            400,
+            7080
+          ],
+          [
+            450,
+            7960
+          ],
+          [
+            500,
+            8830
+          ],
+          [
+            550,
+            9700
+          ],
+          [
+            600,
+            10570
+          ],
+          [
+            650,
+            11450
+          ],
+          [
+            700,
+            12310
+          ],
+          [
+            750,
+            13190
+          ],
+          [
+            800,
+            14060
+          ],
+          [
+            850,
+            14940
+          ],
+          [
+            900,
+            15790
+          ],
+          [
+            950,
+            16670
+          ],
+          [
+            1000,
+            17550
+          ],
+          [
+            1050,
+            18260
+          ],
+          [
+            1100,
+            19000
+          ],
+          [
+            1150,
+            19730
+          ],
+          [
+            1200,
+            20450
+          ],
+          [
+            1250,
+            21180
+          ],
+          [
+            1300,
+            21900
+          ],
+          [
+            1350,
+            22630
+          ],
+          [
+            1400,
+            23360
+          ],
+          [
+            1450,
+            24080
+          ],
+          [
+            1500,
+            24810
+          ],
+          [
+            1550,
+            25540
+          ],
+          [
+            1600,
+            26270
+          ],
+          [
+            1650,
+            27000
+          ],
+          [
+            1700,
+            27720
+          ],
+          [
+            1750,
+            28450
+          ],
+          [
+            1800,
+            29170
+          ],
+          [
+            1850,
+            29900
+          ],
+          [
+            1900,
+            30620
+          ],
+          [
+            1950,
+            31340
+          ],
+          [
+            2000,
+            32080
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 430
+      },
+      {
+        "to": "BN KH LA MM MN TL",
+        "name": "항공서신 · Zone 2 · Registered",
+        "bands": [
+          [
+            10,
+            610
+          ],
+          [
+            20,
+            690
+          ],
+          [
+            30,
+            840
+          ],
+          [
+            40,
+            990
+          ],
+          [
+            50,
+            1120
+          ],
+          [
+            60,
+            1270
+          ],
+          [
+            70,
+            1410
+          ],
+          [
+            80,
+            1570
+          ],
+          [
+            90,
+            1710
+          ],
+          [
+            100,
+            1860
+          ],
+          [
+            150,
+            2730
+          ],
+          [
+            200,
+            3590
+          ],
+          [
+            250,
+            4470
+          ],
+          [
+            300,
+            5340
+          ],
+          [
+            350,
+            6210
+          ],
+          [
+            400,
+            7080
+          ],
+          [
+            450,
+            7960
+          ],
+          [
+            500,
+            8830
+          ],
+          [
+            550,
+            9700
+          ],
+          [
+            600,
+            10570
+          ],
+          [
+            650,
+            11450
+          ],
+          [
+            700,
+            12310
+          ],
+          [
+            750,
+            13190
+          ],
+          [
+            800,
+            14060
+          ],
+          [
+            850,
+            14940
+          ],
+          [
+            900,
+            15790
+          ],
+          [
+            950,
+            16670
+          ],
+          [
+            1000,
+            17550
+          ],
+          [
+            1050,
+            18260
+          ],
+          [
+            1100,
+            19000
+          ],
+          [
+            1150,
+            19730
+          ],
+          [
+            1200,
+            20450
+          ],
+          [
+            1250,
+            21180
+          ],
+          [
+            1300,
+            21900
+          ],
+          [
+            1350,
+            22630
+          ],
+          [
+            1400,
+            23360
+          ],
+          [
+            1450,
+            24080
+          ],
+          [
+            1500,
+            24810
+          ],
+          [
+            1550,
+            25540
+          ],
+          [
+            1600,
+            26270
+          ],
+          [
+            1650,
+            27000
+          ],
+          [
+            1700,
+            27720
+          ],
+          [
+            1750,
+            28450
+          ],
+          [
+            1800,
+            29170
+          ],
+          [
+            1850,
+            29900
+          ],
+          [
+            1900,
+            30620
+          ],
+          [
+            1950,
+            31340
+          ],
+          [
+            2000,
+            32080
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 4270,
+        "extraSource": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163061807#page=1"
+      },
+      {
+        "to": "AU CA ES FI FR GB IN NL NO PL SE US",
+        "name": "항공서신 · Zone 3",
+        "bands": [
+          [
+            10,
+            700
+          ],
+          [
+            20,
+            780
+          ],
+          [
+            30,
+            1010
+          ],
+          [
+            40,
+            1240
+          ],
+          [
+            50,
+            1470
+          ],
+          [
+            60,
+            1710
+          ],
+          [
+            70,
+            1930
+          ],
+          [
+            80,
+            2160
+          ],
+          [
+            90,
+            2400
+          ],
+          [
+            100,
+            2630
+          ],
+          [
+            150,
+            3590
+          ],
+          [
+            200,
+            4570
+          ],
+          [
+            250,
+            5540
+          ],
+          [
+            300,
+            6520
+          ],
+          [
+            350,
+            7480
+          ],
+          [
+            400,
+            8460
+          ],
+          [
+            450,
+            9430
+          ],
+          [
+            500,
+            10410
+          ],
+          [
+            550,
+            11370
+          ],
+          [
+            600,
+            12350
+          ],
+          [
+            650,
+            13320
+          ],
+          [
+            700,
+            14300
+          ],
+          [
+            750,
+            15260
+          ],
+          [
+            800,
+            16240
+          ],
+          [
+            850,
+            17210
+          ],
+          [
+            900,
+            18190
+          ],
+          [
+            950,
+            19150
+          ],
+          [
+            1000,
+            20130
+          ],
+          [
+            1050,
+            21100
+          ],
+          [
+            1100,
+            22080
+          ],
+          [
+            1150,
+            23040
+          ],
+          [
+            1200,
+            24020
+          ],
+          [
+            1250,
+            24990
+          ],
+          [
+            1300,
+            25970
+          ],
+          [
+            1350,
+            26930
+          ],
+          [
+            1400,
+            27910
+          ],
+          [
+            1450,
+            28870
+          ],
+          [
+            1500,
+            29860
+          ],
+          [
+            1550,
+            30820
+          ],
+          [
+            1600,
+            31800
+          ],
+          [
+            1650,
+            32760
+          ],
+          [
+            1700,
+            33750
+          ],
+          [
+            1750,
+            34720
+          ],
+          [
+            1800,
+            35690
+          ],
+          [
+            1850,
+            36650
+          ],
+          [
+            1900,
+            37640
+          ],
+          [
+            1950,
+            38610
+          ],
+          [
+            2000,
+            39580
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 430
+      },
+      {
+        "to": "AU CA ES FI FR GB IN NL NO PL SE US",
+        "name": "항공서신 · Zone 3 · Registered",
+        "bands": [
+          [
+            10,
+            700
+          ],
+          [
+            20,
+            780
+          ],
+          [
+            30,
+            1010
+          ],
+          [
+            40,
+            1240
+          ],
+          [
+            50,
+            1470
+          ],
+          [
+            60,
+            1710
+          ],
+          [
+            70,
+            1930
+          ],
+          [
+            80,
+            2160
+          ],
+          [
+            90,
+            2400
+          ],
+          [
+            100,
+            2630
+          ],
+          [
+            150,
+            3590
+          ],
+          [
+            200,
+            4570
+          ],
+          [
+            250,
+            5540
+          ],
+          [
+            300,
+            6520
+          ],
+          [
+            350,
+            7480
+          ],
+          [
+            400,
+            8460
+          ],
+          [
+            450,
+            9430
+          ],
+          [
+            500,
+            10410
+          ],
+          [
+            550,
+            11370
+          ],
+          [
+            600,
+            12350
+          ],
+          [
+            650,
+            13320
+          ],
+          [
+            700,
+            14300
+          ],
+          [
+            750,
+            15260
+          ],
+          [
+            800,
+            16240
+          ],
+          [
+            850,
+            17210
+          ],
+          [
+            900,
+            18190
+          ],
+          [
+            950,
+            19150
+          ],
+          [
+            1000,
+            20130
+          ],
+          [
+            1050,
+            21100
+          ],
+          [
+            1100,
+            22080
+          ],
+          [
+            1150,
+            23040
+          ],
+          [
+            1200,
+            24020
+          ],
+          [
+            1250,
+            24990
+          ],
+          [
+            1300,
+            25970
+          ],
+          [
+            1350,
+            26930
+          ],
+          [
+            1400,
+            27910
+          ],
+          [
+            1450,
+            28870
+          ],
+          [
+            1500,
+            29860
+          ],
+          [
+            1550,
+            30820
+          ],
+          [
+            1600,
+            31800
+          ],
+          [
+            1650,
+            32760
+          ],
+          [
+            1700,
+            33750
+          ],
+          [
+            1750,
+            34720
+          ],
+          [
+            1800,
+            35690
+          ],
+          [
+            1850,
+            36650
+          ],
+          [
+            1900,
+            37640
+          ],
+          [
+            1950,
+            38610
+          ],
+          [
+            2000,
+            39580
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 4270,
+        "extraSource": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163061807#page=1"
+      },
+      {
+        "to": "AU CA ES FI FR GB IN NL NO PL SE US",
+        "name": "선편통상",
+        "bands": [
+          [
+            20,
+            470
+          ],
+          [
+            50,
+            950
+          ],
+          [
+            100,
+            1430
+          ],
+          [
+            250,
+            2400
+          ],
+          [
+            500,
+            4200
+          ],
+          [
+            1000,
+            6590
+          ],
+          [
+            2000,
+            10800
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "card": 310,
+        "source": "https://ems.epost.go.kr/upFile/guide/2026emsPrice.pdf#page=16"
+      },
+      {
+        "to": "AT BE CH CZ DE DK GR HU IT LK LU NP NZ PK PT RO",
+        "name": "항공서신 · Zone 3",
+        "bands": [
+          [
+            10,
+            700
+          ],
+          [
+            20,
+            780
+          ],
+          [
+            30,
+            1010
+          ],
+          [
+            40,
+            1240
+          ],
+          [
+            50,
+            1470
+          ],
+          [
+            60,
+            1710
+          ],
+          [
+            70,
+            1930
+          ],
+          [
+            80,
+            2160
+          ],
+          [
+            90,
+            2400
+          ],
+          [
+            100,
+            2630
+          ],
+          [
+            150,
+            3590
+          ],
+          [
+            200,
+            4570
+          ],
+          [
+            250,
+            5540
+          ],
+          [
+            300,
+            6520
+          ],
+          [
+            350,
+            7480
+          ],
+          [
+            400,
+            8460
+          ],
+          [
+            450,
+            9430
+          ],
+          [
+            500,
+            10410
+          ],
+          [
+            550,
+            11370
+          ],
+          [
+            600,
+            12350
+          ],
+          [
+            650,
+            13320
+          ],
+          [
+            700,
+            14300
+          ],
+          [
+            750,
+            15260
+          ],
+          [
+            800,
+            16240
+          ],
+          [
+            850,
+            17210
+          ],
+          [
+            900,
+            18190
+          ],
+          [
+            950,
+            19150
+          ],
+          [
+            1000,
+            20130
+          ],
+          [
+            1050,
+            21100
+          ],
+          [
+            1100,
+            22080
+          ],
+          [
+            1150,
+            23040
+          ],
+          [
+            1200,
+            24020
+          ],
+          [
+            1250,
+            24990
+          ],
+          [
+            1300,
+            25970
+          ],
+          [
+            1350,
+            26930
+          ],
+          [
+            1400,
+            27910
+          ],
+          [
+            1450,
+            28870
+          ],
+          [
+            1500,
+            29860
+          ],
+          [
+            1550,
+            30820
+          ],
+          [
+            1600,
+            31800
+          ],
+          [
+            1650,
+            32760
+          ],
+          [
+            1700,
+            33750
+          ],
+          [
+            1750,
+            34720
+          ],
+          [
+            1800,
+            35690
+          ],
+          [
+            1850,
+            36650
+          ],
+          [
+            1900,
+            37640
+          ],
+          [
+            1950,
+            38610
+          ],
+          [
+            2000,
+            39580
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 430
+      },
+      {
+        "to": "AT BE CH CZ DE DK GR HU IT LK LU NP NZ PK PT RO",
+        "name": "항공서신 · Zone 3 · Registered",
+        "bands": [
+          [
+            10,
+            700
+          ],
+          [
+            20,
+            780
+          ],
+          [
+            30,
+            1010
+          ],
+          [
+            40,
+            1240
+          ],
+          [
+            50,
+            1470
+          ],
+          [
+            60,
+            1710
+          ],
+          [
+            70,
+            1930
+          ],
+          [
+            80,
+            2160
+          ],
+          [
+            90,
+            2400
+          ],
+          [
+            100,
+            2630
+          ],
+          [
+            150,
+            3590
+          ],
+          [
+            200,
+            4570
+          ],
+          [
+            250,
+            5540
+          ],
+          [
+            300,
+            6520
+          ],
+          [
+            350,
+            7480
+          ],
+          [
+            400,
+            8460
+          ],
+          [
+            450,
+            9430
+          ],
+          [
+            500,
+            10410
+          ],
+          [
+            550,
+            11370
+          ],
+          [
+            600,
+            12350
+          ],
+          [
+            650,
+            13320
+          ],
+          [
+            700,
+            14300
+          ],
+          [
+            750,
+            15260
+          ],
+          [
+            800,
+            16240
+          ],
+          [
+            850,
+            17210
+          ],
+          [
+            900,
+            18190
+          ],
+          [
+            950,
+            19150
+          ],
+          [
+            1000,
+            20130
+          ],
+          [
+            1050,
+            21100
+          ],
+          [
+            1100,
+            22080
+          ],
+          [
+            1150,
+            23040
+          ],
+          [
+            1200,
+            24020
+          ],
+          [
+            1250,
+            24990
+          ],
+          [
+            1300,
+            25970
+          ],
+          [
+            1350,
+            26930
+          ],
+          [
+            1400,
+            27910
+          ],
+          [
+            1450,
+            28870
+          ],
+          [
+            1500,
+            29860
+          ],
+          [
+            1550,
+            30820
+          ],
+          [
+            1600,
+            31800
+          ],
+          [
+            1650,
+            32760
+          ],
+          [
+            1700,
+            33750
+          ],
+          [
+            1750,
+            34720
+          ],
+          [
+            1800,
+            35690
+          ],
+          [
+            1850,
+            36650
+          ],
+          [
+            1900,
+            37640
+          ],
+          [
+            1950,
+            38610
+          ],
+          [
+            2000,
+            39580
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 4270,
+        "extraSource": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163061807#page=1"
+      },
+      {
+        "to": "AR BR EG FJ KE MX PA PE",
+        "name": "항공서신 · Zone 4",
+        "bands": [
+          [
+            10,
+            720
+          ],
+          [
+            20,
+            850
+          ],
+          [
+            30,
+            1090
+          ],
+          [
+            40,
+            1390
+          ],
+          [
+            50,
+            1710
+          ],
+          [
+            60,
+            2000
+          ],
+          [
+            70,
+            2310
+          ],
+          [
+            80,
+            2620
+          ],
+          [
+            90,
+            2920
+          ],
+          [
+            100,
+            3220
+          ],
+          [
+            150,
+            4570
+          ],
+          [
+            200,
+            5910
+          ],
+          [
+            250,
+            7380
+          ],
+          [
+            300,
+            8850
+          ],
+          [
+            350,
+            10310
+          ],
+          [
+            400,
+            11770
+          ],
+          [
+            450,
+            13240
+          ],
+          [
+            500,
+            14590
+          ],
+          [
+            550,
+            15920
+          ],
+          [
+            600,
+            17280
+          ],
+          [
+            650,
+            18610
+          ],
+          [
+            700,
+            19950
+          ],
+          [
+            750,
+            21310
+          ],
+          [
+            800,
+            22640
+          ],
+          [
+            850,
+            23980
+          ],
+          [
+            900,
+            25330
+          ],
+          [
+            950,
+            26670
+          ],
+          [
+            1000,
+            28030
+          ],
+          [
+            1050,
+            29120
+          ],
+          [
+            1100,
+            30220
+          ],
+          [
+            1150,
+            31310
+          ],
+          [
+            1200,
+            32400
+          ],
+          [
+            1250,
+            33520
+          ],
+          [
+            1300,
+            34610
+          ],
+          [
+            1350,
+            35710
+          ],
+          [
+            1400,
+            36800
+          ],
+          [
+            1450,
+            37920
+          ],
+          [
+            1500,
+            39010
+          ],
+          [
+            1550,
+            40110
+          ],
+          [
+            1600,
+            41200
+          ],
+          [
+            1650,
+            42300
+          ],
+          [
+            1700,
+            43410
+          ],
+          [
+            1750,
+            44510
+          ],
+          [
+            1800,
+            45600
+          ],
+          [
+            1850,
+            46700
+          ],
+          [
+            1900,
+            47810
+          ],
+          [
+            1950,
+            48910
+          ],
+          [
+            2000,
+            50000
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 430
+      },
+      {
+        "to": "AR BR EG FJ KE MX PA PE",
+        "name": "항공서신 · Zone 4 · Registered",
+        "bands": [
+          [
+            10,
+            720
+          ],
+          [
+            20,
+            850
+          ],
+          [
+            30,
+            1090
+          ],
+          [
+            40,
+            1390
+          ],
+          [
+            50,
+            1710
+          ],
+          [
+            60,
+            2000
+          ],
+          [
+            70,
+            2310
+          ],
+          [
+            80,
+            2620
+          ],
+          [
+            90,
+            2920
+          ],
+          [
+            100,
+            3220
+          ],
+          [
+            150,
+            4570
+          ],
+          [
+            200,
+            5910
+          ],
+          [
+            250,
+            7380
+          ],
+          [
+            300,
+            8850
+          ],
+          [
+            350,
+            10310
+          ],
+          [
+            400,
+            11770
+          ],
+          [
+            450,
+            13240
+          ],
+          [
+            500,
+            14590
+          ],
+          [
+            550,
+            15920
+          ],
+          [
+            600,
+            17280
+          ],
+          [
+            650,
+            18610
+          ],
+          [
+            700,
+            19950
+          ],
+          [
+            750,
+            21310
+          ],
+          [
+            800,
+            22640
+          ],
+          [
+            850,
+            23980
+          ],
+          [
+            900,
+            25330
+          ],
+          [
+            950,
+            26670
+          ],
+          [
+            1000,
+            28030
+          ],
+          [
+            1050,
+            29120
+          ],
+          [
+            1100,
+            30220
+          ],
+          [
+            1150,
+            31310
+          ],
+          [
+            1200,
+            32400
+          ],
+          [
+            1250,
+            33520
+          ],
+          [
+            1300,
+            34610
+          ],
+          [
+            1350,
+            35710
+          ],
+          [
+            1400,
+            36800
+          ],
+          [
+            1450,
+            37920
+          ],
+          [
+            1500,
+            39010
+          ],
+          [
+            1550,
+            40110
+          ],
+          [
+            1600,
+            41200
+          ],
+          [
+            1650,
+            42300
+          ],
+          [
+            1700,
+            43410
+          ],
+          [
+            1750,
+            44510
+          ],
+          [
+            1800,
+            45600
+          ],
+          [
+            1850,
+            46700
+          ],
+          [
+            1900,
+            47810
+          ],
+          [
+            1950,
+            48910
+          ],
+          [
+            2000,
+            50000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 4270,
+        "extraSource": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163061807#page=1"
+      }
+    ],
+    "validFrom": "2026-07-01"
+  },
+  "TH": {
+    "code": "TH",
+    "currency": "THB",
+    "zone": "Asia/Bangkok",
+    "operator": "Thailand Post",
+    "checked": "2026-12-13",
+    "domestic": "https://www.thailandpost.co.th/un/article_detail/article/11/32724",
+    "international": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "จดหมาย · Domestic letter",
+        "bands": [
+          [
+            10,
+            500
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "JP",
+        "name": "Air Letter · Zone 1",
+        "bands": [
+          [
+            20,
+            5000
+          ],
+          [
+            30,
+            5400
+          ],
+          [
+            40,
+            5800
+          ],
+          [
+            50,
+            6200
+          ],
+          [
+            60,
+            6600
+          ],
+          [
+            70,
+            7400
+          ],
+          [
+            80,
+            8200
+          ],
+          [
+            90,
+            9000
+          ],
+          [
+            100,
+            9800
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 5500,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "cardSource": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=27",
+        "cardFormat": "≤ 105 × 148 mm · 130 × 180 mm max: ฿60"
+      },
+      {
+        "to": "JP",
+        "name": "Air Letter · Zone 1 · Registered",
+        "bands": [
+          [
+            20,
+            5000
+          ],
+          [
+            30,
+            5400
+          ],
+          [
+            40,
+            5800
+          ],
+          [
+            50,
+            6200
+          ],
+          [
+            60,
+            6600
+          ],
+          [
+            70,
+            7400
+          ],
+          [
+            80,
+            8200
+          ],
+          [
+            90,
+            9000
+          ],
+          [
+            100,
+            9800
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 15000,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "extraSource": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=2",
+        "format": "Documents"
+      },
+      {
+        "to": "MV MD NL",
+        "name": "Air Letter · Zone 2",
+        "bands": [
+          [
+            20,
+            4800
+          ],
+          [
+            30,
+            5800
+          ],
+          [
+            40,
+            6600
+          ],
+          [
+            50,
+            7400
+          ],
+          [
+            60,
+            8200
+          ],
+          [
+            70,
+            9200
+          ],
+          [
+            80,
+            10000
+          ],
+          [
+            90,
+            10800
+          ],
+          [
+            100,
+            11600
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 5500,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "cardSource": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=27",
+        "cardFormat": "≤ 105 × 148 mm · 130 × 180 mm max: ฿60"
+      },
+      {
+        "to": "MV MD NL",
+        "name": "Air Letter · Zone 2 · Registered",
+        "bands": [
+          [
+            20,
+            4800
+          ],
+          [
+            30,
+            5800
+          ],
+          [
+            40,
+            6600
+          ],
+          [
+            50,
+            7400
+          ],
+          [
+            60,
+            8200
+          ],
+          [
+            70,
+            9200
+          ],
+          [
+            80,
+            10000
+          ],
+          [
+            90,
+            10800
+          ],
+          [
+            100,
+            11600
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 15000,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "extraSource": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=2",
+        "format": "Documents"
+      },
+      {
+        "to": "HK MO SG TW",
+        "name": "Air Letter · Zone 3",
+        "bands": [
+          [
+            20,
+            4200
+          ],
+          [
+            30,
+            4600
+          ],
+          [
+            40,
+            5200
+          ],
+          [
+            50,
+            5600
+          ],
+          [
+            60,
+            6200
+          ],
+          [
+            70,
+            6600
+          ],
+          [
+            80,
+            7200
+          ],
+          [
+            90,
+            7600
+          ],
+          [
+            100,
+            8200
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 5500,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "cardSource": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=27",
+        "cardFormat": "≤ 105 × 148 mm · 130 × 180 mm max: ฿60"
+      },
+      {
+        "to": "HK MO SG TW",
+        "name": "Air Letter · Zone 3 · Registered",
+        "bands": [
+          [
+            20,
+            4200
+          ],
+          [
+            30,
+            4600
+          ],
+          [
+            40,
+            5200
+          ],
+          [
+            50,
+            5600
+          ],
+          [
+            60,
+            6200
+          ],
+          [
+            70,
+            6600
+          ],
+          [
+            80,
+            7200
+          ],
+          [
+            90,
+            7600
+          ],
+          [
+            100,
+            8200
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 15000,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "extraSource": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=2",
+        "format": "Documents"
+      },
+      {
+        "to": "MY",
+        "name": "Air Letter · Zone 4",
+        "bands": [
+          [
+            20,
+            3900
+          ],
+          [
+            30,
+            4500
+          ],
+          [
+            40,
+            4700
+          ],
+          [
+            50,
+            4900
+          ],
+          [
+            60,
+            5200
+          ],
+          [
+            70,
+            5500
+          ],
+          [
+            80,
+            6000
+          ],
+          [
+            90,
+            6500
+          ],
+          [
+            100,
+            6600
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 5500,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "cardSource": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=27",
+        "cardFormat": "≤ 105 × 148 mm · 130 × 180 mm max: ฿60"
+      },
+      {
+        "to": "MY",
+        "name": "Air Letter · Zone 4 · Registered",
+        "bands": [
+          [
+            20,
+            3900
+          ],
+          [
+            30,
+            4500
+          ],
+          [
+            40,
+            4700
+          ],
+          [
+            50,
+            4900
+          ],
+          [
+            60,
+            5200
+          ],
+          [
+            70,
+            5500
+          ],
+          [
+            80,
+            6000
+          ],
+          [
+            90,
+            6500
+          ],
+          [
+            100,
+            6600
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 15000,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "extraSource": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=2",
+        "format": "Documents"
+      },
+      {
+        "to": "BN VN",
+        "name": "Air Letter · Zone 5",
+        "bands": [
+          [
+            20,
+            4200
+          ],
+          [
+            30,
+            4600
+          ],
+          [
+            40,
+            5000
+          ],
+          [
+            50,
+            5600
+          ],
+          [
+            60,
+            6000
+          ],
+          [
+            70,
+            6400
+          ],
+          [
+            80,
+            7000
+          ],
+          [
+            90,
+            7400
+          ],
+          [
+            100,
+            7800
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 5500,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "cardSource": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=27",
+        "cardFormat": "≤ 105 × 148 mm · 130 × 180 mm max: ฿60"
+      },
+      {
+        "to": "BN VN",
+        "name": "Air Letter · Zone 5 · Registered",
+        "bands": [
+          [
+            20,
+            4200
+          ],
+          [
+            30,
+            4600
+          ],
+          [
+            40,
+            5000
+          ],
+          [
+            50,
+            5600
+          ],
+          [
+            60,
+            6000
+          ],
+          [
+            70,
+            6400
+          ],
+          [
+            80,
+            7000
+          ],
+          [
+            90,
+            7400
+          ],
+          [
+            100,
+            7800
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 15000,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "extraSource": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=2",
+        "format": "Documents"
+      },
+      {
+        "to": "KR",
+        "name": "Air Letter · Zone 6",
+        "bands": [
+          [
+            20,
+            4500
+          ],
+          [
+            30,
+            5000
+          ],
+          [
+            40,
+            5500
+          ],
+          [
+            50,
+            6000
+          ],
+          [
+            60,
+            6600
+          ],
+          [
+            70,
+            7400
+          ],
+          [
+            80,
+            8200
+          ],
+          [
+            90,
+            9000
+          ],
+          [
+            100,
+            9800
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 5500,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "cardSource": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=27",
+        "cardFormat": "≤ 105 × 148 mm · 130 × 180 mm max: ฿60"
+      },
+      {
+        "to": "KR",
+        "name": "Air Letter · Zone 6 · Registered",
+        "bands": [
+          [
+            20,
+            4500
+          ],
+          [
+            30,
+            5000
+          ],
+          [
+            40,
+            5500
+          ],
+          [
+            50,
+            6000
+          ],
+          [
+            60,
+            6600
+          ],
+          [
+            70,
+            7400
+          ],
+          [
+            80,
+            8200
+          ],
+          [
+            90,
+            9000
+          ],
+          [
+            100,
+            9800
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 15000,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "extraSource": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=2",
+        "format": "Documents"
+      },
+      {
+        "to": "CN",
+        "name": "Air Letter · Zone 7",
+        "bands": [
+          [
+            20,
+            4600
+          ],
+          [
+            30,
+            5000
+          ],
+          [
+            40,
+            5500
+          ],
+          [
+            50,
+            6000
+          ],
+          [
+            60,
+            6600
+          ],
+          [
+            70,
+            7300
+          ],
+          [
+            80,
+            7900
+          ],
+          [
+            90,
+            8600
+          ],
+          [
+            100,
+            9300
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 5500,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "cardSource": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=27",
+        "cardFormat": "≤ 105 × 148 mm · 130 × 180 mm max: ฿60"
+      },
+      {
+        "to": "CN",
+        "name": "Air Letter · Zone 7 · Registered",
+        "bands": [
+          [
+            20,
+            4600
+          ],
+          [
+            30,
+            5000
+          ],
+          [
+            40,
+            5500
+          ],
+          [
+            50,
+            6000
+          ],
+          [
+            60,
+            6600
+          ],
+          [
+            70,
+            7300
+          ],
+          [
+            80,
+            7900
+          ],
+          [
+            90,
+            8600
+          ],
+          [
+            100,
+            9300
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 15000,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "extraSource": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=2",
+        "format": "Documents"
+      },
+      {
+        "to": "ID LA PH",
+        "name": "Air Letter · Zone 8",
+        "bands": [
+          [
+            20,
+            4100
+          ],
+          [
+            30,
+            4700
+          ],
+          [
+            40,
+            4900
+          ],
+          [
+            50,
+            5100
+          ],
+          [
+            60,
+            5300
+          ],
+          [
+            70,
+            5700
+          ],
+          [
+            80,
+            6200
+          ],
+          [
+            90,
+            6700
+          ],
+          [
+            100,
+            7100
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 5500,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "cardSource": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=27",
+        "cardFormat": "≤ 105 × 148 mm · 130 × 180 mm max: ฿60"
+      },
+      {
+        "to": "ID LA PH",
+        "name": "Air Letter · Zone 8 · Registered",
+        "bands": [
+          [
+            20,
+            4100
+          ],
+          [
+            30,
+            4700
+          ],
+          [
+            40,
+            4900
+          ],
+          [
+            50,
+            5100
+          ],
+          [
+            60,
+            5300
+          ],
+          [
+            70,
+            5700
+          ],
+          [
+            80,
+            6200
+          ],
+          [
+            90,
+            6700
+          ],
+          [
+            100,
+            7100
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 15000,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "extraSource": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=2",
+        "format": "Documents"
+      },
+      {
+        "to": "DZ AM AZ BH BD BY CI IN KZ KE KG MA NG PK AE UZ",
+        "name": "Air Letter · Zone 9",
+        "bands": [
+          [
+            20,
+            4600
+          ],
+          [
+            30,
+            5400
+          ],
+          [
+            40,
+            6200
+          ],
+          [
+            50,
+            6800
+          ],
+          [
+            60,
+            7600
+          ],
+          [
+            70,
+            8400
+          ],
+          [
+            80,
+            9200
+          ],
+          [
+            90,
+            9800
+          ],
+          [
+            100,
+            10600
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 5500,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "cardSource": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=27",
+        "cardFormat": "≤ 105 × 148 mm · 130 × 180 mm max: ฿60"
+      },
+      {
+        "to": "DZ AM AZ BH BD BY CI IN KZ KE KG MA NG PK AE UZ",
+        "name": "Air Letter · Zone 9 · Registered",
+        "bands": [
+          [
+            20,
+            4600
+          ],
+          [
+            30,
+            5400
+          ],
+          [
+            40,
+            6200
+          ],
+          [
+            50,
+            6800
+          ],
+          [
+            60,
+            7600
+          ],
+          [
+            70,
+            8400
+          ],
+          [
+            80,
+            9200
+          ],
+          [
+            90,
+            9800
+          ],
+          [
+            100,
+            10600
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 15000,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "extraSource": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=2",
+        "format": "Documents"
+      },
+      {
+        "to": "AU NF CX",
+        "name": "Air Letter · Zone 10",
+        "bands": [
+          [
+            20,
+            4900
+          ],
+          [
+            30,
+            5700
+          ],
+          [
+            40,
+            6500
+          ],
+          [
+            50,
+            7300
+          ],
+          [
+            60,
+            8300
+          ],
+          [
+            70,
+            9200
+          ],
+          [
+            80,
+            10200
+          ],
+          [
+            90,
+            11200
+          ],
+          [
+            100,
+            12200
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 5500,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "cardSource": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=27",
+        "cardFormat": "≤ 105 × 148 mm · 130 × 180 mm max: ฿60"
+      },
+      {
+        "to": "AU NF CX",
+        "name": "Air Letter · Zone 10 · Registered",
+        "bands": [
+          [
+            20,
+            4900
+          ],
+          [
+            30,
+            5700
+          ],
+          [
+            40,
+            6500
+          ],
+          [
+            50,
+            7300
+          ],
+          [
+            60,
+            8300
+          ],
+          [
+            70,
+            9200
+          ],
+          [
+            80,
+            10200
+          ],
+          [
+            90,
+            11200
+          ],
+          [
+            100,
+            12200
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 15000,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=8",
+        "extraSource": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=2",
+        "format": "Documents"
+      },
+      {
+        "to": "DE IT ES",
+        "name": "Air Letter · Zone 11",
+        "bands": [
+          [
+            20,
+            5600
+          ],
+          [
+            30,
+            6200
+          ],
+          [
+            40,
+            6800
+          ],
+          [
+            50,
+            7600
+          ],
+          [
+            60,
+            8400
+          ],
+          [
+            70,
+            9200
+          ],
+          [
+            80,
+            10200
+          ],
+          [
+            90,
+            11000
+          ],
+          [
+            100,
+            11800
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 5500,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=14",
+        "cardSource": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=27",
+        "cardFormat": "≤ 105 × 148 mm · 130 × 180 mm max: ฿60"
+      },
+      {
+        "to": "DE IT ES",
+        "name": "Air Letter · Zone 11 · Registered",
+        "bands": [
+          [
+            20,
+            5600
+          ],
+          [
+            30,
+            6200
+          ],
+          [
+            40,
+            6800
+          ],
+          [
+            50,
+            7600
+          ],
+          [
+            60,
+            8400
+          ],
+          [
+            70,
+            9200
+          ],
+          [
+            80,
+            10200
+          ],
+          [
+            90,
+            11000
+          ],
+          [
+            100,
+            11800
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 15000,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=14",
+        "extraSource": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=2",
+        "format": "Documents"
+      },
+      {
+        "to": "AT BE BA BG HR CY CZ DK EG EE ET FI GE GH GR HU IE JO KW LV LB LT LU MK MG MT MU MX NP PL PT QA RO RW SA SN RS ZA LK SE CH TZ TR ZM",
+        "name": "Air Letter · Zone 12",
+        "bands": [
+          [
+            20,
+            5000
+          ],
+          [
+            30,
+            6000
+          ],
+          [
+            40,
+            6800
+          ],
+          [
+            50,
+            7800
+          ],
+          [
+            60,
+            8600
+          ],
+          [
+            70,
+            9400
+          ],
+          [
+            80,
+            10400
+          ],
+          [
+            90,
+            11200
+          ],
+          [
+            100,
+            12200
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 5500,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=14",
+        "cardSource": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=27",
+        "cardFormat": "≤ 105 × 148 mm · 130 × 180 mm max: ฿60"
+      },
+      {
+        "to": "AT BE BA BG HR CY CZ DK EG EE ET FI GE GH GR HU IE JO KW LV LB LT LU MK MG MT MU MX NP PL PT QA RO RW SA SN RS ZA LK SE CH TZ TR ZM",
+        "name": "Air Letter · Zone 12 · Registered",
+        "bands": [
+          [
+            20,
+            5000
+          ],
+          [
+            30,
+            6000
+          ],
+          [
+            40,
+            6800
+          ],
+          [
+            50,
+            7800
+          ],
+          [
+            60,
+            8600
+          ],
+          [
+            70,
+            9400
+          ],
+          [
+            80,
+            10400
+          ],
+          [
+            90,
+            11200
+          ],
+          [
+            100,
+            12200
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 15000,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=14",
+        "extraSource": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=2",
+        "format": "Documents"
+      },
+      {
+        "to": "NO SI UA",
+        "name": "Air Letter · Zone 13",
+        "bands": [
+          [
+            20,
+            4700
+          ],
+          [
+            30,
+            5600
+          ],
+          [
+            40,
+            6600
+          ],
+          [
+            50,
+            7700
+          ],
+          [
+            60,
+            8700
+          ],
+          [
+            70,
+            9800
+          ],
+          [
+            80,
+            10800
+          ],
+          [
+            90,
+            11900
+          ],
+          [
+            100,
+            12900
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 5500,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=14",
+        "cardSource": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=27",
+        "cardFormat": "≤ 105 × 148 mm · 130 × 180 mm max: ฿60"
+      },
+      {
+        "to": "NO SI UA",
+        "name": "Air Letter · Zone 13 · Registered",
+        "bands": [
+          [
+            20,
+            4700
+          ],
+          [
+            30,
+            5600
+          ],
+          [
+            40,
+            6600
+          ],
+          [
+            50,
+            7700
+          ],
+          [
+            60,
+            8700
+          ],
+          [
+            70,
+            9800
+          ],
+          [
+            80,
+            10800
+          ],
+          [
+            90,
+            11900
+          ],
+          [
+            100,
+            12900
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 15000,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=14",
+        "extraSource": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=2",
+        "format": "Documents"
+      },
+      {
+        "to": "AR BR CO DJ IS PA SK",
+        "name": "Air Letter · Zone 14",
+        "bands": [
+          [
+            20,
+            5200
+          ],
+          [
+            30,
+            6400
+          ],
+          [
+            40,
+            7400
+          ],
+          [
+            50,
+            8600
+          ],
+          [
+            60,
+            9600
+          ],
+          [
+            70,
+            10600
+          ],
+          [
+            80,
+            11800
+          ],
+          [
+            90,
+            12800
+          ],
+          [
+            100,
+            13800
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 5500,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=14",
+        "cardSource": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=27",
+        "cardFormat": "≤ 105 × 148 mm · 130 × 180 mm max: ฿60"
+      },
+      {
+        "to": "AR BR CO DJ IS PA SK",
+        "name": "Air Letter · Zone 14 · Registered",
+        "bands": [
+          [
+            20,
+            5200
+          ],
+          [
+            30,
+            6400
+          ],
+          [
+            40,
+            7400
+          ],
+          [
+            50,
+            8600
+          ],
+          [
+            60,
+            9600
+          ],
+          [
+            70,
+            10600
+          ],
+          [
+            80,
+            11800
+          ],
+          [
+            90,
+            12800
+          ],
+          [
+            100,
+            13800
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 15000,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=14",
+        "extraSource": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=2",
+        "format": "Documents"
+      },
+      {
+        "to": "MC NZ",
+        "name": "Air Letter · Zone 15",
+        "bands": [
+          [
+            20,
+            5200
+          ],
+          [
+            30,
+            5800
+          ],
+          [
+            40,
+            6600
+          ],
+          [
+            50,
+            7400
+          ],
+          [
+            60,
+            8200
+          ],
+          [
+            70,
+            9100
+          ],
+          [
+            80,
+            10000
+          ],
+          [
+            90,
+            11000
+          ],
+          [
+            100,
+            11900
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 5500,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=14",
+        "cardSource": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=27",
+        "cardFormat": "≤ 105 × 148 mm · 130 × 180 mm max: ฿60"
+      },
+      {
+        "to": "MC NZ",
+        "name": "Air Letter · Zone 15 · Registered",
+        "bands": [
+          [
+            20,
+            5200
+          ],
+          [
+            30,
+            5800
+          ],
+          [
+            40,
+            6600
+          ],
+          [
+            50,
+            7400
+          ],
+          [
+            60,
+            8200
+          ],
+          [
+            70,
+            9100
+          ],
+          [
+            80,
+            10000
+          ],
+          [
+            90,
+            11000
+          ],
+          [
+            100,
+            11900
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 15000,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=14",
+        "extraSource": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=2",
+        "format": "Documents"
+      },
+      {
+        "to": "FR GB US AS FM GU MH MP PW PR VI",
+        "name": "Air Letter · Zone 16",
+        "bands": [
+          [
+            20,
+            6800
+          ],
+          [
+            30,
+            7200
+          ],
+          [
+            40,
+            7800
+          ],
+          [
+            50,
+            8600
+          ],
+          [
+            60,
+            9000
+          ],
+          [
+            70,
+            9600
+          ],
+          [
+            80,
+            10200
+          ],
+          [
+            90,
+            10600
+          ],
+          [
+            100,
+            11600
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 5500,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=14",
+        "cardSource": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=27",
+        "cardFormat": "≤ 105 × 148 mm · 130 × 180 mm max: ฿60"
+      },
+      {
+        "to": "FR GB US AS FM GU MH MP PW PR VI",
+        "name": "Air Letter · Zone 16 · Registered",
+        "bands": [
+          [
+            20,
+            6800
+          ],
+          [
+            30,
+            7200
+          ],
+          [
+            40,
+            7800
+          ],
+          [
+            50,
+            8600
+          ],
+          [
+            60,
+            9000
+          ],
+          [
+            70,
+            9600
+          ],
+          [
+            80,
+            10200
+          ],
+          [
+            90,
+            10600
+          ],
+          [
+            100,
+            11600
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 15000,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=14",
+        "extraSource": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=2",
+        "format": "Documents"
+      },
+      {
+        "to": "CA",
+        "name": "Air Letter · Zone 17",
+        "bands": [
+          [
+            20,
+            6200
+          ],
+          [
+            30,
+            6700
+          ],
+          [
+            40,
+            7100
+          ],
+          [
+            50,
+            7600
+          ],
+          [
+            60,
+            8600
+          ],
+          [
+            70,
+            9400
+          ],
+          [
+            80,
+            10400
+          ],
+          [
+            90,
+            11200
+          ],
+          [
+            100,
+            12200
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 5500,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=14",
+        "cardSource": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=27",
+        "cardFormat": "≤ 105 × 148 mm · 130 × 180 mm max: ฿60"
+      },
+      {
+        "to": "CA",
+        "name": "Air Letter · Zone 17 · Registered",
+        "bands": [
+          [
+            20,
+            6200
+          ],
+          [
+            30,
+            6700
+          ],
+          [
+            40,
+            7100
+          ],
+          [
+            50,
+            7600
+          ],
+          [
+            60,
+            8600
+          ],
+          [
+            70,
+            9400
+          ],
+          [
+            80,
+            10400
+          ],
+          [
+            90,
+            11200
+          ],
+          [
+            100,
+            12200
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 15000,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=14",
+        "extraSource": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=2",
+        "format": "Documents"
+      },
+      {
+        "to": "AO BZ BJ BW CM CV CF CG CD DO SV GQ SZ JM LS LR MW MR MN ME NA NI PG PY PE SM ST SC SL SB SR TJ TO UG UY VE ZW",
+        "name": "Air Letter · Zone 18",
+        "bands": [
+          [
+            20,
+            5900
+          ],
+          [
+            30,
+            6600
+          ],
+          [
+            40,
+            7300
+          ],
+          [
+            50,
+            8000
+          ],
+          [
+            60,
+            8700
+          ],
+          [
+            70,
+            9300
+          ],
+          [
+            80,
+            10000
+          ],
+          [
+            90,
+            10700
+          ],
+          [
+            100,
+            11400
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 5500,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=14",
+        "cardSource": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=27",
+        "cardFormat": "≤ 105 × 148 mm · 130 × 180 mm max: ฿60"
+      },
+      {
+        "to": "AO BZ BJ BW CM CV CF CG CD DO SV GQ SZ JM LS LR MW MR MN ME NA NI PG PY PE SM ST SC SL SB SR TJ TO UG UY VE ZW",
+        "name": "Air Letter · Zone 18 · Registered",
+        "bands": [
+          [
+            20,
+            5900
+          ],
+          [
+            30,
+            6600
+          ],
+          [
+            40,
+            7300
+          ],
+          [
+            50,
+            8000
+          ],
+          [
+            60,
+            8700
+          ],
+          [
+            70,
+            9300
+          ],
+          [
+            80,
+            10000
+          ],
+          [
+            90,
+            10700
+          ],
+          [
+            100,
+            11400
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 15000,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=14",
+        "extraSource": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=2",
+        "format": "Documents"
+      },
+      {
+        "to": "AG AW BS BB BO BF BI TD CL EC FJ GA GD GN KI NR NE KN TL TG TK TT TV VU WS",
+        "name": "Air Letter · Zone 19",
+        "bands": [
+          [
+            20,
+            7100
+          ],
+          [
+            30,
+            8500
+          ],
+          [
+            40,
+            9800
+          ],
+          [
+            50,
+            11100
+          ],
+          [
+            60,
+            12400
+          ],
+          [
+            70,
+            13700
+          ],
+          [
+            80,
+            15100
+          ],
+          [
+            90,
+            16400
+          ],
+          [
+            100,
+            17700
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 5500,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=14",
+        "cardSource": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=27",
+        "cardFormat": "≤ 105 × 148 mm · 130 × 180 mm max: ฿60"
+      },
+      {
+        "to": "AG AW BS BB BO BF BI TD CL EC FJ GA GD GN KI NR NE KN TL TG TK TT TV VU WS",
+        "name": "Air Letter · Zone 19 · Registered",
+        "bands": [
+          [
+            20,
+            7100
+          ],
+          [
+            30,
+            8500
+          ],
+          [
+            40,
+            9800
+          ],
+          [
+            50,
+            11100
+          ],
+          [
+            60,
+            12400
+          ],
+          [
+            70,
+            13700
+          ],
+          [
+            80,
+            15100
+          ],
+          [
+            90,
+            16400
+          ],
+          [
+            100,
+            17700
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 15000,
+        "source": "https://file.thailandpost.com/upload/content/_67e5ffa15b655.pdf#page=14",
+        "extraSource": "https://file.thailandpost.com/upload/content/_696f1ad615531.pdf#page=2",
+        "format": "Documents"
+      }
+    ],
+    "validFrom": "2026-01-01"
+  },
+  "BN": {
+    "code": "BN",
+    "currency": "BND",
+    "zone": "Asia/Brunei",
+    "operator": "PosBru",
+    "checked": "2026-12-13",
+    "domestic": "https://www.posbru.com.bn/shipping/local-mail-sending/",
+    "international": "https://www.posbru.com.bn/shipping/international-mail-sending/",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "PosBru Economy · Brunei",
+        "bands": [
+          [
+            20,
+            20
+          ],
+          [
+            50,
+            30
+          ],
+          [
+            100,
+            50
+          ],
+          [
+            250,
+            100
+          ],
+          [
+            500,
+            200
+          ],
+          [
+            1000,
+            300
+          ],
+          [
+            2000,
+            450
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 10,
+        "format": "≥ 140 × 90 mm · L + W + H ≤ 900 mm",
+        "cardFormat": "140 × 90 – 150 × 105 mm",
+        "cardService": "plain"
+      },
+      {
+        "to": "domestic",
+        "name": "PosBru Economy · Brunei · Registered",
+        "bands": [
+          [
+            20,
+            20
+          ],
+          [
+            50,
+            30
+          ],
+          [
+            100,
+            50
+          ],
+          [
+            250,
+            100
+          ],
+          [
+            500,
+            200
+          ],
+          [
+            1000,
+            300
+          ],
+          [
+            2000,
+            450
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 200,
+        "extraSource": "https://www.posbru.com.bn/shipping/local-mail-sending/",
+        "format": "≥ 140 × 90 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "SG MY",
+        "name": "PosBru Economy · Singapore & Malaysia",
+        "bands": [
+          [
+            20,
+            30
+          ],
+          [
+            50,
+            40
+          ],
+          [
+            100,
+            60
+          ],
+          [
+            250,
+            115
+          ],
+          [
+            500,
+            210
+          ],
+          [
+            1000,
+            350
+          ],
+          [
+            2000,
+            550
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 20,
+        "format": "≥ 140 × 90 mm · L + W + H ≤ 900 mm",
+        "cardFormat": "140 × 90 – 150 × 105 mm",
+        "cardService": "sea"
+      },
+      {
+        "to": "SG MY",
+        "name": "PosBru Economy · Singapore & Malaysia · Registered",
+        "bands": [
+          [
+            20,
+            30
+          ],
+          [
+            50,
+            40
+          ],
+          [
+            100,
+            60
+          ],
+          [
+            250,
+            115
+          ],
+          [
+            500,
+            210
+          ],
+          [
+            1000,
+            350
+          ],
+          [
+            2000,
+            550
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 200,
+        "extraSource": "https://www.posbru.com.bn/shipping/international-mail-sending/",
+        "format": "≥ 140 × 90 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "international",
+        "name": "PosBru Economy · Other countries",
+        "bands": [
+          [
+            20,
+            50
+          ],
+          [
+            50,
+            80
+          ],
+          [
+            100,
+            110
+          ],
+          [
+            250,
+            230
+          ],
+          [
+            500,
+            410
+          ],
+          [
+            1000,
+            670
+          ],
+          [
+            2000,
+            1070
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 25,
+        "format": "≥ 140 × 90 mm · L + W + H ≤ 900 mm",
+        "cardFormat": "140 × 90 – 150 × 105 mm",
+        "cardService": "sea"
+      },
+      {
+        "to": "international",
+        "name": "PosBru Economy · Other countries · Registered",
+        "bands": [
+          [
+            20,
+            50
+          ],
+          [
+            50,
+            80
+          ],
+          [
+            100,
+            110
+          ],
+          [
+            250,
+            230
+          ],
+          [
+            500,
+            410
+          ],
+          [
+            1000,
+            670
+          ],
+          [
+            2000,
+            1070
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 200,
+        "extraSource": "https://www.posbru.com.bn/shipping/international-mail-sending/",
+        "format": "≥ 140 × 90 mm · L + W + H ≤ 900 mm"
+      }
+    ]
+  },
+  "NP": {
+    "code": "NP",
+    "currency": "NPR",
+    "zone": "Asia/Kathmandu",
+    "operator": "Nepal Post",
+    "checked": "2026-12-13",
+    "domestic": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B9%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%95%20%E0%A4%AE%E0%A4%B9%E0%A4%B6%E0%A5%81%E0%A4%B2%20%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80_ozgsjky.pdf#page=1",
+    "international": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B9%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%95%20%E0%A4%AE%E0%A4%B9%E0%A4%B6%E0%A5%81%E0%A4%B2%20%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80_ozgsjky.pdf#page=6",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Letter",
+        "bands": [
+          [
+            20,
+            1000
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "step": [
+          10,
+          500,
+          2000
+        ]
+      },
+      {
+        "to": "domestic",
+        "name": "Letter · Registered",
+        "bands": [
+          [
+            20,
+            1000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 3000,
+        "step": [
+          10,
+          500,
+          2000
+        ],
+        "extraSource": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B9%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%95%20%E0%A4%AE%E0%A4%B9%E0%A4%B6%E0%A5%81%E0%A4%B2%20%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80_ozgsjky.pdf#page=3"
+      },
+      {
+        "to": "BD IN LK MV",
+        "name": "Letter · Air 1",
+        "bands": [
+          [
+            20,
+            5000
+          ],
+          [
+            50,
+            9000
+          ],
+          [
+            100,
+            15000
+          ],
+          [
+            250,
+            25000
+          ],
+          [
+            500,
+            39500
+          ],
+          [
+            1000,
+            65500
+          ],
+          [
+            1500,
+            86000
+          ],
+          [
+            2000,
+            113000
+          ]
+        ],
+        "service": "air",
+        "method": "branch"
+      },
+      {
+        "to": "BD IN LK MV",
+        "name": "Letter · Surface SAARC",
+        "bands": [
+          [
+            20,
+            4500
+          ],
+          [
+            50,
+            8500
+          ],
+          [
+            100,
+            15000
+          ],
+          [
+            250,
+            22500
+          ],
+          [
+            500,
+            32500
+          ],
+          [
+            1000,
+            48000
+          ],
+          [
+            1500,
+            63500
+          ],
+          [
+            2000,
+            71500
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "source": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B9%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%95%20%E0%A4%AE%E0%A4%B9%E0%A4%B6%E0%A5%81%E0%A4%B2%20%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80_ozgsjky.pdf#page=11"
+      },
+      {
+        "to": "BN CN ID MY PH SG TH VN",
+        "name": "Letter · Air 2",
+        "bands": [
+          [
+            20,
+            6000
+          ],
+          [
+            50,
+            12000
+          ],
+          [
+            100,
+            20000
+          ],
+          [
+            250,
+            35000
+          ],
+          [
+            500,
+            53500
+          ],
+          [
+            1000,
+            83500
+          ],
+          [
+            1500,
+            104500
+          ],
+          [
+            2000,
+            131000
+          ]
+        ],
+        "service": "air",
+        "method": "branch"
+      },
+      {
+        "to": "BN CN ID MY PH SG TH VN",
+        "name": "Letter · Surface APPU",
+        "bands": [
+          [
+            20,
+            5000
+          ],
+          [
+            50,
+            9500
+          ],
+          [
+            100,
+            15000
+          ],
+          [
+            250,
+            27000
+          ],
+          [
+            500,
+            39500
+          ],
+          [
+            1000,
+            61500
+          ],
+          [
+            1500,
+            79000
+          ],
+          [
+            2000,
+            92000
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "source": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B9%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%95%20%E0%A4%AE%E0%A4%B9%E0%A4%B6%E0%A5%81%E0%A4%B2%20%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80_ozgsjky.pdf#page=11"
+      },
+      {
+        "to": "HK MO",
+        "name": "Letter · Air 2",
+        "bands": [
+          [
+            20,
+            6000
+          ],
+          [
+            50,
+            12000
+          ],
+          [
+            100,
+            20000
+          ],
+          [
+            250,
+            35000
+          ],
+          [
+            500,
+            53500
+          ],
+          [
+            1000,
+            83500
+          ],
+          [
+            1500,
+            104500
+          ],
+          [
+            2000,
+            131000
+          ]
+        ],
+        "service": "air",
+        "method": "branch"
+      },
+      {
+        "to": "QA SA",
+        "name": "Letter · Air 2",
+        "bands": [
+          [
+            20,
+            6000
+          ],
+          [
+            50,
+            12000
+          ],
+          [
+            100,
+            20000
+          ],
+          [
+            250,
+            35000
+          ],
+          [
+            500,
+            53500
+          ],
+          [
+            1000,
+            83500
+          ],
+          [
+            1500,
+            104500
+          ],
+          [
+            2000,
+            131000
+          ]
+        ],
+        "service": "air",
+        "method": "branch"
+      },
+      {
+        "to": "QA SA",
+        "name": "Letter · Surface Other",
+        "bands": [
+          [
+            20,
+            6000
+          ],
+          [
+            50,
+            11500
+          ],
+          [
+            100,
+            16500
+          ],
+          [
+            250,
+            29500
+          ],
+          [
+            500,
+            43500
+          ],
+          [
+            1000,
+            66000
+          ],
+          [
+            1500,
+            86500
+          ],
+          [
+            2000,
+            102000
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "source": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B9%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%95%20%E0%A4%AE%E0%A4%B9%E0%A4%B6%E0%A5%81%E0%A4%B2%20%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80_ozgsjky.pdf#page=11"
+      },
+      {
+        "to": "JP KR",
+        "name": "Letter · Air 3",
+        "bands": [
+          [
+            20,
+            8000
+          ],
+          [
+            50,
+            16000
+          ],
+          [
+            100,
+            24500
+          ],
+          [
+            250,
+            43000
+          ],
+          [
+            500,
+            68000
+          ],
+          [
+            1000,
+            109500
+          ],
+          [
+            1500,
+            139500
+          ],
+          [
+            2000,
+            175500
+          ]
+        ],
+        "service": "air",
+        "method": "branch"
+      },
+      {
+        "to": "JP KR",
+        "name": "Letter · Surface APPU",
+        "bands": [
+          [
+            20,
+            5000
+          ],
+          [
+            50,
+            9500
+          ],
+          [
+            100,
+            15000
+          ],
+          [
+            250,
+            27000
+          ],
+          [
+            500,
+            39500
+          ],
+          [
+            1000,
+            61500
+          ],
+          [
+            1500,
+            79000
+          ],
+          [
+            2000,
+            92000
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "source": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B9%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%95%20%E0%A4%AE%E0%A4%B9%E0%A4%B6%E0%A5%81%E0%A4%B2%20%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80_ozgsjky.pdf#page=11"
+      },
+      {
+        "to": "AT BE DK FI FR DE IT NL NO ZA ES SE CH TR GB",
+        "name": "Letter · Air 3",
+        "bands": [
+          [
+            20,
+            8000
+          ],
+          [
+            50,
+            16000
+          ],
+          [
+            100,
+            24500
+          ],
+          [
+            250,
+            43000
+          ],
+          [
+            500,
+            68000
+          ],
+          [
+            1000,
+            109500
+          ],
+          [
+            1500,
+            139500
+          ],
+          [
+            2000,
+            175500
+          ]
+        ],
+        "service": "air",
+        "method": "branch"
+      },
+      {
+        "to": "AT BE DK FI FR DE IT NL NO ZA ES SE CH TR GB",
+        "name": "Letter · Surface Other",
+        "bands": [
+          [
+            20,
+            6000
+          ],
+          [
+            50,
+            11500
+          ],
+          [
+            100,
+            16500
+          ],
+          [
+            250,
+            29500
+          ],
+          [
+            500,
+            43500
+          ],
+          [
+            1000,
+            66000
+          ],
+          [
+            1500,
+            86500
+          ],
+          [
+            2000,
+            102000
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "source": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B9%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%95%20%E0%A4%AE%E0%A4%B9%E0%A4%B6%E0%A5%81%E0%A4%B2%20%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80_ozgsjky.pdf#page=11"
+      },
+      {
+        "to": "AU NZ",
+        "name": "Letter · Air 4",
+        "bands": [
+          [
+            20,
+            10000
+          ],
+          [
+            50,
+            20000
+          ],
+          [
+            100,
+            27000
+          ],
+          [
+            250,
+            48500
+          ],
+          [
+            500,
+            77500
+          ],
+          [
+            1000,
+            128500
+          ],
+          [
+            1500,
+            174500
+          ],
+          [
+            2000,
+            215500
+          ]
+        ],
+        "service": "air",
+        "method": "branch"
+      },
+      {
+        "to": "AU NZ",
+        "name": "Letter · Surface APPU",
+        "bands": [
+          [
+            20,
+            5000
+          ],
+          [
+            50,
+            9500
+          ],
+          [
+            100,
+            15000
+          ],
+          [
+            250,
+            27000
+          ],
+          [
+            500,
+            39500
+          ],
+          [
+            1000,
+            61500
+          ],
+          [
+            1500,
+            79000
+          ],
+          [
+            2000,
+            92000
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "source": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B9%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%95%20%E0%A4%AE%E0%A4%B9%E0%A4%B6%E0%A5%81%E0%A4%B2%20%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80_ozgsjky.pdf#page=11"
+      },
+      {
+        "to": "US",
+        "name": "Letter · Air 4",
+        "bands": [
+          [
+            20,
+            10000
+          ],
+          [
+            50,
+            20000
+          ],
+          [
+            100,
+            27000
+          ],
+          [
+            250,
+            48500
+          ],
+          [
+            500,
+            77500
+          ],
+          [
+            1000,
+            128500
+          ],
+          [
+            1500,
+            174500
+          ],
+          [
+            2000,
+            215500
+          ]
+        ],
+        "service": "air",
+        "method": "branch"
+      },
+      {
+        "to": "US",
+        "name": "Letter · Surface Other",
+        "bands": [
+          [
+            20,
+            6000
+          ],
+          [
+            50,
+            11500
+          ],
+          [
+            100,
+            16500
+          ],
+          [
+            250,
+            29500
+          ],
+          [
+            500,
+            43500
+          ],
+          [
+            1000,
+            66000
+          ],
+          [
+            1500,
+            86500
+          ],
+          [
+            2000,
+            102000
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "source": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%B9%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%95%20%E0%A4%AE%E0%A4%B9%E0%A4%B6%E0%A5%81%E0%A4%B2%20%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80_ozgsjky.pdf#page=11"
+      }
+    ],
+    "validFrom": "2022-01-15"
+  },
+  "BR": {
+    "code": "BR",
+    "currency": "BRL",
+    "zone": "America/Sao_Paulo",
+    "operator": "Correios",
+    "checked": "2026-12-13",
+    "validFrom": "2026-04-12",
+    "expiry": "2027-01-12",
+    "domestic": "https://www.correios.com.br/enviar/correspondencia/tarifas",
+    "international": "https://www.correios.com.br/enviar/correspondencia/tarifas",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Carta e cartão postal · básico",
+        "service": "plain",
+        "method": "desk",
+        "source": "https://www.correios.com.br/enviar/correspondencia/tarifas",
+        "bands": [
+          [
+            20,
+            265
+          ],
+          [
+            50,
+            370
+          ],
+          [
+            100,
+            515
+          ],
+          [
+            150,
+            630
+          ],
+          [
+            200,
+            745
+          ],
+          [
+            250,
+            855
+          ],
+          [
+            300,
+            980
+          ],
+          [
+            350,
+            1095
+          ],
+          [
+            400,
+            1210
+          ],
+          [
+            450,
+            1325
+          ],
+          [
+            500,
+            1440
+          ]
+        ],
+        "card": 265
+      },
+      {
+        "to": "domestic",
+        "name": "Carta registrada",
+        "service": "registered",
+        "method": "desk",
+        "source": "https://www.correios.com.br/enviar/correspondencia/tarifas",
+        "bands": [
+          [
+            20,
+            1075
+          ],
+          [
+            50,
+            1180
+          ],
+          [
+            100,
+            1325
+          ],
+          [
+            150,
+            1440
+          ],
+          [
+            200,
+            1555
+          ],
+          [
+            250,
+            1665
+          ],
+          [
+            300,
+            1790
+          ],
+          [
+            350,
+            1905
+          ],
+          [
+            400,
+            2020
+          ],
+          [
+            450,
+            2135
+          ],
+          [
+            500,
+            2250
+          ]
+        ]
+      },
+      {
+        "to": "AR PY UY",
+        "name": "Carta e cartão postal internacional · grupo 1",
+        "service": "plain",
+        "method": "desk",
+        "source": "https://www.correios.com.br/enviar/correspondencia/tarifas",
+        "bands": [
+          [
+            20,
+            650
+          ],
+          [
+            50,
+            1160
+          ],
+          [
+            100,
+            1710
+          ],
+          [
+            250,
+            3450
+          ],
+          [
+            500,
+            6515
+          ],
+          [
+            1000,
+            10810
+          ],
+          [
+            1500,
+            15090
+          ],
+          [
+            2000,
+            19370
+          ]
+        ],
+        "card": 650
+      },
+      {
+        "to": "BO CL CO EC FK GY GF PE SR VE",
+        "name": "Carta e cartão postal internacional · grupo 2",
+        "service": "plain",
+        "method": "desk",
+        "source": "https://www.correios.com.br/enviar/correspondencia/tarifas",
+        "bands": [
+          [
+            20,
+            675
+          ],
+          [
+            50,
+            1185
+          ],
+          [
+            100,
+            1795
+          ],
+          [
+            250,
+            3575
+          ],
+          [
+            500,
+            6710
+          ],
+          [
+            1000,
+            11185
+          ],
+          [
+            1500,
+            15645
+          ],
+          [
+            2000,
+            20120
+          ]
+        ],
+        "card": 675
+      },
+      {
+        "to": "AI AG AW BS BB BZ BM CA KY CR CU DM DO SV US GD GL GP GT HT HN JM MQ MX MS NI PA PR PM LC KN VC TT TC VI VG",
+        "name": "Carta e cartão postal internacional · grupo 3",
+        "service": "plain",
+        "method": "desk",
+        "source": "https://www.correios.com.br/enviar/correspondencia/tarifas",
+        "bands": [
+          [
+            20,
+            745
+          ],
+          [
+            50,
+            1300
+          ],
+          [
+            100,
+            2015
+          ],
+          [
+            250,
+            4475
+          ],
+          [
+            500,
+            7830
+          ],
+          [
+            1000,
+            13420
+          ],
+          [
+            1500,
+            19000
+          ],
+          [
+            2000,
+            24590
+          ]
+        ],
+        "card": 745
+      },
+      {
+        "to": "AL DE AD AT BY BE BA BG CY HR DK SK SI EE FO FI FR GI GR GG NL HU IE IS IT JE LV LI LT LU MK MT IM MD MC ME NO PL GB CZ RO SM RS SE CH UA VA",
+        "name": "Carta e cartão postal internacional · grupo 4",
+        "service": "plain",
+        "method": "desk",
+        "source": "https://www.correios.com.br/enviar/correspondencia/tarifas",
+        "bands": [
+          [
+            20,
+            895
+          ],
+          [
+            50,
+            1545
+          ],
+          [
+            100,
+            2345
+          ],
+          [
+            250,
+            4845
+          ],
+          [
+            500,
+            8755
+          ],
+          [
+            1000,
+            14910
+          ],
+          [
+            1500,
+            21055
+          ],
+          [
+            2000,
+            27200
+          ]
+        ],
+        "card": 895
+      },
+      {
+        "to": "AF ZA AO SA DZ AM AU AZ BH BD BJ BW BN BF BI BT CV CM KH QA KZ CF TD CN SG CX CC KM CD CG CK KP KR CI DJ EG AE ER ET FJ PH GA GM GH GE GS GU GN GQ GW HK YE IN ID IR IQ IL JP JO KI KW LA LS LB LR LY MO MG MY MW MV ML MP MA MH MU MR YT MM FM MZ MN NA NR NP NE NG NU NF NC NZ OM PW PG PK PN PF KE KG RE RW RU EH SB WS AS SH ST SN SL SC SY SO LK SZ SD TJ TH TW TZ TF TL TG TO TK TN TM TR TV UG UZ VU VN WF ZM ZW",
+        "name": "Carta e cartão postal internacional · grupo 5",
+        "service": "plain",
+        "method": "desk",
+        "source": "https://www.correios.com.br/enviar/correspondencia/tarifas",
+        "bands": [
+          [
+            20,
+            955
+          ],
+          [
+            50,
+            1765
+          ],
+          [
+            100,
+            3260
+          ],
+          [
+            250,
+            6890
+          ],
+          [
+            500,
+            10990
+          ],
+          [
+            1000,
+            19370
+          ],
+          [
+            1500,
+            27770
+          ],
+          [
+            2000,
+            36150
+          ]
+        ],
+        "card": 955
+      }
+    ]
   }
 }

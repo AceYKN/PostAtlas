@@ -283,6 +283,61 @@
       "date": "2026-12-13",
       "recheck": "2027-01-12",
       "digest": "62bbb3d26ec554847238203bc52fb880504939ee2e95f79ff9fcc0d77ba68e5e"
+    },
+    "AZ": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "7ed990fa9dfabf10ad886607f2df75a6172e090e96fe840f5b59699fd42eecc2"
+    },
+    "MK": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "666d1704c0a932f786cb2a8a2f603d7bb0e0ea7ba90277195eb86273926eb1f7"
+    },
+    "KZ": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "2fb3f2a1836e0c493a6fc10c975bd83487b1cd1e2284c29d2a2ba7b2fe6d1615"
+    },
+    "GY": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "4e07afd759a5e994edf01c420d2088f15ca2bfca964472361ae3b55a910e450e"
+    },
+    "JM": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "50c803c837784c795de4b0af31b530bcc7d69fad2ca1e8ae1f4a0a05fa20ef4a"
+    },
+    "GI": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "3ecfddcb93f8fbef1b4933bceaad21985e47ce0d77b577a229663bcbf9e6be60"
+    },
+    "KR": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "b018d2ebdc426a51c423052be5d7dffef85f4525a49b2e336fe2c853fc2bad70"
+    },
+    "TH": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "849ec87841dda91a138fd1a8d656de8fda5955ca700c6f2eb750b22f12f5bb0e"
+    },
+    "BN": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "1668aae46c76cbbe67f0cf072d81f2fd7cbfd6c3af3eba0198ff8379f8212d3e"
+    },
+    "NP": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "b0bcf5db76b6b2e086af66d4e53cd9b79a647756619b8bd16bd3ae0156a50cb3"
+    },
+    "BR": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "96683f2fb47a5dccbeb08db889c5d0810129474603a20cb3882459f0fd073a7f"
     }
   }
 }
