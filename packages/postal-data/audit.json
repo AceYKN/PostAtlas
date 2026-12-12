@@ -27,7 +27,14 @@
     "FR": {
       "date": "2026-12-13",
       "recheck": "2026-12-31",
-      "digest": "fe2801f6105e7675d6e22de1d22a943c627f93b4ee3a822a9ddd758bb11cbb4f"
+      "digest": "c0c56c8da4aea86d311fd8d037931024696ce20217861e76031db7a33b883f6c",
+      "period": {
+        "observedAt": "2026-12-12T19:22:25.951Z",
+        "source": "https://www.laposte.fr/tarifs-postaux-courrier-lettres-timbres",
+        "locator": "2026 / 2027 columns: Lettre verte (France), Lettre suivie (international), Lettre internationale (tarifs-postaux-etranger). 2027 prices apply 1 January 2027.",
+        "effectiveFrom": "2026-01-01",
+        "effectiveThrough": "2026-12-31"
+      }
     },
     "BE": {
       "date": "2026-12-13",
@@ -347,7 +354,13 @@
     "BD": {
       "date": "2026-12-13",
       "recheck": "2027-01-12",
-      "digest": "af4717c027861950996954416a81815e98e6b322f679299c8f64bfc3924490a1"
+      "digest": "45b4ca92f81135c266a7efe52225ef5dd998846e9c989eb735796d1fcb05387f",
+      "period": {
+        "observedAt": "2026-12-12T19:04:35.612Z",
+        "source": "https://www.dpp.gov.bd/upload_file/gazettes/62618_83695.pdf#page=27",
+        "locator": "Gazette of 12 August 2026, p. 27 §2 (commencement); domestic pp. 1–2, air letter bands pp. 4–10, fees p. 11.",
+        "effectiveFrom": "2026-09-01"
+      }
     },
     "DO": {
       "date": "2026-12-13",

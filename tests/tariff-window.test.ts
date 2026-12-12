@@ -1,4 +1,5 @@
 import { expect, it } from 'vitest'
+import { quote, referenceTariffs, type Kind } from '../packages/calculator'
 import {
   tariffWindow,
   type TariffBookDates,
@@ -130,4 +131,95 @@ it('compares the recheck day with the observation at the origin, not the Taipei 
     reason: 'recheck-required',
   })
   expect(tariffWindow({ code: 'JP', checked }, local, utc)).toMatchObject({ reason: 'invalid-review' })
+})
+
+const snapshotClock = new Date('2026-12-13T10:00:00Z')
+it('rejects invalid routes, malformed calendar dates and unsupported periods before returning any price', () => {
+  for (const from of ['JP', 'CA', 'FR', 'BD']) {
+    for (const day of ['2000-01-01', '2030-01-01', '2026-02-29', '2026-12-32', '2026-12-13Z', '']) {
+      expect(quote(from, 'DE', 'letter', 20, day, snapshotClock), from + ' ' + day).toMatchObject({
+        rows: [],
+        error: 'unpriced',
+        timing: { kind: 'unavailable' },
+      })
+    }
+  }
+  for (const to of ['ZZ', 'AQ', 'constructor'])
+    expect(quote('JP', to, 'letter', 20, undefined, snapshotClock).rows).toEqual([])
+  expect(quote('JP', 'DE', 'parcel' as Kind, 20, undefined, snapshotClock).rows).toEqual([])
+  expect(quote('JP', 'DE', 'letter', 20, null as unknown as string, snapshotClock).rows).toEqual([])
+  expect(referenceTariffs('CN', 'JP', 'parcel' as Kind, 20, undefined, snapshotClock)).toBeUndefined()
+  for (const day of ['2026-12-32', '2026-12-13junk', '2026-12-14'])
+    expect(referenceTariffs('CN', 'JP', 'letter', 20, day, snapshotClock)).toBeUndefined()
+})
+
+it('keeps offline snapshot provenance and never treats an elapsed recheck as a current price', () => {
+  const jp = (clock: Date, day?: string) => quote('JP', 'DE', 'letter', 20, day, clock)
+  const live = jp(snapshotClock)
+  expect(live.timing).toMatchObject({ kind: 'current', postingDay: checked, basis: 'observed', checked })
+  expect(live.rows.map((r) => r.price)).toEqual([120, 140, 600])
+  expect(jp(snapshotClock, '2026-12-14').rows).toEqual([])
+  const close = Date.parse('2027-01-12T15:00:00Z')
+  expect(jp(new Date(close - 1)).rows).toEqual(live.rows)
+  expect(jp(new Date(close))).toMatchObject({
+    rows: [],
+    timing: { kind: 'unavailable', reason: 'recheck-required' },
+  })
+  // Taipei's final hour was already 14 December in Tokyo. Without an exact
+  // review instant, do not backdate the observation to the 13th in hindsight.
+  expect(jp(later, checked).timing).toMatchObject({ reason: 'before-observation' })
+  const archived = jp(later, '2026-12-14')
+  expect(archived.timing).toMatchObject({
+    kind: 'historical',
+    postingDay: '2026-12-14',
+    basis: 'observed',
+  })
+  expect(archived.rows).toEqual(live.rows)
+  expect(referenceTariffs('CN', 'JP', 'letter', 20, undefined, later)).toBeUndefined()
+  expect(referenceTariffs('CN', 'JP', 'letter', 20, checked, later)).toMatchObject({
+    acceptance: 'unverified',
+    timing: { kind: 'historical', basis: 'observed' },
+  })
+})
+
+it('carries past Royal Mail stops only when an incident date supports them', () => {
+  const result = (day: string) => quote('GB', 'SO', 'letter', 20, day, snapshotClock)
+  expect(result('1991-10-15').error).toBe('unpriced')
+  expect(result('1991-11-01').error).toBe('suspended')
+  expect(result('1991-11-31').error).toBe('unpriced')
+  expect(result('2030-01-01').error).toBe('unpriced')
+  expect(quote('US', 'HT', 'letter', 20, '2000-01-01', snapshotClock).error).toBe('unpriced')
+  expect(quote('US', 'HT', 'letter', 20, undefined, snapshotClock).error).toBe('suspended')
+})
+
+it('only carries published prices within their documented period', () => {
+  const fr = (day: string) => quote('FR', 'CN', 'letter', 20, day, snapshotClock)
+  expect(fr('2026-01-01').timing).toMatchObject({
+    kind: 'historical',
+    basis: 'published',
+    period: { source: expect.stringMatching(/^https:\/\/www\.laposte\.fr\//) },
+  })
+  expect(fr('2026-12-31').timing).toMatchObject({ kind: 'scheduled', basis: 'published' })
+  expect(fr('2026-12-31').rows.map((r) => r.price)).toEqual([225, 505])
+  expect(fr('2027-01-01').rows).toEqual([])
+  const bd = quote('BD', 'CN', 'letter', 100, '2026-09-01', snapshotClock)
+  expect(bd.timing).toMatchObject({
+    kind: 'historical',
+    effectiveFrom: '2026-09-01',
+    basis: 'published',
+  })
+  expect(bd.rows.map((r) => r.price)).toEqual([24950, 34950])
+  expect(quote('BD', 'CN', 'letter', 100, '2026-12-14', snapshotClock).rows).toEqual([])
+})
+
+it('expires at local midnight on both 23- and 25-hour posting days', () => {
+  for (const [date, recheck, cutoff] of [
+    ['2026-03-28', '2026-03-29', '2026-03-29T22:00:00Z'],
+    ['2026-10-24', '2026-10-25', '2026-10-25T23:00:00Z'],
+  ]) {
+    const rates = { code: 'FR', zone: 'Europe/Paris', checked: date }
+    const at = (instant: number) => tariffWindow(rates, { date, recheck }, new Date(instant))
+    expect(at(Date.parse(cutoff) - 1)).toMatchObject({ kind: 'current', postingDay: recheck })
+    expect(at(Date.parse(cutoff))).toMatchObject({ kind: 'unavailable', reason: 'recheck-required' })
+  }
 })

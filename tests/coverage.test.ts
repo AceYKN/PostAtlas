@@ -2,7 +2,8 @@ import { expect, it, describe } from 'vitest'
 import { createHash } from 'node:crypto'
 import audit from '../packages/postal-data/audit.json'
 import cn from '../packages/postal-data/CN-reference.json'
-import { quote, operators, origin, bands, referenceTariffs } from '../packages/calculator'
+import { fixtureQuote as quote } from './fixtureClock'
+import { operators, origin, bands, referenceTariffs } from '../packages/calculator'
 import samples from '../packages/postal-data/samples.json'
 import areas from '../packages/postal-data/areas.json'
 import directory from '../packages/postal-data/directory.json'
@@ -302,10 +303,13 @@ describe('China Post air, SAL and surface reference tariffs', () => {
     }
     expect(referenceTariffs('JP', 'CN', 'letter', 20, snapshot)).toBeUndefined()
     expect(referenceTariffs('CN', 'JP', 'letter', 20, '2019-10-29')).toBeUndefined()
-    expect(referenceTariffs('CN', 'JP', 'card', 0, cn.recheck)).toBeDefined()
+    const lastCheck = new Date(cn.recheck + 'T04:00:00Z')
+    expect(referenceTariffs('CN', 'JP', 'card', 0, cn.recheck, lastCheck)).toBeDefined()
     const after = new Date(cn.recheck)
     after.setUTCDate(after.getUTCDate() + 1)
-    expect(referenceTariffs('CN', 'JP', 'card', 0, after.toISOString().slice(0, 10))).toBeUndefined()
+    expect(
+      referenceTariffs('CN', 'JP', 'card', 0, after.toISOString().slice(0, 10), after),
+    ).toBeUndefined()
   })
 })
 

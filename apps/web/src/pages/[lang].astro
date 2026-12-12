@@ -1,5 +1,6 @@
 ---
 import { languages, translate, type Locale } from '../../../../packages/i18n'
+import postal from '../../../../packages/postal-data/directory.json'
 import App from '../App'
 import '../style.css'
 export function getStaticPaths() {
@@ -54,8 +55,16 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '')
           (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light')
       } catch {}
     </script>
+    <noscript><style is:inline>body astro-island { display: none; }</style></noscript>
   </head>
   <body>
+    <noscript>
+      <main class="frame">
+        <h1>{t('rates')}</h1>
+        <p>{t('enableJs')}</p>
+        <a href={postal.register}>{t('operatorList')}</a>
+      </main>
+    </noscript>
     <App client:load lang={locale} base={base} />
     {import.meta.env.PROD && <script is:inline define:vars={{ base }}>
       if ('serviceWorker' in navigator) {

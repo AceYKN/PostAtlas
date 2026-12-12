@@ -1,5 +1,5 @@
 // Temporal eligibility for ONE immutable source revision, not a price or proof of acceptance.
-// The release gate uses this for "today"; the quote UI still uses its existing contract.
+// The release gate and runtime share this decision, including offline lookups.
 export type TariffBookDates = {
   code: string
   checked: string
@@ -126,7 +126,7 @@ export function tariffWindow(
   } catch {
     return unavailable('invalid-zone')
   }
-  const postingDay = requestedDay ?? today
+  const postingDay = requestedDay === undefined ? today : requestedDay
   if (!day(postingDay)) return unavailable('invalid-posting-date')
   if (period?.effectiveFrom && postingDay < period.effectiveFrom) return unavailable('not-yet-effective')
   if (period?.effectiveThrough && postingDay > period.effectiveThrough)
@@ -149,6 +149,8 @@ export function tariffWindow(
     basis: period?.effectiveFrom ? 'published' : 'observed',
     effectiveFrom: period?.effectiveFrom,
     effectiveThrough: period?.effectiveThrough,
+    checked: book.checked,
     recheck: review.recheck,
+    period: period && { ...period },
   } as const
 }

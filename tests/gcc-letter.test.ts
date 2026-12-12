@@ -1,5 +1,6 @@
 import { expect, it } from 'vitest'
-import { quote, priceLabel } from '../packages/calculator'
+import { priceLabel } from '../packages/calculator'
+import { fixtureQuote as quote } from './fixtureClock'
 const rows = (from: string, to: string, grams: number, card = false) =>
   quote(from, to, card ? 'card' : 'letter', grams, '2026-12-13').rows
 const amounts = (from: string, to: string, grams: number) =>

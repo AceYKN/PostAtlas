@@ -94,6 +94,9 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
     Math.ceil((Math.max(0, +sheets) * Math.max(0, +gsm) * 0.21 * 0.297 + Math.max(0, +env)) * 10) / 10
   const op = origin(from) ? operators[from] : undefined
   const result = quote(from, to, kind, tiered ? 1 : grams)
+  const reviewDue =
+    result.timing?.kind === 'unavailable' &&
+    ['recheck-required', 'official-end', 'after-supported-range'].includes(result.timing.reason)
   const reference =
     filter === 'all' && (!result.error || result.error === 'unpriced')
       ? referenceTariffs(from, to, kind, tiered ? null : grams)
@@ -378,7 +381,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                 </div>
               )}
             </div>
-            {!result.error && (
+            {(!ready || !result.error) && (
               <div className="filters">
                 {filters.map((f) => (
                   <button aria-pressed={filter === f} key={f} onClick={() => select(f)}>
@@ -389,9 +392,21 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
               </div>
             )}
             {doDomestic && rows.length > 0 && <p>{t('doDomesticCheck')}</p>}
-            {reference && !rows.length ? null : result.error || !rows.length ? (
+            {!ready ? (
+              // Reserve the default layout without baking prices or a date-sensitive
+              // empty state into the offline shell. Keep inputs mounted across hydration.
+              <div className="results" aria-hidden="true">
+                <div className="legend" />
+                {[0, 1, 2].map((i) => (
+                  <div key={i} className="row" />
+                ))}
+              </div>
+            ) : reference && !rows.length ? null : result.error || !rows.length ? (
               <div className="missing" role="status">
-                <h2>{t(result.error || 'empty')}</h2>
+                <h2>{t(reviewDue ? 'ratesDue' : result.error || 'empty')}</h2>
+                {reviewDue && op && (
+                  <Link url={from === to ? op.domestic : op.international} title={t('source')} />
+                )}
                 {result.error === 'suspended' && from === 'GB' && (
                   <Link url={availability.GB.source} title={t('source')} />
                 )}
@@ -549,7 +564,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                 })}
               </section>
             )}
-            {reference && op && (
+            {ready && reference && op && (
               <section className="tariff-reference" aria-label={t('tariffReference')}>
                 <h2>{t('tariffReference')}</h2>
                 {reference.items.map(({ service, minor, formula }) => {

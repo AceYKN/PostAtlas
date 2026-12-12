@@ -1,5 +1,6 @@
 import { expect, it } from 'vitest'
-import { quote, priceLabel } from '../packages/calculator'
+import { fixtureQuote as quote } from './fixtureClock'
+import { priceLabel } from '../packages/calculator'
 import { exchange } from '../packages/calculator/fx'
 const today = '2026-12-13'
 const cost = (from: string, to: string, g: number, day = today, card = false) =>

@@ -55,6 +55,11 @@ test('exact code wins over name fragments and unknown routes stay unpriced', asy
   await page.keyboard.type('IN')
   await page.keyboard.press('Enter')
   await expect(page.locator('.country').first()).toContainText('India')
+  // IN → DE has published 20 g rates. Use a station-only destination for the
+  // unsupported case, not a live route that was added after the test was written.
+  await expect(page.locator('.amount')).toHaveText(['₹25.00', '₹30.00'])
+  await page.goto('/en/?from=IN&to=AQ&kind=letter&w=20')
+  await expect(page.locator('.country').last()).toContainText('Antarctica')
   await expect(page.locator('.missing')).toContainText('No rates')
   await expect(page.locator('.amount')).toHaveCount(0)
 })

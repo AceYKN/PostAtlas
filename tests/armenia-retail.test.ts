@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest'
-import { quote } from '../packages/calculator'
+import { fixtureQuote as quote } from './fixtureClock'
 
 const day = '2026-12-13'
 // HayPost: Standard only; Canada and USA differ at 501–1000 g.

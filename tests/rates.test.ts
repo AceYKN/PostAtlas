@@ -1,7 +1,8 @@
 import { majorAmount, tariffAmount } from '../packages/calculator/money'
 import { exchange } from '../packages/calculator/fx'
 import { it, expect, describe } from 'vitest'
-import { quote, operators, serviceInterruption } from '../packages/calculator'
+import { fixtureQuote as quote } from './fixtureClock'
+import { operators, serviceInterruption } from '../packages/calculator'
 const prices = (a: string, b: string, g: number) =>
   quote(a, b, 'letter', g, '2026-12-13').rows.map((row) => row.price)
 describe('tariff currency units', () => {
@@ -36,7 +37,7 @@ describe('operator tariff examples in minor units', () => {
     expect(prices('JP', 'US', 1000)).toEqual([1850, 2860, 3320])
   })
   it('uses a flat postcard rate', () =>
-    expect(quote('JP', 'DE', 'card', 0).rows.map((r) => r.price)).toEqual([90, 100]))
+    expect(quote('JP', 'DE', 'card', 0, '2026-12-13').rows.map((r) => r.price)).toEqual([90, 100]))
   it('keeps German products distinct', () => {
     expect(prices('DE', 'JP', 20)).toEqual([125, 495])
     expect(prices('DE', 'JP', 20.1)).toEqual([180, 550])

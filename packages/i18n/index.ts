@@ -206,6 +206,27 @@ const strings = {
   signed: ['签收确认', '簽收確認', 'Signature', '署名', 'Unterschrift'],
   receipt: ['收寄与投递', '收寄與投遞', 'Acceptance & delivery', '引受・配達', 'Annahme & Zustellung'],
   depends: ['按目的地', '依目的地', 'Varies by destination', '宛先による', 'Je nach Ziel'],
+  ratesDue: [
+    '资费待复核',
+    '資費待複核',
+    'Rates need review',
+    '料金の再確認が必要です',
+    'Tarifprüfung ausstehend',
+  ],
+  enableJs: [
+    '启用 JavaScript 后重新加载，即可查询邮资。',
+    '啟用 JavaScript 後重新載入，即可查詢郵資。',
+    'Enable JavaScript and reload to look up postage.',
+    '郵便料金を調べるには JavaScript を有効にして再読み込みしてください。',
+    'Aktivieren Sie JavaScript und laden Sie die Seite neu, um das Porto zu berechnen.',
+  ],
+  operatorList: [
+    '万国邮联：各地邮政运营商',
+    '萬國郵聯：各地郵政營運商',
+    'UPU directory of postal operators',
+    '万国郵便連合の郵便事業者一覧',
+    'Postbetreiberverzeichnis des Weltpostvereins',
+  ],
   unpriced: [
     '该路线尚无报价',
     '此路線尚無報價',

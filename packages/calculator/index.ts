@@ -1,3 +1,5 @@
+import audit from '../postal-data/audit.json'
+import { tariffWindow } from './tariffWindow'
 import { chinaTariff } from './chinaReference'
 import { books, limits, standardQuote } from './standard'
 import availability from '../postal-data/availability.json'
@@ -51,7 +53,13 @@ export type Row = {
   days?: string
   format: string
 }
-type Result = { rows: Row[]; error?: 'outside' | 'suspended' | 'unpriced' | 'invalid' }
+type Result = {
+  rows: Row[]
+  error?: 'outside' | 'suspended' | 'unpriced' | 'invalid'
+  // A dated rate does not establish live acceptance. Only "current" rates can
+  // participate in today's comparisons; past/announced prices keep their basis.
+  timing?: ReturnType<typeof tariffWindow>
+}
 export const units = { g: 1, kg: 1000, oz: 28.349523125, lb: 453.59237 }
 export function origin(value: string): value is Origin {
   return Object.hasOwn(operators, value)
@@ -65,16 +73,8 @@ export function bands(from: string, to: string): number[] {
   if (from === 'DE') return de.weights
   return from === 'GB' ? [gb.limit] : []
 }
-const calendars = new Map<string, Intl.DateTimeFormat>()
-function today(zone: string) {
-  let calendar = calendars.get(zone)
-  if (!calendar) {
-    calendar = new Intl.DateTimeFormat('sv-SE', { timeZone: zone })
-    calendars.set(zone, calendar)
-  }
-  return calendar.format(new Date())
-}
 function regularDestination(to: string) {
+  if (typeof to !== 'string' || !Object.hasOwn(areas, to)) return false
   const dest = directory.entries[to as keyof typeof directory.entries]
   return !!dest?.operator && !('mode' in dest && dest.mode === 'special')
 }
@@ -84,9 +84,10 @@ export function referenceTariffs(
   kind: Kind,
   grams: number | null,
   date?: string,
+  now = new Date(),
 ) {
-  if (from !== 'CN' || !Object.hasOwn(areas, to) || !regularDestination(to)) return
-  return chinaTariff(to, kind, grams, date ?? today(books.CN.zone))
+  if (from !== 'CN' || !regularDestination(to) || (kind !== 'card' && kind !== 'letter')) return
+  return chinaTariff(to, kind, grams, date, now)
 }
 const gbSuspensions = royalMailSuspensions.parse(availability.GB.suspended)
 export function serviceInterruption(periods: typeof gbSuspensions, destination: string, day: string) {
@@ -98,37 +99,45 @@ export function serviceInterruption(periods: typeof gbSuspensions, destination: 
   // without claiming the suspension was already in effect on a specific day.
   return day.slice(0, 7) === stop.since ? 'unpriced' : 'suspended'
 }
-export function quote(from: string, to: string, kind: Kind, grams: number, date?: string): Result {
+export function quote(
+  from: string,
+  to: string,
+  kind: Kind,
+  grams: number,
+  date?: string,
+  now = new Date(),
+): Result {
   const rows: Row[] = []
   const reject = (error: Result['error']): Result => ({ rows: [], error })
-  if (!origin(from) || !Object.hasOwn(areas, to)) return reject('unpriced')
+  if (typeof from !== 'string' || !origin(from) || !regularDestination(to)) return reject('unpriced')
+  if (kind !== 'letter' && kind !== 'card') return reject('unpriced')
   const book = operators[from]
   const local = from === to,
     card = kind === 'card'
   if (!card && (!Number.isFinite(grams) || grams <= 0)) return reject('invalid')
-  if (!regularDestination(to)) return reject('unpriced')
-  if (from === 'US' && availability.US.suspended.includes(to)) return reject('suspended')
-  if (from === 'TW' && !local && !availability.TW.airLetters.includes(to)) return reject('unpriced')
-  const zone =
-    'zone' in book
-      ? book.zone
-      : from === 'JP'
-        ? 'Asia/Tokyo'
-        : from === 'DE'
-          ? 'Europe/Berlin'
-          : 'Europe/London'
-  const postingDate = date ?? today(zone)
+  const timing = tariffWindow(book, audit.origins[from], now, date)
+  // Royal Mail publishes historical incident dates. They can establish a stop
+  // even before the tariff was observed, never a price for that earlier day.
   if (from === 'GB') {
-    const interruption = serviceInterruption(gbSuspensions, to, postingDate)
+    const day =
+      timing.kind !== 'unavailable'
+        ? timing.postingDay
+        : timing.reason === 'before-observation'
+          ? date
+          : undefined
+    const interruption = day && serviceInterruption(gbSuspensions, to, day)
     if (interruption) return reject(interruption)
   }
-  if (
-    ('expiry' in book && book.expiry && postingDate > book.expiry) ||
-    ('validFrom' in book && book.validFrom && postingDate < book.validFrom)
-  )
-    return reject('unpriced')
-  if ('rules' in book) return standardQuote(book, to, kind, grams)
-  if (book.review === 'conflict' || (from === 'DE' && postingDate < '2026-01-01'))
+  if (timing.kind === 'unavailable') return { rows, error: 'unpriced', timing }
+  // A present-day destination list cannot establish historical suspensions
+  // outside its own snapshot, or override a missing tariff window.
+  if (from === 'US' && availability.US.suspended.includes(to)) return reject('suspended')
+  if (from === 'TW' && !local && !availability.TW.airLetters.includes(to)) return reject('unpriced')
+  if ('rules' in book) {
+    const result = standardQuote(book, to, kind, grams)
+    return result.rows.length ? { ...result, timing } : result
+  }
+  if (book.review !== 'reviewed' || (from === 'DE' && timing.postingDay < '2026-01-01'))
     return reject('unpriced')
   if (!local && from === 'GB' && ['GG', 'IM', 'JE'].includes(to)) return reject('unpriced')
   const weights = bands(from, to)
@@ -317,7 +326,7 @@ export function quote(from: string, to: string, kind: Kind, grams: number, date?
         )
     }
   }
-  return { rows: rows.sort((a, b) => a.price - b.price) }
+  return { rows: rows.sort((a, b) => a.price - b.price), timing }
 }
 export function priceLabel(value: number, from: Origin, lang: string) {
   return tariffAmount(value, operators[from].currency, lang)

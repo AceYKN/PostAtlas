@@ -1,4 +1,5 @@
 import data from '../postal-data/CN-reference.json'
+import { tariffWindow } from './tariffWindow'
 import { chinaReference } from '../schema'
 import type { Kind } from './index'
 
@@ -14,9 +15,22 @@ type ReferenceLine = {
   formula?: { first: number; step: number }
 }
 
-export function chinaTariff(to: string, kind: Kind, grams: number | null, day: string) {
-  // Do not infer historic validity from the tariff's publication date.
-  if (['CN', 'HK', 'MO', 'TW'].includes(to) || day < book.checked || day > book.recheck) return
+export function chinaTariff(
+  to: string,
+  kind: Kind,
+  grams: number | null,
+  day?: string,
+  now = new Date(),
+) {
+  // Reference-only evidence has a separate review cycle from quoted services.
+  if (['CN', 'HK', 'MO', 'TW'].includes(to)) return
+  const timing = tariffWindow(
+    { code: 'CN', zone: 'Asia/Shanghai', checked: book.checked },
+    { date: book.checked, recheck: book.recheck },
+    now,
+    day,
+  )
+  if (timing.kind === 'unavailable') return
   const items: ReferenceLine[] = []
   // Only destinations without a regular air quote are in the reference table.
   const air = book.air.letters.find((group) => group.to.includes(to))
@@ -41,6 +55,7 @@ export function chinaTariff(to: string, kind: Kind, grams: number | null, day: s
     if (air) add('air', air)
   }
   return {
+    timing,
     source: book.source,
     published: book.published,
     checked: book.checked,
