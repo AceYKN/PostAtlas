@@ -1,0 +1,147 @@
+{
+  "BT": {
+    "notes": "2026-05-01 both sheets. India/Nepal/Bangladesh special table p2 overrides p1. Domestic “Upto 20g or part thereof till 100g” not extrapolated past first 20 g. The registration total is computed for letters only. International table does not identify transport or prove current acceptance. Images, not OCR: p1 100 g=340, registration=200; p2 2 kg=4055.",
+    "documents": [
+      {
+        "k": "BT1",
+        "url": "https://bhutanpost.bt/rates/domesticrates2026.pdf#page=1",
+        "final": "https://bhutanpost.bt/rates/domesticrates2026.pdf",
+        "sha256": "ca957bf331416bb510dd08e614aa04bdb2586423d04e979a63619060f5d35c0e",
+        "size": 877810,
+        "checked": "2026-12-12 18:29:25.864261+00:00",
+        "date": "Sat, 12 Dec 2026 18:29:23 GMT",
+        "modified": "Thu, 18 Jun 2026 10:18:10 GMT"
+      },
+      {
+        "k": "BT0",
+        "url": "https://bhutanpost.bt/rates/postageinrates2026.pdf#page=1",
+        "final": "https://bhutanpost.bt/rates/postageinrates2026.pdf",
+        "sha256": "bb0d2f87582011a13e1f05ada38f2e4a54769997b205767feb4e0a653907a758",
+        "size": 1003433,
+        "checked": "2026-12-12 18:29:25.915304+00:00",
+        "date": "Sat, 12 Dec 2026 18:29:23 GMT",
+        "modified": "Thu, 18 Jun 2026 10:15:48 GMT"
+      }
+    ]
+  },
+  "PK": {
+    "notes": "Domestic from 2026-10-01; local postcard separate source PK10. International current operator tariff linked on homepage from 2026-03-12, NOT obsolete others_international.php or 2024-25 table. All listed zones; duplicate CL collapsed; GBA → GB; Monaco → MC by name. Up to 1 kg charge per 50 g then every 250 g up to 2 kg. International postcard is 1/4 the lowest ordinary slab, no invented rounding. International registration fee 550. Not a live disruption feed; operators do not separate air or surface in the tariff.",
+    "documents": [
+      {
+        "k": "PK1",
+        "url": "https://pakpost.gov.pk/letter_mail.php",
+        "final": "https://pakpost.gov.pk/letter_mail.php",
+        "sha256": "0b77e9bccfd599c17c779f66231ac3e103605821b6b7df58d77975c6315cb381",
+        "size": 37404,
+        "checked": "2026-12-12 18:28:52.215907+00:00",
+        "date": "Sat, 12 Dec 2026 18:28:51 GMT",
+        "modified": null
+      },
+      {
+        "k": "PK2",
+        "url": "https://pakpost.gov.pk/registered_letter_mail.php",
+        "final": "https://pakpost.gov.pk/registered_letter_mail.php",
+        "sha256": "6d3cd233f5b47f5616afdb02cabc7cf8ee043d3345d90ff46621fb0ef17d4538",
+        "size": 37444,
+        "checked": "2026-12-12 18:28:53.459393+00:00",
+        "date": "Sat, 12 Dec 2026 18:28:52 GMT",
+        "modified": null
+      },
+      {
+        "k": "PK10",
+        "url": "https://www.pakpost.gov.pk/postcard.php",
+        "final": "https://www.pakpost.gov.pk/postcard.php",
+        "sha256": "9194a4722aee387e6346717e752814776aebb3f8f02eec4da0df55e0478f693e",
+        "size": 30434,
+        "checked": "2026-12-12 18:28:53.162025+00:00",
+        "date": "Sat, 12 Dec 2026 18:28:52 GMT",
+        "modified": null
+      },
+      {
+        "k": "PKR",
+        "url": "https://pakpost.gov.pk/2026-4-28-International-Letter-Mail-Rates.pdf",
+        "final": "https://pakpost.gov.pk/2026-4-28-International-Letter-Mail-Rates.pdf",
+        "sha256": "1b2f05a260fd0f152dff96a4680fa71b2512797d7d6bd1781d7e94629c9243c3",
+        "size": 73724,
+        "checked": "2026-12-12 18:30:10.825894+00:00",
+        "date": "Sat, 12 Dec 2026 18:30:10 GMT",
+        "modified": "Tue, 28 Apr 2026 05:27:14 GMT"
+      },
+      {
+        "k": "PK21",
+        "url": "https://pakpost.gov.pk/",
+        "final": "https://pakpost.gov.pk/",
+        "sha256": "68ca562839d78ec62d32379e41017e262ac5c607099f2268a11ba986a7057283",
+        "size": 82208,
+        "checked": "2026-12-12 18:29:48.726327+00:00",
+        "date": "Sat, 12 Dec 2026 18:29:47 GMT",
+        "modified": null
+      }
+    ]
+  },
+  "LK": {
+    "notes": "Domestic 2026-02-09 Sinhala p1 ordinary/business letter, fee no. 02 registration. International 2022-08-01 still directly linked on tariff page: air p1 groups pp1–2, selected countries in air-mail/registration list of 2025-06-02. Sea p3 price table intersected with December 2026 dispatch destinations on official next-surface-mail-closing page (06 Dec); excludes Canada and Maldives explicitly suspended and unaffirmed destinations. Air cards only, no surface postcards per p3. Registration fee 870 applies to air/sea; only airmail registered modeled to avoid duplicate service IDs. SAL is listed for parcels only, not letters. No claim of live service.",
+    "documents": [
+      {
+        "k": "LK0",
+        "url": "https://slpost.gov.lk/domestic-mail/letters/",
+        "final": "https://slpost.gov.lk/domestic-mail/letters/",
+        "sha256": "30495db7be6462aaa9261720946f1b453800761928069841547450942d449a84",
+        "size": 22544,
+        "checked": "2026-12-12 18:28:55.969172+00:00",
+        "date": "Sat, 12 Dec 2026 18:28:54 GMT",
+        "modified": null
+      },
+      {
+        "k": "LK1",
+        "url": "https://slpost.gov.lk/tariff/",
+        "final": "https://slpost.gov.lk/tariff/",
+        "sha256": "924082e858814ca8220d78f14da3b62a569f4d83fd38c9f98f999286bc71d5b2",
+        "size": 31147,
+        "checked": "2026-12-12 18:28:55.367244+00:00",
+        "date": "Sat, 12 Dec 2026 18:28:53 GMT",
+        "modified": null
+      },
+      {
+        "k": "LKD",
+        "url": "https://slpost.gov.lk/wp-content/uploads/2026/02/domesticpostagerevision2026-02-09.pdf",
+        "final": "https://slpost.gov.lk/wp-content/uploads/2026/02/domesticpostagerevision2026-02-09.pdf",
+        "sha256": "07889bc2634da6e4dfd7175b85d04b1ceb2817bb3e9947bc4f317cdfb3b7e77f",
+        "size": 1216875,
+        "checked": "2026-12-12 18:29:50.336044+00:00",
+        "date": "Sat, 12 Dec 2026 18:29:46 GMT",
+        "modified": "Sun, 08 Feb 2026 18:51:20 GMT"
+      },
+      {
+        "k": "LK15",
+        "url": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3",
+        "final": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf",
+        "sha256": "f8fd915bbd7dd2b30918f150577e66aacf3c9da429fd85c734a998942f6df64b",
+        "size": 2788820,
+        "checked": "2026-12-12 18:29:54.743525+00:00",
+        "date": "Sat, 12 Dec 2026 18:29:46 GMT",
+        "modified": "Tue, 09 Aug 2022 06:40:38 GMT"
+      },
+      {
+        "k": "LKA",
+        "url": "https://slpost.gov.lk/wp-content/uploads/2025/06/Foreign-Postal-Mail-Services-destinations-listed-JUN-2025-1.pdf",
+        "final": "https://slpost.gov.lk/wp-content/uploads/2025/06/Foreign-Postal-Mail-Services-destinations-listed-JUN-2025-1.pdf",
+        "sha256": "3b2964f86762bcb1f3bc6f0005269dd9b75cfc031137237038a44228188e58fe",
+        "size": 565654,
+        "checked": "2026-12-12 18:29:47.609842+00:00",
+        "date": "Sat, 12 Dec 2026 18:29:45 GMT",
+        "modified": "Mon, 02 Jun 2025 05:16:12 GMT"
+      },
+      {
+        "k": "LKS",
+        "url": "https://slpost.gov.lk/international-mail/next-surface-mail-closing/",
+        "final": "https://slpost.gov.lk/international-mail/next-surface-mail-closing/",
+        "sha256": "ce6d1cd2bb3f7fd77561a0236e28632c93b48d96973393c4ae5f13c3b7fac548",
+        "size": 31721,
+        "checked": "2026-12-12 18:33:50.069251+00:00",
+        "date": "Sat, 12 Dec 2026 18:33:49 GMT",
+        "modified": null
+      }
+    ]
+  }
+}

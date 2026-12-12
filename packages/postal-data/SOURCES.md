@@ -56,3 +56,8 @@ Macao uses the [CTT correspondence tariff](https://www.ctt.gov.mo/MacauPost/Cont
 - §3, surface: use the ordinary international tariff and the 27 explicitly listed reductions for letters only. Exclude special or operator-less areas, domestic mail and the [separate HK/MO/TW tariff](https://www.chinapost.com.cn/cn/report/1910/11784-1.html).
 - Both letter tables price the first 20 g, then every started 10 g. The 2 kg calculation ceiling is the document-letter category in the [UPU Convention Manual, June 2026, art. 17 §2.2](https://www.upu.int/UPU/media/upu/files/aboutUpu/acts/06-manualsInThreeVolumes/actInThreeVolumesConventionManual202606_En.pdf#page=100), not evidence of a specific route's acceptance limit. Do not borrow airmail zones, extras, tracking, or drop-off conditions.
 - The release replay checks the SHA-256 of the serialized reference file (`chinaReferenceDigest`), scope and numeric fixtures. The reference panel is withheld after its review deadline; the scheduled monitor checks both documents and reports the deadline separately.
+
+## Additional posting origins, 2026-12-13
+
+- [European evidence](../../docs/tariff-evidence/europe-2026-12-13.json): PL, HU, RO, ME, HR, LI, MC, LT, MD. No international postcard inference for LI or MC.
+- [Asian evidence](../../docs/tariff-evidence/asia-2026-12-13.json): BT, PK and LK. Sri Lanka surface zones are limited to the separately documented dispatch and omit known suspensions; SAL is not inferred from parcel service.

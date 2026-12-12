@@ -3194,5 +3194,5519 @@
         "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
       }
     ]
+  },
+  "PL": {
+    "code": "PL",
+    "operator": "Poczta Polska",
+    "currency": "PLN",
+    "zone": "Europe/Warsaw",
+    "checked": "2026-12-13",
+    "validFrom": "2025-03-01",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.poczta-polska.pl/wp-content/uploads/2024/05/cennik_uslug_powszechnych_w_obrocie_krajowym_i_zagranicznym_022025.pdf#page=2",
+    "international": "https://www.poczta-polska.pl/wp-content/uploads/2024/05/cennik_uslug_powszechnych_w_obrocie_krajowym_i_zagranicznym_022025.pdf#page=6",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Ekonomiczna",
+        "service": "economy",
+        "method": "branch",
+        "bands": [
+          [
+            500,
+            490
+          ]
+        ],
+        "card": 490,
+        "format": "S · 140 × 90 – 230 × 160 × 20 mm",
+        "source": "https://www.poczta-polska.pl/wp-content/uploads/2024/05/cennik_uslug_powszechnych_w_obrocie_krajowym_i_zagranicznym_022025.pdf#page=2"
+      },
+      {
+        "to": "domestic",
+        "name": "Priorytetowa",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            500,
+            580
+          ]
+        ],
+        "card": 580,
+        "format": "S · 140 × 90 – 230 × 160 × 20 mm",
+        "source": "https://www.poczta-polska.pl/wp-content/uploads/2024/05/cennik_uslug_powszechnych_w_obrocie_krajowym_i_zagranicznym_022025.pdf#page=2"
+      },
+      {
+        "to": "domestic",
+        "name": "Polecona ekonomiczna",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            500,
+            780
+          ]
+        ],
+        "format": "S · 140 × 90 – 230 × 160 × 20 mm",
+        "source": "https://www.poczta-polska.pl/wp-content/uploads/2024/05/cennik_uslug_powszechnych_w_obrocie_krajowym_i_zagranicznym_022025.pdf#page=3"
+      },
+      {
+        "to": "AT BE CH CY CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LI LT LV ME NL NO PT RO RS SE SI SK SM TR",
+        "name": "Priorytetowa",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            1000
+          ],
+          [
+            100,
+            1350
+          ],
+          [
+            250,
+            1500
+          ],
+          [
+            500,
+            1850
+          ],
+          [
+            1000,
+            3300
+          ],
+          [
+            2000,
+            6000
+          ]
+        ],
+        "card": 1000,
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "AT BE CH CY CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LI LT LV ME NL NO PT RO RS SE SI SK SM TR",
+        "name": "Polecona priorytetowa",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            2200
+          ],
+          [
+            100,
+            2400
+          ],
+          [
+            250,
+            2600
+          ],
+          [
+            500,
+            2800
+          ],
+          [
+            1000,
+            3800
+          ],
+          [
+            2000,
+            6420
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm",
+        "source": "https://www.poczta-polska.pl/wp-content/uploads/2024/05/cennik_uslug_powszechnych_w_obrocie_krajowym_i_zagranicznym_022025.pdf#page=8"
+      },
+      {
+        "to": "CA EG MA MX US ZA",
+        "name": "Priorytetowa",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            1100
+          ],
+          [
+            100,
+            1450
+          ],
+          [
+            250,
+            1600
+          ],
+          [
+            500,
+            2250
+          ],
+          [
+            1000,
+            4100
+          ],
+          [
+            2000,
+            8000
+          ]
+        ],
+        "card": 1100,
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "CA EG MA MX US ZA",
+        "name": "Polecona priorytetowa",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            2300
+          ],
+          [
+            100,
+            2500
+          ],
+          [
+            250,
+            2700
+          ],
+          [
+            500,
+            2900
+          ],
+          [
+            1000,
+            4700
+          ],
+          [
+            2000,
+            8230
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm",
+        "source": "https://www.poczta-polska.pl/wp-content/uploads/2024/05/cennik_uslug_powszechnych_w_obrocie_krajowym_i_zagranicznym_022025.pdf#page=8"
+      },
+      {
+        "to": "AE AR BR CL CN CR HK ID IN JP KR LK MO MY PH SG TH TW VN",
+        "name": "Priorytetowa",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            1200
+          ],
+          [
+            100,
+            1550
+          ],
+          [
+            250,
+            1700
+          ],
+          [
+            500,
+            2700
+          ],
+          [
+            1000,
+            4800
+          ],
+          [
+            2000,
+            9800
+          ]
+        ],
+        "card": 1200,
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "AE AR BR CL CN CR HK ID IN JP KR LK MO MY PH SG TH TW VN",
+        "name": "Polecona priorytetowa",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            2300
+          ],
+          [
+            100,
+            2500
+          ],
+          [
+            250,
+            2700
+          ],
+          [
+            500,
+            3300
+          ],
+          [
+            1000,
+            5400
+          ],
+          [
+            2000,
+            10030
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm",
+        "source": "https://www.poczta-polska.pl/wp-content/uploads/2024/05/cennik_uslug_powszechnych_w_obrocie_krajowym_i_zagranicznym_022025.pdf#page=8"
+      },
+      {
+        "to": "AU NZ",
+        "name": "Priorytetowa",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            1300
+          ],
+          [
+            100,
+            1650
+          ],
+          [
+            250,
+            1800
+          ],
+          [
+            500,
+            3750
+          ],
+          [
+            1000,
+            7100
+          ],
+          [
+            2000,
+            15000
+          ]
+        ],
+        "card": 1300,
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "AU NZ",
+        "name": "Polecona priorytetowa",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            2300
+          ],
+          [
+            100,
+            2500
+          ],
+          [
+            250,
+            2700
+          ],
+          [
+            500,
+            4400
+          ],
+          [
+            1000,
+            7700
+          ],
+          [
+            2000,
+            15230
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm",
+        "source": "https://www.poczta-polska.pl/wp-content/uploads/2024/05/cennik_uslug_powszechnych_w_obrocie_krajowym_i_zagranicznym_022025.pdf#page=8"
+      }
+    ]
+  },
+  "HU": {
+    "code": "HU",
+    "operator": "Magyar Posta",
+    "currency": "HUF",
+    "zone": "Europe/Budapest",
+    "checked": "2026-12-13",
+    "validFrom": "2026-08-03",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.posta.hu/static/internet/download/Lapdijszabas_20260803-Eng_ONLINE.pdf#page=1",
+    "international": "https://www.posta.hu/static/internet/download/Lapdijszabas_20260803-Eng_ONLINE.pdf#page=2",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Nem elsőbbségi",
+        "service": "economy",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            30500
+          ],
+          [
+            500,
+            92000
+          ],
+          [
+            2000,
+            280000
+          ]
+        ],
+        "card": 30500
+      },
+      {
+        "to": "domestic",
+        "name": "Elsőbbségi",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            44000
+          ],
+          [
+            500,
+            126000
+          ],
+          [
+            2000,
+            362500
+          ]
+        ],
+        "card": 44000
+      },
+      {
+        "to": "domestic",
+        "name": "Nem elsőbbségi · ajánlott",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            30500
+          ],
+          [
+            500,
+            92000
+          ],
+          [
+            2000,
+            280000
+          ]
+        ],
+        "extra": 90500,
+        "extraSource": "https://www.posta.hu/static/internet/download/Lapdijszabas_20260803-Eng_ONLINE.pdf#page=1"
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB GR HR IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK AD AL BA MC MD ME MK RS SM TR VA",
+        "name": "Nem elsőbbségi",
+        "service": "economy",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            115500
+          ],
+          [
+            500,
+            352500
+          ],
+          [
+            2000,
+            1224000
+          ]
+        ],
+        "card": 115500
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB GR HR IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK AD AL BA MC MD ME MK RS SM TR VA",
+        "name": "Elsőbbségi",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            144000
+          ],
+          [
+            500,
+            383000
+          ],
+          [
+            2000,
+            1346000
+          ]
+        ],
+        "card": 144000
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB GR HR IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK AD AL BA MC MD ME MK RS SM TR VA",
+        "name": "Elsőbbségi · ajánlott",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            144000
+          ],
+          [
+            500,
+            383000
+          ],
+          [
+            2000,
+            1346000
+          ]
+        ],
+        "extra": 294000,
+        "extraSource": "https://www.posta.hu/static/internet/download/Lapdijszabas_20260803-Eng_ONLINE.pdf#page=2"
+      },
+      {
+        "to": "CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA",
+        "name": "Nem elsőbbségi",
+        "service": "economy",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            133500
+          ],
+          [
+            500,
+            442000
+          ],
+          [
+            2000,
+            1488500
+          ]
+        ],
+        "card": 133500
+      },
+      {
+        "to": "CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA",
+        "name": "Elsőbbségi",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            157500
+          ],
+          [
+            500,
+            460500
+          ],
+          [
+            2000,
+            1653500
+          ]
+        ],
+        "card": 157500
+      },
+      {
+        "to": "CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA",
+        "name": "Elsőbbségi · ajánlott",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            157500
+          ],
+          [
+            500,
+            460500
+          ],
+          [
+            2000,
+            1653500
+          ]
+        ],
+        "extra": 294000,
+        "extraSource": "https://www.posta.hu/static/internet/download/Lapdijszabas_20260803-Eng_ONLINE.pdf#page=2"
+      }
+    ]
+  },
+  "RO": {
+    "code": "RO",
+    "operator": "Poșta Română",
+    "currency": "RON",
+    "zone": "Europe/Bucharest",
+    "checked": "2026-12-13",
+    "validFrom": "2026-03-01",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.posta-romana.ro/cnpr-data/_editor/files/01.%20TARIFE%20UNIVERSALE%20INTERNE%20%C8%98I%20INTERNA%C8%9AIONALE_01.03.2026%282%29.pdf#page=1",
+    "international": "https://www.posta-romana.ro/cnpr-data/_editor/files/01.%20TARIFE%20UNIVERSALE%20INTERNE%20%C8%98I%20INTERNA%C8%9AIONALE_01.03.2026%282%29.pdf#page=2",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Corespondență neprioritară",
+        "service": "economy",
+        "method": "branch",
+        "bands": [
+          [
+            100,
+            550
+          ],
+          [
+            500,
+            600
+          ],
+          [
+            2000,
+            700
+          ]
+        ],
+        "card": 300
+      },
+      {
+        "to": "domestic",
+        "name": "Corespondență prioritară",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            100,
+            700
+          ],
+          [
+            500,
+            750
+          ],
+          [
+            2000,
+            850
+          ]
+        ]
+      },
+      {
+        "to": "domestic",
+        "name": "Neprioritar · recomandat",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            100,
+            550
+          ],
+          [
+            500,
+            600
+          ],
+          [
+            2000,
+            700
+          ]
+        ],
+        "extra": 350,
+        "extraSource": "https://www.posta-romana.ro/cnpr-data/_editor/files/01.%20TARIFE%20UNIVERSALE%20INTERNE%20%C8%98I%20INTERNA%C8%9AIONALE_01.03.2026%282%29.pdf#page=1"
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LI LT LU LV NL NO PL PT SE SI SK CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA MD RS",
+        "name": "Corespondență prioritară",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            100,
+            1600
+          ],
+          [
+            500,
+            2700
+          ],
+          [
+            2000,
+            5900
+          ]
+        ],
+        "card": 1000
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LI LT LU LV NL NO PL PT SE SI SK CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA MD RS",
+        "name": "Prioritar · recomandat",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            100,
+            1600
+          ],
+          [
+            500,
+            2700
+          ],
+          [
+            2000,
+            5900
+          ]
+        ],
+        "extra": 1600,
+        "extraSource": "https://www.posta-romana.ro/cnpr-data/_editor/files/01.%20TARIFE%20UNIVERSALE%20INTERNE%20%C8%98I%20INTERNA%C8%9AIONALE_01.03.2026%282%29.pdf#page=2"
+      }
+    ]
+  },
+  "ME": {
+    "code": "ME",
+    "operator": "Pošta Crne Gore",
+    "currency": "EUR",
+    "zone": "Europe/Podgorica",
+    "checked": "2026-12-13",
+    "validFrom": "2026-12-12",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.postacg.me/wp-content/uploads/cjenovnik-22.pdf#page=1",
+    "international": "https://www.postacg.me/wp-content/uploads/cjenovnik-22.pdf#page=8",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Obično pismo",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            50
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            250,
+            150
+          ],
+          [
+            500,
+            180
+          ],
+          [
+            1000,
+            215
+          ],
+          [
+            2000,
+            400
+          ]
+        ],
+        "card": 50
+      },
+      {
+        "to": "domestic",
+        "name": "Preporučeno pismo",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            135
+          ],
+          [
+            100,
+            185
+          ],
+          [
+            250,
+            235
+          ],
+          [
+            500,
+            265
+          ],
+          [
+            1000,
+            300
+          ],
+          [
+            2000,
+            485
+          ]
+        ]
+      },
+      {
+        "to": "AL BA HR RS",
+        "name": "Obično pismo",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            175
+          ],
+          [
+            100,
+            365
+          ],
+          [
+            250,
+            470
+          ],
+          [
+            500,
+            800
+          ],
+          [
+            1000,
+            1400
+          ],
+          [
+            2000,
+            2450
+          ]
+        ],
+        "card": 100
+      },
+      {
+        "to": "AL BA HR RS",
+        "name": "Preporučeno pismo",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            450
+          ],
+          [
+            100,
+            640
+          ],
+          [
+            250,
+            745
+          ],
+          [
+            500,
+            1075
+          ],
+          [
+            1000,
+            1675
+          ],
+          [
+            2000,
+            2725
+          ]
+        ]
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB GR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK",
+        "name": "Obično pismo",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            185
+          ],
+          [
+            100,
+            375
+          ],
+          [
+            250,
+            480
+          ],
+          [
+            500,
+            810
+          ],
+          [
+            1000,
+            1410
+          ],
+          [
+            2000,
+            2460
+          ]
+        ],
+        "card": 100
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB GR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK",
+        "name": "Preporučeno pismo",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            460
+          ],
+          [
+            100,
+            650
+          ],
+          [
+            250,
+            755
+          ],
+          [
+            500,
+            1085
+          ],
+          [
+            1000,
+            1685
+          ],
+          [
+            2000,
+            2735
+          ]
+        ]
+      },
+      {
+        "to": "CN HK IN ID JP KR MY PH SG TH TW VN US CA",
+        "name": "Obično pismo",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            195
+          ],
+          [
+            100,
+            385
+          ],
+          [
+            250,
+            490
+          ],
+          [
+            500,
+            820
+          ],
+          [
+            1000,
+            1420
+          ],
+          [
+            2000,
+            2470
+          ]
+        ],
+        "card": 100
+      },
+      {
+        "to": "CN HK IN ID JP KR MY PH SG TH TW VN US CA",
+        "name": "Preporučeno pismo",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            470
+          ],
+          [
+            100,
+            660
+          ],
+          [
+            250,
+            765
+          ],
+          [
+            500,
+            1095
+          ],
+          [
+            1000,
+            1695
+          ],
+          [
+            2000,
+            2745
+          ]
+        ]
+      },
+      {
+        "to": "AR AU BR MX NZ ZA",
+        "name": "Obično pismo",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            200
+          ],
+          [
+            100,
+            390
+          ],
+          [
+            250,
+            495
+          ],
+          [
+            500,
+            825
+          ],
+          [
+            1000,
+            1425
+          ],
+          [
+            2000,
+            2475
+          ]
+        ],
+        "card": 100
+      },
+      {
+        "to": "AR AU BR MX NZ ZA",
+        "name": "Preporučeno pismo",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            475
+          ],
+          [
+            100,
+            665
+          ],
+          [
+            250,
+            770
+          ],
+          [
+            500,
+            1100
+          ],
+          [
+            1000,
+            1700
+          ],
+          [
+            2000,
+            2750
+          ]
+        ]
+      }
+    ]
+  },
+  "HR": {
+    "code": "HR",
+    "operator": "Hrvatska pošta",
+    "currency": "EUR",
+    "zone": "Europe/Zagreb",
+    "checked": "2026-12-13",
+    "validFrom": "2026-12-04",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.posta.hr/UserDocsImages/hp/dokumenti/cjenici/2026/Cjenik_postanskih_usluga_u_unutarnjem_prometu_4-12-26.pdf?vel=509998#page=1",
+    "international": "https://www.posta.hr/UserDocsImages/hp/dokumenti/cjenici/2026/Cjenik_postanskih_usluga_u_medjunarodnom_prometu_1-8-26_2.pdf?vel=618471#page=1",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Pismo",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            90
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            250,
+            104
+          ],
+          [
+            500,
+            144
+          ],
+          [
+            1000,
+            196
+          ],
+          [
+            2000,
+            284
+          ]
+        ],
+        "card": 72
+      },
+      {
+        "to": "domestic",
+        "name": "Prioritetno pismo",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            100
+          ],
+          [
+            100,
+            152
+          ],
+          [
+            250,
+            180
+          ],
+          [
+            500,
+            220
+          ],
+          [
+            1000,
+            272
+          ],
+          [
+            2000,
+            340
+          ]
+        ]
+      },
+      {
+        "to": "domestic",
+        "name": "Preporučena pošiljka",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            240
+          ],
+          [
+            100,
+            248
+          ],
+          [
+            250,
+            272
+          ],
+          [
+            500,
+            312
+          ],
+          [
+            1000,
+            352
+          ],
+          [
+            2000,
+            420
+          ]
+        ]
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB GR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA RS ME",
+        "name": "Pismo",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            170
+          ],
+          [
+            100,
+            260
+          ],
+          [
+            250,
+            500
+          ],
+          [
+            500,
+            780
+          ],
+          [
+            1000,
+            1152
+          ],
+          [
+            2000,
+            1480
+          ]
+        ]
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB GR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA RS ME",
+        "name": "Prioritetno pismo",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            220
+          ],
+          [
+            100,
+            340
+          ],
+          [
+            250,
+            608
+          ],
+          [
+            500,
+            872
+          ],
+          [
+            1000,
+            1240
+          ],
+          [
+            2000,
+            1568
+          ]
+        ],
+        "card": 170
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB GR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA RS ME",
+        "name": "Prioritetna preporučena pošiljka",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            540
+          ],
+          [
+            100,
+            660
+          ],
+          [
+            250,
+            996
+          ],
+          [
+            500,
+            1280
+          ],
+          [
+            1000,
+            1620
+          ],
+          [
+            2000,
+            2100
+          ]
+        ]
+      }
+    ]
+  },
+  "LI": {
+    "code": "LI",
+    "operator": "Liechtensteinische Post",
+    "currency": "CHF",
+    "zone": "Europe/Vaduz",
+    "checked": "2026-12-13",
+    "validFrom": "2026-12-12",
+    "expiry": "2026-12-31",
+    "domestic": "https://post.li/versenden/briefe-inland/",
+    "international": "https://post.li/versenden/dokumente-ausland/",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "A-Post",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            100,
+            120
+          ],
+          [
+            500,
+            170
+          ]
+        ],
+        "format": "B5 · ≤250 × 176 × 20 mm"
+      },
+      {
+        "to": "domestic",
+        "name": "B-Post",
+        "service": "economy",
+        "method": "branch",
+        "bands": [
+          [
+            100,
+            100
+          ],
+          [
+            500,
+            140
+          ]
+        ],
+        "format": "B5 · ≤250 × 176 × 20 mm"
+      },
+      {
+        "to": "domestic",
+        "name": "Einschreiben",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            500,
+            680
+          ]
+        ],
+        "format": "B5 · ≤250 × 176 × 50 mm"
+      },
+      {
+        "to": "AT BE CZ DE DK ES FI FR GB GR HU IE IS IT LT LU LV NL NO PL PT RO SE",
+        "name": "Dokumente International",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            190
+          ],
+          [
+            50,
+            310
+          ],
+          [
+            100,
+            430
+          ]
+        ],
+        "format": "B5 · ≤250 × 176 × 20 mm"
+      },
+      {
+        "to": "AT BE CZ DE DK ES FI FR GB GR HU IE IS IT LT LU LV NL NO PL PT RO SE",
+        "name": "Einschreiben International",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            190
+          ],
+          [
+            50,
+            310
+          ],
+          [
+            100,
+            430
+          ]
+        ],
+        "format": "B5 · ≤250 × 176 × 20 mm",
+        "extra": 650,
+        "extraSource": "https://post.li/versenden/dokumente-ausland/"
+      },
+      {
+        "to": "AU BR CA CN HK IN JP KR MX MY NZ SG TH TW US VN",
+        "name": "Dokumente International",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            250
+          ],
+          [
+            50,
+            420
+          ],
+          [
+            100,
+            550
+          ]
+        ],
+        "format": "B5 · ≤250 × 176 × 20 mm"
+      },
+      {
+        "to": "AU BR CA CN HK IN JP KR MX MY NZ SG TH TW US VN",
+        "name": "Einschreiben International",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            250
+          ],
+          [
+            50,
+            420
+          ],
+          [
+            100,
+            550
+          ]
+        ],
+        "format": "B5 · ≤250 × 176 × 20 mm",
+        "extra": 650,
+        "extraSource": "https://post.li/versenden/dokumente-ausland/"
+      }
+    ]
+  },
+  "MC": {
+    "code": "MC",
+    "operator": "La Poste Monaco",
+    "currency": "EUR",
+    "zone": "Europe/Monaco",
+    "checked": "2026-12-13",
+    "validFrom": "2026-01-01",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.lapostemonaco.mc/2026_tarifpf.pdf#page=1",
+    "international": "https://www.lapostemonaco.mc/2026_tarifpf.pdf#page=2",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Lettre verte",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            152
+          ],
+          [
+            100,
+            310
+          ],
+          [
+            250,
+            524
+          ],
+          [
+            500,
+            741
+          ],
+          [
+            1000,
+            929
+          ],
+          [
+            2000,
+            1114
+          ]
+        ],
+        "source": "https://www.lapostemonaco.mc/2026_tarifpf.pdf#page=1"
+      },
+      {
+        "to": "domestic",
+        "name": "Lettre recommandée R1",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            611
+          ],
+          [
+            50,
+            698
+          ],
+          [
+            100,
+            788
+          ],
+          [
+            250,
+            963
+          ],
+          [
+            500,
+            1132
+          ],
+          [
+            1000,
+            1302
+          ],
+          [
+            2000,
+            1542
+          ]
+        ],
+        "source": "https://www.lapostemonaco.mc/2026_tarifpf.pdf#page=1"
+      },
+      {
+        "to": "FR",
+        "name": "Lettre verte",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            152
+          ],
+          [
+            100,
+            310
+          ],
+          [
+            250,
+            524
+          ],
+          [
+            500,
+            741
+          ],
+          [
+            1000,
+            929
+          ],
+          [
+            2000,
+            1114
+          ]
+        ],
+        "source": "https://www.lapostemonaco.mc/2026_tarifpf.pdf#page=1"
+      },
+      {
+        "to": "FR",
+        "name": "Lettre recommandée R1",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            611
+          ],
+          [
+            50,
+            698
+          ],
+          [
+            100,
+            788
+          ],
+          [
+            250,
+            963
+          ],
+          [
+            500,
+            1132
+          ],
+          [
+            1000,
+            1302
+          ],
+          [
+            2000,
+            1542
+          ]
+        ],
+        "source": "https://www.lapostemonaco.mc/2026_tarifpf.pdf#page=1"
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI GB GR HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA",
+        "name": "Lettre internationale",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            225
+          ],
+          [
+            100,
+            485
+          ],
+          [
+            250,
+            1165
+          ],
+          [
+            500,
+            1660
+          ],
+          [
+            2000,
+            3170
+          ]
+        ]
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI GB GR HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA",
+        "name": "Recommandation internationale R1",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            720
+          ],
+          [
+            100,
+            980
+          ],
+          [
+            250,
+            1660
+          ],
+          [
+            500,
+            2155
+          ],
+          [
+            2000,
+            3665
+          ]
+        ]
+      }
+    ]
+  },
+  "LT": {
+    "code": "LT",
+    "operator": "Lietuvos paštas",
+    "currency": "EUR",
+    "zone": "Europe/Vilnius",
+    "checked": "2026-12-13",
+    "validFrom": "2026-07-13",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=1",
+    "international": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=2",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            165
+          ],
+          [
+            500,
+            195
+          ]
+        ],
+        "card": 165,
+        "format": "S · ≤381 × 305 × 20 mm"
+      },
+      {
+        "to": "domestic",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            360
+          ],
+          [
+            500,
+            400
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm"
+      },
+      {
+        "to": "AU",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            220
+          ],
+          [
+            50,
+            225
+          ],
+          [
+            100,
+            415
+          ],
+          [
+            500,
+            590
+          ]
+        ],
+        "card": 220,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=2"
+      },
+      {
+        "to": "AU",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            510
+          ],
+          [
+            50,
+            595
+          ],
+          [
+            100,
+            705
+          ],
+          [
+            500,
+            885
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=2"
+      },
+      {
+        "to": "AT BE DK GR",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            235
+          ],
+          [
+            50,
+            240
+          ],
+          [
+            100,
+            340
+          ],
+          [
+            500,
+            435
+          ]
+        ],
+        "card": 235,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=2"
+      },
+      {
+        "to": "AT BE DK GR",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            630
+          ],
+          [
+            50,
+            655
+          ],
+          [
+            100,
+            670
+          ],
+          [
+            500,
+            750
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=2"
+      },
+      {
+        "to": "BG",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            180
+          ],
+          [
+            50,
+            185
+          ],
+          [
+            100,
+            305
+          ],
+          [
+            500,
+            435
+          ]
+        ],
+        "card": 180,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=2"
+      },
+      {
+        "to": "BG",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            445
+          ],
+          [
+            50,
+            480
+          ],
+          [
+            100,
+            530
+          ],
+          [
+            500,
+            730
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=2"
+      },
+      {
+        "to": "BR",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            200
+          ],
+          [
+            50,
+            205
+          ],
+          [
+            100,
+            360
+          ],
+          [
+            500,
+            540
+          ]
+        ],
+        "card": 200,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=2"
+      },
+      {
+        "to": "BR",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            490
+          ],
+          [
+            50,
+            550
+          ],
+          [
+            100,
+            650
+          ],
+          [
+            500,
+            840
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=2"
+      },
+      {
+        "to": "CH",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            235
+          ],
+          [
+            50,
+            240
+          ],
+          [
+            100,
+            310
+          ],
+          [
+            500,
+            475
+          ]
+        ],
+        "card": 235,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=4"
+      },
+      {
+        "to": "CH",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            655
+          ],
+          [
+            50,
+            680
+          ],
+          [
+            100,
+            700
+          ],
+          [
+            500,
+            810
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=4"
+      },
+      {
+        "to": "CN",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            190
+          ],
+          [
+            50,
+            195
+          ],
+          [
+            100,
+            335
+          ],
+          [
+            500,
+            535
+          ]
+        ],
+        "card": 190,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "CN",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            485
+          ],
+          [
+            50,
+            530
+          ],
+          [
+            100,
+            610
+          ],
+          [
+            500,
+            840
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "CZ",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            235
+          ],
+          [
+            50,
+            240
+          ],
+          [
+            100,
+            340
+          ],
+          [
+            500,
+            435
+          ]
+        ],
+        "card": 235,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=2"
+      },
+      {
+        "to": "CZ",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            595
+          ],
+          [
+            50,
+            610
+          ],
+          [
+            100,
+            635
+          ],
+          [
+            500,
+            750
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=2"
+      },
+      {
+        "to": "DE",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            230
+          ],
+          [
+            50,
+            235
+          ],
+          [
+            100,
+            340
+          ],
+          [
+            500,
+            425
+          ]
+        ],
+        "card": 230,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=5"
+      },
+      {
+        "to": "DE",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            630
+          ],
+          [
+            50,
+            655
+          ],
+          [
+            100,
+            670
+          ],
+          [
+            500,
+            750
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=5"
+      },
+      {
+        "to": "EE",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            235
+          ],
+          [
+            50,
+            240
+          ],
+          [
+            100,
+            345
+          ],
+          [
+            500,
+            460
+          ]
+        ],
+        "card": 235,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=2"
+      },
+      {
+        "to": "EE",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            615
+          ],
+          [
+            50,
+            655
+          ],
+          [
+            100,
+            680
+          ],
+          [
+            500,
+            800
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=2"
+      },
+      {
+        "to": "ES",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            235
+          ],
+          [
+            50,
+            240
+          ],
+          [
+            100,
+            340
+          ],
+          [
+            500,
+            435
+          ]
+        ],
+        "card": 235,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "ES",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            630
+          ],
+          [
+            50,
+            650
+          ],
+          [
+            100,
+            670
+          ],
+          [
+            500,
+            750
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "FI FR NL NO PT SE SI",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            235
+          ],
+          [
+            50,
+            240
+          ],
+          [
+            100,
+            340
+          ],
+          [
+            500,
+            435
+          ]
+        ],
+        "card": 235,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=4"
+      },
+      {
+        "to": "FI FR NL NO PT SE SI",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            630
+          ],
+          [
+            50,
+            655
+          ],
+          [
+            100,
+            670
+          ],
+          [
+            500,
+            750
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=4"
+      },
+      {
+        "to": "GB",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            230
+          ],
+          [
+            50,
+            235
+          ],
+          [
+            100,
+            340
+          ],
+          [
+            500,
+            460
+          ]
+        ],
+        "card": 230,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=2"
+      },
+      {
+        "to": "GB",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            655
+          ],
+          [
+            50,
+            680
+          ],
+          [
+            100,
+            700
+          ],
+          [
+            500,
+            810
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=2"
+      },
+      {
+        "to": "HK",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            190
+          ],
+          [
+            50,
+            195
+          ],
+          [
+            100,
+            330
+          ],
+          [
+            500,
+            525
+          ]
+        ],
+        "card": 190,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "HK",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            485
+          ],
+          [
+            50,
+            530
+          ],
+          [
+            100,
+            600
+          ],
+          [
+            500,
+            830
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "HR",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            195
+          ],
+          [
+            50,
+            200
+          ],
+          [
+            100,
+            340
+          ],
+          [
+            500,
+            435
+          ]
+        ],
+        "card": 195,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "HR",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            490
+          ],
+          [
+            50,
+            545
+          ],
+          [
+            100,
+            630
+          ],
+          [
+            500,
+            750
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "HU",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            235
+          ],
+          [
+            50,
+            240
+          ],
+          [
+            100,
+            340
+          ],
+          [
+            500,
+            435
+          ]
+        ],
+        "card": 235,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=5"
+      },
+      {
+        "to": "HU",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            600
+          ],
+          [
+            50,
+            620
+          ],
+          [
+            100,
+            640
+          ],
+          [
+            500,
+            750
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=5"
+      },
+      {
+        "to": "ID",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            195
+          ],
+          [
+            50,
+            200
+          ],
+          [
+            100,
+            340
+          ],
+          [
+            500,
+            540
+          ]
+        ],
+        "card": 195,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "ID",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            585
+          ],
+          [
+            50,
+            630
+          ],
+          [
+            100,
+            705
+          ],
+          [
+            500,
+            840
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "IE",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            245
+          ],
+          [
+            50,
+            255
+          ],
+          [
+            100,
+            335
+          ],
+          [
+            500,
+            435
+          ]
+        ],
+        "card": 245,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=2"
+      },
+      {
+        "to": "IE",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            630
+          ],
+          [
+            50,
+            655
+          ],
+          [
+            100,
+            670
+          ],
+          [
+            500,
+            750
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=2"
+      },
+      {
+        "to": "IN",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            190
+          ],
+          [
+            50,
+            195
+          ],
+          [
+            100,
+            325
+          ],
+          [
+            500,
+            515
+          ]
+        ],
+        "card": 190,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "IN",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            485
+          ],
+          [
+            50,
+            525
+          ],
+          [
+            100,
+            595
+          ],
+          [
+            500,
+            820
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "IS",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            245
+          ],
+          [
+            50,
+            250
+          ],
+          [
+            100,
+            340
+          ],
+          [
+            500,
+            435
+          ]
+        ],
+        "card": 245,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "IS",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            630
+          ],
+          [
+            50,
+            655
+          ],
+          [
+            100,
+            670
+          ],
+          [
+            500,
+            750
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "IT",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            245
+          ],
+          [
+            50,
+            250
+          ],
+          [
+            100,
+            330
+          ],
+          [
+            500,
+            435
+          ]
+        ],
+        "card": 245,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "IT",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            630
+          ],
+          [
+            50,
+            655
+          ],
+          [
+            100,
+            670
+          ],
+          [
+            500,
+            750
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "JP",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            190
+          ],
+          [
+            50,
+            195
+          ],
+          [
+            100,
+            335
+          ],
+          [
+            500,
+            530
+          ]
+        ],
+        "card": 190,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "JP",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            585
+          ],
+          [
+            50,
+            630
+          ],
+          [
+            100,
+            700
+          ],
+          [
+            500,
+            840
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "KR SG",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            190
+          ],
+          [
+            50,
+            195
+          ],
+          [
+            100,
+            335
+          ],
+          [
+            500,
+            535
+          ]
+        ],
+        "card": 190,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=4"
+      },
+      {
+        "to": "KR SG",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            485
+          ],
+          [
+            50,
+            530
+          ],
+          [
+            100,
+            610
+          ],
+          [
+            500,
+            840
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=4"
+      },
+      {
+        "to": "LV",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            235
+          ],
+          [
+            50,
+            240
+          ],
+          [
+            100,
+            320
+          ],
+          [
+            500,
+            365
+          ]
+        ],
+        "card": 235,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "LV",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            600
+          ],
+          [
+            50,
+            615
+          ],
+          [
+            100,
+            645
+          ],
+          [
+            500,
+            685
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "MY",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            195
+          ],
+          [
+            50,
+            200
+          ],
+          [
+            100,
+            340
+          ],
+          [
+            500,
+            540
+          ]
+        ],
+        "card": 195,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "MY",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            490
+          ],
+          [
+            50,
+            545
+          ],
+          [
+            100,
+            630
+          ],
+          [
+            500,
+            840
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "NZ",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            215
+          ],
+          [
+            50,
+            220
+          ],
+          [
+            100,
+            405
+          ],
+          [
+            500,
+            590
+          ]
+        ],
+        "card": 215,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=4"
+      },
+      {
+        "to": "NZ",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            600
+          ],
+          [
+            50,
+            685
+          ],
+          [
+            100,
+            705
+          ],
+          [
+            500,
+            885
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=4"
+      },
+      {
+        "to": "PH",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            195
+          ],
+          [
+            50,
+            200
+          ],
+          [
+            100,
+            340
+          ],
+          [
+            500,
+            540
+          ]
+        ],
+        "card": 195,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=2"
+      },
+      {
+        "to": "PH",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            485
+          ],
+          [
+            50,
+            535
+          ],
+          [
+            100,
+            620
+          ],
+          [
+            500,
+            840
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=2"
+      },
+      {
+        "to": "PL",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            230
+          ],
+          [
+            50,
+            235
+          ],
+          [
+            100,
+            330
+          ],
+          [
+            500,
+            430
+          ]
+        ],
+        "card": 230,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "PL",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            610
+          ],
+          [
+            50,
+            630
+          ],
+          [
+            100,
+            655
+          ],
+          [
+            500,
+            770
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "RO",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            225
+          ],
+          [
+            50,
+            230
+          ],
+          [
+            100,
+            330
+          ],
+          [
+            500,
+            435
+          ]
+        ],
+        "card": 225,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=4"
+      },
+      {
+        "to": "RO",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            590
+          ],
+          [
+            50,
+            600
+          ],
+          [
+            100,
+            630
+          ],
+          [
+            500,
+            750
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=4"
+      },
+      {
+        "to": "SK",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            240
+          ],
+          [
+            50,
+            245
+          ],
+          [
+            100,
+            340
+          ],
+          [
+            500,
+            435
+          ]
+        ],
+        "card": 240,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=4"
+      },
+      {
+        "to": "SK",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            590
+          ],
+          [
+            50,
+            610
+          ],
+          [
+            100,
+            630
+          ],
+          [
+            500,
+            750
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=4"
+      },
+      {
+        "to": "TH",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            190
+          ],
+          [
+            50,
+            195
+          ],
+          [
+            100,
+            330
+          ],
+          [
+            500,
+            525
+          ]
+        ],
+        "card": 190,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=4"
+      },
+      {
+        "to": "TH",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            575
+          ],
+          [
+            50,
+            620
+          ],
+          [
+            100,
+            695
+          ],
+          [
+            500,
+            840
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=4"
+      },
+      {
+        "to": "TR",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            200
+          ],
+          [
+            50,
+            205
+          ],
+          [
+            100,
+            355
+          ],
+          [
+            500,
+            495
+          ]
+        ],
+        "card": 200,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=5"
+      },
+      {
+        "to": "TR",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            490
+          ],
+          [
+            50,
+            545
+          ],
+          [
+            100,
+            635
+          ],
+          [
+            500,
+            810
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=5"
+      },
+      {
+        "to": "TW",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            195
+          ],
+          [
+            50,
+            200
+          ],
+          [
+            100,
+            340
+          ],
+          [
+            500,
+            540
+          ]
+        ],
+        "card": 195,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=4"
+      },
+      {
+        "to": "TW",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            490
+          ],
+          [
+            50,
+            545
+          ],
+          [
+            100,
+            630
+          ],
+          [
+            500,
+            840
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=4"
+      },
+      {
+        "to": "US",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            240
+          ],
+          [
+            50,
+            245
+          ],
+          [
+            100,
+            360
+          ],
+          [
+            500,
+            515
+          ]
+        ],
+        "card": 240,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "US",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            665
+          ],
+          [
+            50,
+            690
+          ],
+          [
+            100,
+            705
+          ],
+          [
+            500,
+            820
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+      },
+      {
+        "to": "VN",
+        "name": "Mažoji · neregistruota pirmenybinė",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            195
+          ],
+          [
+            50,
+            200
+          ],
+          [
+            100,
+            340
+          ],
+          [
+            500,
+            540
+          ]
+        ],
+        "card": 195,
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=5"
+      },
+      {
+        "to": "VN",
+        "name": "Mažoji · registruota pirmenybinė",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            485
+          ],
+          [
+            50,
+            535
+          ],
+          [
+            100,
+            620
+          ],
+          [
+            500,
+            840
+          ]
+        ],
+        "format": "S · ≤381 × 305 × 20 mm",
+        "source": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=5"
+      }
+    ]
+  },
+  "MD": {
+    "code": "MD",
+    "operator": "Poșta Moldovei",
+    "currency": "MDL",
+    "zone": "Europe/Chisinau",
+    "checked": "2026-12-13",
+    "validFrom": "2024-04-15",
+    "expiry": "2026-12-31",
+    "domestic": "https://static-api.posta.md/api/v1/storage/23/03/2026/Nomenclator_SPU_2026_Anexa_1.pdf#page=1",
+    "international": "https://static-api.posta.md/api/v1/storage/23/03/2026/Nomenclator_SPU_2026_Anexa_1.pdf#page=2",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Scrisoare simplă",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            500
+          ],
+          [
+            50,
+            510
+          ],
+          [
+            100,
+            520
+          ],
+          [
+            250,
+            550
+          ],
+          [
+            500,
+            670
+          ],
+          [
+            1000,
+            860
+          ],
+          [
+            2000,
+            1600
+          ]
+        ],
+        "card": 500
+      },
+      {
+        "to": "domestic",
+        "name": "Scrisoare recomandată",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            500
+          ],
+          [
+            50,
+            510
+          ],
+          [
+            100,
+            520
+          ],
+          [
+            250,
+            550
+          ],
+          [
+            500,
+            670
+          ],
+          [
+            1000,
+            860
+          ],
+          [
+            2000,
+            1600
+          ]
+        ],
+        "extra": 850,
+        "extraSource": "https://static-api.posta.md/api/v1/storage/23/03/2026/Nomenclator_SPU_2026_Anexa_1.pdf#page=1"
+      },
+      {
+        "to": "AL AD AM AT AZ BE BA BG CZ CY HR DK CH EE FI FR GE DE GI GR IE IT KZ KG LV LI LT LU MK MT MC ME NO NL PL PT RO SM RS SK SI ES SE TJ TR TM GB UZ VA HU",
+        "name": "Scrisoare prioritară",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            1200
+          ],
+          [
+            50,
+            1900
+          ],
+          [
+            100,
+            3000
+          ],
+          [
+            200,
+            5000
+          ],
+          [
+            300,
+            7500
+          ],
+          [
+            500,
+            10500
+          ],
+          [
+            750,
+            17500
+          ],
+          [
+            1000,
+            23000
+          ],
+          [
+            1250,
+            28000
+          ],
+          [
+            1500,
+            35000
+          ],
+          [
+            1750,
+            40000
+          ],
+          [
+            2000,
+            46500
+          ]
+        ],
+        "card": 1200
+      },
+      {
+        "to": "AL AD AM AT AZ BE BA BG CZ CY HR DK CH EE FI FR GE DE GI GR IE IT KZ KG LV LI LT LU MK MT MC ME NO NL PL PT RO SM RS SK SI ES SE TJ TR TM GB UZ VA HU",
+        "name": "Prioritar · recomandată",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            1200
+          ],
+          [
+            50,
+            1900
+          ],
+          [
+            100,
+            3000
+          ],
+          [
+            200,
+            5000
+          ],
+          [
+            300,
+            7500
+          ],
+          [
+            500,
+            10500
+          ],
+          [
+            750,
+            17500
+          ],
+          [
+            1000,
+            23000
+          ],
+          [
+            1250,
+            28000
+          ],
+          [
+            1500,
+            35000
+          ],
+          [
+            1750,
+            40000
+          ],
+          [
+            2000,
+            46500
+          ]
+        ],
+        "extra": 5000,
+        "extraSource": "https://static-api.posta.md/api/v1/storage/23/03/2026/Nomenclator_SPU_2026_Anexa_1.pdf#page=2"
+      },
+      {
+        "to": "IS CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA",
+        "name": "Scrisoare prioritară",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            1400
+          ],
+          [
+            50,
+            2300
+          ],
+          [
+            100,
+            3900
+          ],
+          [
+            200,
+            7000
+          ],
+          [
+            300,
+            10000
+          ],
+          [
+            500,
+            13500
+          ],
+          [
+            750,
+            25000
+          ],
+          [
+            1000,
+            31000
+          ],
+          [
+            1250,
+            38500
+          ],
+          [
+            1500,
+            48000
+          ],
+          [
+            1750,
+            54000
+          ],
+          [
+            2000,
+            63500
+          ]
+        ],
+        "card": 1400
+      },
+      {
+        "to": "IS CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA",
+        "name": "Prioritar · recomandată",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            1400
+          ],
+          [
+            50,
+            2300
+          ],
+          [
+            100,
+            3900
+          ],
+          [
+            200,
+            7000
+          ],
+          [
+            300,
+            10000
+          ],
+          [
+            500,
+            13500
+          ],
+          [
+            750,
+            25000
+          ],
+          [
+            1000,
+            31000
+          ],
+          [
+            1250,
+            38500
+          ],
+          [
+            1500,
+            48000
+          ],
+          [
+            1750,
+            54000
+          ],
+          [
+            2000,
+            63500
+          ]
+        ],
+        "extra": 5000,
+        "extraSource": "https://static-api.posta.md/api/v1/storage/23/03/2026/Nomenclator_SPU_2026_Anexa_1.pdf#page=2"
+      }
+    ]
+  },
+  "BT": {
+    "code": "BT",
+    "currency": "BTN",
+    "zone": "Asia/Thimphu",
+    "operator": "Bhutan Post",
+    "checked": "2026-12-13",
+    "domestic": "https://bhutanpost.bt/rates/domesticrates2026.pdf#page=1",
+    "international": "https://bhutanpost.bt/rates/postageinrates2026.pdf#page=1",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Letters",
+        "bands": [
+          [
+            20,
+            3500
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 3000
+      },
+      {
+        "to": "domestic",
+        "name": "Letters · Registered",
+        "bands": [
+          [
+            20,
+            3500
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 4000,
+        "extraSource": "https://bhutanpost.bt/rates/domesticrates2026.pdf#page=1"
+      },
+      {
+        "to": "IN NP BD",
+        "name": "Letters · India, Nepal, Bangladesh",
+        "bands": [
+          [
+            20,
+            8500
+          ],
+          [
+            50,
+            17000
+          ],
+          [
+            100,
+            31000
+          ],
+          [
+            250,
+            74500
+          ],
+          [
+            500,
+            146000
+          ],
+          [
+            1000,
+            289500
+          ],
+          [
+            2000,
+            405500
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 3000,
+        "source": "https://bhutanpost.bt/rates/postageinrates2026.pdf#page=2"
+      },
+      {
+        "to": "IN NP BD",
+        "name": "Letters · India, Nepal, Bangladesh · Registered",
+        "bands": [
+          [
+            20,
+            8500
+          ],
+          [
+            50,
+            17000
+          ],
+          [
+            100,
+            31000
+          ],
+          [
+            250,
+            74500
+          ],
+          [
+            500,
+            146000
+          ],
+          [
+            1000,
+            289500
+          ],
+          [
+            2000,
+            405500
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 20000,
+        "source": "https://bhutanpost.bt/rates/postageinrates2026.pdf#page=2",
+        "extraSource": "https://bhutanpost.bt/rates/postageinrates2026.pdf#page=2"
+      },
+      {
+        "to": "international",
+        "name": "International letters",
+        "bands": [
+          [
+            20,
+            10000
+          ],
+          [
+            50,
+            19000
+          ],
+          [
+            100,
+            34000
+          ],
+          [
+            250,
+            79500
+          ],
+          [
+            500,
+            155000
+          ],
+          [
+            1000,
+            306000
+          ],
+          [
+            2000,
+            428000
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 3000
+      },
+      {
+        "to": "international",
+        "name": "International letters · Registered",
+        "bands": [
+          [
+            20,
+            10000
+          ],
+          [
+            50,
+            19000
+          ],
+          [
+            100,
+            34000
+          ],
+          [
+            250,
+            79500
+          ],
+          [
+            500,
+            155000
+          ],
+          [
+            1000,
+            306000
+          ],
+          [
+            2000,
+            428000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 20000,
+        "extraSource": "https://bhutanpost.bt/rates/postageinrates2026.pdf#page=1"
+      }
+    ],
+    "validFrom": "2026-05-01"
+  },
+  "PK": {
+    "code": "PK",
+    "currency": "PKR",
+    "zone": "Asia/Karachi",
+    "operator": "Pakistan Post",
+    "checked": "2026-12-13",
+    "domestic": "https://pakpost.gov.pk/letter_mail.php",
+    "international": "https://pakpost.gov.pk/2026-4-28-International-Letter-Mail-Rates.pdf#page=1",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Ordinary Letters",
+        "bands": [
+          [
+            20,
+            4000
+          ],
+          [
+            50,
+            8000
+          ],
+          [
+            100,
+            10000
+          ],
+          [
+            250,
+            14000
+          ],
+          [
+            500,
+            17000
+          ],
+          [
+            1000,
+            25000
+          ],
+          [
+            1500,
+            32000
+          ],
+          [
+            2000,
+            40000
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 1000
+      },
+      {
+        "to": "domestic",
+        "name": "Ordinary Letters · Registered",
+        "bands": [
+          [
+            20,
+            4000
+          ],
+          [
+            50,
+            8000
+          ],
+          [
+            100,
+            10000
+          ],
+          [
+            250,
+            14000
+          ],
+          [
+            500,
+            17000
+          ],
+          [
+            1000,
+            25000
+          ],
+          [
+            1500,
+            32000
+          ],
+          [
+            2000,
+            40000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 4000,
+        "extraSource": "https://pakpost.gov.pk/registered_letter_mail.php"
+      },
+      {
+        "to": "AE AZ BH CA CN FR KW MY OM QA SA",
+        "name": "Letter mail · Zone A",
+        "bands": [
+          [
+            50,
+            25000
+          ],
+          [
+            100,
+            50000
+          ],
+          [
+            150,
+            75000
+          ],
+          [
+            200,
+            100000
+          ],
+          [
+            250,
+            125000
+          ],
+          [
+            300,
+            150000
+          ],
+          [
+            350,
+            175000
+          ],
+          [
+            400,
+            200000
+          ],
+          [
+            450,
+            225000
+          ],
+          [
+            500,
+            250000
+          ],
+          [
+            550,
+            275000
+          ],
+          [
+            600,
+            300000
+          ],
+          [
+            650,
+            325000
+          ],
+          [
+            700,
+            350000
+          ],
+          [
+            750,
+            375000
+          ],
+          [
+            800,
+            400000
+          ],
+          [
+            850,
+            425000
+          ],
+          [
+            900,
+            450000
+          ],
+          [
+            950,
+            475000
+          ],
+          [
+            1000,
+            500000
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 6250,
+        "step": [
+          250,
+          125000,
+          2000
+        ]
+      },
+      {
+        "to": "AE AZ BH CA CN FR KW MY OM QA SA",
+        "name": "Letter mail · Zone A · Registered",
+        "bands": [
+          [
+            50,
+            25000
+          ],
+          [
+            100,
+            50000
+          ],
+          [
+            150,
+            75000
+          ],
+          [
+            200,
+            100000
+          ],
+          [
+            250,
+            125000
+          ],
+          [
+            300,
+            150000
+          ],
+          [
+            350,
+            175000
+          ],
+          [
+            400,
+            200000
+          ],
+          [
+            450,
+            225000
+          ],
+          [
+            500,
+            250000
+          ],
+          [
+            550,
+            275000
+          ],
+          [
+            600,
+            300000
+          ],
+          [
+            650,
+            325000
+          ],
+          [
+            700,
+            350000
+          ],
+          [
+            750,
+            375000
+          ],
+          [
+            800,
+            400000
+          ],
+          [
+            850,
+            425000
+          ],
+          [
+            900,
+            450000
+          ],
+          [
+            950,
+            475000
+          ],
+          [
+            1000,
+            500000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 55000,
+        "step": [
+          250,
+          125000,
+          2000
+        ],
+        "extraSource": "https://pakpost.gov.pk/2026-4-28-International-Letter-Mail-Rates.pdf#page=1"
+      },
+      {
+        "to": "AF AL AM AT BD BE BG BN BT CH CY CZ DE DJ DK DZ EG ES ET FI GB GE GH GR HR HU IE IN IQ IR IT JO KE KH LA LB LK LU MA MK MM MT MU MV NG NL NO NP PL PT RO RS RU SC SD SE TD TH TN TR TZ UG UZ VN YE",
+        "name": "Letter mail · Zone B",
+        "bands": [
+          [
+            50,
+            35000
+          ],
+          [
+            100,
+            70000
+          ],
+          [
+            150,
+            105000
+          ],
+          [
+            200,
+            140000
+          ],
+          [
+            250,
+            175000
+          ],
+          [
+            300,
+            210000
+          ],
+          [
+            350,
+            245000
+          ],
+          [
+            400,
+            280000
+          ],
+          [
+            450,
+            315000
+          ],
+          [
+            500,
+            350000
+          ],
+          [
+            550,
+            385000
+          ],
+          [
+            600,
+            420000
+          ],
+          [
+            650,
+            455000
+          ],
+          [
+            700,
+            490000
+          ],
+          [
+            750,
+            525000
+          ],
+          [
+            800,
+            560000
+          ],
+          [
+            850,
+            595000
+          ],
+          [
+            900,
+            630000
+          ],
+          [
+            950,
+            665000
+          ],
+          [
+            1000,
+            700000
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 8750,
+        "step": [
+          250,
+          175000,
+          2000
+        ]
+      },
+      {
+        "to": "AF AL AM AT BD BE BG BN BT CH CY CZ DE DJ DK DZ EG ES ET FI GB GE GH GR HR HU IE IN IQ IR IT JO KE KH LA LB LK LU MA MK MM MT MU MV NG NL NO NP PL PT RO RS RU SC SD SE TD TH TN TR TZ UG UZ VN YE",
+        "name": "Letter mail · Zone B · Registered",
+        "bands": [
+          [
+            50,
+            35000
+          ],
+          [
+            100,
+            70000
+          ],
+          [
+            150,
+            105000
+          ],
+          [
+            200,
+            140000
+          ],
+          [
+            250,
+            175000
+          ],
+          [
+            300,
+            210000
+          ],
+          [
+            350,
+            245000
+          ],
+          [
+            400,
+            280000
+          ],
+          [
+            450,
+            315000
+          ],
+          [
+            500,
+            350000
+          ],
+          [
+            550,
+            385000
+          ],
+          [
+            600,
+            420000
+          ],
+          [
+            650,
+            455000
+          ],
+          [
+            700,
+            490000
+          ],
+          [
+            750,
+            525000
+          ],
+          [
+            800,
+            560000
+          ],
+          [
+            850,
+            595000
+          ],
+          [
+            900,
+            630000
+          ],
+          [
+            950,
+            665000
+          ],
+          [
+            1000,
+            700000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 55000,
+        "step": [
+          250,
+          175000,
+          2000
+        ],
+        "extraSource": "https://pakpost.gov.pk/2026-4-28-International-Letter-Mail-Rates.pdf#page=1"
+      },
+      {
+        "to": "AG AO AR AU AW AX BA BB BF BI BJ BM BO BR BS BW BY BZ CD CF CG CI CK CL CM CO CR CU CV CW DM DO EC EE ER FJ FK GA GD GF GI GM GN GP GQ GT GW GY HK HN HT ID IS JM JP KG KI KM KP KR KY KZ LC LI LR LS LT LV LY MC MD ME MG ML MN MO MQ MR MW MX MZ NA NC NE NI NR NZ PA PE PF PG PH PS PY RE RW SB SG SI SK SL SN SO SR SS SV SY SZ TG TJ TL TM TO TT TV UA US UY VA VE VG VU WS YT ZA ZM ZW",
+        "name": "Letter mail · Zone C",
+        "bands": [
+          [
+            50,
+            45000
+          ],
+          [
+            100,
+            90000
+          ],
+          [
+            150,
+            135000
+          ],
+          [
+            200,
+            180000
+          ],
+          [
+            250,
+            225000
+          ],
+          [
+            300,
+            270000
+          ],
+          [
+            350,
+            315000
+          ],
+          [
+            400,
+            360000
+          ],
+          [
+            450,
+            405000
+          ],
+          [
+            500,
+            450000
+          ],
+          [
+            550,
+            495000
+          ],
+          [
+            600,
+            540000
+          ],
+          [
+            650,
+            585000
+          ],
+          [
+            700,
+            630000
+          ],
+          [
+            750,
+            675000
+          ],
+          [
+            800,
+            720000
+          ],
+          [
+            850,
+            765000
+          ],
+          [
+            900,
+            810000
+          ],
+          [
+            950,
+            855000
+          ],
+          [
+            1000,
+            900000
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 11250,
+        "step": [
+          250,
+          225000,
+          2000
+        ]
+      },
+      {
+        "to": "AG AO AR AU AW AX BA BB BF BI BJ BM BO BR BS BW BY BZ CD CF CG CI CK CL CM CO CR CU CV CW DM DO EC EE ER FJ FK GA GD GF GI GM GN GP GQ GT GW GY HK HN HT ID IS JM JP KG KI KM KP KR KY KZ LC LI LR LS LT LV LY MC MD ME MG ML MN MO MQ MR MW MX MZ NA NC NE NI NR NZ PA PE PF PG PH PS PY RE RW SB SG SI SK SL SN SO SR SS SV SY SZ TG TJ TL TM TO TT TV UA US UY VA VE VG VU WS YT ZA ZM ZW",
+        "name": "Letter mail · Zone C · Registered",
+        "bands": [
+          [
+            50,
+            45000
+          ],
+          [
+            100,
+            90000
+          ],
+          [
+            150,
+            135000
+          ],
+          [
+            200,
+            180000
+          ],
+          [
+            250,
+            225000
+          ],
+          [
+            300,
+            270000
+          ],
+          [
+            350,
+            315000
+          ],
+          [
+            400,
+            360000
+          ],
+          [
+            450,
+            405000
+          ],
+          [
+            500,
+            450000
+          ],
+          [
+            550,
+            495000
+          ],
+          [
+            600,
+            540000
+          ],
+          [
+            650,
+            585000
+          ],
+          [
+            700,
+            630000
+          ],
+          [
+            750,
+            675000
+          ],
+          [
+            800,
+            720000
+          ],
+          [
+            850,
+            765000
+          ],
+          [
+            900,
+            810000
+          ],
+          [
+            950,
+            855000
+          ],
+          [
+            1000,
+            900000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 55000,
+        "step": [
+          250,
+          225000,
+          2000
+        ],
+        "extraSource": "https://pakpost.gov.pk/2026-4-28-International-Letter-Mail-Rates.pdf#page=1"
+      }
+    ],
+    "validFrom": "2026-10-01"
+  },
+  "LK": {
+    "code": "LK",
+    "currency": "LKR",
+    "zone": "Asia/Colombo",
+    "operator": "Sri Lanka Post",
+    "checked": "2026-12-13",
+    "domestic": "https://slpost.gov.lk/wp-content/uploads/2026/02/domesticpostagerevision2026-02-09.pdf#page=1",
+    "international": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=1",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Ordinary letters",
+        "bands": [
+          [
+            30,
+            7000
+          ],
+          [
+            40,
+            8000
+          ],
+          [
+            50,
+            9000
+          ],
+          [
+            60,
+            10000
+          ],
+          [
+            70,
+            11000
+          ],
+          [
+            80,
+            12000
+          ],
+          [
+            90,
+            13000
+          ],
+          [
+            100,
+            14000
+          ],
+          [
+            200,
+            16000
+          ],
+          [
+            300,
+            18000
+          ],
+          [
+            400,
+            20000
+          ],
+          [
+            500,
+            22000
+          ],
+          [
+            600,
+            24000
+          ],
+          [
+            700,
+            26000
+          ],
+          [
+            800,
+            28000
+          ],
+          [
+            900,
+            30000
+          ],
+          [
+            1000,
+            32000
+          ],
+          [
+            1250,
+            35000
+          ],
+          [
+            1500,
+            38000
+          ],
+          [
+            1750,
+            41000
+          ],
+          [
+            2000,
+            44000
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "domestic",
+        "name": "Ordinary letters · Registered",
+        "bands": [
+          [
+            30,
+            7000
+          ],
+          [
+            40,
+            8000
+          ],
+          [
+            50,
+            9000
+          ],
+          [
+            60,
+            10000
+          ],
+          [
+            70,
+            11000
+          ],
+          [
+            80,
+            12000
+          ],
+          [
+            90,
+            13000
+          ],
+          [
+            100,
+            14000
+          ],
+          [
+            200,
+            16000
+          ],
+          [
+            300,
+            18000
+          ],
+          [
+            400,
+            20000
+          ],
+          [
+            500,
+            22000
+          ],
+          [
+            600,
+            24000
+          ],
+          [
+            700,
+            26000
+          ],
+          [
+            800,
+            28000
+          ],
+          [
+            900,
+            30000
+          ],
+          [
+            1000,
+            32000
+          ],
+          [
+            1250,
+            35000
+          ],
+          [
+            1500,
+            38000
+          ],
+          [
+            1750,
+            41000
+          ],
+          [
+            2000,
+            44000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 6000,
+        "extraSource": "https://slpost.gov.lk/wp-content/uploads/2026/02/domesticpostagerevision2026-02-09.pdf#page=1"
+      },
+      {
+        "to": "IN",
+        "name": "Air mail · A",
+        "bands": [
+          [
+            20,
+            11000
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 7000,
+        "step": [
+          10,
+          3500,
+          2000
+        ]
+      },
+      {
+        "to": "IN",
+        "name": "Air mail · A · Registered",
+        "bands": [
+          [
+            20,
+            11000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 87000,
+        "step": [
+          10,
+          3500,
+          2000
+        ],
+        "extraSource": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      },
+      {
+        "to": "IN",
+        "name": "Sea mail",
+        "bands": [
+          [
+            20,
+            13000
+          ],
+          [
+            50,
+            24000
+          ],
+          [
+            100,
+            44000
+          ],
+          [
+            250,
+            102000
+          ],
+          [
+            500,
+            198000
+          ],
+          [
+            1000,
+            392000
+          ],
+          [
+            2000,
+            778000
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "source": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      },
+      {
+        "to": "MV",
+        "name": "Air mail · A",
+        "bands": [
+          [
+            20,
+            11000
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 7000,
+        "step": [
+          10,
+          3500,
+          2000
+        ]
+      },
+      {
+        "to": "MV",
+        "name": "Air mail · A · Registered",
+        "bands": [
+          [
+            20,
+            11000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 87000,
+        "step": [
+          10,
+          3500,
+          2000
+        ],
+        "extraSource": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      },
+      {
+        "to": "SG TH",
+        "name": "Air mail · B",
+        "bands": [
+          [
+            20,
+            12000
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 7000,
+        "step": [
+          10,
+          4000,
+          2000
+        ]
+      },
+      {
+        "to": "SG TH",
+        "name": "Air mail · B · Registered",
+        "bands": [
+          [
+            20,
+            12000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 87000,
+        "step": [
+          10,
+          4000,
+          2000
+        ],
+        "extraSource": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      },
+      {
+        "to": "SG TH",
+        "name": "Sea mail",
+        "bands": [
+          [
+            20,
+            13000
+          ],
+          [
+            50,
+            24000
+          ],
+          [
+            100,
+            44000
+          ],
+          [
+            250,
+            102000
+          ],
+          [
+            500,
+            198000
+          ],
+          [
+            1000,
+            392000
+          ],
+          [
+            2000,
+            778000
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "source": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      },
+      {
+        "to": "AE BD BH BT ID KH LA MM MY NP OM PK QA SC VN",
+        "name": "Air mail · B",
+        "bands": [
+          [
+            20,
+            12000
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 7000,
+        "step": [
+          10,
+          4000,
+          2000
+        ]
+      },
+      {
+        "to": "AE BD BH BT ID KH LA MM MY NP OM PK QA SC VN",
+        "name": "Air mail · B · Registered",
+        "bands": [
+          [
+            20,
+            12000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 87000,
+        "step": [
+          10,
+          4000,
+          2000
+        ],
+        "extraSource": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      },
+      {
+        "to": "CN",
+        "name": "Air mail · C",
+        "bands": [
+          [
+            20,
+            13000
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 7000,
+        "step": [
+          10,
+          4000,
+          2000
+        ]
+      },
+      {
+        "to": "CN",
+        "name": "Air mail · C · Registered",
+        "bands": [
+          [
+            20,
+            13000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 87000,
+        "step": [
+          10,
+          4000,
+          2000
+        ],
+        "extraSource": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      },
+      {
+        "to": "CN",
+        "name": "Sea mail",
+        "bands": [
+          [
+            20,
+            13000
+          ],
+          [
+            50,
+            24000
+          ],
+          [
+            100,
+            44000
+          ],
+          [
+            250,
+            102000
+          ],
+          [
+            500,
+            198000
+          ],
+          [
+            1000,
+            392000
+          ],
+          [
+            2000,
+            778000
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "source": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      },
+      {
+        "to": "AZ BN CY EG HK IL IQ JO KE KW LB MO PH SA TJ TW UZ",
+        "name": "Air mail · C",
+        "bands": [
+          [
+            20,
+            13000
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 7000,
+        "step": [
+          10,
+          4000,
+          2000
+        ]
+      },
+      {
+        "to": "AZ BN CY EG HK IL IQ JO KE KW LB MO PH SA TJ TW UZ",
+        "name": "Air mail · C · Registered",
+        "bands": [
+          [
+            20,
+            13000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 87000,
+        "step": [
+          10,
+          4000,
+          2000
+        ],
+        "extraSource": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      },
+      {
+        "to": "JP KR SE",
+        "name": "Air mail · D",
+        "bands": [
+          [
+            20,
+            14000
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 7000,
+        "step": [
+          10,
+          4500,
+          2000
+        ]
+      },
+      {
+        "to": "JP KR SE",
+        "name": "Air mail · D · Registered",
+        "bands": [
+          [
+            20,
+            14000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 87000,
+        "step": [
+          10,
+          4500,
+          2000
+        ],
+        "extraSource": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      },
+      {
+        "to": "JP KR SE",
+        "name": "Sea mail",
+        "bands": [
+          [
+            20,
+            13000
+          ],
+          [
+            50,
+            24000
+          ],
+          [
+            100,
+            44000
+          ],
+          [
+            250,
+            102000
+          ],
+          [
+            500,
+            198000
+          ],
+          [
+            1000,
+            392000
+          ],
+          [
+            2000,
+            778000
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "source": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      },
+      {
+        "to": "AT BG BW BY CZ FI GR HR HU KG KZ LT LV MN MZ PG PL RU SI TR UA ZA ZW",
+        "name": "Air mail · D",
+        "bands": [
+          [
+            20,
+            14000
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 7000,
+        "step": [
+          10,
+          4500,
+          2000
+        ]
+      },
+      {
+        "to": "AT BG BW BY CZ FI GR HR HU KG KZ LT LV MN MZ PG PL RU SI TR UA ZA ZW",
+        "name": "Air mail · D · Registered",
+        "bands": [
+          [
+            20,
+            14000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 87000,
+        "step": [
+          10,
+          4500,
+          2000
+        ],
+        "extraSource": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      },
+      {
+        "to": "AU DE ES GB",
+        "name": "Air mail · E",
+        "bands": [
+          [
+            20,
+            15000
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 7000,
+        "step": [
+          10,
+          5000,
+          2000
+        ]
+      },
+      {
+        "to": "AU DE ES GB",
+        "name": "Air mail · E · Registered",
+        "bands": [
+          [
+            20,
+            15000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 87000,
+        "step": [
+          10,
+          5000,
+          2000
+        ],
+        "extraSource": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      },
+      {
+        "to": "AU DE ES GB",
+        "name": "Sea mail",
+        "bands": [
+          [
+            20,
+            13000
+          ],
+          [
+            50,
+            24000
+          ],
+          [
+            100,
+            44000
+          ],
+          [
+            250,
+            102000
+          ],
+          [
+            500,
+            198000
+          ],
+          [
+            1000,
+            392000
+          ],
+          [
+            2000,
+            778000
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "source": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      },
+      {
+        "to": "AL AO BA BE CH DK DZ FR IE IT LU MC MG MW NL NO PT TZ UG VA ZM",
+        "name": "Air mail · E",
+        "bands": [
+          [
+            20,
+            15000
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 7000,
+        "step": [
+          10,
+          5000,
+          2000
+        ]
+      },
+      {
+        "to": "AL AO BA BE CH DK DZ FR IE IT LU MC MG MW NL NO PT TZ UG VA ZM",
+        "name": "Air mail · E · Registered",
+        "bands": [
+          [
+            20,
+            15000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 87000,
+        "step": [
+          10,
+          5000,
+          2000
+        ],
+        "extraSource": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      },
+      {
+        "to": "EE IS MT MU NZ RO SB VU",
+        "name": "Air mail · F",
+        "bands": [
+          [
+            20,
+            16000
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 7000,
+        "step": [
+          10,
+          5500,
+          2000
+        ]
+      },
+      {
+        "to": "EE IS MT MU NZ RO SB VU",
+        "name": "Air mail · F · Registered",
+        "bands": [
+          [
+            20,
+            16000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 87000,
+        "step": [
+          10,
+          5500,
+          2000
+        ],
+        "extraSource": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      },
+      {
+        "to": "AM BF BJ CI CM CV DJ GE LY ML NG RW SK SN TG TO WS",
+        "name": "Air mail · G",
+        "bands": [
+          [
+            20,
+            17000
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 7000,
+        "step": [
+          10,
+          6000,
+          2000
+        ]
+      },
+      {
+        "to": "AM BF BJ CI CM CV DJ GE LY ML NG RW SK SN TG TO WS",
+        "name": "Air mail · G · Registered",
+        "bands": [
+          [
+            20,
+            17000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 87000,
+        "step": [
+          10,
+          6000,
+          2000
+        ],
+        "extraSource": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      },
+      {
+        "to": "US",
+        "name": "Air mail · H",
+        "bands": [
+          [
+            20,
+            21000
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 7000,
+        "step": [
+          10,
+          8500,
+          2000
+        ]
+      },
+      {
+        "to": "US",
+        "name": "Air mail · H · Registered",
+        "bands": [
+          [
+            20,
+            21000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 87000,
+        "step": [
+          10,
+          8500,
+          2000
+        ],
+        "extraSource": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      },
+      {
+        "to": "US",
+        "name": "Sea mail",
+        "bands": [
+          [
+            20,
+            13000
+          ],
+          [
+            50,
+            24000
+          ],
+          [
+            100,
+            44000
+          ],
+          [
+            250,
+            102000
+          ],
+          [
+            500,
+            198000
+          ],
+          [
+            1000,
+            392000
+          ],
+          [
+            2000,
+            778000
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "source": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      },
+      {
+        "to": "AG AR BB BM BO BR CA CD CF CG CL CO CR CU DO EC GA GD GH GN GT GY HN HT JM KM KY LR MR MX NE NI PA PE PY SR SV TD TT UY VE",
+        "name": "Air mail · H",
+        "bands": [
+          [
+            20,
+            21000
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 7000,
+        "step": [
+          10,
+          8500,
+          2000
+        ]
+      },
+      {
+        "to": "AG AR BB BM BO BR CA CD CF CG CL CO CR CU DO EC GA GD GH GN GT GY HN HT JM KM KY LR MR MX NE NI PA PE PY SR SV TD TT UY VE",
+        "name": "Air mail · H · Registered",
+        "bands": [
+          [
+            20,
+            21000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 87000,
+        "step": [
+          10,
+          8500,
+          2000
+        ],
+        "extraSource": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=3"
+      }
+    ],
+    "validFrom": "2026-02-09"
   }
 }

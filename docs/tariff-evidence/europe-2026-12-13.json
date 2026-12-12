@@ -1,0 +1,922 @@
+{
+  "baseline": {
+    "main": "0f2200c92b8b678d20fe2baf17c08f6a9f05ed8b",
+    "tree": "7cdc610bf36da0810e08e63d0b61ef4802766a07",
+    "existingISOOrigins": 32,
+    "existingUNMembers": 27
+  },
+  "checked": "2026-12-13",
+  "pricingScope": "Private single-piece counter retail, documents only. Positive integer minor units; date in posting origin. An air, SAL or surface null means no verified separate quote; neither Priority nor Economy asserts a transport mode. Unverified routes and services omitted; no acceptance confirmation. The safe last date of Dec 31 is a deliberate review ceiling, not a universal operator expiry.",
+  "origins": {
+    "PL": {
+      "sources": {
+        "PL": {
+          "url": "https://www.poczta-polska.pl/cenniki/",
+          "retrieval": "operator-download",
+          "sha256": "39795886e139cd7b5e5182f777da9cd58c66951a27e002e5bc2a0109d8301f8c",
+          "bytes": 348210
+        },
+        "PLf": {
+          "url": "https://www.poczta-polska.pl/wp-content/uploads/2024/05/cennik_uslug_powszechnych_w_obrocie_krajowym_i_zagranicznym_022025.pdf",
+          "retrieval": "operator-download",
+          "sha256": "38e5953a0660d90e4462f9908b7fe05644d9b6be39d5d19fb0e56b52206f3bc4",
+          "bytes": 434969
+        }
+      },
+      "scope": "Retail universal service: I/1 and II/3, domestic format S only. International IX/9 priority including postcards, XI/11 registered all-in. XVIII uses priority zones A1–A5 as A for letters, per p.7.",
+      "tax": "VAT exempt, p.2",
+      "exceptions": "Domestic priority registered (9.80 PLN) not shown beside lower economy registered. International fees are complete prices, not ordinary plus the disclosure of included registration. Postcards 140 × 90 to 235 × 120 mm.",
+      "transport": {
+        "air": null,
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "AT",
+          "BE",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GB",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LV",
+          "ME",
+          "NL",
+          "NO",
+          "PT",
+          "RO",
+          "RS",
+          "SE",
+          "SI",
+          "SK",
+          "SM",
+          "TR"
+        ],
+        "2": [
+          "CA",
+          "EG",
+          "MA",
+          "MX",
+          "US",
+          "ZA"
+        ],
+        "3": [
+          "AE",
+          "AR",
+          "BR",
+          "CL",
+          "CN",
+          "CR",
+          "HK",
+          "ID",
+          "IN",
+          "JP",
+          "KR",
+          "LK",
+          "MO",
+          "MY",
+          "PH",
+          "SG",
+          "TH",
+          "TW",
+          "VN"
+        ],
+        "4": [
+          "AU",
+          "NZ"
+        ]
+      },
+      "serviceCoverage": [
+        "economy",
+        "priority",
+        "registered"
+      ]
+    },
+    "HU": {
+      "sources": {
+        "HUp": {
+          "url": "https://posta.hu/dijszabasok",
+          "retrieval": "operator-download",
+          "sha256": "bf6ea503c6804ff7228ef770603be7f388999b516c23e76ac9cd26a2804f67a8",
+          "bytes": 118675
+        },
+        "HU3": {
+          "url": "https://www.posta.hu/static/internet/download/Lapdijszabas_20260803-Eng_ONLINE.pdf",
+          "retrieval": "operator-download",
+          "sha256": "417d27eca5e5ece3a79b8c4742d165001fa507a8428590e7e3cff6ba85903b58",
+          "bytes": 167618
+        },
+        "HU4": {
+          "url": "https://posta.hu/static/internet/download/Lapdijszabas_20260803-Hun_ONLINE.pdf",
+          "retrieval": "operator-download",
+          "sha256": "2d52f57b4c09f81790434058e697b482352da17470b25f22aa82a431fce2432b",
+          "bytes": 176993
+        }
+      },
+      "scope": "Retail letters + picture postcards. Domestic effective August 3, international May 1, 2026. Page 2: EU customs and European non-dutiable documents have equal prices. Outside Europe use non-dutiable columns 5 and 12.",
+      "tax": "Retail prices include VAT",
+      "exceptions": "Ordinary domestic non-priority + paper receipt registration HUF 905; international registration only priority documents + HUF 2,940. No electronic manifest discount or goods. Forints are stored in hundredths.",
+      "transport": {
+        "air": null,
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GB",
+          "GR",
+          "HR",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK",
+          "AD",
+          "AL",
+          "BA",
+          "MC",
+          "MD",
+          "ME",
+          "MK",
+          "RS",
+          "SM",
+          "TR",
+          "VA"
+        ],
+        "2": [
+          "CN",
+          "HK",
+          "IN",
+          "ID",
+          "JP",
+          "KR",
+          "MY",
+          "PH",
+          "SG",
+          "TH",
+          "TW",
+          "VN",
+          "AR",
+          "AU",
+          "BR",
+          "CA",
+          "MX",
+          "NZ",
+          "US",
+          "ZA"
+        ]
+      },
+      "serviceCoverage": [
+        "economy",
+        "priority",
+        "registered"
+      ]
+    },
+    "RO": {
+      "sources": {
+        "ROorig": {
+          "url": "https://www.posta-romana.ro/cnpr-data/_editor/files/01.%20TARIFE%20UNIVERSALE%20INTERNE%20%C8%98I%20INTERNA%C8%9AIONALE_01.03.2026%282%29.pdf",
+          "retrieval": "operator-download",
+          "sha256": "f6d0b0596bff8a5638777dca6a29be8d8d0fcef98acca8d15a89ed89bb8d33eb",
+          "bytes": 167717
+        },
+        "ROp": {
+          "url": "https://www.posta-romana.ro/a275/servicii-expeditori/scrisori-carti-postale/in-afara-romaniei/corespondenta-internationala-standard.html",
+          "retrieval": "operator-download",
+          "sha256": "d34bc9e075f425a4fdd2804635c55b6a7a90ddf4b0de7b55a0cde11744373715",
+          "bytes": 139723
+        }
+      },
+      "scope": "Universal services tariff Annex 1 (1 March 2026): I/1,5,7 and II/1,8,10. International postcard is the separate ≤20 g product, not the letter row.",
+      "tax": "VAT exempt",
+      "exceptions": "International postcard unregistered only. Domestic registration supplement on nonpriority letters only; no registered postcard, printed matter or goods.",
+      "transport": {
+        "air": null,
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GB",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "SE",
+          "SI",
+          "SK",
+          "CN",
+          "HK",
+          "IN",
+          "ID",
+          "JP",
+          "KR",
+          "MY",
+          "PH",
+          "SG",
+          "TH",
+          "TW",
+          "VN",
+          "AR",
+          "AU",
+          "BR",
+          "CA",
+          "MX",
+          "NZ",
+          "US",
+          "ZA",
+          "MD",
+          "RS"
+        ]
+      },
+      "serviceCoverage": [
+        "economy",
+        "priority",
+        "registered"
+      ]
+    },
+    "ME": {
+      "sources": {
+        "MEl": {
+          "url": "https://www.postacg.me/usluge/cjenovnici/",
+          "retrieval": "operator-download",
+          "sha256": "a48a400e01a75c9ee43310ff6d254a1439b3232d6d71a82bbd122514d22f02ea",
+          "bytes": 457409
+        },
+        "MEpdf": {
+          "url": "https://www.postacg.me/wp-content/uploads/cjenovnik-22.pdf",
+          "retrieval": "operator-download",
+          "sha256": "724845e1c6452cef140da12c4b6108a14ac80cac59c936809e4fbcef9ebf161a",
+          "bytes": 381439
+        }
+      },
+      "scope": "Current operator index → universal service PDF pp. 1–2 domestic, pp. 8–9 international; four explicit geography groups, no separate transport supplement in this edition.",
+      "tax": "Retail tariff as printed; VAT status not specified",
+      "exceptions": "Effective day not printed, start bounded to observation day. Do not use the older 2023 standalone sheet or add its air supplement. Italy belongs to zone II, not I. Cards ≤50 g.",
+      "transport": {
+        "air": null,
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "AL",
+          "BA",
+          "HR",
+          "RS"
+        ],
+        "2": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GB",
+          "GR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ],
+        "3": [
+          "CN",
+          "HK",
+          "IN",
+          "ID",
+          "JP",
+          "KR",
+          "MY",
+          "PH",
+          "SG",
+          "TH",
+          "TW",
+          "VN",
+          "US",
+          "CA"
+        ],
+        "4": [
+          "AR",
+          "AU",
+          "BR",
+          "MX",
+          "NZ",
+          "ZA"
+        ]
+      },
+      "serviceCoverage": [
+        "plain",
+        "registered"
+      ]
+    },
+    "HR": {
+      "sources": {
+        "HRlist": {
+          "url": "https://www.posta.hr/kompletni-cjenici-usluga",
+          "retrieval": "operator-via-search"
+        },
+        "HRd": {
+          "url": "https://www.posta.hr/UserDocsImages/hp/dokumenti/cjenici/2026/Cjenik_postanskih_usluga_u_unutarnjem_prometu_4-12-26.pdf?vel=509998",
+          "retrieval": "operator-via-search"
+        },
+        "HR": {
+          "url": "https://www.posta.hr/UserDocsImages/hp/dokumenti/cjenici/2026/Cjenik_postanskih_usluga_u_medjunarodnom_prometu_1-8-26_2.pdf?vel=618471",
+          "retrieval": "operator-via-search"
+        }
+      },
+      "scope": "Current operator tariff index: Dec 4 domestic 2411, 2413, 2412, 242; Aug 1 international 2511, 2578, 2513, 2534. Single-piece CIJENA, not BAZNA CIJENA.",
+      "tax": "Operator universal service final price, PDV column –",
+      "exceptions": "Domestic postcard 0.72 differs from ordinary 0.90. International postcard is priority 1.70, not the 2.20 priority letter.",
+      "transport": {
+        "air": null,
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GB",
+          "GR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK",
+          "CN",
+          "HK",
+          "IN",
+          "ID",
+          "JP",
+          "KR",
+          "MY",
+          "PH",
+          "SG",
+          "TH",
+          "TW",
+          "VN",
+          "AR",
+          "AU",
+          "BR",
+          "CA",
+          "MX",
+          "NZ",
+          "US",
+          "ZA",
+          "RS",
+          "ME"
+        ]
+      },
+      "serviceCoverage": [
+        "plain",
+        "priority",
+        "registered"
+      ]
+    },
+    "LI": {
+      "sources": {
+        "LId": {
+          "url": "https://post.li/versenden/briefe-inland/",
+          "retrieval": "operator-download",
+          "sha256": "74af52f6e664297ed0049649240c3b942ab155ff5941ba02ee3a38c3774b2e84",
+          "bytes": 207250
+        },
+        "LI": {
+          "url": "https://post.li/versenden/dokumente-ausland/",
+          "retrieval": "operator-download",
+          "sha256": "480df1b15501ca763de41c52dabd3cfd8c738a48b946a4943c55506075208482",
+          "bytes": 222690
+        },
+        "LIz": {
+          "url": "https://post.li/wp-content/uploads/2026/10/Broschuere_laenderinformationen-preiszonen-briefe_FL_2026.pdf",
+          "retrieval": "operator-download",
+          "sha256": "9d10f10065604f63592aba2fe8761b90759a155869b18e05f7a33be04da8a7fc",
+          "bytes": 3199049
+        }
+      },
+      "scope": "Small letters: A/B within LI; documents abroad use B5 20 mm priority, zones 1/2 per operator country list. Separate registration total derived from CHF 6.50 surcharge.",
+      "tax": "Domestic VAT included, foreign exempt",
+      "exceptions": "Observation window (no printed effective day). Exclude Switzerland instead of treating as foreign. Domestic registered is single-piece list price, not business discount. No priority-plus assumption or inferred postcard price.",
+      "transport": {
+        "air": null,
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "AT",
+          "BE",
+          "CZ",
+          "DE",
+          "DK",
+          "ES",
+          "FI",
+          "FR",
+          "GB",
+          "GR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LT",
+          "LU",
+          "LV",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE"
+        ],
+        "2": [
+          "AU",
+          "BR",
+          "CA",
+          "CN",
+          "HK",
+          "IN",
+          "JP",
+          "KR",
+          "MX",
+          "MY",
+          "NZ",
+          "SG",
+          "TH",
+          "TW",
+          "US",
+          "VN"
+        ]
+      },
+      "serviceCoverage": [
+        "economy",
+        "priority",
+        "registered"
+      ]
+    },
+    "MC": {
+      "sources": {
+        "MC": {
+          "url": "https://www.lapostemonaco.mc/2026_tarifpf.pdf",
+          "retrieval": "operator-download",
+          "sha256": "8ac491228ac7734ab3dbfc5fa011b0b5918b5caa707aee8b3d30f2a167e2a26f",
+          "bytes": 810573
+        }
+      },
+      "scope": "January 2026 retail: p.1 domestic and France. Page 2 Europe and world ordinary and R1 only, documents only.",
+      "tax": "Consumer prices; VAT status not specified",
+      "exceptions": "R2 international discontinued April 1; omit DOM/TOM, Andorra and postcard rates not independently confirmed.",
+      "transport": {
+        "air": null,
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "FR"
+        ],
+        "2": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "GB",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK",
+          "CN",
+          "HK",
+          "IN",
+          "ID",
+          "JP",
+          "KR",
+          "MY",
+          "PH",
+          "SG",
+          "TH",
+          "TW",
+          "VN",
+          "AR",
+          "AU",
+          "BR",
+          "CA",
+          "MX",
+          "NZ",
+          "US",
+          "ZA"
+        ]
+      },
+      "serviceCoverage": [
+        "plain",
+        "registered"
+      ]
+    },
+    "LT": {
+      "sources": {
+        "LTi": {
+          "url": "https://www.post.lt/lt/tarptautiniu-siuntu-paslauga-privatiems",
+          "retrieval": "operator-download",
+          "sha256": "bc8cd2020b00bc129c8e8869e41a9afb1a40da7c8b8923466119ae7fa96a8ce0",
+          "bytes": 136646
+        },
+        "LT": {
+          "url": "https://www.post.lt/siuntimas-Lietuvoje/pasto-paslaugos",
+          "retrieval": "operator-download",
+          "sha256": "6f2f92ce1fb59dbddcc7b3f941cd33bcd267b0f4e4ce92de95156ce339cfa2df",
+          "bytes": 122818
+        },
+        "LTpdf": {
+          "url": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf",
+          "retrieval": "operator-download",
+          "sha256": "452bfad198f1a5bfe4ceae96ee1eed0642e50988b33b2ef16a1d00a24d6892b3",
+          "bytes": 461489
+        },
+        "LTp": {
+          "url": "https://www.post.lt/lt/apie-mus/naujienos/nuo-2026-m-liepos-13-d-nauji-upp-tarifai-daugiau-prieinamumo-klientams",
+          "retrieval": "operator-download",
+          "sha256": "d110a2f0cde024adc2d60ce1279cda1c8b13bc2958c8b164cbe9e67b1be49bd5",
+          "bytes": 149881
+        },
+        "LTc2": {
+          "url": "https://www.post.lt/lt/apie-mus/naujienos/nuo-2025-m-sausio-keiciasi-universaliuju-pasto-paslaugu-tarifai",
+          "retrieval": "operator-download",
+          "sha256": "de51a31b7004a9ffd3222686e13fbab852925b15e4654e47909429a5ee702209",
+          "bytes": 150312
+        },
+        "LT27": {
+          "url": "https://www.post.lt/lt/apie-mus/naujienos/keiciasi-universaliuju-pasto-paslaugu-tarifai",
+          "retrieval": "operator-download",
+          "sha256": "ae086e3e998dd8a42e0e585cb1d85cd75eb06da8aff8a2789c18d4323707b0cc",
+          "bytes": 150737
+        }
+      },
+      "scope": "Small correspondence S, priority only; July 13 2026 retail UPP rows by destination on pp. 2–5. Product class for international cards confirmed as unregistered small mail ≤20g by operator; 2026 price table only.",
+      "tax": "Small letter service exempt",
+      "exceptions": "2027 successor published, never reuse these prices after Dec 31. Excludes larger M product and tracked commercial rate.",
+      "transport": {
+        "air": null,
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "AU"
+        ],
+        "2": [
+          "AT",
+          "BE",
+          "DK",
+          "GR"
+        ],
+        "3": [
+          "BG"
+        ],
+        "4": [
+          "BR"
+        ],
+        "5": [
+          "CH"
+        ],
+        "6": [
+          "CN"
+        ],
+        "7": [
+          "CZ"
+        ],
+        "8": [
+          "DE"
+        ],
+        "9": [
+          "EE"
+        ],
+        "10": [
+          "ES"
+        ],
+        "11": [
+          "FI",
+          "FR",
+          "NL",
+          "NO",
+          "PT",
+          "SE",
+          "SI"
+        ],
+        "12": [
+          "GB"
+        ],
+        "13": [
+          "HK"
+        ],
+        "14": [
+          "HR"
+        ],
+        "15": [
+          "HU"
+        ],
+        "16": [
+          "ID"
+        ],
+        "17": [
+          "IE"
+        ],
+        "18": [
+          "IN"
+        ],
+        "19": [
+          "IS"
+        ],
+        "20": [
+          "IT"
+        ],
+        "21": [
+          "JP"
+        ],
+        "22": [
+          "KR",
+          "SG"
+        ],
+        "23": [
+          "LV"
+        ],
+        "24": [
+          "MY"
+        ],
+        "25": [
+          "NZ"
+        ],
+        "26": [
+          "PH"
+        ],
+        "27": [
+          "PL"
+        ],
+        "28": [
+          "RO"
+        ],
+        "29": [
+          "SK"
+        ],
+        "30": [
+          "TH"
+        ],
+        "31": [
+          "TR"
+        ],
+        "32": [
+          "TW"
+        ],
+        "33": [
+          "US"
+        ],
+        "34": [
+          "VN"
+        ]
+      },
+      "serviceCoverage": [
+        "priority",
+        "registered"
+      ]
+    },
+    "MD": {
+      "sources": {
+        "MD": {
+          "url": "https://static-api.posta.md/api/v1/storage/23/03/2026/Nomenclator_SPU_2026_Anexa_1.pdf",
+          "retrieval": "operator-download",
+          "sha256": "e0faa75948c574afe8f44a4312b2cbd411d6a88604bdeac8cc5384a9ac703792",
+          "bytes": 576186
+        },
+        "MDl": {
+          "url": "https://www.posta.md/ro/page/nomenclatoare-servicii-si-tarife-ku8a2p8692",
+          "retrieval": "operator-download",
+          "sha256": "5c43e340b7257dba1645af815e819e544e493fe80fb3d267a850b8df28080123",
+          "bytes": 234510
+        },
+        "MDt": {
+          "url": "https://sfs.md/ro/ordinele-de-baze-de-date-de-generalizare/1280",
+          "retrieval": "operator-via-search"
+        }
+      },
+      "scope": "SPU Annex 1, approved order 582 (28.11.2025), pp. 1–3. Rates in force April 15, 2024, priority zones A/B, cards explicitly named in same tariff. p.3 zone A list; B all others.",
+      "tax": "No VAT: fiscal authority art. 103 (1) point 13",
+      "exceptions": "Domestic registration 8.50 MDL and international 50 MDL added once. No adjacent-zone inference: Iceland is not in Zone A.",
+      "transport": {
+        "air": null,
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "AL",
+          "AD",
+          "AM",
+          "AT",
+          "AZ",
+          "BE",
+          "BA",
+          "BG",
+          "CZ",
+          "CY",
+          "HR",
+          "DK",
+          "CH",
+          "EE",
+          "FI",
+          "FR",
+          "GE",
+          "DE",
+          "GI",
+          "GR",
+          "IE",
+          "IT",
+          "KZ",
+          "KG",
+          "LV",
+          "LI",
+          "LT",
+          "LU",
+          "MK",
+          "MT",
+          "MC",
+          "ME",
+          "NO",
+          "NL",
+          "PL",
+          "PT",
+          "RO",
+          "SM",
+          "RS",
+          "SK",
+          "SI",
+          "ES",
+          "SE",
+          "TJ",
+          "TR",
+          "TM",
+          "GB",
+          "UZ",
+          "VA",
+          "HU"
+        ],
+        "2": [
+          "IS",
+          "CN",
+          "HK",
+          "IN",
+          "ID",
+          "JP",
+          "KR",
+          "MY",
+          "PH",
+          "SG",
+          "TH",
+          "TW",
+          "VN",
+          "AR",
+          "AU",
+          "BR",
+          "CA",
+          "MX",
+          "NZ",
+          "US",
+          "ZA"
+        ]
+      },
+      "serviceCoverage": [
+        "plain",
+        "priority",
+        "registered"
+      ]
+    }
+  }
+}

@@ -269,3 +269,15 @@ describe('China Post §2 SAL and §3 surface, reference tariffs only', () => {
     expect(referenceTariffs('CN', 'JP', 'card', 0, after.toISOString().slice(0, 10))).toBeUndefined()
   })
 })
+
+it('quotes Asian operator exceptions and excludes unverified surface options', () => {
+  const day = '2026-12-13'
+  const rows = (from: string, to: string, kind: 'letter' | 'card', grams: number) =>
+    quote(from, to, kind, grams, day).rows
+  expect(rows('BT', 'CN', 'card', 0).map((r) => r.price)).toEqual([3000])
+  expect(rows('PK', 'CN', 'card', 0).map((r) => r.price)).toEqual([6250])
+  expect(rows('LK', 'CN', 'card', 0).map((r) => [r.service, r.price])).toEqual([['air', 7000]])
+  expect(rows('LK', 'CN', 'letter', 20).some((r) => r.service === 'sea' && r.price === 13000)).toBe(true)
+  expect(rows('LK', 'CA', 'letter', 20).some((r) => r.service === 'sea')).toBe(false)
+  expect(rows('LK', 'MV', 'letter', 20).some((r) => r.service === 'sea')).toBe(false)
+})

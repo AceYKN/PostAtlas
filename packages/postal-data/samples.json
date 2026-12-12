@@ -542,5 +542,209 @@
       "minor": 450,
       "reference": "https://www.ctt.gov.mo/MacauPost/Contents/CorresPostage.aspx?lang=zh-CN"
     }
+  },
+  "PL": {
+    "currency": "PLN",
+    "domestic": {
+      "to": "PL",
+      "service": "economy",
+      "grams": 500,
+      "minor": 490,
+      "reference": "https://www.poczta-polska.pl/wp-content/uploads/2024/05/cennik_uslug_powszechnych_w_obrocie_krajowym_i_zagranicznym_022025.pdf#page=2"
+    },
+    "international": {
+      "to": "CN",
+      "service": "priority",
+      "grams": 100,
+      "minor": 1550,
+      "reference": "https://www.poczta-polska.pl/wp-content/uploads/2024/05/cennik_uslug_powszechnych_w_obrocie_krajowym_i_zagranicznym_022025.pdf#page=6"
+    }
+  },
+  "HU": {
+    "currency": "HUF",
+    "domestic": {
+      "to": "HU",
+      "service": "priority",
+      "grams": 500,
+      "minor": 126000,
+      "reference": "https://posta.hu/static/internet/download/Lapdijszabas_20260803-Hun_ONLINE.pdf#page=1"
+    },
+    "international": {
+      "to": "CN",
+      "service": "economy",
+      "grams": 50,
+      "minor": 133500,
+      "reference": "https://posta.hu/static/internet/download/Lapdijszabas_20260803-Hun_ONLINE.pdf#page=2"
+    }
+  },
+  "RO": {
+    "currency": "RON",
+    "domestic": {
+      "to": "RO",
+      "service": "economy",
+      "grams": 100,
+      "minor": 550,
+      "reference": "https://www.posta-romana.ro/cnpr-data/_editor/files/01.%20TARIFE%20UNIVERSALE%20INTERNE%20%C8%98I%20INTERNA%C8%9AIONALE_01.03.2026%282%29.pdf#page=1"
+    },
+    "international": {
+      "to": "CN",
+      "service": "priority",
+      "grams": 500,
+      "minor": 2700,
+      "reference": "https://www.posta-romana.ro/a275/servicii-expeditori/scrisori-carti-postale/in-afara-romaniei/corespondenta-internationala-standard.html"
+    }
+  },
+  "ME": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "ME",
+      "service": "plain",
+      "grams": 50,
+      "minor": 50,
+      "reference": "https://www.postacg.me/wp-content/uploads/cjenovnik-22.pdf#page=1"
+    },
+    "international": {
+      "to": "CN",
+      "service": "plain",
+      "grams": 50,
+      "minor": 195,
+      "reference": "https://www.postacg.me/wp-content/uploads/cjenovnik-22.pdf#page=8"
+    }
+  },
+  "HR": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "HR",
+      "service": "plain",
+      "grams": 50,
+      "minor": 90,
+      "reference": "https://www.posta.hr/UserDocsImages/hp/dokumenti/cjenici/2026/Cjenik_postanskih_usluga_u_unutarnjem_prometu_4-12-26.pdf?vel=509998#page=1"
+    },
+    "international": {
+      "to": "CN",
+      "service": "registered",
+      "grams": 100,
+      "minor": 660,
+      "reference": "https://www.posta.hr/UserDocsImages/hp/dokumenti/cjenici/2026/Cjenik_postanskih_usluga_u_medjunarodnom_prometu_1-8-26_2.pdf?vel=618471#page=1"
+    }
+  },
+  "LI": {
+    "currency": "CHF",
+    "domestic": {
+      "to": "LI",
+      "service": "economy",
+      "grams": 100,
+      "minor": 100,
+      "reference": "https://post.li/versenden/briefe-inland/"
+    },
+    "international": {
+      "to": "CN",
+      "service": "priority",
+      "grams": 20,
+      "minor": 250,
+      "reference": "https://post.li/versenden/dokumente-ausland/"
+    }
+  },
+  "MC": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "MC",
+      "service": "plain",
+      "grams": 100,
+      "minor": 310,
+      "reference": "https://www.lapostemonaco.mc/2026_tarifpf.pdf#page=1"
+    },
+    "international": {
+      "to": "CN",
+      "service": "registered",
+      "grams": 20,
+      "minor": 720,
+      "reference": "https://www.lapostemonaco.mc/2026_tarifpf.pdf#page=2"
+    }
+  },
+  "LT": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "LT",
+      "service": "priority",
+      "grams": 50,
+      "minor": 165,
+      "reference": "https://www.post.lt/lt/apie-mus/naujienos/nuo-2026-m-liepos-13-d-nauji-upp-tarifai-daugiau-prieinamumo-klientams"
+    },
+    "international": {
+      "to": "CN",
+      "service": "registered",
+      "grams": 100,
+      "minor": 610,
+      "reference": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=3"
+    }
+  },
+  "MD": {
+    "currency": "MDL",
+    "domestic": {
+      "to": "MD",
+      "service": "plain",
+      "grams": 50,
+      "minor": 510,
+      "reference": "https://static-api.posta.md/api/v1/storage/23/03/2026/Nomenclator_SPU_2026_Anexa_1.pdf#page=1"
+    },
+    "international": {
+      "to": "CN",
+      "service": "priority",
+      "grams": 100,
+      "minor": 3900,
+      "reference": "https://static-api.posta.md/api/v1/storage/23/03/2026/Nomenclator_SPU_2026_Anexa_1.pdf#page=2"
+    }
+  },
+  "BT": {
+    "currency": "BTN",
+    "domestic": {
+      "to": "BT",
+      "service": "plain",
+      "grams": 20,
+      "minor": 3500,
+      "reference": "https://bhutanpost.bt/rates/domesticrates2026.pdf#page=1"
+    },
+    "international": {
+      "to": "CN",
+      "service": "plain",
+      "grams": 100,
+      "minor": 34000,
+      "reference": "https://bhutanpost.bt/rates/postageinrates2026.pdf#page=1"
+    }
+  },
+  "PK": {
+    "currency": "PKR",
+    "domestic": {
+      "to": "PK",
+      "service": "plain",
+      "grams": 100,
+      "minor": 10000,
+      "reference": "https://pakpost.gov.pk/letter_mail.php"
+    },
+    "international": {
+      "to": "CN",
+      "service": "plain",
+      "grams": 50,
+      "minor": 25000,
+      "reference": "https://pakpost.gov.pk/2026-4-28-International-Letter-Mail-Rates.pdf#page=1"
+    }
+  },
+  "LK": {
+    "currency": "LKR",
+    "domestic": {
+      "to": "LK",
+      "service": "plain",
+      "grams": 30,
+      "minor": 7000,
+      "reference": "https://slpost.gov.lk/wp-content/uploads/2026/02/domesticpostagerevision2026-02-09.pdf#page=1"
+    },
+    "international": {
+      "to": "CN",
+      "service": "air",
+      "grams": 20,
+      "minor": 13000,
+      "reference": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=1"
+    }
   }
 }
