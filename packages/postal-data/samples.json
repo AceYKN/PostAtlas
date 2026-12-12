@@ -525,5 +525,22 @@
       "minor": 390,
       "reference": "https://gia.info.gov.hk/general/202603/23/P2026032300246_536830_1_1774236463607.pdf#page=3"
     }
+  },
+  "MO": {
+    "currency": "MOP",
+    "domestic": {
+      "to": "MO",
+      "service": "plain",
+      "grams": 20,
+      "minor": 250,
+      "reference": "https://www.ctt.gov.mo/MacauPost/Contents/CorresPostage.aspx?lang=zh-CN"
+    },
+    "international": {
+      "to": "JP",
+      "service": "air",
+      "grams": 10,
+      "minor": 450,
+      "reference": "https://www.ctt.gov.mo/MacauPost/Contents/CorresPostage.aspx?lang=zh-CN"
+    }
   }
 }

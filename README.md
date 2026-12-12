@@ -6,7 +6,7 @@ Compare postage, check how to send a letter and find the local postal service. P
 
 [Open PostAtlas](https://aceykn.github.io/PostAtlas/en/) · [Sample quote](https://aceykn.github.io/PostAtlas/en/?from=JP&to=DE&kind=letter&w=20)
 
-The directory covers 249 ISO areas, including special territories. The calculator has domestic and international letter examples for **31 origins**. Products, destinations and weight bands vary. See [evidence cases](packages/postal-data/samples.json) and the [review log](packages/postal-data/audit.json).
+The directory covers 249 ISO areas, including special territories. The calculator has domestic and international letter examples for **32 origins**. Products, destinations and weight bands vary. See [evidence cases](packages/postal-data/samples.json) and the [review log](packages/postal-data/audit.json).
 
 The interface is available in English, Simplified Chinese, Traditional Chinese, German and Japanese. Format, copy or print a destination address on the device. Previously loaded builds support offline quotes and a dated exchange snapshot. Selecting a reference currency enables daily exchange table updates. Route and price transitions respect reduced motion.
 

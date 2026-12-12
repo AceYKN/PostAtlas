@@ -2715,8 +2715,483 @@
         ],
         "service": "air",
         "method": "branch"
+      },
+      {
+        "to": "CN TW",
+        "service": "sea",
+        "name": "平郵小型信件 P",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            300
+          ],
+          [
+            50,
+            470
+          ]
+        ],
+        "source": "https://gia.info.gov.hk/general/202603/23/P2026032300246_536830_1_1774236463607.pdf#page=7"
+      },
+      {
+        "to": "MO",
+        "service": "sea",
+        "name": "平郵小型信件 P",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            300
+          ],
+          [
+            50,
+            470
+          ]
+        ],
+        "source": "https://gia.info.gov.hk/general/202603/23/P2026032300246_536830_1_1774236463607.pdf#page=7"
       }
     ],
     "validFrom": "2026-04-13"
+  },
+  "MO": {
+    "code": "MO",
+    "currency": "MOP",
+    "zone": "Asia/Macau",
+    "operator": "澳門郵政",
+    "checked": "2026-12-13",
+    "domestic": "https://www.ctt.gov.mo/MacauPost/Contents/CorresPostage.aspx?lang=zh-CN",
+    "international": "https://www.ctt.gov.mo/MacauPost/Contents/CorresPostage.aspx?lang=zh-CN",
+    "rules": [
+      {
+        "to": "domestic",
+        "service": "plain",
+        "name": "本地函件",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            250
+          ],
+          [
+            50,
+            300
+          ],
+          [
+            100,
+            350
+          ],
+          [
+            150,
+            450
+          ],
+          [
+            200,
+            550
+          ],
+          [
+            250,
+            600
+          ],
+          [
+            500,
+            1050
+          ],
+          [
+            1000,
+            2100
+          ]
+        ],
+        "step": [
+          1000,
+          850,
+          2000
+        ],
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "CN",
+        "service": "air",
+        "name": "優先處理 · 空郵",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            450
+          ]
+        ],
+        "step": [
+          10,
+          100,
+          2000
+        ],
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "CN",
+        "service": "sea",
+        "name": "非優先處理 · 平郵",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            400
+          ],
+          [
+            50,
+            650
+          ],
+          [
+            100,
+            950
+          ],
+          [
+            250,
+            2000
+          ],
+          [
+            300,
+            2800
+          ],
+          [
+            400,
+            3500
+          ]
+        ],
+        "step": [
+          20,
+          150,
+          1000
+        ],
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "HK",
+        "service": "sea",
+        "name": "非優先處理 · 平郵",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            400
+          ],
+          [
+            50,
+            650
+          ],
+          [
+            100,
+            950
+          ],
+          [
+            250,
+            2000
+          ],
+          [
+            300,
+            2800
+          ],
+          [
+            400,
+            3500
+          ]
+        ],
+        "step": [
+          20,
+          150,
+          1000
+        ],
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "TW",
+        "service": "air",
+        "name": "優先處理 · 空郵",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            500
+          ]
+        ],
+        "step": [
+          10,
+          100,
+          2000
+        ],
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "TW",
+        "service": "sea",
+        "name": "非優先處理 · 平郵",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            400
+          ],
+          [
+            50,
+            650
+          ],
+          [
+            100,
+            950
+          ],
+          [
+            250,
+            2000
+          ],
+          [
+            300,
+            2800
+          ],
+          [
+            400,
+            3500
+          ]
+        ],
+        "step": [
+          20,
+          150,
+          1000
+        ],
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "KR PH IN MY SG TH",
+        "service": "air",
+        "name": "優先處理 · 空郵",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            400
+          ]
+        ],
+        "step": [
+          10,
+          150,
+          2000
+        ],
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "KR PH IN MY SG TH",
+        "service": "sea",
+        "name": "非優先處理 · 平郵",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            450
+          ],
+          [
+            100,
+            900
+          ],
+          [
+            200,
+            2350
+          ],
+          [
+            350,
+            4550
+          ],
+          [
+            500,
+            5950
+          ],
+          [
+            750,
+            8000
+          ],
+          [
+            1000,
+            9800
+          ]
+        ],
+        "step": [
+          1000,
+          8000,
+          2000
+        ],
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "VN",
+        "service": "air",
+        "name": "優先處理 · 空郵",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            400
+          ]
+        ],
+        "step": [
+          10,
+          150,
+          2000
+        ],
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "US JP GB",
+        "service": "air",
+        "name": "優先處理 · 空郵",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            450
+          ]
+        ],
+        "step": [
+          10,
+          200,
+          2000
+        ],
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "US JP GB",
+        "service": "sea",
+        "name": "非優先處理 · 平郵",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            500
+          ],
+          [
+            100,
+            1200
+          ],
+          [
+            200,
+            3000
+          ],
+          [
+            350,
+            5000
+          ],
+          [
+            500,
+            6500
+          ],
+          [
+            750,
+            8500
+          ],
+          [
+            1000,
+            10300
+          ]
+        ],
+        "step": [
+          1000,
+          9000,
+          2000
+        ],
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "CH",
+        "service": "air",
+        "name": "優先處理 · 空郵",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            450
+          ]
+        ],
+        "step": [
+          10,
+          200,
+          2000
+        ],
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "AE NO ZA",
+        "service": "air",
+        "name": "優先處理 · 空郵",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            600
+          ]
+        ],
+        "step": [
+          10,
+          300,
+          2000
+        ],
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "AE NO ZA",
+        "service": "sea",
+        "name": "非優先處理 · 平郵",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            500
+          ],
+          [
+            100,
+            1200
+          ],
+          [
+            200,
+            3000
+          ],
+          [
+            350,
+            5000
+          ],
+          [
+            500,
+            6500
+          ],
+          [
+            750,
+            8500
+          ],
+          [
+            1000,
+            10300
+          ]
+        ],
+        "step": [
+          1000,
+          9000,
+          2000
+        ],
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "BR AR MX ID KH SE QA CO MZ AO CV GW ST",
+        "service": "air",
+        "name": "優先處理 · 空郵",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            600
+          ]
+        ],
+        "step": [
+          10,
+          300,
+          2000
+        ],
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      }
+    ]
   }
 }

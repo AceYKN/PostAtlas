@@ -141,7 +141,12 @@
     "HK": {
       "date": "2026-12-13",
       "recheck": "2027-01-12",
-      "digest": "0bd2634ec7906edeaf35ea238d99c6133a6f927307611d7d16cfb8d9942a3e4a"
+      "digest": "5420fd53f7aeb92823c3104fcab3cb4b17bf7279b9e00eac30494c06a18b4f1c"
+    },
+    "MO": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "7b16fcf66a84967db225e40470e709123c1ed23b5360029c692456e79fbc889d"
     },
     "JP": {
       "date": "2026-12-13",

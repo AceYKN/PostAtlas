@@ -14,7 +14,7 @@ Address templates in address.json are adapted from [Google libaddressinput Regio
 
 ## Price and availability review
 
-The initial snapshot is dated 13 December 2026. JP, DE and GB keep individual calculators. The other 28 origins use ordered weight brackets in tariffs.json. The service name, format, band and route in each rule identify the tariff line. Where available, rule-level source and extraSource override the corresponding book references. For TWD, amounts use cents internally and display whole dollars. ISK and JPY use whole units.
+The initial snapshot is dated 13 December 2026. JP, DE and GB keep individual calculators. The other 29 origins use ordered weight brackets in tariffs.json. The service name, format, band and route in each rule identify the tariff line. Where available, rule-level source and extraSource override the corresponding book references. For TWD, amounts use cents internally and display whole dollars. ISK and JPY use whole units.
 
 For a proposed change, record the operator's publication, applicable route, effective window and service constraints. Compare domestic and international examples in samples.json with the operator table separately. Exercise the boundaries and check the largest quoted weight. Resolve conflicting sources before restoring pricing. For the review record, use SHA-256 over UTF-8 JSON.stringify([book, samples[code]]) and over each of directory.json and availability.json parsed and serialized individually. A fingerprint only detects changes. Reconcile changes with the published tariff, repeat boundary checks, then update the record and rerun CI. This process requires no human sign-off.
 
@@ -43,3 +43,7 @@ This is a manual snapshot, not a live availability feed. It does not model regio
 ## Currency
 
 A dated [Frankfurter](https://frankfurter.dev/methodology/) reference table ships with the app. Run `npm run fx` to rebuild the offline snapshot. When conversion is selected, the browser requests the same EUR table for all routes without credentials or a referrer. It keeps a local copy and retries on reconnection. Amounts in the postal currency remain authoritative.
+
+## Macao and Hong Kong
+
+Macao uses the [CTT correspondence tariff](https://www.ctt.gov.mo/MacauPost/Contents/CorresPostage.aspx?lang=zh-CN), [format limits](https://www.ctt.gov.mo/MacauPost/Contents/corressizelimit.aspx) and selected destinations in the [18 September service notice](https://www.ctt.gov.mo/News/Details/MPW/11323?culture=zh-tw&pm=11323). The two transport modes have separate zones. The published surface increment for mainland China, Hong Kong and Taiwan changes above 1 kg, so the first version stops that service at 1 kg. For Hong Kong small letters, the [government circular](https://gia.info.gov.hk/general/202603/23/P2026032300246_536830_1_1774236463607.pdf) covers local service on p. 1, airmail on p. 3 and surface on p. 7.
