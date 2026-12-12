@@ -23591,5 +23591,729 @@
         "card": 955
       }
     ]
+  },
+  "BH": {
+    "code": "BH",
+    "currency": "BHD",
+    "zone": "Asia/Bahrain",
+    "operator": "Bahrain Post",
+    "checked": "2026-12-13",
+    "domestic": "https://www.bahrainpost.gov.bh/en/images/pdf/services-directory-eng.pdf#page=15",
+    "international": "https://www.bahrainpost.gov.bh/images/services-directory.pdf#page=14",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Letters · Local",
+        "bands": [
+          [
+            20,
+            200
+          ],
+          [
+            40,
+            250
+          ],
+          [
+            60,
+            300
+          ],
+          [
+            100,
+            350
+          ],
+          [
+            250,
+            450
+          ],
+          [
+            500,
+            600
+          ],
+          [
+            750,
+            700
+          ],
+          [
+            1000,
+            800
+          ],
+          [
+            1500,
+            1000
+          ],
+          [
+            2000,
+            1200
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "domestic",
+        "name": "Letters · Local · Registered",
+        "bands": [
+          [
+            20,
+            200
+          ],
+          [
+            40,
+            250
+          ],
+          [
+            60,
+            300
+          ],
+          [
+            100,
+            350
+          ],
+          [
+            250,
+            450
+          ],
+          [
+            500,
+            600
+          ],
+          [
+            750,
+            700
+          ],
+          [
+            1000,
+            800
+          ],
+          [
+            1500,
+            1000
+          ],
+          [
+            2000,
+            1200
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 500,
+        "extraSource": "https://www.bahrainpost.gov.bh/en/images/pdf/services-directory-eng.pdf#page=6"
+      },
+      {
+        "to": "IN PK IR AF BD LK MV",
+        "name": "Letters · Zone C",
+        "bands": [
+          [
+            20,
+            500
+          ],
+          [
+            40,
+            625
+          ],
+          [
+            60,
+            750
+          ],
+          [
+            100,
+            1000
+          ],
+          [
+            250,
+            2000
+          ],
+          [
+            500,
+            3500
+          ],
+          [
+            750,
+            5000
+          ],
+          [
+            1000,
+            6500
+          ],
+          [
+            1500,
+            9250
+          ],
+          [
+            2000,
+            12000
+          ]
+        ],
+        "service": "air",
+        "method": "branch"
+      },
+      {
+        "to": "IN PK IR AF BD LK MV",
+        "name": "Letters · Zone C · Registered",
+        "bands": [
+          [
+            20,
+            500
+          ],
+          [
+            40,
+            625
+          ],
+          [
+            60,
+            750
+          ],
+          [
+            100,
+            1000
+          ],
+          [
+            250,
+            2000
+          ],
+          [
+            500,
+            3500
+          ],
+          [
+            750,
+            5000
+          ],
+          [
+            1000,
+            6500
+          ],
+          [
+            1500,
+            9250
+          ],
+          [
+            2000,
+            12000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 500,
+        "extraSource": "https://www.bahrainpost.gov.bh/en/images/pdf/services-directory-eng.pdf#page=16"
+      },
+      {
+        "to": "CA JP AU NZ",
+        "name": "Letters · Zone D",
+        "bands": [
+          [
+            20,
+            600
+          ],
+          [
+            40,
+            750
+          ],
+          [
+            60,
+            900
+          ],
+          [
+            100,
+            1200
+          ],
+          [
+            250,
+            2400
+          ],
+          [
+            500,
+            4000
+          ]
+        ],
+        "service": "air",
+        "method": "branch"
+      },
+      {
+        "to": "CA JP AU NZ",
+        "name": "Letters · Zone D · Registered",
+        "bands": [
+          [
+            20,
+            600
+          ],
+          [
+            40,
+            750
+          ],
+          [
+            60,
+            900
+          ],
+          [
+            100,
+            1200
+          ],
+          [
+            250,
+            2400
+          ],
+          [
+            500,
+            4000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 500,
+        "extraSource": "https://www.bahrainpost.gov.bh/en/images/pdf/services-directory-eng.pdf#page=16"
+      }
+    ]
+  },
+  "BD": {
+    "code": "BD",
+    "currency": "BDT",
+    "zone": "Asia/Dhaka",
+    "operator": "Bangladesh Post",
+    "checked": "2026-12-13",
+    "domestic": "https://www.dpp.gov.bd/upload_file/gazettes/62618_83695.pdf#page=1",
+    "international": "https://ipsbd.bdpost.gov.bd/app_mail_rate/",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Letter / document",
+        "bands": [
+          [
+            200,
+            1000
+          ],
+          [
+            2000,
+            2000
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 1000,
+        "cardSource": "https://www.dpp.gov.bd/upload_file/gazettes/62618_83695.pdf#page=2"
+      },
+      {
+        "to": "domestic",
+        "name": "Letter / document · Registered",
+        "bands": [
+          [
+            200,
+            1000
+          ],
+          [
+            2000,
+            2000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 500,
+        "extraSource": "https://www.dpp.gov.bd/upload_file/gazettes/62618_83695.pdf#page=2"
+      },
+      {
+        "to": "BT IN NP PK",
+        "name": "Letter · Air",
+        "bands": [
+          [
+            100,
+            20550
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "step": [
+          100,
+          8250,
+          2000
+        ],
+        "source": "https://ipsbd.bdpost.gov.bd/app_mail_rate/",
+        "format": "Incl. BDT 2 electronic charge"
+      },
+      {
+        "to": "BT IN NP PK",
+        "name": "Letter · Air · Registered",
+        "bands": [
+          [
+            100,
+            20550
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 10000,
+        "step": [
+          100,
+          8250,
+          2000
+        ],
+        "source": "https://ipsbd.bdpost.gov.bd/app_mail_rate/",
+        "extraSource": "https://www.dpp.gov.bd/upload_file/gazettes/62618_83695.pdf#page=11",
+        "format": "Incl. BDT 2 electronic charge"
+      },
+      {
+        "to": "AF LK MV",
+        "name": "Letter · Air",
+        "bands": [
+          [
+            100,
+            21650
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "step": [
+          100,
+          9350,
+          2000
+        ],
+        "source": "https://ipsbd.bdpost.gov.bd/app_mail_rate/",
+        "format": "Incl. BDT 2 electronic charge"
+      },
+      {
+        "to": "AF LK MV",
+        "name": "Letter · Air · Registered",
+        "bands": [
+          [
+            100,
+            21650
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 10000,
+        "step": [
+          100,
+          9350,
+          2000
+        ],
+        "source": "https://ipsbd.bdpost.gov.bd/app_mail_rate/",
+        "extraSource": "https://www.dpp.gov.bd/upload_file/gazettes/62618_83695.pdf#page=11",
+        "format": "Incl. BDT 2 electronic charge"
+      },
+      {
+        "to": "AE BH BN CN GI HK ID IQ IR JO JP KG KH KR KW LA LB MM MN MO MY OM PH QA SA SG SY TH TJ TM UZ VN YE",
+        "name": "Letter · Air",
+        "bands": [
+          [
+            100,
+            24950
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "step": [
+          100,
+          6600,
+          2000
+        ],
+        "source": "https://ipsbd.bdpost.gov.bd/app_mail_rate/",
+        "format": "Incl. BDT 2 electronic charge"
+      },
+      {
+        "to": "AE BH BN CN GI HK ID IQ IR JO JP KG KH KR KW LA LB MM MN MO MY OM PH QA SA SG SY TH TJ TM UZ VN YE",
+        "name": "Letter · Air · Registered",
+        "bands": [
+          [
+            100,
+            24950
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 10000,
+        "step": [
+          100,
+          6600,
+          2000
+        ],
+        "source": "https://ipsbd.bdpost.gov.bd/app_mail_rate/",
+        "extraSource": "https://www.dpp.gov.bd/upload_file/gazettes/62618_83695.pdf#page=11",
+        "format": "Incl. BDT 2 electronic charge"
+      },
+      {
+        "to": "AU FJ KI NC NR NZ PG SB TO TV VU WS",
+        "name": "Letter · Air",
+        "bands": [
+          [
+            100,
+            30450
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "step": [
+          100,
+          16500,
+          2000
+        ],
+        "source": "https://ipsbd.bdpost.gov.bd/app_mail_rate/",
+        "format": "Incl. BDT 2 electronic charge"
+      },
+      {
+        "to": "AU FJ KI NC NR NZ PG SB TO TV VU WS",
+        "name": "Letter · Air · Registered",
+        "bands": [
+          [
+            100,
+            30450
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 10000,
+        "step": [
+          100,
+          16500,
+          2000
+        ],
+        "source": "https://ipsbd.bdpost.gov.bd/app_mail_rate/",
+        "extraSource": "https://www.dpp.gov.bd/upload_file/gazettes/62618_83695.pdf#page=11",
+        "format": "Incl. BDT 2 electronic charge"
+      },
+      {
+        "to": "AL AO DZ",
+        "name": "Letter · Air",
+        "bands": [
+          [
+            100,
+            33550
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "step": [
+          100,
+          19250,
+          2000
+        ],
+        "source": "https://ipsbd.bdpost.gov.bd/app_mail_rate/",
+        "format": "Incl. BDT 2 electronic charge"
+      },
+      {
+        "to": "AL AO DZ",
+        "name": "Letter · Air · Registered",
+        "bands": [
+          [
+            100,
+            33550
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 10000,
+        "step": [
+          100,
+          19250,
+          2000
+        ],
+        "source": "https://ipsbd.bdpost.gov.bd/app_mail_rate/",
+        "extraSource": "https://www.dpp.gov.bd/upload_file/gazettes/62618_83695.pdf#page=11",
+        "format": "Incl. BDT 2 electronic charge"
+      },
+      {
+        "to": "AM AT AZ BA BE BG BJ BW BY BZ CD CF CG CH CI CM CV CY CZ DE DJ DK DM EE EG ES ET FI FO FR GA GB GE GH GM GN GQ GR GW HR HU IE IS KE KM KZ LR LS LT LU LV LY MA MD MG MK ML MR MT MU MW MZ NA NE NG NL NO PL PT RO RS RU RW SC SD SE SI SK SL SN SO SS ST SZ TD TG TR TZ UA UG VA ZM ZW",
+        "name": "Letter · Air",
+        "bands": [
+          [
+            100,
+            33750
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "step": [
+          100,
+          19250,
+          2000
+        ],
+        "source": "https://ipsbd.bdpost.gov.bd/app_mail_rate/",
+        "format": "Incl. BDT 2 electronic charge"
+      },
+      {
+        "to": "AM AT AZ BA BE BG BJ BW BY BZ CD CF CG CH CI CM CV CY CZ DE DJ DK DM EE EG ES ET FI FO FR GA GB GE GH GM GN GQ GR GW HR HU IE IS KE KM KZ LR LS LT LU LV LY MA MD MG MK ML MR MT MU MW MZ NA NE NG NL NO PL PT RO RS RU RW SC SD SE SI SK SL SN SO SS ST SZ TD TG TR TZ UA UG VA ZM ZW",
+        "name": "Letter · Air · Registered",
+        "bands": [
+          [
+            100,
+            33750
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 10000,
+        "step": [
+          100,
+          19250,
+          2000
+        ],
+        "source": "https://ipsbd.bdpost.gov.bd/app_mail_rate/",
+        "extraSource": "https://www.dpp.gov.bd/upload_file/gazettes/62618_83695.pdf#page=11",
+        "format": "Incl. BDT 2 electronic charge"
+      },
+      {
+        "to": "AG AR BB BO BR BS CA CL CO CU DO EC GD GT HN JM KN LC MX NI PA PE PY SR SV TT US UY VC VE",
+        "name": "Letter · Air",
+        "bands": [
+          [
+            100,
+            39800
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "step": [
+          100,
+          24750,
+          2000
+        ],
+        "source": "https://ipsbd.bdpost.gov.bd/app_mail_rate/",
+        "format": "Incl. BDT 2 electronic charge"
+      },
+      {
+        "to": "AG AR BB BO BR BS CA CL CO CU DO EC GD GT HN JM KN LC MX NI PA PE PY SR SV TT US UY VC VE",
+        "name": "Letter · Air · Registered",
+        "bands": [
+          [
+            100,
+            39800
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 10000,
+        "step": [
+          100,
+          24750,
+          2000
+        ],
+        "source": "https://ipsbd.bdpost.gov.bd/app_mail_rate/",
+        "extraSource": "https://www.dpp.gov.bd/upload_file/gazettes/62618_83695.pdf#page=11",
+        "format": "Incl. BDT 2 electronic charge"
+      }
+    ],
+    "validFrom": "2026-09-01"
+  },
+  "DO": {
+    "code": "DO",
+    "operator": "INPOSDOM",
+    "currency": "DOP",
+    "zone": "America/Santo_Domingo",
+    "checked": "2026-12-13",
+    "validFrom": "2026-12-12",
+    "expiry": "2026-12-31",
+    "domestic": "https://inposdom.gob.do/portal%20files/34/correo-certificado/3339/tarifas-correo-certificado.pdf#page=1",
+    "international": "https://inposdom.gob.do/servicios/correo-ordinario/",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Correo Certificado · Ciudad",
+        "service": "localLetterReg",
+        "method": "desk",
+        "bands": [
+          [
+            50,
+            2500
+          ]
+        ],
+        "format": "Ciudad · CN-22 · ≤600 mm · L + W + H ≤900 mm"
+      },
+      {
+        "to": "domestic",
+        "name": "Correo Certificado · Interior",
+        "service": "otherLetterReg",
+        "method": "desk",
+        "bands": [
+          [
+            50,
+            3500
+          ]
+        ],
+        "format": "Interior · CN-22 · ≤600 mm · L + W + H ≤900 mm"
+      },
+      {
+        "to": "AR BB BR BZ CA CL CO CR EC GY JM MX PA PE PY SR TT US UY",
+        "name": "Correo Ordinario",
+        "service": "plain",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            16000
+          ]
+        ],
+        "format": "≤600 mm · L + W + H ≤900 mm"
+      },
+      {
+        "to": "AR BB BR BZ CA CL CO CR EC GY JM MX PA PE PY SR TT US UY",
+        "name": "Correo Certificado",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            16000
+          ]
+        ],
+        "format": "CN-22 · ≤600 mm · L + W + H ≤900 mm",
+        "extra": 10000,
+        "extraSource": "https://inposdom.gob.do/portal%20files/34/correo-certificado/3339/tarifas-correo-certificado.pdf#page=1"
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK",
+        "name": "Correo Ordinario",
+        "service": "plain",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            17500
+          ]
+        ],
+        "format": "≤600 mm · L + W + H ≤900 mm"
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK",
+        "name": "Correo Certificado",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            17500
+          ]
+        ],
+        "format": "CN-22 · ≤600 mm · L + W + H ≤900 mm",
+        "extra": 10000,
+        "extraSource": "https://inposdom.gob.do/portal%20files/34/correo-certificado/3339/tarifas-correo-certificado.pdf#page=1"
+      },
+      {
+        "to": "CN HK IN ID JP KR MY PH SG TH TW VN AU NZ ZA",
+        "name": "Correo Ordinario",
+        "service": "plain",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            20000
+          ]
+        ],
+        "format": "≤600 mm · L + W + H ≤900 mm"
+      },
+      {
+        "to": "CN HK IN ID JP KR MY PH SG TH TW VN AU NZ ZA",
+        "name": "Correo Certificado",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            20000
+          ]
+        ],
+        "format": "CN-22 · ≤600 mm · L + W + H ≤900 mm",
+        "extra": 10000,
+        "extraSource": "https://inposdom.gob.do/portal%20files/34/correo-certificado/3339/tarifas-correo-certificado.pdf#page=1"
+      }
+    ]
   }
 }

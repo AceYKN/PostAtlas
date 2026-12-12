@@ -80,6 +80,10 @@ export function standardQuote(
   const rows: Row[] = []
   const card = kind === 'card'
   const rules = match(book, to).filter((r) => !card || r.card !== undefined)
+  // Bangladesh Post's Air LETTER(R) table and calculator both require >= 0.01 g.
+  // Check after matching so a missing destination remains unpriced, not outside.
+  if (!card && book.code === 'BD' && to !== 'BD' && rules.length && g < 0.01)
+    return { rows, error: 'outside' }
   for (const rule of rules) {
     if (book.code === 'TW' && availability.TW.ordinaryOnly.includes(to) && rule.service === 'registered')
       continue

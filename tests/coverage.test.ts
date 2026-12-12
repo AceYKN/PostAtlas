@@ -129,6 +129,21 @@ it('distinguishes Macao surface and air routes and chargeable increments', () =>
 
 // Exercise the public query path, including routing, closures, add-ons and
 // repeated steps. These invariants complement the independent price fixtures.
+it('uses the 0.01 g Bangladesh Post calculator floor for international letters only', () => {
+  const letter = (to: string, g: number) => quote('BD', to, 'letter', g, snapshot)
+  for (const g of [0.001, 0.009, 0.009999]) {
+    expect(letter('CN', g)).toEqual({ rows: [], error: 'outside' })
+    expect(letter('BD', g).rows.map((r) => r.price)).toEqual([1000, 1500])
+    expect(letter('IT', g)).toEqual({ rows: [], error: 'unpriced' })
+    expect(quote('BD', 'CN', 'card', g, snapshot).rows).toEqual([])
+    expect(quote('BD', 'BD', 'card', g, snapshot).rows.map((r) => r.price)).toEqual([1000])
+  }
+  for (const g of [0.01, 0.010001, 100])
+    expect(letter('CN', g).rows.map((r) => r.price)).toEqual([24950, 34950])
+  expect(letter('CN', 100.001).rows.map((r) => r.price)).toEqual([31550, 41550])
+  expect(letter('CN', 0).error).toBe('invalid')
+})
+
 it('replays every priced corridor at each weight limit and just beyond it', () => {
   let corridors = 0,
     cards = 0,
@@ -161,7 +176,11 @@ it('replays every priced corridor at each weight limit and just beyond it', () =
       for (const g of limits) {
         const at = quote(from, to, 'letter', g, date).rows
         validate(at)
-        const inside = quote(from, to, 'letter', previous + 0.000001, date).rows
+        // This calculator accepts the inclusive interval [0.01, first limit].
+        const bdFloor = previous === 0 && from === 'BD' && to !== 'BD'
+        if (bdFloor && quote(from, to, 'letter', 0.009999, date).rows.length)
+          throw new Error(label + ' quotes below the Bangladesh Post minimum')
+        const inside = quote(from, to, 'letter', bdFloor ? 0.01 : previous + 0.000001, date).rows
         if (
           at.length !== inside.length ||
           at.some(

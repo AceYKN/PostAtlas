@@ -1,0 +1,258 @@
+{
+  "BH": {
+    "notes": "Operator English PDF pp6,15,16,18; Arabic pp13–16 specifies airmail. Zone D limited to 500g: 501–750g ordinary shows 6.750 EN vs 5.750 AR and 6.250 registered. Includes only destinations individually named by both the guide and the registered mail delivery table. No extrapolation from a region to countries. Prices are tariffs, not acceptance or availability; no card price derived from letter rates.",
+    "documents": [
+      {
+        "url": "https://www.bahrainpost.gov.bh/en/images/pdf/services-directory-eng.pdf#page=6"
+      },
+      {
+        "url": "https://www.bahrainpost.gov.bh/en/images/pdf/services-directory-eng.pdf#page=15"
+      },
+      {
+        "url": "https://www.bahrainpost.gov.bh/en/images/pdf/services-directory-eng.pdf#page=16"
+      },
+      {
+        "url": "https://www.bahrainpost.gov.bh/en/images/pdf/services-directory-eng.pdf#page=18"
+      },
+      {
+        "url": "https://www.bahrainpost.gov.bh/images/services-directory.pdf#page=14"
+      },
+      {
+        "url": "https://www.bahrainpost.gov.bh/images/services-directory.pdf#page=16"
+      },
+      {
+        "url": "https://bahrainpost.gov.bh/en/images/delivery-periods-mails-parcels.pdf#page=1"
+      }
+    ],
+    "unit": 1000,
+    "registration": "0.500",
+    "ordinary": {
+      "Local": [
+        "0.200",
+        "0.250",
+        "0.300",
+        "0.350",
+        "0.450",
+        "0.600",
+        "0.700",
+        "0.800",
+        "1.000",
+        "1.200"
+      ],
+      "Zone C": [
+        "0.500",
+        "0.625",
+        "0.750",
+        "1.000",
+        "2.000",
+        "3.500",
+        "5.000",
+        "6.500",
+        "9.250",
+        "12.000"
+      ],
+      "Zone D": [
+        "0.600",
+        "0.750",
+        "0.900",
+        "1.200",
+        "2.400",
+        "4.000"
+      ]
+    }
+  },
+  "BD": {
+    "notes": "Gazette 12 Aug 2026, effective 1 Sept 2026 p27. Domestic pp1-2. Air letter tariffs pp4–10, registration +100 and electronic charge +2/item p11. Matched operator public calculator, Air LETTER(R) only, upper 2000g; script separately gives base and registered; no extra VAT. Compared all 180 calculator rows with matching Gazette amounts. Excluded IT (nonstandard calculator item), KP and TN (unclear printed names). No international card or surface rate inferred. Published rates are not confirmation of current acceptance.",
+    "documents": [
+      {
+        "k": "BD26G",
+        "url": "https://www.dpp.gov.bd/upload_file/gazettes/62618_83695.pdf",
+        "final": "https://www.dpp.gov.bd/upload_file/gazettes/62618_83695.pdf",
+        "sha256": "77184413584b097088db1260f6d85ed1a90af3083cdb14d1a987d9c37ae5a6f6",
+        "size": 279260,
+        "checked": "2026-12-12 19:04:35.612179+00:00",
+        "date": "Sat, 12 Dec 2026 19:04:34 GMT",
+        "modified": "Mon, 17 Aug 2026 11:17:49 GMT"
+      },
+      {
+        "k": "BDPOST26",
+        "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bdpost/2026/7/0d66ab73-c794-4764-8a0b-efdde349ce8b.pdf",
+        "final": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bdpost/2026/7/0d66ab73-c794-4764-8a0b-efdde349ce8b.pdf",
+        "sha256": "77184413584b097088db1260f6d85ed1a90af3083cdb14d1a987d9c37ae5a6f6",
+        "size": 279260,
+        "checked": "2026-12-12 19:04:20.048400+00:00",
+        "date": "Sat, 12 Dec 2026 19:04:19 GMT",
+        "modified": "Sun, 23 Aug 2026 06:15:28 GMT"
+      },
+      {
+        "k": "BD26PRESS",
+        "url": "https://dpp.gov.bd/bgpress/index.php/document/get_extraordinary/62618",
+        "final": "https://dpp.gov.bd/bgpress/index.php/document/get_extraordinary/62618",
+        "sha256": "d12ea5bc82be973f23b1c123b5c706c4d014c052e6fc2bb512e16d39c34a6b8e",
+        "size": 42758,
+        "checked": "2026-12-12 19:04:15.368390+00:00",
+        "date": "Sat, 12 Dec 2026 19:04:14 GMT",
+        "modified": null
+      },
+      {
+        "k": "BDRD0",
+        "url": "https://ipsbd.bdpost.gov.bd/app_mail_rate/",
+        "final": "https://ipsbd.bdpost.gov.bd/app_mail_rate/",
+        "sha256": "8199020132882aeb0ca115bd611cea6f62d27ee3efc08b868d4078d43eec0f05",
+        "size": 71798,
+        "checked": "2026-12-12 18:48:02.649911+00:00",
+        "date": "Sat, 12 Dec 2026 18:48:01 GMT",
+        "modified": null
+      },
+      {
+        "k": "BDINFO",
+        "url": "https://ipsbd.bdpost.gov.bd/app_mail_rate/int_item_rate/get_rate_info/info_js.js",
+        "final": "https://ipsbd.bdpost.gov.bd/app_mail_rate/int_item_rate/get_rate_info/info_js.js",
+        "sha256": "1167a173ad7c86f104964250cf1f6ab4e46dfeb163a26542dfef2c74c5ec5276",
+        "size": 116272,
+        "checked": "2026-12-12 18:59:09.510080+00:00",
+        "date": "Sat, 12 Dec 2026 18:59:08 GMT",
+        "modified": "Mon, 24 Aug 2026 09:41:52 GMT"
+      },
+      {
+        "url": "https://ipsbd.bdpost.gov.bd/app_mail_rate/int_item_rate/get_rate_info/info.php",
+        "sha256": "a16d2c2a3185db7399dc29a116810286ece8fa132de8de9e9268e3f34ecdfdd4",
+        "checked": "2026-12-12 19:00:00.820434+00:00",
+        "method": "public calculator, empty request"
+      }
+    ]
+  },
+  "DO": {
+    "sources": {
+      "DOi": {
+        "url": "https://inposdom.gob.do/servicios/correo-ordinario/",
+        "retrieval": "operator-download",
+        "sha256": "23f80155a442a423a20d5abaad62c76147a7e0ab538b8b47013116fe3fa655fc",
+        "bytes": 205648
+      },
+      "DOo": {
+        "url": "https://inposdom.gob.do/wp-admin/admin-ajax.php?action=wpfd&juwpfisadmin=false&preview=1&task=file.download&token=&wpfd_category_id=37&wpfd_file_id=3342",
+        "retrieval": "operator-download",
+        "sha256": "bc2f991de0392ab860fd9d5ceb0f5751adf9779d96d940e6a8d5f0a21ba2a4a0",
+        "bytes": 95857
+      },
+      "DOc": {
+        "url": "https://inposdom.gob.do/servicios/correo-certificado/",
+        "retrieval": "operator-download",
+        "sha256": "5071b1dd1d41f63b3c3a78891f03a7e66643e4ca0cf2e5f083145736042ddcd9",
+        "bytes": 205678
+      },
+      "DO": {
+        "url": "https://inposdom.gob.do/portal%20files/34/correo-certificado/3339/tarifas-correo-certificado.pdf",
+        "retrieval": "operator-download",
+        "sha256": "d77afef79e284119426e780e94e29eb88343cc1576fca59a4658100145dd0018",
+        "bytes": 84212
+      }
+    },
+    "scope": "INPOSDOM, Correo Certificado table Tarifas Locales: named alternatives Ciudad and Interior 0–50 g; Correo Ordinario + Correo Certificado tables Tarifas Internacionales, first letter band 20 g, 3 regions. Registered international total calculated using the explicit RD$ 100 addition in the certified PDF footnote. Currency Dominican pesos.",
+    "tax": "Current public retail rates. Tax status not stated.",
+    "exceptions": "Two tables allow up to 2 kg but both contain 50g limit footers: do not extrapolate past 50g or quote foreign second band ending at 100g. Local ordinary table begins at 20 g, no safe 1–19 g quote; local registered explicitly begins at 0. No invitation card as postcard. No automatic Ciudad / Interior classification. Desk with packaged correspondence and payment, no personal documents or electronic cards; CN-22 required for registered. Source-listed maxima 0.60 m per dimension, 0.90 m sum.",
+    "transport": {
+      "air": null,
+      "SAL": null,
+      "surface": null
+    },
+    "availability": "tariff-only; no live acceptance claim",
+    "releaseThrough": "2026-12-31",
+    "observedDate": "2026-12-12",
+    "operatorEffectiveFrom": null,
+    "operatorEffectiveThrough": null,
+    "operatorDateNote": "The February 2026 ordinary PDF title is not an effective day. Observation date only.",
+    "uiRequired": {
+      "localLetterReg": {
+        "original": "Ciudad",
+        "en": "Registered · Ciudad",
+        "ja": "書留（Ciudad）"
+      },
+      "otherLetterReg": {
+        "original": "Interior",
+        "en": "Registered · Interior",
+        "ja": "書留（Interior）"
+      }
+    },
+    "integrationGate": "Apply origin-specific Ciudad / Interior labels before activation. No automatic matching, no assumption of same postal code or county.",
+    "destinations": {
+      "1": [
+        "AR",
+        "BB",
+        "BR",
+        "BZ",
+        "CA",
+        "CL",
+        "CO",
+        "CR",
+        "EC",
+        "GY",
+        "JM",
+        "MX",
+        "PA",
+        "PE",
+        "PY",
+        "SR",
+        "TT",
+        "US",
+        "UY"
+      ],
+      "2": [
+        "AT",
+        "BE",
+        "BG",
+        "CH",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IS",
+        "IT",
+        "LI",
+        "LT",
+        "LU",
+        "LV",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SI",
+        "SK"
+      ],
+      "3": [
+        "CN",
+        "HK",
+        "IN",
+        "ID",
+        "JP",
+        "KR",
+        "MY",
+        "PH",
+        "SG",
+        "TH",
+        "TW",
+        "VN",
+        "AU",
+        "NZ",
+        "ZA"
+      ]
+    },
+    "serviceCoverage": [
+      "localLetterReg",
+      "otherLetterReg",
+      "plain",
+      "registered"
+    ]
+  }
+}

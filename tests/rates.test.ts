@@ -1,7 +1,28 @@
+import { majorAmount, tariffAmount } from '../packages/calculator/money'
+import { exchange } from '../packages/calculator/fx'
 import { it, expect, describe } from 'vitest'
 import { quote, operators, serviceInterruption } from '../packages/calculator'
 const prices = (a: string, b: string, g: number) =>
   quote(a, b, 'letter', g, '2026-12-13').rows.map((row) => row.price)
+describe('tariff currency units', () => {
+  it('preserves existing zero and two decimal scales, including display-only rounding', () => {
+    for (const code of ['JPY', 'KRW', 'ISK']) expect(majorAmount(125, code)).toBe(125)
+    expect(majorAmount(125, 'USD')).toBe(1.25)
+    expect(tariffAmount(125, 'USD', 'en-US')).toContain('1.25')
+    expect(tariffAmount(500, 'TWD', 'en-US')).toMatch(/5$/)
+  })
+  it('shows the third digit and retains it during exchange', () => {
+    for (const code of ['BHD', 'JOD', 'KWD', 'OMR']) {
+      expect(majorAmount(425, code)).toBe(0.425)
+      expect(tariffAmount(425, code, 'en-US')).toContain('0.425')
+    }
+    const date = '2026-12-13'
+    const rates = { BHD: { date, rate: 0.5 }, USD: { date, rate: 1 } }
+    expect(exchange('BHD', 'USD', 425, 'en-US', rates)?.display).toContain('0.85')
+    expect(exchange('USD', 'BHD', 85, 'en-US', rates)?.display).toContain('0.425')
+  })
+})
+
 describe('operator tariff examples in minor units', () => {
   it('respects the inclusive airmail boundary and add-on', () => {
     expect(prices('JP', 'DE', 25)).toEqual([120, 140, 600])

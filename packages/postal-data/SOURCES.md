@@ -94,3 +94,7 @@ The expanded ordinary letter lists include 192 destinations matched against the 
 - [Official tables](../../docs/tariff-evidence/caribbean-2026-12-13.json): JM, GY and GI. GI counts only as a postal area.
 - [Official tables](../../docs/tariff-evidence/asia-3-2026-12-13.json): KR, TH, BN and NP.
 - [Official tables](../../docs/tariff-evidence/brazil-2026-12-13.json): BR. Omit ambiguous postal regions and unverified international add-ons.
+
+## Additional operator tariffs · batch 4
+
+- [Operator schedules and limitations](../../docs/tariff-evidence/asia-caribbean-4-2026-12-13.json): BD, BH and DO. BH excludes the conflicting higher Zone D bracket; DO separates Ciudad and Interior.

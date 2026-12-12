@@ -1137,5 +1137,56 @@
       "minor": 955,
       "reference": "https://www.correios.com.br/enviar/correspondencia/tarifas"
     }
+  },
+  "BH": {
+    "currency": "BHD",
+    "domestic": {
+      "to": "BH",
+      "service": "plain",
+      "grams": 20,
+      "minor": 200,
+      "reference": "https://www.bahrainpost.gov.bh/en/images/pdf/services-directory-eng.pdf#page=15"
+    },
+    "international": {
+      "to": "IN",
+      "service": "air",
+      "grams": 40,
+      "minor": 625,
+      "reference": "https://www.bahrainpost.gov.bh/images/services-directory.pdf#page=14"
+    }
+  },
+  "BD": {
+    "currency": "BDT",
+    "domestic": {
+      "to": "BD",
+      "service": "plain",
+      "grams": 200,
+      "minor": 1000,
+      "reference": "https://www.dpp.gov.bd/upload_file/gazettes/62618_83695.pdf#page=1"
+    },
+    "international": {
+      "to": "CN",
+      "service": "air",
+      "grams": 100,
+      "minor": 24950,
+      "reference": "https://ipsbd.bdpost.gov.bd/app_mail_rate/"
+    }
+  },
+  "DO": {
+    "currency": "DOP",
+    "domestic": {
+      "to": "DO",
+      "service": "localLetterReg",
+      "grams": 50,
+      "minor": 2500,
+      "reference": "https://inposdom.gob.do/portal%20files/34/correo-certificado/3339/tarifas-correo-certificado.pdf#page=1"
+    },
+    "international": {
+      "to": "US",
+      "service": "plain",
+      "grams": 20,
+      "minor": 16000,
+      "reference": "https://inposdom.gob.do/servicios/correo-ordinario/"
+    }
   }
 }

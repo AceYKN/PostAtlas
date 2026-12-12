@@ -1,3 +1,4 @@
+import { majorAmount } from './money'
 import snapshot from '../postal-data/fx.json'
 export type Rates = Record<string, { date: string; rate: number }>
 export const initialRates: Rates = {
@@ -14,7 +15,7 @@ export function exchange(
 ) {
   if (from === to || !Object.hasOwn(values, from) || !Object.hasOwn(values, to)) return
   const date = [values[from].date, values[to].date].sort()[0]
-  const n = amount / (['JPY', 'ISK', 'KRW'].includes(from) ? 1 : 100)
+  const n = majorAmount(amount, from)
   const value = (n / values[from].rate) * values[to].rate
   return {
     date,

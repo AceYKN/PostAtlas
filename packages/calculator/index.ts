@@ -7,6 +7,7 @@ import japanData from '../postal-data/JP.json'
 import germanData from '../postal-data/DE.json'
 import britishData from '../postal-data/GB.json'
 import areas from '../postal-data/areas.json'
+import { tariffAmount } from './money'
 
 const jp = japan.parse(japanData),
   de = germany.parse(germanData),
@@ -319,11 +320,5 @@ export function quote(from: string, to: string, kind: Kind, grams: number, date?
   return { rows: rows.sort((a, b) => a.price - b.price) }
 }
 export function priceLabel(value: number, from: Origin, lang: string) {
-  const currency = operators[from].currency
-  return new Intl.NumberFormat(lang, {
-    style: 'currency',
-    currency,
-    currencyDisplay: 'narrowSymbol',
-    ...(currency === 'TWD' ? { maximumFractionDigits: 0, minimumFractionDigits: 0 } : {}),
-  }).format(value / (['JPY', 'ISK', 'KRW'].includes(currency) ? 1 : 100))
+  return tariffAmount(value, operators[from].currency, lang)
 }

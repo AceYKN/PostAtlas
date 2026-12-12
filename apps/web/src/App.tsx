@@ -99,6 +99,16 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
       ? referenceTariffs(from, to, kind, tiered ? null : grams)
       : undefined
   const rows = result.rows.filter((r) => matches(r, filter))
+  const doDomestic = from === 'DO' && to === 'DO'
+  const serviceTitle = (name: Label) =>
+    t(
+      doDomestic && name === 'localLetterReg'
+        ? 'doCiudad'
+        : doDomestic && name === 'otherLetterReg'
+          ? 'doInterior'
+          : name,
+    )
+
   const amount = (value: number) => (origin(from) ? priceLabel(value, from, lang) : '')
   const area = postal.entries[from as keyof typeof postal.entries]
 
@@ -378,6 +388,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                 ))}
               </div>
             )}
+            {doDomestic && rows.length > 0 && <p>{t('doDomesticCheck')}</p>}
             {reference && !rows.length ? null : result.error || !rows.length ? (
               <div className="missing" role="status">
                 <h2>{t(result.error || 'empty')}</h2>
@@ -396,7 +407,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                     <tr>
                       <th>{t('upTo')}</th>
                       {rows.map((r) => (
-                        <th key={r.service}>{t(r.service)}</th>
+                        <th key={r.service}>{serviceTitle(r.service)}</th>
                       ))}
                     </tr>
                   </thead>
@@ -450,7 +461,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                               r.service === 'registered'
                             ? 'airReg'
                             : r.service
-                  const title = t(name)
+                  const title = serviceTitle(name)
                   const converted = op && exchange(op.currency, fx, r.price, lang, referenceRates)
                   return (
                     <Fragment key={r.service}>
