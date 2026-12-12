@@ -72,7 +72,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
     [to, setTo] = useState('DE')
   const [kind, setKind] = useState<Kind>('letter'),
     [weight, weigh] = useState('20'),
-    [unit, change] = useState<Unit>('g')
+    [unit, change] = useState<Unit | ''>('g')
   const [filter, select] = useState<Filter>('all'),
     [detail, expand] = useState(''),
     [copied, copy] = useState(false),
@@ -86,7 +86,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
   const referenceRates = useRates(currencies.includes(fx))
   const [ready, init] = useState(false)
   const parsedWeight = parseWeight(weight)
-  const grams = parsedWeight * units[unit]
+  const grams = unit ? parsedWeight * units[unit] : NaN
   const card = kind === 'card',
     tiered = !card && !weight
   const estimated =
@@ -110,14 +110,18 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
     const a = p.get('from') || '',
       b = p.get('to') || '',
       type = p.get('kind'),
-      u = p.get('unit') || '',
+      u = p.get('unit'),
       w = p.get('w'),
       page = p.get('tab')
     if (Object.hasOwn(areas, a)) setFrom(a)
     if (Object.hasOwn(areas, b)) setTo(b)
     if (type === 'card') setKind(type)
-    if (Object.hasOwn(units, u)) change(u as Unit)
-    if (w !== null) weigh(w)
+    // Missing weights use the default 20 g, never 20 kg/oz/lb. Keep an
+    // unsupported explicit unit unresolved until the sender chooses one.
+    if (w !== null) {
+      weigh(w)
+      if (u !== null) change(Object.hasOwn(units, u) ? (u as Unit) : '')
+    }
     if (tabs.includes(page as Tab)) go(page as Tab)
     init(true)
   }, [])
@@ -297,9 +301,15 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                     />
                     <select
                       value={unit}
-                      aria-label={t('weight') + ' · ' + unit}
+                      aria-label={unit ? t('weight') + ' · ' + unit : t('weight')}
+                      aria-invalid={!unit}
                       onChange={(e) => change(e.target.value as Unit)}
                     >
+                      {!unit && (
+                        <option value="" disabled>
+                          —
+                        </option>
+                      )}
                       {Object.keys(units).map((u) => (
                         <option key={u}>{u}</option>
                       ))}
