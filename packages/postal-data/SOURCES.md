@@ -150,3 +150,7 @@ The expanded ordinary letter lists include 192 destinations matched against the 
 ## Additional operator tariffs · batch 17
 
 - [Correios de Cabo Verde current tariff table and destination inventory](../../docs/tariff-evidence/cabo-verde-2026-12-13.json): standard domestic and international letter service only, with 200 named overseas tariff directions and a stated 2 kg limit. The tariff table is not a confirmation of present acceptance.
+
+## Additional operator tariffs · batch 18
+
+- [South African Post Office tariff book and official Government Gazette](../../docs/tariff-evidence/south-africa-2026-12-13.json): standard small letters in a self-supplied DL envelope and standard postcards only. The four checked neighboring surface corridors and 172 named airmail tariff directions are distinct. Larger formats, international registration, uncertain routes and actual acceptance are not inferred.

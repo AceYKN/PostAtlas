@@ -26,6 +26,21 @@ const strings = {
     'Inlandsbriefe in den grünen Briefkasten einwerfen.',
   ],
 
+  zaEnvelope: [
+    '自备小信封',
+    '自備小信封',
+    'Your own small envelope',
+    '持ち込みの小型封筒',
+    'Eigener kleiner Umschlag',
+  ],
+  zaBareCard: [
+    '自备长方形明信片，不装信封',
+    '自備長方形明信片，不裝信封',
+    'Your own rectangular postcard, no envelope',
+    '持ち込みの長方形のはがき（封筒なし）',
+    'Eigene rechteckige Postkarte ohne Umschlag',
+  ],
+
   localLetter: ['本埠平信', '本埠平信', 'Within county', '同一県内', 'Ortsbrief'],
   otherLetter: ['外埠平信', '外埠平信', 'Outside county', '県外', 'Fernbrief'],
   localLetterReg: ['本埠挂号', '本埠掛號', 'Registered · local', '県内書留', 'Einschreiben lokal'],
@@ -122,6 +137,7 @@ const strings = {
   services: ['寄送方式', '寄送方式', 'Services', '送付方法', 'Versandarten'],
   all: ['全部', '全部', 'All', 'すべて', 'Alle'],
   price: ['邮资', '郵資', 'Postage', '料金', 'Preis'],
+  serviceNotice: ['停寄公告', '停寄公告', 'Service notice', '引受停止のお知らせ', 'Versandhinweis'],
   source: ['官方资费', '官方費率', 'Official rates', '公式料金表', 'Preisliste'],
   conditions: ['办理条件', '辦理條件', 'Service terms', '利用条件', 'Bedingungen'],
   format: ['适用规格', '適用規格', 'Format', 'サイズ', 'Format'],

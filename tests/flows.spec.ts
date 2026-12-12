@@ -240,6 +240,7 @@ test('Czech Post distinguishes a Cuba suspension from an unknown rate', async ({
     await page.locator('.type select').selectOption(kind)
     await expect(page.locator('.missing')).toContainText('Service suspended')
     await expect(page.locator('.amount')).toHaveCount(0)
+    await expect(page.locator('.missing a[href*=dulezite-informace]')).toHaveText('Service notice')
     await expect(page.locator('.missing a[href*=dulezite-informace]')).toHaveAttribute(
       'href',
       'https://www.ceskaposta.cz/en/sluzby/zasilky-zahranici/dulezite-informace',

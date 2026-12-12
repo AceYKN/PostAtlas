@@ -413,6 +413,12 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
               </div>
             )}
             {doDomestic && rows.length > 0 && <p>{t('doDomesticCheck')}</p>}
+            {ready && from === 'ZA' && rows.length > 0 && (
+              <p>
+                {t(card ? 'zaBareCard' : 'zaEnvelope')} · {rows[0].format}
+                {rows[0].limit && ' · ≤ ' + displayBand(from, rows[0].limit, lang).label}
+              </p>
+            )}
             {!ready ? (
               // Reserve the default layout without baking prices or a date-sensitive
               // empty state into the offline shell. Keep inputs mounted across hydration.
@@ -429,7 +435,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                   <Link url={from === to ? op.domestic : op.international} title={t('source')} />
                 )}
                 {result.error === 'suspended' && (from === 'GB' || from === 'CZ') && (
-                  <Link url={availability[from].source} title={t('source')} />
+                  <Link url={availability[from].source} title={t('serviceNotice')} />
                 )}
                 <button className="aslink" onClick={() => go('guide')}>
                   {title} <ChevronRight size={15} />

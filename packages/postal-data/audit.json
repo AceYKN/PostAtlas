@@ -520,6 +520,18 @@
         "effectiveFrom": "2024-11-01"
       },
       "digest": "8bded8ccabc4ed2a85ab23cbdfebcbdc5ad2bd38cf6aa5017ed34e89e1c87532"
+    },
+    "ZA": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "period": {
+        "observedAt": "2026-12-12T21:50:52.021Z",
+        "source": "https://www.postoffice.co.za/Questions/Postalrates.pdf#page=2",
+        "locator": "SAPO Postal Rates Brochure 2026/27, PDF p.2 (1 APR.26 - 31 MAR.27); confirmed commencement: Government Gazette 54181, Notice 7161, PDF p.1.",
+        "effectiveFrom": "2026-04-01",
+        "effectiveThrough": "2027-03-31"
+      },
+      "digest": "153b2c26c595910e832ada1806142cd10f7201a9a94483d2668fb01dc3580101"
     }
   }
 }

@@ -1494,5 +1494,22 @@
       "minor": 6000,
       "reference": "https://correios.cv/static/managed/2025/02/26/TARIFA_PRODUTOS_E_SERVI%C3%87OS_CORREIOS_DE_CABO_VERDE_V_01112024_Hr629Ob.pdf#page=1"
     }
+  },
+  "ZA": {
+    "currency": "ZAR",
+    "domestic": {
+      "to": "ZA",
+      "service": "plain",
+      "grams": 20,
+      "minor": 710,
+      "reference": "https://www.gov.za/sites/default/files/gcis_document/202602/54181gen7161.pdf#page=3"
+    },
+    "international": {
+      "to": "CN",
+      "service": "air",
+      "grams": 20,
+      "minor": 1680,
+      "reference": "https://www.gov.za/sites/default/files/gcis_document/202602/54181gen7161.pdf#page=10"
+    }
   }
 }

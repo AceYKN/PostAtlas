@@ -39523,5 +39523,133 @@
         "source": "https://correios.cv/static/managed/2025/02/26/TARIFA_PRODUTOS_E_SERVI%C3%87OS_CORREIOS_DE_CABO_VERDE_V_01112024_Hr629Ob.pdf#page=1"
       }
     ]
+  },
+  "ZA": {
+    "code": "ZA",
+    "operator": "South African Post Office",
+    "currency": "ZAR",
+    "zone": "Africa/Johannesburg",
+    "checked": "2026-12-13",
+    "validFrom": "2026-04-01",
+    "expiry": "2027-03-31",
+    "domestic": "https://www.postoffice.co.za/Questions/Postalrates.pdf#page=6",
+    "international": "https://www.postoffice.co.za/Questions/Postalrates.pdf#page=19",
+    "rules": [
+      {
+        "to": "domestic",
+        "service": "plain",
+        "method": "branch",
+        "name": "Ordinary Mail · DL",
+        "bands": [
+          [
+            50,
+            710
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "format": "DL · 140 × 90 – 235 × 120 mm · ≤ 5 mm",
+        "source": "https://www.postoffice.co.za/Questions/Postalrates.pdf#page=6",
+        "card": 710,
+        "cardService": "plain",
+        "cardMaxGrams": 10,
+        "cardFormat": "DL · 140 × 90 – 235 × 120 mm · ≤ 0.295 mm",
+        "cardSource": "https://www.postoffice.co.za/Questions/Postalrates.pdf#page=8"
+      },
+      {
+        "to": "domestic",
+        "service": "registered",
+        "method": "branch",
+        "name": "Registered · DL",
+        "bands": [
+          [
+            50,
+            4955
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "format": "DL · 140 × 90 – 235 × 120 mm · ≤ 5 mm",
+        "source": "https://www.postoffice.co.za/Questions/Postalrates.pdf#page=11"
+      },
+      {
+        "to": "AO BI CD CG GA KE KM MG MU MW NA RE RW SC TZ ZM ZW",
+        "service": "air",
+        "method": "box",
+        "name": "Small letters · SA",
+        "bands": [
+          [
+            50,
+            1295
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "format": "≤ 235 × 120 × 5 mm",
+        "source": "https://www.postoffice.co.za/Questions/Postalrates.pdf#page=19",
+        "card": 1435,
+        "cardService": "air",
+        "cardMaxGrams": 10,
+        "cardFormat": "≤ 235 × 120 mm",
+        "cardSource": "https://www.postoffice.co.za/Questions/Postalrates.pdf#page=19"
+      },
+      {
+        "to": "BW LS MZ SZ",
+        "service": "air",
+        "method": "box",
+        "name": "Small letters · SA",
+        "bands": [
+          [
+            50,
+            1295
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "format": "≤ 235 × 120 × 5 mm",
+        "source": "https://www.postoffice.co.za/Questions/Postalrates.pdf#page=19",
+        "card": 1435,
+        "cardService": "air",
+        "cardMaxGrams": 10,
+        "cardFormat": "≤ 235 × 120 mm",
+        "cardSource": "https://www.postoffice.co.za/Questions/Postalrates.pdf#page=19"
+      },
+      {
+        "to": "BW LS MZ SZ",
+        "service": "sea",
+        "method": "branch",
+        "name": "Small letters · SA",
+        "bands": [
+          [
+            50,
+            1090
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "format": "≤ 235 × 120 × 5 mm",
+        "source": "https://www.postoffice.co.za/Questions/Postalrates.pdf#page=19",
+        "card": 873,
+        "cardService": "sea",
+        "cardMaxGrams": 10,
+        "cardFormat": "≤ 235 × 120 mm",
+        "cardSource": "https://www.postoffice.co.za/Questions/Postalrates.pdf#page=19"
+      },
+      {
+        "to": "AD AF AG AL AM AR AT AU AZ BA BB BD BE BF BG BJ BM BN BO BR BS BT BY BZ CA CF CH CI CL CM CN CO CR CU CV CY CZ DE DJ DK DM DO EC EE EG ES ET FI FJ FR GB GD GE GF GH GM GN GQ GR GT GW GY HK HN HR HT HU ID IE IN IS IT JM JP KG KH KI KN KP KR KZ LA LI LK LR LT LU LV LY MC MD ME MK ML MM MN MO MT MV MX MY NE NG NI NL NO NP NR NZ PA PE PG PH PK PL PT PY RO RS SB SD SE SG SI SK SL SN SR ST SV SY TD TG TH TJ TM TT TV TW UA US UY UZ VA VC VE VI VN VU WS YE",
+        "service": "air",
+        "method": "box",
+        "name": "Small letters · ROW",
+        "bands": [
+          [
+            50,
+            1680
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "format": "≤ 235 × 120 × 5 mm",
+        "source": "https://www.postoffice.co.za/Questions/Postalrates.pdf#page=19",
+        "card": 1435,
+        "cardService": "air",
+        "cardMaxGrams": 10,
+        "cardFormat": "≤ 235 × 120 mm",
+        "cardSource": "https://www.postoffice.co.za/Questions/Postalrates.pdf#page=19"
+      }
+    ]
   }
 }

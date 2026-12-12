@@ -1,0 +1,975 @@
+{
+  "code": "ZA",
+  "operator": "South African Post Office",
+  "currency": "ZAR",
+  "period": {
+    "observedAt": "2026-12-12T21:50:52.021Z",
+    "source": "https://www.postoffice.co.za/Questions/Postalrates.pdf#page=2",
+    "locator": "SAPO Postal Rates Brochure 2026/27, PDF p.2 (1 APR.26 - 31 MAR.27); confirmed commencement: Government Gazette 54181, Notice 7161, PDF p.1.",
+    "effectiveFrom": "2026-04-01",
+    "effectiveThrough": "2027-03-31"
+  },
+  "recheck": "2026-12-31",
+  "sources": {
+    "zaLaw": {
+      "url": "https://www.gov.za/sites/default/files/gcis_document/202602/54181gen7161.pdf",
+      "sha256": "95ef314e9a09f468b813f2428cfbbef2df950dfe73c3d47c937d99a59fbc2ec9"
+    },
+    "zaGov": {
+      "url": "https://www.gov.za/documents/notices/postal-services-act-fees-and-charges-postal-services-20-feb-2026",
+      "sha256": "bb6c81405e29660f8de0b18b61319e9b5ce3ffc53f0721c0e8558b2a33dc5e39"
+    },
+    "zaRate": {
+      "url": "https://www.postoffice.co.za/Questions/Postalrates.pdf",
+      "sha256": "a8bb94ce0dab6abe50d4c89c3de53697a609c69ded43e279e7322682d74c2459"
+    },
+    "zaHome": {
+      "url": "https://www.postoffice.co.za/",
+      "sha256": "2c100fd87e54421c7ee14a1f022fa9cc7dba7663b5986c2950e3363a8a281da5"
+    },
+    "zaNotice": {
+      "url": "https://www.postoffice.co.za/Tools/countriesairmail.html",
+      "sha256": "f50fc77da01f42a02335a81b1030af27ec88965ac98084ff6ad67de017780385"
+    }
+  },
+  "publication": "Government Gazette 54181, notice 7161 of 20 February 2026, PDF pp.1–4,6,8–10,13–14. SAPO 2026/27 rates brochure pp.2,6–8,10–11,17–19,21–22 (PDF page indices, not the printed folios). Both homepage links (Questions and Tools) delivered identical PDFs. Filing and operator schedule agree on the modeled cells. ZAR 1 = 100 cents. The operator explicitly dates this edition to 31 March 2027. Project review cutoff is earlier.",
+  "scope": "Single non-bulk documents in client-owned small envelopes, or client-owned bare rectangular postcards. Domestic dimensions (long × short) 140 × 90 to 235 × 120 mm; max letter thickness 5 mm, postcard thickness 0.295 mm. International small letter ≤235 × 120 × 5 mm, bare card ≤235 × 120 mm. Both letter classes ≤50 g. All bare cards ≤10 g; this condition is displayed and is not derived from the unused letter weight input. The tool does not measure dimensions. Medium/large rates are deliberately excluded. A heavier letter returns unpriced, not a rejection of all letter formats.",
+  "domestic": {
+    "ordinaryLetterCents": 710,
+    "clientPostcardCents": 710,
+    "registeredDocumentLetterTotalCents": 4955,
+    "notes": "SAPO pp.6,8,10,11 and Gazette pp.2–4,6. Domestic prices include VAT. The registration total includes postage and the service fee, not a supplement. Full domestic tracking and a signature on delivery are documented. No insurance quote, pre-paid stationery or pricing for tourism/philately products. A branch is shown as a posting option, not the only way to post ordinary domestic mail."
+  },
+  "international": {
+    "airSmallLetterCents": {
+      "SA": 1295,
+      "ROW": 1680
+    },
+    "airBareCardCents": 1435,
+    "surfaceSmallLetterCents": {
+      "SA": 1090
+    },
+    "surfaceBareCardCents": 873,
+    "notes": "See SAPO pp.17–19 and Gazette pp.8–10. SA in the letter column means the tariff’s Southern Africa group, not Saudi Arabia. The adjacent A–F column is parcel-only. Plain stamped international letters and postcards can use street posting boxes under Gazette §1.4; this excludes machine-franked and registered mail. Check the branch for surface mail. No international registration quote: SAPO p.18 indicates availability varies by destination; p.19 restricts registration to documents and terminates registered surface mail to ROW."
+  },
+  "zones": {
+    "source": "SAPO PDF pp.19 and 21–22, checked against the Southern Africa footnote and the Gazette pp.10,13–14 where listed. The gazette country grid is incomplete. Use SAPO country names and the letter-price column, never a geographic catch-all. The 22-country SA footnote and main table overlap on 21 codes; UG conflicts. ROW here includes named African destinations outside this tariff group, not an assumed worldwide service.",
+    "fields": [
+      "operator name",
+      "letter zone",
+      "PDF page"
+    ],
+    "airCovered": {
+      "AD": [
+        "Andora",
+        "ROW",
+        21
+      ],
+      "AF": [
+        "Afghanistan",
+        "ROW",
+        21
+      ],
+      "AG": [
+        "Antigua/Bar",
+        "ROW",
+        21
+      ],
+      "AL": [
+        "Albania",
+        "ROW",
+        21
+      ],
+      "AM": [
+        "Armenia",
+        "ROW",
+        21
+      ],
+      "AO": [
+        "Angola",
+        "SA",
+        21
+      ],
+      "AR": [
+        "Argentina",
+        "ROW",
+        21
+      ],
+      "AT": [
+        "Austria",
+        "ROW",
+        21
+      ],
+      "AU": [
+        "Australia",
+        "ROW",
+        21
+      ],
+      "AZ": [
+        "Azerbaijan",
+        "ROW",
+        21
+      ],
+      "BA": [
+        "Bosnia",
+        "ROW",
+        21
+      ],
+      "BB": [
+        "Barbados",
+        "ROW",
+        21
+      ],
+      "BD": [
+        "Bangladesh",
+        "ROW",
+        21
+      ],
+      "BE": [
+        "Belgium",
+        "ROW",
+        21
+      ],
+      "BF": [
+        "Burkina Faso",
+        "ROW",
+        21
+      ],
+      "BG": [
+        "Bulgaria",
+        "ROW",
+        21
+      ],
+      "BI": [
+        "Burundi",
+        "SA",
+        21
+      ],
+      "BJ": [
+        "Benin",
+        "ROW",
+        21
+      ],
+      "BM": [
+        "Bermuda",
+        "ROW",
+        21
+      ],
+      "BN": [
+        "Brunei/Dar",
+        "ROW",
+        21
+      ],
+      "BO": [
+        "Bolivia",
+        "ROW",
+        21
+      ],
+      "BR": [
+        "Brazil",
+        "ROW",
+        21
+      ],
+      "BS": [
+        "Bahamas",
+        "ROW",
+        21
+      ],
+      "BT": [
+        "Bhutan",
+        "ROW",
+        21
+      ],
+      "BW": [
+        "Botswana",
+        "SA",
+        21
+      ],
+      "BY": [
+        "Byelorussia",
+        "ROW",
+        21
+      ],
+      "BZ": [
+        "Belize",
+        "ROW",
+        21
+      ],
+      "CA": [
+        "Canada",
+        "ROW",
+        21
+      ],
+      "CD": [
+        "Congo (DRC)",
+        "SA",
+        21
+      ],
+      "CF": [
+        "Central Africa",
+        "ROW",
+        21
+      ],
+      "CG": [
+        "Congo (PR)",
+        "SA",
+        21
+      ],
+      "CH": [
+        "Switzerland",
+        "ROW",
+        22
+      ],
+      "CI": [
+        "Ivory Coast",
+        "ROW",
+        22
+      ],
+      "CL": [
+        "Chile",
+        "ROW",
+        21
+      ],
+      "CM": [
+        "Cameroon",
+        "ROW",
+        21
+      ],
+      "CN": [
+        "China Peo. Rep.",
+        "ROW",
+        21
+      ],
+      "CO": [
+        "Colombia",
+        "ROW",
+        21
+      ],
+      "CR": [
+        "Costa Rica",
+        "ROW",
+        21
+      ],
+      "CU": [
+        "Cuba",
+        "ROW",
+        21
+      ],
+      "CV": [
+        "Cape Verde",
+        "ROW",
+        21
+      ],
+      "CY": [
+        "Cyprus",
+        "ROW",
+        21
+      ],
+      "CZ": [
+        "Czech Rep",
+        "ROW",
+        21
+      ],
+      "DE": [
+        "Germany",
+        "ROW",
+        21
+      ],
+      "DJ": [
+        "Djibouti",
+        "ROW",
+        21
+      ],
+      "DK": [
+        "Denmark",
+        "ROW",
+        21
+      ],
+      "DM": [
+        "Dominica",
+        "ROW",
+        21
+      ],
+      "DO": [
+        "Dominican Rep.",
+        "ROW",
+        21
+      ],
+      "EC": [
+        "Ecuador",
+        "ROW",
+        21
+      ],
+      "EE": [
+        "Estonia",
+        "ROW",
+        21
+      ],
+      "EG": [
+        "Egypt",
+        "ROW",
+        21
+      ],
+      "ES": [
+        "Spain",
+        "ROW",
+        22
+      ],
+      "ET": [
+        "Ethiopia",
+        "ROW",
+        21
+      ],
+      "FI": [
+        "Finland",
+        "ROW",
+        21
+      ],
+      "FJ": [
+        "Fiji",
+        "ROW",
+        21
+      ],
+      "FR": [
+        "France",
+        "ROW",
+        21
+      ],
+      "GA": [
+        "Gabon",
+        "SA",
+        21
+      ],
+      "GB": [
+        "Great Britain",
+        "ROW",
+        21
+      ],
+      "GD": [
+        "Grenada",
+        "ROW",
+        22
+      ],
+      "GE": [
+        "Georgia",
+        "ROW",
+        21
+      ],
+      "GF": [
+        "French Guyana",
+        "ROW",
+        21
+      ],
+      "GH": [
+        "Ghana",
+        "ROW",
+        21
+      ],
+      "GM": [
+        "Gambia",
+        "ROW",
+        21
+      ],
+      "GN": [
+        "Guinea Rep",
+        "ROW",
+        22
+      ],
+      "GQ": [
+        "Equatorial Guinea",
+        "ROW",
+        21
+      ],
+      "GR": [
+        "Greece",
+        "ROW",
+        22
+      ],
+      "GT": [
+        "Guatemala",
+        "ROW",
+        22
+      ],
+      "GW": [
+        "Guinea Bissau",
+        "ROW",
+        22
+      ],
+      "GY": [
+        "Guyana",
+        "ROW",
+        22
+      ],
+      "HK": [
+        "Hong Kong",
+        "ROW",
+        22
+      ],
+      "HN": [
+        "Honduras",
+        "ROW",
+        22
+      ],
+      "HR": [
+        "Croatia",
+        "ROW",
+        21
+      ],
+      "HT": [
+        "Haiti",
+        "ROW",
+        22
+      ],
+      "HU": [
+        "Hungary",
+        "ROW",
+        22
+      ],
+      "ID": [
+        "Indonesia",
+        "ROW",
+        22
+      ],
+      "IE": [
+        "Ireland",
+        "ROW",
+        22
+      ],
+      "IN": [
+        "India",
+        "ROW",
+        22
+      ],
+      "IS": [
+        "Iceland",
+        "ROW",
+        22
+      ],
+      "IT": [
+        "Italy",
+        "ROW",
+        22
+      ],
+      "JM": [
+        "Jamaica",
+        "ROW",
+        22
+      ],
+      "JP": [
+        "Japan",
+        "ROW",
+        22
+      ],
+      "KE": [
+        "Kenya",
+        "SA",
+        22
+      ],
+      "KG": [
+        "Kyrgyzstan",
+        "ROW",
+        22
+      ],
+      "KH": [
+        "Cambodia",
+        "ROW",
+        21
+      ],
+      "KI": [
+        "Kiribati",
+        "ROW",
+        22
+      ],
+      "KM": [
+        "Comoros",
+        "SA",
+        21
+      ],
+      "KN": [
+        "St. Christopher",
+        "ROW",
+        22
+      ],
+      "KP": [
+        "Korea North",
+        "ROW",
+        22
+      ],
+      "KR": [
+        "Korea South",
+        "ROW",
+        22
+      ],
+      "KZ": [
+        "Kazakhstan",
+        "ROW",
+        22
+      ],
+      "LA": [
+        "Laos",
+        "ROW",
+        22
+      ],
+      "LI": [
+        "Liechtenstein",
+        "ROW",
+        22
+      ],
+      "LK": [
+        "Sri Lanka",
+        "ROW",
+        22
+      ],
+      "LR": [
+        "Liberia",
+        "ROW",
+        22
+      ],
+      "LS": [
+        "Lesotho",
+        "SA",
+        22
+      ],
+      "LT": [
+        "Lithuania",
+        "ROW",
+        22
+      ],
+      "LU": [
+        "Luxembourg",
+        "ROW",
+        22
+      ],
+      "LV": [
+        "Latvia",
+        "ROW",
+        22
+      ],
+      "LY": [
+        "Libya",
+        "ROW",
+        22
+      ],
+      "MC": [
+        "Monaco",
+        "ROW",
+        22
+      ],
+      "MD": [
+        "Moldova",
+        "ROW",
+        22
+      ],
+      "ME": [
+        "Montenegro",
+        "ROW",
+        22
+      ],
+      "MG": [
+        "Madagascar",
+        "SA",
+        22
+      ],
+      "MK": [
+        "Macedonia",
+        "ROW",
+        22
+      ],
+      "ML": [
+        "Mali",
+        "ROW",
+        22
+      ],
+      "MM": [
+        "Myanmar",
+        "ROW",
+        22
+      ],
+      "MN": [
+        "Mongolia",
+        "ROW",
+        22
+      ],
+      "MO": [
+        "Macao",
+        "ROW",
+        22
+      ],
+      "MT": [
+        "Malta",
+        "ROW",
+        22
+      ],
+      "MU": [
+        "Mauritius",
+        "SA",
+        22
+      ],
+      "MV": [
+        "Maldives",
+        "ROW",
+        22
+      ],
+      "MW": [
+        "Malawi",
+        "SA",
+        22
+      ],
+      "MX": [
+        "Mexico",
+        "ROW",
+        22
+      ],
+      "MY": [
+        "Malaysia",
+        "ROW",
+        22
+      ],
+      "MZ": [
+        "Mozambique",
+        "SA",
+        22
+      ],
+      "NA": [
+        "Namibia",
+        "SA",
+        22
+      ],
+      "NE": [
+        "Niger",
+        "ROW",
+        22
+      ],
+      "NG": [
+        "Nigeria",
+        "ROW",
+        22
+      ],
+      "NI": [
+        "Nicaragua",
+        "ROW",
+        22
+      ],
+      "NL": [
+        "Netherlands",
+        "ROW",
+        22
+      ],
+      "NO": [
+        "Norway",
+        "ROW",
+        22
+      ],
+      "NP": [
+        "Nepal",
+        "ROW",
+        22
+      ],
+      "NR": [
+        "Nauru",
+        "ROW",
+        22
+      ],
+      "NZ": [
+        "New Zealand",
+        "ROW",
+        22
+      ],
+      "PA": [
+        "Panama",
+        "ROW",
+        22
+      ],
+      "PE": [
+        "Peru",
+        "ROW",
+        22
+      ],
+      "PG": [
+        "Papua N G",
+        "ROW",
+        22
+      ],
+      "PH": [
+        "Philippines",
+        "ROW",
+        22
+      ],
+      "PK": [
+        "Pakistan",
+        "ROW",
+        22
+      ],
+      "PL": [
+        "Poland",
+        "ROW",
+        22
+      ],
+      "PT": [
+        "Portugal",
+        "ROW",
+        22
+      ],
+      "PY": [
+        "Paraguay",
+        "ROW",
+        22
+      ],
+      "RE": [
+        "Reunion",
+        "SA",
+        22
+      ],
+      "RO": [
+        "Romania",
+        "ROW",
+        22
+      ],
+      "RS": [
+        "Serbia",
+        "ROW",
+        22
+      ],
+      "RW": [
+        "Rwanda",
+        "SA",
+        22
+      ],
+      "SB": [
+        "Solomon Is",
+        "ROW",
+        22
+      ],
+      "SC": [
+        "Seychelles",
+        "SA",
+        22
+      ],
+      "SD": [
+        "Sudan",
+        "ROW",
+        22
+      ],
+      "SE": [
+        "Sweden",
+        "ROW",
+        22
+      ],
+      "SG": [
+        "Singapore",
+        "ROW",
+        22
+      ],
+      "SI": [
+        "Slovenia",
+        "ROW",
+        22
+      ],
+      "SK": [
+        "Slovakia",
+        "ROW",
+        22
+      ],
+      "SL": [
+        "Siera Leone",
+        "ROW",
+        22
+      ],
+      "SN": [
+        "Senegal",
+        "ROW",
+        22
+      ],
+      "SR": [
+        "Suriname",
+        "ROW",
+        22
+      ],
+      "ST": [
+        "Sao Tome",
+        "ROW",
+        22
+      ],
+      "SV": [
+        "El Salvador",
+        "ROW",
+        21
+      ],
+      "SY": [
+        "Syria",
+        "ROW",
+        22
+      ],
+      "SZ": [
+        "Swaziland",
+        "SA",
+        22
+      ],
+      "TD": [
+        "Chad",
+        "ROW",
+        21
+      ],
+      "TG": [
+        "Togo",
+        "ROW",
+        22
+      ],
+      "TH": [
+        "Thailand",
+        "ROW",
+        22
+      ],
+      "TJ": [
+        "Tajikistan",
+        "ROW",
+        22
+      ],
+      "TM": [
+        "Turkmenistan",
+        "ROW",
+        22
+      ],
+      "TT": [
+        "Trinidad",
+        "ROW",
+        22
+      ],
+      "TV": [
+        "Tuvalu",
+        "ROW",
+        22
+      ],
+      "TW": [
+        "Taiwan",
+        "ROW",
+        22
+      ],
+      "TZ": [
+        "Tanzania",
+        "SA",
+        22
+      ],
+      "UA": [
+        "Ukraine",
+        "ROW",
+        22
+      ],
+      "US": [
+        "USA",
+        "ROW",
+        22
+      ],
+      "UY": [
+        "Uruguay",
+        "ROW",
+        22
+      ],
+      "UZ": [
+        "Uzbekistan",
+        "ROW",
+        22
+      ],
+      "VA": [
+        "Vatican City",
+        "ROW",
+        22
+      ],
+      "VC": [
+        "St. Vincent",
+        "ROW",
+        22
+      ],
+      "VE": [
+        "Venezuela",
+        "ROW",
+        22
+      ],
+      "VI": [
+        "Virgin Is USA",
+        "ROW",
+        22
+      ],
+      "VN": [
+        "Vietnam",
+        "ROW",
+        22
+      ],
+      "VU": [
+        "Vanuatu",
+        "ROW",
+        22
+      ],
+      "WS": [
+        "Samoa West",
+        "ROW",
+        22
+      ],
+      "YE": [
+        "Yemen",
+        "ROW",
+        22
+      ],
+      "ZM": [
+        "Zambia",
+        "SA",
+        22
+      ],
+      "ZW": [
+        "Zimbabwe",
+        "SA",
+        22
+      ]
+    },
+    "surfaceCovered": [
+      "BW",
+      "LS",
+      "MZ",
+      "SZ"
+    ],
+    "note": "Surface: only the four named African exceptions in both tariff texts. SAPO p.19 refers all other surface destinations to the branch, the Gazette p.10 also excludes BR and CA. This list is for rates only.",
+    "nonCountryOrDuplicate": [
+      "Ascension",
+      "Azores",
+      "Dodecanese Is.",
+      "Dubai",
+      "Hawaii",
+      "Tongo",
+      "UK",
+      "Yugoslavia"
+    ],
+    "manual": "Great Britain and UK collapse to GB. USA and Portugal are separately named; Hawaii and Azores generate no new area. The French Guyana label maps to GF. No mapping for Tongo or former Yugoslavia. SH is withheld because the directory combines postal territories."
+  },
+  "withheld": {
+    "dispatchNotice": "SAPO international notice dated 5 March 2026, still displayed at review. No assumption about reopening or exact historical periods of suspension; omit rates rather than asserting present refusal. Somalia marked suspended in the brochure. Uganda differs between the SA footnote and the ROW table; UAE differs from the footnote and Dubai and is also in the dispatch notice.",
+    "noticeCodes": [
+      "AE",
+      "IR",
+      "IQ",
+      "DZ",
+      "BH",
+      "JO",
+      "KW",
+      "LB",
+      "ER",
+      "MA",
+      "MR",
+      "OM",
+      "QA",
+      "SA",
+      "TN",
+      "TR",
+      "RU",
+      "IL"
+    ],
+    "otherCodes": [
+      "UG",
+      "SH",
+      "SO"
+    ]
+  },
+  "acceptance": "not verified",
+  "foreignAirDirections": 172,
+  "foreignSurfaceDirections": 4,
+  "domesticDirections": 1
+}

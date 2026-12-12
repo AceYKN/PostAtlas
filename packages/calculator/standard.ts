@@ -125,9 +125,11 @@ export function standardQuote(
       proof:
         service === 'tracked'
           ? 'tracked'
-          : service === 'registered' || service.endsWith('Reg')
-            ? 'depends'
-            : 'none',
+          : book.code === 'ZA' && to === 'ZA' && service === 'registered'
+            ? 'signed'
+            : service === 'registered' || service.endsWith('Reg')
+              ? 'depends'
+              : 'none',
       extraSource: rule.extraSource,
       source:
         (card ? rule.cardSource : undefined) ??
