@@ -1,0 +1,343 @@
+{
+  "QA": {
+    "notes": "Qatar Post retail calculator, Standard Letter. Both forms clamp entries below 20 g to 20 g (QARATE input validation); limited to this first interval, no 21g+ extrapolation; CN and IN confirm QAR 25/35 at 21 g. English product pages select ID 106 domestic / 109 international for 15 QAR. Separate registered responses show +10 QAR (IDs 122 / 100); operator FAQ independently confirms registration adds 10 QAR. Non-displayed Arabic API metadata labels 109 / 100 are inverted compared to English, the actual calculator ID, explicit +10 field and FAQ. Product page and FAQ maximums differ (1kg vs 2kg); neither extrapolated. Price quote only, no inference of transport or acceptance.",
+    "documents": [
+      {
+        "source": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/AllServices/QatarStandard",
+        "observedAt": "2026-12-12 19:39:02.326610+00:00",
+        "sha256": "ee0329f357eaaf3bf315cf487d22e530a8744306404cd958d099c47fab002807"
+      },
+      {
+        "source": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/AllServices/GlobalStandard",
+        "observedAt": "2026-12-12 19:39:01.926970+00:00",
+        "sha256": "499e610e59dd8d12ecbfc49576caf072efc81ee3730ec4a2ec961458ef2adc65"
+      },
+      {
+        "source": "https://qatarpost.qa/FAQ",
+        "observedAt": "2026-12-12 19:39:40.734678+00:00",
+        "sha256": "feb1000951e0f7a7eecfcbccb1e568ff245b69c6c5ba46b82a1768e2a1b26be4"
+      },
+      {
+        "source": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/AllServices/_DestinationAndWeightPartial",
+        "observedAt": "2026-12-12 19:39:38.226735+00:00",
+        "sha256": "73f739491a4599597e6d807736cd5a03e46f7d6fd5945e154a0c732d6f674336"
+      },
+      {
+        "source": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/Home/GetCountries",
+        "observedAt": "2026-12-12 19:39:38.506996+00:00",
+        "sha256": "6462ef61a94d9f67384064f64050df28a87ae8f2b0db1d91f8a9d193f38bd540"
+      },
+      {
+        "source": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/SendPackage/GetShipmentCost",
+        "observedAt": "2026-12-12 19:40:12.674449+00:00",
+        "sha256": "b27da49cf99ea789b33a6b9e02a5981676adb336c3708c93f8a482ad4490d716"
+      },
+      {
+        "source": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/SendPackage/GetShipmentCost",
+        "observedAt": "2026-12-12 19:40:28.955708+00:00",
+        "sha256": "3a78c4fdf9e8f96a83907a11c615ca3937ef70fe5f006ad5a186c148a79e8b4d"
+      },
+      {
+        "source": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/SendPackage/GetShipmentCost",
+        "observedAt": "2026-12-12 19:39:49.333199+00:00",
+        "sha256": "7b295271560f12e638a72d08e8fa5ec3a798c318b2933a971360a18e8469de52"
+      },
+      {
+        "source": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/SendPackage/GetShipmentCost",
+        "observedAt": "2026-12-12 19:39:55.011988+00:00",
+        "sha256": "b98824ed84be36fdbb64c0700944826528d98b2f9c79395cbd1438044079e966"
+      },
+      {
+        "source": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/SendPackage/GetShipmentCost",
+        "observedAt": "2026-12-12 19:40:07.883374+00:00",
+        "sha256": "314e14517b9d34875883f8202db452b8b1b21102ceac7a868a4e8ec7e8bced83"
+      },
+      {
+        "source": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/SendPackage/GetShipmentCost",
+        "observedAt": "2026-12-12 19:40:34.219704+00:00",
+        "sha256": "2ce121a7e5e46c8dad679cca3205547bca3172aaa46271bc24fccb2fdc72f342"
+      },
+      {
+        "source": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/SendPackage/GetShipmentCost",
+        "observedAt": "2026-12-12 19:40:47.049337+00:00",
+        "sha256": "aea29b0f27aabffd2c7f18d01a7ed857c85c20df504afb98ccbf240825f26899"
+      },
+      {
+        "source": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/SendPackage/GetShipmentCost",
+        "observedAt": "2026-12-12 19:41:01.645953+00:00",
+        "sha256": "b98824ed84be36fdbb64c0700944826528d98b2f9c79395cbd1438044079e966"
+      },
+      {
+        "source": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/SendPackage/GetShipmentCost",
+        "observedAt": "2026-12-12 19:41:19.568557+00:00",
+        "sha256": "aea29b0f27aabffd2c7f18d01a7ed857c85c20df504afb98ccbf240825f26899"
+      },
+      {
+        "source": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/SendPackage/GetShipmentCost",
+        "observedAt": "2026-12-12 19:41:14.347185+00:00",
+        "sha256": "aea29b0f27aabffd2c7f18d01a7ed857c85c20df504afb98ccbf240825f26899"
+      }
+    ],
+    "replay": {
+      "currency": "QAR",
+      "domestic": {
+        "to": "QA",
+        "service": "plain",
+        "grams": 20,
+        "minor": 1500,
+        "reference": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/AllServices/QatarStandard"
+      },
+      "international": {
+        "to": "CN",
+        "service": "plain",
+        "grams": 20,
+        "minor": 1500,
+        "reference": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/AllServices/GlobalStandard"
+      }
+    }
+  },
+  "OM": {
+    "notes": "Oman Post retail rate calculator, dimensions 16 × 11 × 0.2 cm, kilograms 0.001 and 0.020, no declared value, domestic or named destination; 0.021 separately recorded where available. Calculated coverage intentionally stops at 20g for this specific format; not necessarily an actual band boundary. Other weights, dimensions, products and transport methods not extrapolated. Registered mail shown as its independent full price rather than an assumed add-on. No acceptance claim.",
+    "documents": [
+      {
+        "source": "https://website.omanpost.om/rate-calculator",
+        "observedAt": "2026-12-12 19:39:17.801124+00:00",
+        "sha256": "eb9f205b2b0fa0e9ba2476f92b9c32c35c577b0192b5bf73a4fae01c74e526b8"
+      },
+      {
+        "source": "https://website.omanpost.om/mailing-services",
+        "observedAt": "2026-12-12 19:39:20.850943+00:00",
+        "sha256": "0eb2a3f589ea5c3e3d61d23da30a8cd32f07e4d1e44da626a56972b9b993c85d"
+      },
+      {
+        "source": "https://website.omanpost.om/themes/omantheme/js/custom.js?tmqino",
+        "observedAt": "2026-12-12 19:39:54.500366+00:00",
+        "sha256": "381a2c2252c7de589323d6bb3b727e79d3510a0d91b8d8217ba64275fcbb91c9"
+      },
+      {
+        "source": "https://website.omanpost.om/calculate-shipping-rate",
+        "observedAt": "2026-12-12 19:39:53.011263+00:00",
+        "sha256": "8e595559b557f6945ba45501207080b9ef3f66e2e97f273591e7ff091f1960d2"
+      },
+      {
+        "source": "https://website.omanpost.om/calculate-shipping-rate",
+        "observedAt": "2026-12-12 19:39:58.232113+00:00",
+        "sha256": "e4402c4dda5e65befaad1455e02f2b6042614b697d3d5134c20d1d92e68c8b74"
+      },
+      {
+        "source": "https://website.omanpost.om/calculate-shipping-rate",
+        "observedAt": "2026-12-12 19:40:59.635351+00:00",
+        "sha256": "7c25157386df4ec9922272d9106191fe301c0fccd3b85b68c650cc5b6c652bea"
+      },
+      {
+        "source": "https://website.omanpost.om/calculate-shipping-rate",
+        "observedAt": "2026-12-12 19:40:54.835802+00:00",
+        "sha256": "7f64cbd599cf9fe1702093eceff6f37d6be9d52ed68493a43795ae9748dcd494"
+      },
+      {
+        "source": "https://website.omanpost.om/calculate-shipping-rate",
+        "observedAt": "2026-12-12 19:40:15.370863+00:00",
+        "sha256": "1e2a5538a1283120f1d75839412065261fa8ed6d4aae90d6e359e52d86a6a97c"
+      },
+      {
+        "source": "https://website.omanpost.om/calculate-shipping-rate",
+        "observedAt": "2026-12-12 19:41:14.305875+00:00",
+        "sha256": "57a2988928f466034fd7dc9ce1272194ec2741892d65866dde37bc6e19c6a7a5"
+      },
+      {
+        "source": "https://website.omanpost.om/calculate-shipping-rate",
+        "observedAt": "2026-12-12 19:40:27.194991+00:00",
+        "sha256": "7143887133b21a3f49f18eae6ff755de54ec1c6780d3149a8f09a3e5e5a0034a"
+      },
+      {
+        "source": "https://website.omanpost.om/calculate-shipping-rate",
+        "observedAt": "2026-12-12 19:40:45.406886+00:00",
+        "sha256": "2d51a0ad3905da2b0ca7d7933cbe402ac6b10688b45c8983130c22dc8c1d7110"
+      },
+      {
+        "source": "https://website.omanpost.om/calculate-shipping-rate",
+        "observedAt": "2026-12-12 19:41:21.695028+00:00",
+        "sha256": "ebdce406cb91a091f305883cf1958e3334fd369878c79bab7e96520c4ee5b834"
+      },
+      {
+        "source": "https://website.omanpost.om/calculate-shipping-rate",
+        "observedAt": "2026-12-12 19:41:36.221108+00:00",
+        "sha256": "1a3250e756c627c0176cbe8c7c156b7b699ff1781149e812c00918254a8dc269"
+      },
+      {
+        "source": "https://website.omanpost.om/calculate-shipping-rate",
+        "observedAt": "2026-12-12 19:41:42.381253+00:00",
+        "sha256": "0f0729e8fb6db2d6f46150d140bad07f9ea8e5734d1e780596a2e7c9bed2e842"
+      }
+    ],
+    "replay": {
+      "currency": "OMR",
+      "domestic": {
+        "to": "OM",
+        "service": "plain",
+        "grams": 20,
+        "minor": 350,
+        "reference": "https://website.omanpost.om/rate-calculator"
+      },
+      "international": {
+        "to": "IN",
+        "service": "plain",
+        "grams": 20,
+        "minor": 1800,
+        "reference": "https://website.omanpost.om/rate-calculator"
+      }
+    }
+  },
+  "SA": {
+    "notes": "SPL Mail domestic schedule in English and Arabic, eleven gram thresholds and SAR 6 domestic registered supplement. SPL calculator 20 g domestic Mail confirms 9 + 6. International Mail (5637144797) and International Registered Mail (5637144799) are explicitly named outbound letter products in the operator product catalogue. International estimates limited to checked destinations at 16 × 11 × 0.2 cm and ≤20 g, with 1, 10 and 20 g probes: first chargeable weight 0.010 kg volumetric, then 0.010 and 0.020 kg actual. 20 g is our evidence cap, not necessarily a tariff boundary. Registered is the full quote, not domestic +6, nor an inferred international supplement. CN held after inconsistent ordinary estimates. No inference of air, acceptance or postcard pricing.",
+    "documents": [
+      {
+        "source": "https://splonline.com.sa/en/mail/",
+        "observedAt": "2026-12-12 19:39:02.722730+00:00",
+        "sha256": "9241c0753172e770e232d07907a2f76e35d802caea5bf51c86da4d893fd0150a"
+      },
+      {
+        "source": "https://splonline.com.sa/ar/mail/",
+        "observedAt": "2026-12-12 19:39:03.569039+00:00",
+        "sha256": "dc5f53b723c02f1b054d02aeee9d2e6d2c0f7b1ee6a2c6cc9f532da19ac3e60f"
+      },
+      {
+        "source": "https://splonline.com.sa/en/price-calculator/",
+        "observedAt": "2026-12-12 19:39:03.295442+00:00",
+        "sha256": "c33382ec29707aa539324987fa1d6b88fbc5b09af3d6524349d707eb11377d7c"
+      },
+      {
+        "source": "https://splonline.com.sa/dist/js/price-calculator.min.js",
+        "observedAt": "2026-12-12 19:39:35.511591+00:00",
+        "sha256": "4cb36bb17c2ab5f79d3de39f0f3e54f053216b3d939d2131c0ca81f3eb5572be"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/tools/GetReleasedProducts",
+        "observedAt": "2026-12-12 19:39:03.001255+00:00",
+        "sha256": "b05b97fcbfb532758a39ad099884efed34be3a3738dea7caba982361e16185de"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/tools/GetAddressCountryRegions?language=en",
+        "observedAt": "2026-12-12 19:39:02.694530+00:00",
+        "sha256": "cc600bf18aa32fb01de6aa12c6da005f620497803b9655592d293ede93f7533d"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/CalculateChargeableWeight",
+        "observedAt": "2026-12-12 19:39:51.003413+00:00",
+        "sha256": "3a4a887a51c9bb144539f0b3a159f123992057e36966842ed98be986a9b698a5"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/GetActivePrices",
+        "observedAt": "2026-12-12 19:39:56.292169+00:00",
+        "sha256": "f301b875b9e84801dae62d803e9614a5cc310937ee15ddc142490ee78f2fcf17"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/CalculateChargeableWeight",
+        "observedAt": "2026-12-12 19:40:07.316420+00:00",
+        "sha256": "8a9c4b1456d0c389640161c67683567aedda2724a0be039d2a05976266e02243"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/GetActivePrices",
+        "observedAt": "2026-12-12 19:40:14.342426+00:00",
+        "sha256": "8db22b0c3102978a892ac10611d522e13e578563de70bd8ef1a693acf2f45d48"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/CalculateChargeableWeight",
+        "observedAt": "2026-12-12 19:40:26.338353+00:00",
+        "sha256": "28666798f5691d386c4fcc55b932414f2f137865c3e1ea69736efef53d69c9b5"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/GetActivePrices",
+        "observedAt": "2026-12-12 19:40:39.740215+00:00",
+        "sha256": "8db22b0c3102978a892ac10611d522e13e578563de70bd8ef1a693acf2f45d48"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/CalculateChargeableWeight",
+        "observedAt": "2026-12-12 19:40:54.104092+00:00",
+        "sha256": "ba16cd6353909704f781ef540f3e1c691fec4e6db866a8cc607748efa2e820d2"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/GetActivePrices",
+        "observedAt": "2026-12-12 19:41:09.139662+00:00",
+        "sha256": "8db22b0c3102978a892ac10611d522e13e578563de70bd8ef1a693acf2f45d48"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/GetActivePrices",
+        "observedAt": "2026-12-12 19:41:59.843776+00:00",
+        "sha256": "c061750d2fa4b455434e039f3f4269fe816b9fad8821e60efe9f2b747654c7ab"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/GetActivePrices",
+        "observedAt": "2026-12-12 19:42:06.167441+00:00",
+        "sha256": "c061750d2fa4b455434e039f3f4269fe816b9fad8821e60efe9f2b747654c7ab"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/GetActivePrices",
+        "observedAt": "2026-12-12 19:42:20.920974+00:00",
+        "sha256": "c061750d2fa4b455434e039f3f4269fe816b9fad8821e60efe9f2b747654c7ab"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/GetActivePrices",
+        "observedAt": "2026-12-12 19:41:17.275228+00:00",
+        "sha256": "4101394adc1b875c4fbbfef2dfc876b3ad4c0213243c92055cec092ad3fd2b87"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/GetActivePrices",
+        "observedAt": "2026-12-12 19:41:30.815961+00:00",
+        "sha256": "4101394adc1b875c4fbbfef2dfc876b3ad4c0213243c92055cec092ad3fd2b87"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/GetActivePrices",
+        "observedAt": "2026-12-12 19:41:43.946626+00:00",
+        "sha256": "4101394adc1b875c4fbbfef2dfc876b3ad4c0213243c92055cec092ad3fd2b87"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/GetActivePrices",
+        "observedAt": "2026-12-12 19:42:32.854385+00:00",
+        "sha256": "c844ec084c36735ac7eac622fb70f96fa16e932ddde1111c70af4af510cf1f14"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/GetActivePrices",
+        "observedAt": "2026-12-12 19:42:47.988818+00:00",
+        "sha256": "c844ec084c36735ac7eac622fb70f96fa16e932ddde1111c70af4af510cf1f14"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/GetActivePrices",
+        "observedAt": "2026-12-12 19:42:57.055684+00:00",
+        "sha256": "c844ec084c36735ac7eac622fb70f96fa16e932ddde1111c70af4af510cf1f14"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/GetActivePrices",
+        "observedAt": "2026-12-12 19:43:12.218267+00:00",
+        "sha256": "8e16ff174f864df1f9fd556ee7fba96cf3d27b915a6e43cf5c87f29caf934395"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/GetActivePrices",
+        "observedAt": "2026-12-12 19:43:19.925675+00:00",
+        "sha256": "8e16ff174f864df1f9fd556ee7fba96cf3d27b915a6e43cf5c87f29caf934395"
+      },
+      {
+        "source": "https://splonline.com.sa/umbraco/api/Tools/GetActivePrices",
+        "observedAt": "2026-12-12 19:43:33.984025+00:00",
+        "sha256": "8e16ff174f864df1f9fd556ee7fba96cf3d27b915a6e43cf5c87f29caf934395"
+      }
+    ],
+    "replay": {
+      "currency": "SAR",
+      "domestic": {
+        "to": "SA",
+        "service": "plain",
+        "grams": 20,
+        "minor": 900,
+        "reference": "https://splonline.com.sa/en/mail/"
+      },
+      "international": {
+        "to": "SG",
+        "service": "plain",
+        "grams": 20,
+        "minor": 3900,
+        "reference": "https://splonline.com.sa/en/price-calculator/"
+      }
+    }
+  }
+}

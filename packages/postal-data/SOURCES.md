@@ -98,3 +98,8 @@ The expanded ordinary letter lists include 192 destinations matched against the 
 ## Additional operator tariffs · batch 4
 
 - [Operator schedules and limitations](../../docs/tariff-evidence/asia-caribbean-4-2026-12-13.json): BD, BH and DO. BH excludes the conflicting higher Zone D bracket; DO separates Ciudad and Interior.
+
+## Additional operator tariffs · batch 5
+
+- [HayPost tariff matrices and ARLIS statute](../../docs/tariff-evidence/armenia-2026-12-13.json): AM. Zones and exceptions are individually mapped; dashed service cells are unpriced.
+- [Qatar Post, Oman Post and Saudi SPL](../../docs/tariff-evidence/gcc-2026-12-13.json): QA, OM and SA. International estimates cover checked corridors and letter sizes only; unresolved services and destinations remain unpriced.

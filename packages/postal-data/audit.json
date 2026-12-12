@@ -353,6 +353,26 @@
       "date": "2026-12-13",
       "recheck": "2026-12-31",
       "digest": "2e7141f016b43d1383d65f117d3e3e56777d1d5f1cd6dd240e23f620a7a65058"
+    },
+    "AM": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "afd22a74872cef9ed241399914f8ad9e24c450fbbdc347ed1926cc172affa49c"
+    },
+    "QA": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "d4161841776a1aa476ae8e5c7b8e3a9ddb4c2150b4799ca2fb4f46bce2979f6e"
+    },
+    "OM": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "e7e940e1229608700fecd1bb3f854894a16dff33b8ceccfe5295e63dd8cd9c7a"
+    },
+    "SA": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "760b80474e3c4aebca38371775cf66e86f73984b40b6f56abc9b4f576fe2c5d5"
     }
   }
 }

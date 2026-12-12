@@ -1188,5 +1188,73 @@
       "minor": 16000,
       "reference": "https://inposdom.gob.do/servicios/correo-ordinario/"
     }
+  },
+  "AM": {
+    "currency": "AMD",
+    "domestic": {
+      "to": "AM",
+      "service": "registered",
+      "grams": 250,
+      "minor": 56000,
+      "reference": "https://www.arlis.am/hy/acts/185445"
+    },
+    "international": {
+      "to": "CA",
+      "service": "registered",
+      "grams": 1000,
+      "minor": 1610000,
+      "reference": "https://www.haypost.am/en/tariffs"
+    }
+  },
+  "QA": {
+    "currency": "QAR",
+    "domestic": {
+      "to": "QA",
+      "service": "plain",
+      "grams": 20,
+      "minor": 1500,
+      "reference": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/AllServices/QatarStandard"
+    },
+    "international": {
+      "to": "CN",
+      "service": "plain",
+      "grams": 20,
+      "minor": 1500,
+      "reference": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/AllServices/GlobalStandard"
+    }
+  },
+  "OM": {
+    "currency": "OMR",
+    "domestic": {
+      "to": "OM",
+      "service": "plain",
+      "grams": 20,
+      "minor": 350,
+      "reference": "https://website.omanpost.om/rate-calculator"
+    },
+    "international": {
+      "to": "IN",
+      "service": "plain",
+      "grams": 20,
+      "minor": 1800,
+      "reference": "https://website.omanpost.om/rate-calculator"
+    }
+  },
+  "SA": {
+    "currency": "SAR",
+    "domestic": {
+      "to": "SA",
+      "service": "plain",
+      "grams": 20,
+      "minor": 900,
+      "reference": "https://splonline.com.sa/en/mail/"
+    },
+    "international": {
+      "to": "SG",
+      "service": "plain",
+      "grams": 20,
+      "minor": 3900,
+      "reference": "https://splonline.com.sa/en/price-calculator/"
+    }
   }
 }

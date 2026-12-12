@@ -24315,5 +24315,883 @@
         "extraSource": "https://inposdom.gob.do/portal%20files/34/correo-certificado/3339/tarifas-correo-certificado.pdf#page=1"
       }
     ]
+  },
+  "AM": {
+    "code": "AM",
+    "operator": "HayPost CJSC",
+    "currency": "AMD",
+    "zone": "Asia/Yerevan",
+    "checked": "2026-12-13",
+    "validFrom": "2026-12-12",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.arlis.am/hy/acts/185445",
+    "international": "https://www.haypost.am/en/tariffs",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Letters · Ordinary items",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            100,
+            32000
+          ],
+          [
+            250,
+            50000
+          ],
+          [
+            500,
+            80000
+          ],
+          [
+            1000,
+            135000
+          ],
+          [
+            2000,
+            195000
+          ]
+        ],
+        "card": 32000,
+        "cardMaxGrams": 20,
+        "cardSource": "https://www.haypost.am/en/tariffs"
+      },
+      {
+        "to": "domestic",
+        "name": "Letters · Registered items",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            100,
+            38000
+          ],
+          [
+            250,
+            56000
+          ],
+          [
+            500,
+            86000
+          ],
+          [
+            1000,
+            141000
+          ],
+          [
+            2000,
+            201000
+          ]
+        ],
+        "card": 38000,
+        "cardMaxGrams": 20,
+        "cardSource": "https://www.haypost.am/en/tariffs"
+      },
+      {
+        "to": "BE AT BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE GB CH RS NO BA AL ME IS AD MC VA LI SM MK BY GE KG MD TJ TM UZ",
+        "name": "Letters · Ordinary items · Standard",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            189000
+          ],
+          [
+            100,
+            389000
+          ],
+          [
+            250,
+            589000
+          ],
+          [
+            500,
+            989000
+          ],
+          [
+            1000,
+            1789000
+          ],
+          [
+            2000,
+            2880000
+          ]
+        ],
+        "card": 40000,
+        "cardMaxGrams": 20
+      },
+      {
+        "to": "BE AT BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE GB CH RS NO BA AL ME IS AD MC VA LI SM MK BY GE KG MD TJ TM UZ",
+        "name": "Letters · Registered items · Standard",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            319000
+          ],
+          [
+            100,
+            519000
+          ],
+          [
+            250,
+            719000
+          ],
+          [
+            500,
+            1119000
+          ],
+          [
+            1000,
+            1919000
+          ],
+          [
+            2000,
+            3010000
+          ]
+        ],
+        "card": 185000,
+        "cardMaxGrams": 20
+      },
+      {
+        "to": "CA",
+        "name": "Letters · Ordinary items · Standard",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            189000
+          ],
+          [
+            100,
+            289000
+          ],
+          [
+            250,
+            489000
+          ],
+          [
+            500,
+            880000
+          ],
+          [
+            1000,
+            1380000
+          ],
+          [
+            2000,
+            2880000
+          ]
+        ],
+        "card": 40000,
+        "cardMaxGrams": 20
+      },
+      {
+        "to": "CA",
+        "name": "Letters · Registered items · Standard",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            319000
+          ],
+          [
+            100,
+            419000
+          ],
+          [
+            250,
+            619000
+          ],
+          [
+            500,
+            1010000
+          ],
+          [
+            1000,
+            1610000
+          ],
+          [
+            2000,
+            3010000
+          ]
+        ],
+        "card": 185000,
+        "cardMaxGrams": 20
+      },
+      {
+        "to": "US",
+        "name": "Letters · Ordinary items · Standard",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            189000
+          ],
+          [
+            100,
+            289000
+          ],
+          [
+            250,
+            489000
+          ],
+          [
+            500,
+            880000
+          ],
+          [
+            1000,
+            1380000
+          ],
+          [
+            2000,
+            2880000
+          ]
+        ],
+        "card": 40000,
+        "cardMaxGrams": 20
+      },
+      {
+        "to": "US",
+        "name": "Letters · Registered items · Standard",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            319000
+          ],
+          [
+            100,
+            419000
+          ],
+          [
+            250,
+            619000
+          ],
+          [
+            500,
+            1010000
+          ],
+          [
+            1000,
+            1510000
+          ],
+          [
+            2000,
+            3010000
+          ]
+        ],
+        "card": 185000,
+        "cardMaxGrams": 20
+      },
+      {
+        "to": "FJ PF GU HK IN ID JP KI MO MY MV MH FM MN MM NR NP NC NU MP PK PW PG PH WS SG SB LK TH TL TO TV VU VN AS BD BT BN KH CN CK TW KR",
+        "name": "Letters · Ordinary items · Standard",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            189000
+          ],
+          [
+            100,
+            389000
+          ],
+          [
+            250,
+            580000
+          ],
+          [
+            500,
+            1080000
+          ],
+          [
+            1000,
+            1980000
+          ],
+          [
+            2000,
+            3180000
+          ]
+        ],
+        "card": 40000,
+        "cardMaxGrams": 20
+      },
+      {
+        "to": "FJ PF GU HK IN ID JP KI MO MY MV MH FM MN MM NR NP NC NU MP PK PW PG PH WS SG SB LK TH TL TO TV VU VN AS BD BT BN KH CN CK TW KR",
+        "name": "Letters · Registered items · Standard",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            319000
+          ],
+          [
+            100,
+            519000
+          ],
+          [
+            250,
+            710000
+          ],
+          [
+            500,
+            1210000
+          ],
+          [
+            1000,
+            2110000
+          ],
+          [
+            2000,
+            3310000
+          ]
+        ],
+        "card": 185000,
+        "cardMaxGrams": 20
+      },
+      {
+        "to": "DZ BH EG IQ IL JO KW LB LY MA OM QA SA TN AE ET TR",
+        "name": "Letters · Ordinary items · Standard",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            189000
+          ],
+          [
+            100,
+            389000
+          ],
+          [
+            250,
+            680000
+          ],
+          [
+            500,
+            880000
+          ],
+          [
+            1000,
+            1880000
+          ],
+          [
+            2000,
+            2880000
+          ]
+        ],
+        "card": 40000,
+        "cardMaxGrams": 20
+      },
+      {
+        "to": "DZ BH EG IQ IL JO KW LB LY MA OM QA SA TN AE ET TR",
+        "name": "Letters · Registered items · Standard",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            319000
+          ],
+          [
+            100,
+            519000
+          ],
+          [
+            250,
+            810000
+          ],
+          [
+            500,
+            1010000
+          ],
+          [
+            1000,
+            2010000
+          ],
+          [
+            2000,
+            3010000
+          ]
+        ],
+        "card": 185000,
+        "cardMaxGrams": 20
+      },
+      {
+        "to": "MX NI PA AR BO BR CL CO EC GF PY PE SR UY VE AG AW BS BB KY CU DO GD JM MQ PR BL KN VC TT BZ CR HN BM LC AO BJ BW BF BI CM CV CF TD KM CD CG GQ ER GA GM GH GN GW KE LS MG MW ML MR MU MZ NA NE NG RW ST SN SC ZA SZ TZ UG ZM ZW AU NZ",
+        "name": "Letters · Ordinary items · Standard",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            189000
+          ],
+          [
+            100,
+            389000
+          ],
+          [
+            250,
+            580000
+          ],
+          [
+            500,
+            980000
+          ],
+          [
+            1000,
+            1610000
+          ],
+          [
+            2000,
+            2880000
+          ]
+        ],
+        "card": 40000,
+        "cardMaxGrams": 20
+      },
+      {
+        "to": "MX NI PA AR BO BR CL CO EC GF PY PE SR UY VE AG AW BS BB KY CU DO GD JM MQ PR BL KN VC TT BZ CR HN BM LC AO BJ BW BF BI CM CV CF TD KM CD CG GQ ER GA GM GH GN GW KE LS MG MW ML MR MU MZ NA NE NG RW ST SN SC ZA SZ TZ UG ZM ZW AU NZ",
+        "name": "Letters · Registered items · Standard",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            319000
+          ],
+          [
+            100,
+            519000
+          ],
+          [
+            250,
+            710000
+          ],
+          [
+            500,
+            1110000
+          ],
+          [
+            1000,
+            1740000
+          ],
+          [
+            2000,
+            3010000
+          ]
+        ],
+        "card": 185000,
+        "cardMaxGrams": 20
+      },
+      {
+        "to": "RU",
+        "name": "Letters · Ordinary items · Standard",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            160000
+          ],
+          [
+            100,
+            260000
+          ],
+          [
+            250,
+            430000
+          ],
+          [
+            500,
+            720000
+          ],
+          [
+            1000,
+            1250000
+          ],
+          [
+            2000,
+            2210000
+          ]
+        ],
+        "card": 40000,
+        "cardMaxGrams": 20
+      },
+      {
+        "to": "RU",
+        "name": "Letters · Registered items · Standard",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            290000
+          ],
+          [
+            100,
+            390000
+          ],
+          [
+            250,
+            560000
+          ],
+          [
+            500,
+            850000
+          ],
+          [
+            1000,
+            1380000
+          ],
+          [
+            2000,
+            2340000
+          ]
+        ],
+        "card": 185000,
+        "cardMaxGrams": 20
+      }
+    ]
+  },
+  "QA": {
+    "code": "QA",
+    "currency": "QAR",
+    "zone": "Asia/Qatar",
+    "operator": "Qatar Post",
+    "checked": "2026-12-13",
+    "domestic": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/AllServices/QatarStandard",
+    "international": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/AllServices/GlobalStandard",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Qatar Standard · Letter",
+        "bands": [
+          [
+            20,
+            1500
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "domestic",
+        "name": "Qatar Standard · Letter · Registered",
+        "bands": [
+          [
+            20,
+            1500
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 1000,
+        "extraSource": "https://web.qatarpost.qa/QPOSTWEBSANDOOQI/AllServices/QatarStandard"
+      },
+      {
+        "to": "CN DE IN JP MY SG US",
+        "name": "Global Standard · Letter",
+        "bands": [
+          [
+            20,
+            1500
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "CN DE IN JP MY SG US",
+        "name": "Global Standard · Letter · Registered",
+        "bands": [
+          [
+            20,
+            1500
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 1000,
+        "extraSource": "https://qatarpost.qa/FAQ"
+      }
+    ]
+  },
+  "OM": {
+    "code": "OM",
+    "currency": "OMR",
+    "zone": "Asia/Muscat",
+    "operator": "Oman Post",
+    "checked": "2026-12-13",
+    "domestic": "https://website.omanpost.om/rate-calculator",
+    "international": "https://website.omanpost.om/mailing-services",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Ordinary Letter Domestic",
+        "bands": [
+          [
+            20,
+            350
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://website.omanpost.om/rate-calculator",
+        "format": "16 × 11 × 0.2 cm"
+      },
+      {
+        "to": "domestic",
+        "name": "Registered Mail Domestic",
+        "bands": [
+          [
+            20,
+            1050
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://website.omanpost.om/rate-calculator",
+        "format": "16 × 11 × 0.2 cm"
+      },
+      {
+        "to": "IN",
+        "name": "Ordinary Letter International",
+        "bands": [
+          [
+            20,
+            1800
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://website.omanpost.om/rate-calculator",
+        "format": "16 × 11 × 0.2 cm"
+      },
+      {
+        "to": "IN",
+        "name": "Registered Mail",
+        "bands": [
+          [
+            20,
+            3400
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://website.omanpost.om/rate-calculator",
+        "format": "16 × 11 × 0.2 cm"
+      },
+      {
+        "to": "CN SG",
+        "name": "Ordinary Letter International",
+        "bands": [
+          [
+            20,
+            2200
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://website.omanpost.om/rate-calculator",
+        "format": "16 × 11 × 0.2 cm"
+      },
+      {
+        "to": "CN SG",
+        "name": "Registered Mail",
+        "bands": [
+          [
+            20,
+            4000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://website.omanpost.om/rate-calculator",
+        "format": "16 × 11 × 0.2 cm"
+      }
+    ]
+  },
+  "SA": {
+    "code": "SA",
+    "currency": "SAR",
+    "zone": "Asia/Riyadh",
+    "operator": "Saudi Post | SPL",
+    "checked": "2026-12-13",
+    "domestic": "https://splonline.com.sa/en/mail/",
+    "international": "https://splonline.com.sa/en/price-calculator/",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Domestic Mail",
+        "bands": [
+          [
+            20,
+            900
+          ],
+          [
+            35,
+            900
+          ],
+          [
+            75,
+            1400
+          ],
+          [
+            175,
+            1800
+          ],
+          [
+            250,
+            1800
+          ],
+          [
+            375,
+            2300
+          ],
+          [
+            500,
+            2300
+          ],
+          [
+            750,
+            3300
+          ],
+          [
+            1000,
+            3300
+          ],
+          [
+            1500,
+            3300
+          ],
+          [
+            2000,
+            3300
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "domestic",
+        "name": "Domestic Mail · Registered",
+        "bands": [
+          [
+            20,
+            900
+          ],
+          [
+            35,
+            900
+          ],
+          [
+            75,
+            1400
+          ],
+          [
+            175,
+            1800
+          ],
+          [
+            250,
+            1800
+          ],
+          [
+            375,
+            2300
+          ],
+          [
+            500,
+            2300
+          ],
+          [
+            750,
+            3300
+          ],
+          [
+            1000,
+            3300
+          ],
+          [
+            1500,
+            3300
+          ],
+          [
+            2000,
+            3300
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 600,
+        "extraSource": "https://splonline.com.sa/en/mail/"
+      },
+      {
+        "to": "IN MY SG US",
+        "name": "International Mail",
+        "bands": [
+          [
+            20,
+            3900
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "format": "16 × 11 × 0.2 cm"
+      },
+      {
+        "to": "IN MY SG US",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            4800
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "format": "16 × 11 × 0.2 cm"
+      },
+      {
+        "to": "JP",
+        "name": "International Mail",
+        "bands": [
+          [
+            20,
+            4100
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "format": "16 × 11 × 0.2 cm"
+      },
+      {
+        "to": "JP",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            5000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "format": "16 × 11 × 0.2 cm"
+      }
+    ]
   }
 }
