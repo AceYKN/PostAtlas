@@ -1,0 +1,529 @@
+{
+  "JP": {
+    "currency": "JPY",
+    "domestic": {
+      "to": "JP",
+      "service": "plain",
+      "grams": 50,
+      "minor": 110,
+      "reference": "https://www.post.japanpost.jp/service/send/domestic/list/"
+    },
+    "international": {
+      "to": "DE",
+      "service": "air",
+      "grams": 25,
+      "minor": 140,
+      "reference": "https://www.post.japanpost.jp/send/oversea/charge/list-normal/zone3.html"
+    }
+  },
+  "DE": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "DE",
+      "service": "plain",
+      "grams": 20,
+      "minor": 95,
+      "reference": "https://www.deutschepost.de/de/b/briefe-in-deutschland.html?t=109915f9303b7f6df405a004b275ccb9"
+    },
+    "international": {
+      "to": "JP",
+      "service": "plain",
+      "grams": 20,
+      "minor": 125,
+      "reference": "https://www.deutschepost.de/dam/jcr%3A1a8261fe-c1cd-4858-85cc-194873d176da/dp-preisblatt-brief-international-2026.pdf#page=1"
+    }
+  },
+  "GB": {
+    "currency": "GBP",
+    "domestic": {
+      "to": "GB",
+      "service": "first",
+      "grams": 100,
+      "minor": 180,
+      "reference": "https://www.royalmail.com/current-postage-prices"
+    },
+    "international": {
+      "to": "DE",
+      "service": "standard",
+      "grams": 100,
+      "minor": 360,
+      "reference": "https://www.royalmail.com/current-postage-prices"
+    }
+  },
+  "US": {
+    "currency": "USD",
+    "domestic": {
+      "to": "US",
+      "service": "plain",
+      "grams": 28,
+      "minor": 82,
+      "reference": "https://pe.usps.com/cpim/ftp/manuals/dmm300/notice123.pdf#page=6"
+    },
+    "international": {
+      "to": "DE",
+      "service": "plain",
+      "grams": 28,
+      "minor": 175,
+      "reference": "https://pe.usps.com/text/DMM300/Notice123.htm?c=DMM%7CQSG&h=Notice%2B123&p=1&q=notice+123&s=R&t=H"
+    }
+  },
+  "CA": {
+    "currency": "CAD",
+    "domestic": {
+      "to": "CA",
+      "service": "plain",
+      "grams": 30,
+      "minor": 144,
+      "reference": "https://www.canadapost-postescanada.ca/cpc/en/personal/stamp-prices.page"
+    },
+    "international": {
+      "to": "JP",
+      "service": "plain",
+      "grams": 30,
+      "minor": 365,
+      "reference": "https://www.canadapost-postescanada.ca/cpc/en/personal/stamp-prices.page"
+    }
+  },
+  "AU": {
+    "currency": "AUD",
+    "domestic": {
+      "to": "AU",
+      "service": "plain",
+      "grams": 250,
+      "minor": 185,
+      "reference": "https://auspost.com.au/disruptions-and-updates/pricing-updates/bpr-letter-pricing-update"
+    },
+    "international": {
+      "to": "NZ",
+      "service": "air",
+      "grams": 20,
+      "minor": 345,
+      "reference": "https://auspost.com.au/disruptions-and-updates/pricing-updates/apr-pricing-update-2026"
+    }
+  },
+  "NZ": {
+    "currency": "NZD",
+    "domestic": {
+      "to": "NZ",
+      "service": "plain",
+      "grams": 500,
+      "minor": 360,
+      "reference": "https://www.nzpost.co.nz/personal/sending-within-nz/letters-documents/kiwistamp-postage-stamp"
+    },
+    "international": {
+      "to": "AU",
+      "service": "plain",
+      "grams": 100,
+      "minor": 420,
+      "reference": "https://www.nzpost.co.nz/about-us/international-may-2026"
+    }
+  },
+  "FR": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "FR",
+      "service": "plain",
+      "grams": 20,
+      "minor": 152,
+      "reference": "https://www.laposte.fr/tarif-lettre-verte"
+    },
+    "international": {
+      "to": "US",
+      "service": "plain",
+      "grams": 20,
+      "minor": 202,
+      "reference": "https://www.laposte.fr/tarifs-postaux-courrier-lettres-timbres"
+    }
+  },
+  "BE": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "BE",
+      "service": "plain",
+      "grams": 50,
+      "minor": 163,
+      "reference": "https://www.bpost.be/sites/default/files/pricing/2026/Praktische_gids_voor_particuliere_zendingen_2026_FR.pdf#page=9"
+    },
+    "international": {
+      "to": "FR",
+      "service": "plain",
+      "grams": 50,
+      "minor": 307,
+      "reference": "https://www.bpost.be/sites/default/files/pricing/2026/Praktische_gids_voor_particuliere_zendingen_2026_FR.pdf#page=19"
+    }
+  },
+  "FI": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "FI",
+      "service": "plain",
+      "grams": 50,
+      "minor": 300,
+      "reference": "https://www.posti.fi/en/sending/letters-and-postcards/letter-price-lists"
+    },
+    "international": {
+      "to": "DE",
+      "service": "priority",
+      "grams": 20,
+      "minor": 335,
+      "reference": "https://www.posti.fi/en/sending/letters-and-postcards/letter-price-lists"
+    }
+  },
+  "NO": {
+    "currency": "NOK",
+    "domestic": {
+      "to": "NO",
+      "service": "plain",
+      "grams": 20,
+      "minor": 2800,
+      "reference": "https://www.posten.no/priser/utskriftsvennlige-prislister-2026/Priser-post-betalt-med-frimerker_01022026.pdf#page=1"
+    },
+    "international": {
+      "to": "DE",
+      "service": "plain",
+      "grams": 20,
+      "minor": 3700,
+      "reference": "https://www.posten.no/priser/utskriftsvennlige-prislister-2026/Priser-post-betalt-med-frimerker_01022026.pdf#page=1"
+    }
+  },
+  "NL": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "NL",
+      "service": "plain",
+      "grams": 20,
+      "minor": 140,
+      "reference": "https://www.postnl.nl/api/assets/blt43aa441bfc1e29f2/blt90874f5ca0857405/def-tarievenfolder-2026.pdf#page=2"
+    },
+    "international": {
+      "to": "US",
+      "service": "plain",
+      "grams": 20,
+      "minor": 211,
+      "reference": "https://www.postnl.nl/api/assets/blt43aa441bfc1e29f2/blt5e65605bca8690e0/tarievenboekje-12-juli-2026.pdf#page=6"
+    }
+  },
+  "CH": {
+    "currency": "CHF",
+    "domestic": {
+      "to": "CH",
+      "service": "plain",
+      "grams": 100,
+      "minor": 120,
+      "reference": "https://www.post.ch/fr/expedier-des-lettres/lettres-suisse/lettre-en-courrier-a"
+    },
+    "international": {
+      "to": "FR",
+      "service": "plain",
+      "grams": 20,
+      "minor": 190,
+      "reference": "https://www.post.ch/fr/expedier-des-lettres/documents-international/documents-international?shortcut=documents-international"
+    }
+  },
+  "IE": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "IE",
+      "service": "plain",
+      "grams": 100,
+      "minor": 185,
+      "reference": "https://www.anpost.com/getmedia/ac38dfd2-ff56-4920-a16c-3d5e1a7beab1/Bilingual-Postal-Rates-Feb2026.pdf#page=1"
+    },
+    "international": {
+      "to": "FR",
+      "service": "plain",
+      "grams": 100,
+      "minor": 350,
+      "reference": "https://www.anpost.com/getmedia/ac38dfd2-ff56-4920-a16c-3d5e1a7beab1/Bilingual-Postal-Rates-Feb2026.pdf#page=1"
+    }
+  },
+  "SE": {
+    "currency": "SEK",
+    "domestic": {
+      "to": "SE",
+      "service": "plain",
+      "grams": 50,
+      "minor": 2200,
+      "reference": "https://www.postnord.se/om-oss/nyheter-press-och-artiklar/priser-och-villkor/nya-priser-och-villkor-januari-2026/"
+    },
+    "international": {
+      "to": "DE",
+      "service": "plain",
+      "grams": 50,
+      "minor": 4400,
+      "reference": "https://www.postnord.se/om-oss/nyheter-press-och-artiklar/priser-och-villkor/nya-priser-och-villkor-januari-2026/"
+    }
+  },
+  "SG": {
+    "currency": "SGD",
+    "domestic": {
+      "to": "SG",
+      "service": "plain",
+      "grams": 500,
+      "minor": 62,
+      "reference": "https://www.singpost.com/delivery-rates"
+    },
+    "international": {
+      "to": "JP",
+      "service": "air",
+      "grams": 20,
+      "minor": 155,
+      "reference": "https://www.singpost.com/dam/files/documents/2026-01/Delivery_Rates_and_Mailing_Guidelines_V202601_for_website.pdf#page=3"
+    }
+  },
+  "AT": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "AT",
+      "service": "plain",
+      "grams": 20,
+      "minor": 100,
+      "reference": "https://www.post.at/p/c/tarife-brief-und-paket"
+    },
+    "international": {
+      "to": "DE",
+      "service": "priority",
+      "grams": 20,
+      "minor": 145,
+      "reference": "https://www.post.at/p/c/tarife-brief-und-paket"
+    }
+  },
+  "LU": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "LU",
+      "service": "plain",
+      "grams": 50,
+      "minor": 120,
+      "reference": "https://www.post.lu/documents/20125/2560773/post-courrier-colis-telechargements-Liste-de-prix.pdf/de6d664e-a27c-be81-0db4-5e4ed16d425a?t=1727339949299#page=2"
+    },
+    "international": {
+      "to": "FR",
+      "service": "plain",
+      "grams": 50,
+      "minor": 170,
+      "reference": "https://www.post.lu/documents/20125/2560773/post-courrier-colis-telechargements-Liste-de-prix.pdf/de6d664e-a27c-be81-0db4-5e4ed16d425a?t=1727339949299#page=2"
+    }
+  },
+  "GG": {
+    "currency": "GBP",
+    "domestic": {
+      "to": "GG",
+      "service": "plain",
+      "grams": 100,
+      "minor": 75,
+      "reference": "https://www.guernseypost.com/letters"
+    },
+    "international": {
+      "to": "FR",
+      "service": "plain",
+      "grams": 100,
+      "minor": 296,
+      "reference": "https://www.guernseypost.com/letters"
+    }
+  },
+  "JE": {
+    "currency": "GBP",
+    "domestic": {
+      "to": "JE",
+      "service": "plain",
+      "grams": 100,
+      "minor": 82,
+      "reference": "https://jerseypost.com/letters-and-parcels/sending/letters/"
+    },
+    "international": {
+      "to": "DE",
+      "service": "plain",
+      "grams": 100,
+      "minor": 235,
+      "reference": "https://jerseypost.com/letters-and-parcels/sending/letters/"
+    }
+  },
+  "ES": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "ES",
+      "service": "plain",
+      "grams": 20,
+      "minor": 96,
+      "reference": "https://www.market.correos.es/category/sellos-para-enviar?intl=home_card4_sellos"
+    },
+    "international": {
+      "to": "US",
+      "service": "plain",
+      "grams": 20,
+      "minor": 265,
+      "reference": "https://www.market.correos.es/category/sellos-para-enviar?intl=home_card4_sellos"
+    }
+  },
+  "TW": {
+    "currency": "TWD",
+    "domestic": {
+      "to": "TW",
+      "service": "plain",
+      "grams": 20,
+      "minor": 800,
+      "reference": "https://www.post.gov.tw/post/APP/a_mail/index.jsp?ID=12102"
+    },
+    "international": {
+      "to": "JP",
+      "service": "air",
+      "grams": 10,
+      "minor": 1300,
+      "reference": "https://www.post.gov.tw/post/internet/Postal/index.jsp?ID=2020204&sectioninfo=5096607"
+    }
+  },
+  "CN": {
+    "currency": "CNY",
+    "domestic": {
+      "to": "CN",
+      "service": "otherLetter",
+      "grams": 20,
+      "minor": 120,
+      "reference": "https://www.spb.gov.cn/gjyzj/c200092/201612/da9c512599244df1a273b2174d420f4a.shtml"
+    },
+    "international": {
+      "to": "JP",
+      "service": "air",
+      "grams": 20,
+      "minor": 500,
+      "reference": "https://www.chinapost.com.cn/cn/report/1910/11959-1.htm"
+    }
+  },
+  "CZ": {
+    "currency": "CZK",
+    "domestic": {
+      "to": "CZ",
+      "service": "economy",
+      "grams": 50,
+      "minor": 3100,
+      "reference": "https://www.ceskaposta.cz/documents/d/guest/kompletni-cenik-pdf#page=49"
+    },
+    "international": {
+      "to": "DE",
+      "service": "plain",
+      "grams": 50,
+      "minor": 4800,
+      "reference": "https://www.ceskaposta.cz/documents/d/guest/kompletni-cenik-pdf#page=49"
+    }
+  },
+  "SK": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "SK",
+      "service": "second",
+      "grams": 50,
+      "minor": 140,
+      "reference": "https://www.posta.sk/files/693fdc87578bb5d18da18ba6/cennik-vnutrostatneho-styku-od-1.-1.-2026.pdf#page=28"
+    },
+    "international": {
+      "to": "CZ",
+      "service": "plain",
+      "grams": 50,
+      "minor": 250,
+      "reference": "https://www.posta.sk/files/693fdc93578bb5d18da18bad/cennik-medzinarodneho-styku-od-1.-1.-2026.pdf#page=4"
+    }
+  },
+  "PT": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "PT",
+      "service": "plain",
+      "grams": 20,
+      "minor": 73,
+      "reference": "https://www.ctt.pt/contentAsset/raw-data/7e40d86e-5bf6-46b2-8d7e-b7a1e40d6294/file/92eaf147-8f99-40ab-a655-1b9cbdffa2c0/export/tarifario_2025_revisto.pdf#page=3"
+    },
+    "international": {
+      "to": "ES",
+      "service": "plain",
+      "grams": 20,
+      "minor": 130,
+      "reference": "https://www.ctt.pt/contentAsset/raw-data/67a2c94d-1224-450d-8c9a-c62269cb1717/file/67fdc0bf-48ec-4ee2-affa-d610150215e9/export/tarifario_2026_MSV4_16_01.pdf#page=12"
+    }
+  },
+  "IS": {
+    "currency": "ISK",
+    "domestic": {
+      "to": "IS",
+      "service": "plain",
+      "grams": 50,
+      "minor": 365,
+      "reference": "https://posturinn.is/frettir/almennar-frettir/2026/breytingar-a-verdskra-1-agust/"
+    },
+    "international": {
+      "to": "GB",
+      "service": "plain",
+      "grams": 50,
+      "minor": 435,
+      "reference": "https://posturinn.is/frettir/almennar-frettir/2026/breytingar-a-verdskra-1-agust/"
+    }
+  },
+  "SI": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "SI",
+      "service": "plain",
+      "grams": 50,
+      "minor": 130,
+      "reference": "https://www.posta.si/zasebno-site/Documents/Ceniki/Izvlecek-cenika-notranji-promet_2026.pdf#page=1"
+    },
+    "international": {
+      "to": "DE",
+      "service": "plain",
+      "grams": 50,
+      "minor": 221,
+      "reference": "https://www.posta.si/zasebno-site/Documents/Ceniki/Izvlecek-cenika-mednarodni-promet_2026.pdf#page=1"
+    }
+  },
+  "IT": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "IT",
+      "service": "plain",
+      "grams": 20,
+      "minor": 130,
+      "reference": "https://www.poste.it/lettera/posta-ordinaria/"
+    },
+    "international": {
+      "to": "FR",
+      "service": "plain",
+      "grams": 20,
+      "minor": 135,
+      "reference": "https://www.poste.it/lettera/postamail-internazionale/?wt.ac=1473800405357"
+    }
+  },
+  "EE": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "EE",
+      "service": "plain",
+      "grams": 250,
+      "minor": 180,
+      "reference": "https://www.omniva.ee/wp-content/uploads/sites/7/2025/08/UUS-01.02.2026-hinnakiri-universaalse-postiteenuse-kiri-era-en-2026-1.pdf#page=1"
+    },
+    "international": {
+      "to": "FI",
+      "service": "plain",
+      "grams": 250,
+      "minor": 390,
+      "reference": "https://www.omniva.ee/wp-content/uploads/sites/7/2025/08/UUS-01.02.2026-hinnakiri-universaalse-postiteenuse-kiri-era-en-2026-1.pdf#page=2"
+    }
+  },
+  "HK": {
+    "currency": "HKD",
+    "domestic": {
+      "to": "HK",
+      "service": "plain",
+      "grams": 30,
+      "minor": 240,
+      "reference": "https://gia.info.gov.hk/general/202603/23/P2026032300246_536830_1_1774236463607.pdf#page=1"
+    },
+    "international": {
+      "to": "CN",
+      "service": "air",
+      "grams": 20,
+      "minor": 390,
+      "reference": "https://gia.info.gov.hk/general/202603/23/P2026032300246_536830_1_1774236463607.pdf#page=3"
+    }
+  }
+}

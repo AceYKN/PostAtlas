@@ -1,0 +1,162 @@
+{
+  "method": "Initial official-source transcription, separate numeric evidence comparison and route replay by Codex. No human sign-off implied.",
+  "availabilityDigest": "26561a8cc919bcf81dfa557702dc4a1843ec3aefb11809d56252b0054243600e",
+  "directoryDigest": "6e485a06411a53b244c05d41398789147e68e7de3ec0d561364b5c6ee8a9b5ee",
+  "origins": {
+    "US": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "639b0c34773e41d4b6daf3f0e986c93bdf513825f022af26d4e81ae865be8d20"
+    },
+    "CA": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "eb2c25724ba17d05e40d5f80c7155eb6499551b1f40015534175cb83d0e64b69"
+    },
+    "AU": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "80ce5140ba7c844c9a8c0982e0d513cbd70f2d93327c0fd95abd4fd922efdf8a"
+    },
+    "NZ": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "a26e229e9020f1c4d51de781f8addfa7664fbc925442fb1155f8282ea83da2a5"
+    },
+    "FR": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "9eae01036073c5af7268a2fa73203dcb33b47481c9fe438eb010a4b7b6f72dd0"
+    },
+    "BE": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "c7329546fd7a6b9cfc8ab843044e780b14a095cb6010c1618dce04465f815f14"
+    },
+    "FI": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "592475c81983864465aca536553ec611a68c3f5b663e0e249d60fe46fdb1bab1"
+    },
+    "NO": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "a33c8bc7d32b672c1a6447ee7876bf7895a019119c7a96c0b80170545d93d4bc"
+    },
+    "NL": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "9154a48b58910796ce2710b10fdbc907bf059b7219cdcc4ee10b60beac7a6f3d"
+    },
+    "CH": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "7bd52bebe20946f30a6ec6717bb78e738a6e9e2ac94bc40a3f838f572c82cc6c"
+    },
+    "IE": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "46dff9a236dbc32571df89a56547db3c164f493ac47733cdb9fada7d95e4fe94"
+    },
+    "SE": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "44a8c87379eb2e85e40e66ea13eedaedb3e391336149aaaae03e461622edb8ca"
+    },
+    "SG": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "d79c318efe3b4cc0b36da949c720e94d537386d6da306976387f20eb870bd7c4"
+    },
+    "AT": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "6ece9ef67a8d4141aef62ab9b5bbc8808b13f54bd914bc8012cfcb78f805d649"
+    },
+    "LU": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "dc97aa278c49cbfaba5f74cf085a6f16b5287cf6535cb1dccde8a1577b71f177"
+    },
+    "GG": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "74466058f087a89006077bc2dfbfdf32f28a3240b32f63efa50395ef992ff1e4"
+    },
+    "JE": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "bf3d4ad3341fbefbbff6dfa903e555a94dea585a466ebb4713c800bf1c563eab"
+    },
+    "ES": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "8385e0a4a4973fdc63b179f20c3006245163242e09fd6b9263b9f445df313696"
+    },
+    "TW": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "90b7274aa873b7f88b898df302be0e5f0542d460ef6bbd5bcb5fd08108a717d1"
+    },
+    "CN": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "65c37075a600ef4f9c486e504b5680d9c2d594e01358a638873ad2d4ae1c3423"
+    },
+    "CZ": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "2894e15c8f46582284e5645b38f0af05579e8812e9ba8d734e9d0208c4b0c00d"
+    },
+    "SK": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "0a133408394dc7c050e4e80598368656d860e858b7a99c1ac5a9db1a84b94735"
+    },
+    "PT": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "ef561ae9a4a54150b38f10d3ebe3254ac97a3e8c57239fb529472c7c2f89cc27"
+    },
+    "IS": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "587b741544f78230d94be981ff3f45779321c0405e2854a02ab51e175aae182b"
+    },
+    "SI": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "89dc55146210566812381d748fd3304f93d6bc589a35aa2f303ec05992d93bf0"
+    },
+    "IT": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "435636139acdd7287e7861edf40ede162af656298180b10c27434d2b04d9a9bd"
+    },
+    "EE": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "eaa4e25f150ad50e20a57619878ec9063a1b4d60b6d943f36870c10ba9345478"
+    },
+    "HK": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "0bd2634ec7906edeaf35ea238d99c6133a6f927307611d7d16cfb8d9942a3e4a"
+    },
+    "JP": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "e5dc67b1ea3097800a27a66b30fc914bd748256154afeea3ffe6d9f89299e1cc"
+    },
+    "DE": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "b1f03a7549d58b8bda5630f3084e5d609b400eacc71c03ed152341b19a34930d"
+    },
+    "GB": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "286a099e5cbb7576b04279d58fc4d33e358e4cab3a377dbc6b82b9ef3d598a31"
+    }
+  }
+}

@@ -1,40 +1,88 @@
-import { readFileSync, readdirSync } from 'node:fs'
+// The catalogue and the priced services have different inclusion rules. Read the
+// same files shipped to browsers and replay independently recorded price cases.
+import { readFileSync } from 'node:fs'
+import { spawnSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
+import isoCountries from 'i18n-iso-countries'
 const dir = new URL('../packages/postal-data/', import.meta.url)
 const read = (file) => JSON.parse(readFileSync(new URL(file, dir), 'utf8'))
-const areas = Object.keys(read('areas.json'))
-const operators = readdirSync(dir)
-  .filter((f) => /^[A-Z]{2}\.json$/.test(f))
-  .map(read)
-const reviewed = operators.filter(
-  (o) =>
-    o.review === 'reviewed' && areas.includes(o.code) && o.home?.startsWith('https://') && o.operator,
-)
-const coverage = new Set(reviewed.map((o) => o.code))
-const verified = new Set(
-  reviewed
-    .filter(
-      (o) =>
-        o.domestic &&
-        o.international &&
-        o.checks?.domestic &&
-        o.checks?.international &&
-        o.checks?.reviewer &&
-        o.checked &&
-        (!o.expiry || o.expiry >= new Date().toISOString().slice(0, 10)),
+const digest = (data) => createHash('sha256').update(JSON.stringify(data)).digest('hex')
+const iso = Object.keys(isoCountries.getAlpha2Codes()).filter((k) => k !== 'XK')
+const directory = read('directory.json')
+const samples = read('samples.json')
+const audit = read('audit.json')
+const report = process.argv.includes('--report')
+const now = new Date().toISOString().slice(0, 10)
+const live = (day) => typeof day === 'string' && day >= now
+const web = (url) => typeof url === 'string' && url.startsWith('https://')
+const tables = read('tariffs.json')
+for (const code of ['JP', 'DE', 'GB']) tables[code] = read(code + '.json')
+const covered = iso.filter((code) => {
+  const record = directory.entries[code]
+  if (!record) return false
+  const area = record.operator?.trim() || ['reserve', 'station', 'island'].includes(record.mode)
+  return (
+    area &&
+    (web(record.source) ||
+      (web(directory.register) &&
+        Number.isInteger(record.page) &&
+        record.page >= 1 &&
+        record.page <= 21))
+  )
+})
+const verified = Object.keys(tables).filter((code) => {
+  const book = tables[code],
+    fixture = samples[code],
+    review = audit.origins[code]
+  return (
+    iso.includes(code) &&
+    book.code === code &&
+    fixture &&
+    book.currency === fixture.currency &&
+    book.review !== 'conflict' &&
+    web(book.domestic) &&
+    web(book.international) &&
+    book.checked === review?.date &&
+    live(review?.recheck) &&
+    (!book.expiry || live(book.expiry)) &&
+    review?.digest === digest([book, fixture]) &&
+    fixture.domestic.to === code &&
+    fixture.international.to !== code &&
+    [fixture.domestic, fixture.international].every(
+      (c) =>
+        iso.includes(c.to) &&
+        web(c.reference) &&
+        c.grams > 0 &&
+        Number.isSafeInteger(c.minor) &&
+        c.minor > 0,
     )
-    .map((o) => o.code),
+  )
+})
+const eligible =
+  digest(read('availability.json')) === audit.availabilityDigest &&
+  verified.length === Object.keys(tables).length &&
+  iso.length >= 249 &&
+  covered.length === iso.length &&
+  digest(directory) === audit.directoryDigest &&
+  verified.length >= 30
+const tests = spawnSync(
+  process.execPath,
+  ['node_modules/vitest/vitest.mjs', 'run', 'tests/coverage.test.ts'],
+  { encoding: 'utf8', env: { ...process.env, VERIFY_RELEASE: 'yes' } },
 )
-const ok = areas.length >= 249 && areas.every((a) => coverage.has(a)) && verified.size >= 30
+const success = eligible && tests.status === 0
 console.log(
-  'Reviewed directory entries: ' +
-    coverage.size +
+  'Sourced postal areas: ' +
+    covered.length +
     '/' +
-    areas.length +
-    ' | Reviewed pricing origins: ' +
-    verified.size +
-    '/30',
+    iso.length +
+    ' · Audited tariff sets: ' +
+    verified.length +
+    ' (minimum 30)',
 )
-if (!ok) {
-  console.log('Preview only: publication blocked until the directory and tariff reviews are complete.')
-  if (!process.argv.includes('--report')) process.exitCode = 1
+console.log('Current domestic & international samples: ' + (tests.status === 0 ? 'passed' : 'failed'))
+if (!success) {
+  console.log('Publication blocked. Inspect the directory, current rates and review records.')
+  if (tests.status !== 0) console.error(tests.stdout, tests.stderr)
+  if (!report) process.exitCode = 1
 }

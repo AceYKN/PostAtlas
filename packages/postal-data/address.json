@@ -1,0 +1,833 @@
+{
+  "AF": {
+    "fmt": "%N%n%O%n%A%n%C%n%Z"
+  },
+  "AL": {
+    "fmt": "%N%n%O%n%A%n%Z%n%C"
+  },
+  "DZ": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "AS": {
+    "fmt": "%N%n%O%n%A%n%C %S %Z",
+    "require": "ACSZ",
+    "upper": "ACNOS"
+  },
+  "AD": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "AO": {},
+  "AI": {
+    "fmt": "%N%n%O%n%A%n%C%n%Z"
+  },
+  "AQ": {},
+  "AG": {
+    "require": "A"
+  },
+  "AR": {
+    "fmt": "%N%n%O%n%A%n%Z %C%n%S",
+    "upper": "ACZ"
+  },
+  "AM": {
+    "lfmt": "%N%n%O%n%A%n%Z%n%C%n%S",
+    "fmt": "%N%n%O%n%A%n%Z%n%C%n%S"
+  },
+  "AW": {},
+  "AU": {
+    "fmt": "%O%n%N%n%A%n%C %S %Z",
+    "require": "ACSZ",
+    "upper": "CS"
+  },
+  "AT": {
+    "fmt": "%O%n%N%n%A%n%Z %C",
+    "require": "ACZ"
+  },
+  "AZ": {
+    "fmt": "%N%n%O%n%A%nAZ %Z %C"
+  },
+  "BS": {
+    "fmt": "%N%n%O%n%A%n%C, %S"
+  },
+  "BH": {
+    "fmt": "%N%n%O%n%A%n%C %Z"
+  },
+  "BD": {
+    "fmt": "%N%n%O%n%A%n%C - %Z"
+  },
+  "BB": {
+    "fmt": "%N%n%O%n%A%n%C, %S %Z"
+  },
+  "BY": {
+    "fmt": "%O%n%N%n%A%n%Z, %C%n%S"
+  },
+  "BE": {
+    "fmt": "%O%n%N%n%A%n%Z %C",
+    "require": "ACZ"
+  },
+  "BZ": {},
+  "BJ": {
+    "upper": "AC"
+  },
+  "BM": {
+    "fmt": "%N%n%O%n%A%n%C %Z"
+  },
+  "BT": {
+    "fmt": "%N%n%O%n%A%n%C %Z"
+  },
+  "BO": {
+    "upper": "AC"
+  },
+  "BA": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "BW": {},
+  "BV": {},
+  "BR": {
+    "fmt": "%O%n%N%n%A%n%D%n%C-%S%n%Z",
+    "require": "ASCZ",
+    "upper": "CS"
+  },
+  "IO": {
+    "fmt": "%N%n%O%n%A%n%C%n%Z",
+    "require": "ACZ",
+    "upper": "CZ"
+  },
+  "BN": {
+    "fmt": "%N%n%O%n%A%n%C %Z"
+  },
+  "BG": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "BF": {
+    "fmt": "%N%n%O%n%A%n%C %X"
+  },
+  "BI": {},
+  "KH": {
+    "fmt": "%N%n%O%n%A%n%C %Z"
+  },
+  "CM": {},
+  "CA": {
+    "fmt": "%N%n%O%n%A%n%C %S %Z",
+    "require": "ACSZ",
+    "upper": "ACNOSZ"
+  },
+  "CV": {
+    "fmt": "%N%n%O%n%A%n%Z %C%n%S"
+  },
+  "KY": {
+    "fmt": "%N%n%O%n%A%n%S %Z",
+    "require": "AS"
+  },
+  "CF": {},
+  "TD": {},
+  "CL": {
+    "fmt": "%N%n%O%n%A%n%Z %C%n%S"
+  },
+  "CN": {
+    "lfmt": "%N%n%O%n%A%n%D%n%C%n%S, %Z",
+    "fmt": "%Z%n%S%C%D%n%A%n%O%n%N",
+    "require": "ACSZ",
+    "upper": "S"
+  },
+  "CX": {
+    "fmt": "%O%n%N%n%A%n%C %S %Z",
+    "upper": "CS"
+  },
+  "CC": {
+    "fmt": "%O%n%N%n%A%n%C %S %Z",
+    "upper": "CS"
+  },
+  "CO": {
+    "fmt": "%N%n%O%n%A%n%D%n%C, %S, %Z",
+    "require": "AS"
+  },
+  "KM": {
+    "upper": "AC"
+  },
+  "CG": {},
+  "CD": {},
+  "CK": {},
+  "CR": {
+    "fmt": "%N%n%O%n%A%n%S, %C%n%Z",
+    "require": "ACS"
+  },
+  "CI": {
+    "fmt": "%N%n%O%n%X %A %C %X"
+  },
+  "HR": {
+    "fmt": "%N%n%O%n%A%nHR-%Z %C"
+  },
+  "CU": {
+    "fmt": "%N%n%O%n%A%n%C %S%n%Z"
+  },
+  "CY": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "CZ": {
+    "fmt": "%N%n%O%n%A%n%Z %C",
+    "require": "ACZ"
+  },
+  "DK": {
+    "fmt": "%N%n%O%n%A%n%Z %C",
+    "require": "ACZ"
+  },
+  "DJ": {},
+  "DM": {},
+  "DO": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "EC": {
+    "fmt": "%N%n%O%n%A%n%Z%n%C",
+    "upper": "CZ"
+  },
+  "EG": {
+    "lfmt": "%N%n%O%n%A%n%C%n%S%n%Z",
+    "fmt": "%N%n%O%n%A%n%C%n%S%n%Z"
+  },
+  "SV": {
+    "fmt": "%N%n%O%n%A%n%Z-%C%n%S",
+    "require": "ACS",
+    "upper": "CSZ"
+  },
+  "GQ": {},
+  "ER": {},
+  "EE": {
+    "fmt": "%N%n%O%n%A%n%Z %C %S",
+    "require": "ACZ"
+  },
+  "ET": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "FK": {
+    "fmt": "%N%n%O%n%A%n%C%n%Z",
+    "require": "ACZ",
+    "upper": "CZ"
+  },
+  "FO": {
+    "fmt": "%N%n%O%n%A%nFO%Z %C"
+  },
+  "FJ": {},
+  "FI": {
+    "fmt": "%O%n%N%n%A%nFI-%Z %C",
+    "require": "ACZ"
+  },
+  "FR": {
+    "fmt": "%O%n%N%n%A%n%Z %C",
+    "require": "ACZ",
+    "upper": "CX"
+  },
+  "GF": {
+    "fmt": "%O%n%N%n%A%n%Z %C %X",
+    "require": "ACZ",
+    "upper": "ACX"
+  },
+  "PF": {
+    "fmt": "%N%n%O%n%A%n%Z %C %S",
+    "require": "ACSZ",
+    "upper": "CS"
+  },
+  "TF": {},
+  "GA": {},
+  "GM": {},
+  "GE": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "DE": {
+    "fmt": "%N%n%O%n%A%n%Z %C",
+    "require": "ACZ"
+  },
+  "GH": {},
+  "GI": {
+    "fmt": "%N%n%O%n%A%nGIBRALTAR%n%Z",
+    "require": "A"
+  },
+  "GR": {
+    "fmt": "%N%n%O%n%A%n%Z %C",
+    "require": "ACZ"
+  },
+  "GL": {
+    "fmt": "%N%n%O%n%A%n%Z %C",
+    "require": "ACZ"
+  },
+  "GD": {},
+  "GP": {
+    "fmt": "%O%n%N%n%A%n%Z %C %X",
+    "require": "ACZ",
+    "upper": "ACX"
+  },
+  "GU": {
+    "fmt": "%N%n%O%n%A%n%C %Z",
+    "require": "ACZ",
+    "upper": "ACNO"
+  },
+  "GT": {
+    "fmt": "%N%n%O%n%A%n%Z- %C"
+  },
+  "GN": {
+    "fmt": "%N%n%O%n%Z %A %C"
+  },
+  "GW": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "GY": {},
+  "HT": {
+    "fmt": "%N%n%O%n%A%nHT%Z %C"
+  },
+  "HM": {
+    "fmt": "%O%n%N%n%A%n%C %S %Z",
+    "upper": "CS"
+  },
+  "VA": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "HN": {
+    "fmt": "%N%n%O%n%A%n%C, %S%n%Z",
+    "require": "ACS"
+  },
+  "HK": {
+    "lfmt": "%N%n%O%n%A%n%C%n%S",
+    "fmt": "%S%n%C%n%A%n%O%n%N",
+    "require": "AS",
+    "upper": "S"
+  },
+  "HU": {
+    "fmt": "%N%n%O%n%C%n%A%n%Z",
+    "require": "ACZ",
+    "upper": "ACNO"
+  },
+  "IS": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "IN": {
+    "fmt": "%N%n%O%n%A%n%T%n%F%n%L%n%C %Z%n%S",
+    "require": "ACSZ"
+  },
+  "ID": {
+    "fmt": "%N%n%O%n%A%n%C%n%S %Z",
+    "require": "AS"
+  },
+  "IR": {
+    "fmt": "%O%n%N%n%S%n%C, %D%n%A%n%Z"
+  },
+  "IQ": {
+    "fmt": "%O%n%N%n%A%n%C, %S%n%Z",
+    "require": "ACS",
+    "upper": "CS"
+  },
+  "IE": {
+    "fmt": "%N%n%O%n%A%n%D%n%C%n%S%n%Z"
+  },
+  "IL": {
+    "fmt": "%N%n%O%n%A%n%C %Z"
+  },
+  "IT": {
+    "fmt": "%N%n%O%n%A%n%Z %C %S",
+    "require": "ACSZ",
+    "upper": "CS"
+  },
+  "JM": {
+    "fmt": "%N%n%O%n%A%n%C%n%S %X",
+    "require": "ACS"
+  },
+  "JP": {
+    "lfmt": "%N%n%O%n%A, %S%n%Z",
+    "fmt": "〒%Z%n%S%n%A%n%O%n%N",
+    "require": "ASZ",
+    "upper": "S"
+  },
+  "JO": {
+    "fmt": "%N%n%O%n%A%n%C %Z"
+  },
+  "KZ": {
+    "fmt": "%Z%n%S%n%C%n%A%n%O%n%N"
+  },
+  "KE": {
+    "fmt": "%N%n%O%n%A%n%C%n%Z"
+  },
+  "KI": {
+    "fmt": "%N%n%O%n%A%n%S%n%C",
+    "upper": "ACNOS"
+  },
+  "KP": {
+    "lfmt": "%N%n%O%n%A%n%C%n%S, %Z",
+    "fmt": "%Z%n%S%n%C%n%A%n%O%n%N"
+  },
+  "KR": {
+    "lfmt": "%N%n%O%n%A%n%D%n%C%n%S%n%Z",
+    "fmt": "%S %C%D%n%A%n%O%n%N%n%Z",
+    "require": "ACSZ",
+    "upper": "Z"
+  },
+  "KW": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "KG": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "LA": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "LV": {
+    "fmt": "%N%n%O%n%A%n%S%n%C, %Z",
+    "require": "ACZ"
+  },
+  "LB": {
+    "fmt": "%N%n%O%n%A%n%C %Z"
+  },
+  "LS": {
+    "fmt": "%N%n%O%n%A%n%C %Z"
+  },
+  "LR": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "LY": {},
+  "LI": {
+    "fmt": "%O%n%N%n%A%nFL-%Z %C",
+    "require": "ACZ"
+  },
+  "LT": {
+    "fmt": "%O%n%N%n%A%nLT-%Z %C %S",
+    "require": "ACZ"
+  },
+  "LU": {
+    "fmt": "%O%n%N%n%A%nL-%Z %C",
+    "require": "ACZ"
+  },
+  "MO": {
+    "lfmt": "%N%n%O%n%A",
+    "fmt": "%A%n%O%n%N",
+    "require": "A"
+  },
+  "MG": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "MW": {
+    "fmt": "%N%n%O%n%A%n%C %X"
+  },
+  "MY": {
+    "fmt": "%N%n%O%n%A%n%D%n%Z %C%n%S",
+    "require": "ACZ",
+    "upper": "CS"
+  },
+  "MV": {
+    "fmt": "%N%n%O%n%A%n%C %Z"
+  },
+  "ML": {},
+  "MT": {
+    "fmt": "%N%n%O%n%A%n%C %Z",
+    "upper": "CZ"
+  },
+  "MH": {
+    "fmt": "%N%n%O%n%A%n%C %S %Z",
+    "require": "ACSZ",
+    "upper": "ACNOS"
+  },
+  "MQ": {
+    "fmt": "%O%n%N%n%A%n%Z %C %X",
+    "require": "ACZ",
+    "upper": "ACX"
+  },
+  "MR": {
+    "upper": "AC"
+  },
+  "MU": {
+    "fmt": "%N%n%O%n%A%n%Z%n%C",
+    "upper": "CZ"
+  },
+  "YT": {
+    "fmt": "%O%n%N%n%A%n%Z %C %X",
+    "require": "ACZ",
+    "upper": "ACX"
+  },
+  "MX": {
+    "fmt": "%N%n%O%n%A%n%D%n%Z %C, %S",
+    "require": "ACSZ",
+    "upper": "CSZ"
+  },
+  "FM": {
+    "fmt": "%N%n%O%n%A%n%C %S %Z",
+    "require": "ACSZ",
+    "upper": "ACNOS"
+  },
+  "MD": {
+    "fmt": "%N%n%O%n%A%nMD-%Z %C"
+  },
+  "MC": {
+    "fmt": "%N%n%O%n%A%nMC-%Z %C %X"
+  },
+  "MN": {
+    "fmt": "%N%n%O%n%A%n%C%n%S %Z"
+  },
+  "MS": {},
+  "MA": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "MZ": {
+    "fmt": "%N%n%O%n%A%n%Z %C%S"
+  },
+  "MM": {
+    "fmt": "%N%n%O%n%A%n%C, %Z"
+  },
+  "NA": {
+    "fmt": "%N%n%O%n%A%n%C%n%Z"
+  },
+  "NR": {
+    "fmt": "%N%n%O%n%A%n%S",
+    "require": "AS"
+  },
+  "NP": {
+    "fmt": "%N%n%O%n%A%n%C %Z"
+  },
+  "NL": {
+    "fmt": "%O%n%N%n%A%n%Z %C",
+    "require": "ACZ"
+  },
+  "NC": {
+    "fmt": "%O%n%N%n%A%n%Z %C %X",
+    "require": "ACZ",
+    "upper": "ACX"
+  },
+  "NZ": {
+    "fmt": "%N%n%O%n%A%n%D%n%C %Z",
+    "require": "ACDZ"
+  },
+  "NI": {
+    "fmt": "%N%n%O%n%A%n%Z%n%C, %S",
+    "upper": "CS"
+  },
+  "NE": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "NG": {
+    "fmt": "%N%n%O%n%A%n%D%n%C %Z%n%S",
+    "upper": "CS"
+  },
+  "NU": {},
+  "NF": {
+    "fmt": "%O%n%N%n%A%n%C %S %Z",
+    "upper": "CS"
+  },
+  "MP": {
+    "fmt": "%N%n%O%n%A%n%C %S %Z",
+    "require": "ACSZ",
+    "upper": "ACNOS"
+  },
+  "MK": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "NO": {
+    "fmt": "%N%n%O%n%A%n%Z %C",
+    "require": "ACZ"
+  },
+  "OM": {
+    "fmt": "%N%n%O%n%A%n%Z%n%C"
+  },
+  "PK": {
+    "fmt": "%N%n%O%n%A%n%D%n%C-%Z"
+  },
+  "PW": {
+    "fmt": "%N%n%O%n%A%n%C %S %Z",
+    "require": "ACSZ",
+    "upper": "ACNOS"
+  },
+  "PS": {},
+  "PA": {
+    "fmt": "%N%n%O%n%A%n%C%n%S",
+    "upper": "CS"
+  },
+  "PG": {
+    "fmt": "%N%n%O%n%A%n%C %Z %S",
+    "require": "ACS"
+  },
+  "PY": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "PE": {
+    "fmt": "%N%n%O%n%A%n%C %Z%n%S"
+  },
+  "PH": {
+    "fmt": "%N%n%O%n%A%n%D, %C%n%Z %S"
+  },
+  "PN": {
+    "fmt": "%N%n%O%n%A%n%C%n%Z",
+    "require": "ACZ",
+    "upper": "CZ"
+  },
+  "PL": {
+    "fmt": "%N%n%O%n%A%n%Z %C",
+    "require": "ACZ"
+  },
+  "PT": {
+    "fmt": "%N%n%O%n%A%n%Z %C",
+    "require": "ACZ"
+  },
+  "PR": {
+    "fmt": "%N%n%O%n%A%n%C PR %Z",
+    "require": "ACZ",
+    "upper": "ACNO"
+  },
+  "QA": {
+    "upper": "AC"
+  },
+  "RE": {
+    "fmt": "%O%n%N%n%A%n%Z %C %X",
+    "require": "ACZ",
+    "upper": "ACX"
+  },
+  "RO": {
+    "fmt": "%N%n%O%n%A%n%Z %S %C",
+    "require": "ACZ",
+    "upper": "AC"
+  },
+  "RU": {
+    "lfmt": "%N%n%O%n%A%n%C%n%S%n%Z",
+    "fmt": "%N%n%O%n%A%n%C%n%S%n%Z",
+    "require": "ACSZ",
+    "upper": "AC"
+  },
+  "RW": {
+    "upper": "AC"
+  },
+  "SH": {
+    "fmt": "%N%n%O%n%A%n%C%n%Z",
+    "require": "ACZ",
+    "upper": "CZ"
+  },
+  "KN": {
+    "fmt": "%N%n%O%n%A%n%C, %S",
+    "require": "ACS"
+  },
+  "LC": {},
+  "PM": {
+    "fmt": "%O%n%N%n%A%n%Z %C %X",
+    "require": "ACZ",
+    "upper": "ACX"
+  },
+  "VC": {
+    "fmt": "%N%n%O%n%A%n%C %Z"
+  },
+  "WS": {},
+  "SM": {
+    "fmt": "%N%n%O%n%A%n%Z %C",
+    "require": "AZ"
+  },
+  "ST": {},
+  "SA": {
+    "fmt": "%N%n%O%n%A%n%C %Z"
+  },
+  "SN": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "SC": {
+    "fmt": "%N%n%O%n%A%n%C%n%S",
+    "upper": "S"
+  },
+  "SL": {},
+  "SG": {
+    "fmt": "%N%n%O%n%A%nSINGAPORE %Z",
+    "require": "AZ"
+  },
+  "SK": {
+    "fmt": "%N%n%O%n%A%n%Z %C",
+    "require": "ACZ"
+  },
+  "SI": {
+    "fmt": "%N%n%O%n%A%nSI-%Z %C"
+  },
+  "SB": {},
+  "SO": {
+    "fmt": "%N%n%O%n%A%n%C, %S %Z",
+    "require": "ACS",
+    "upper": "ACS"
+  },
+  "ZA": {
+    "fmt": "%N%n%O%n%A%n%D%n%C%n%Z",
+    "require": "ACZ"
+  },
+  "GS": {
+    "fmt": "%N%n%O%n%A%n%n%C%n%Z",
+    "require": "ACZ",
+    "upper": "CZ"
+  },
+  "ES": {
+    "fmt": "%N%n%O%n%A%n%Z %C %S",
+    "require": "ACSZ",
+    "upper": "CS"
+  },
+  "LK": {
+    "fmt": "%N%n%O%n%A%n%C%n%Z"
+  },
+  "SD": {
+    "fmt": "%N%n%O%n%A%n%C%n%Z"
+  },
+  "SR": {
+    "fmt": "%N%n%O%n%A%n%C%n%S",
+    "upper": "AS"
+  },
+  "SJ": {
+    "fmt": "%N%n%O%n%A%n%Z %C",
+    "require": "ACZ"
+  },
+  "SZ": {
+    "fmt": "%N%n%O%n%A%n%C%n%Z",
+    "upper": "ACZ"
+  },
+  "SE": {
+    "fmt": "%O%n%N%n%A%nSE-%Z %C",
+    "require": "ACZ"
+  },
+  "CH": {
+    "fmt": "%O%n%N%n%A%nCH-%Z %C",
+    "require": "ACZ",
+    "upper": ""
+  },
+  "SY": {},
+  "TW": {
+    "lfmt": "%N%n%O%n%A%n%C, %S %Z",
+    "fmt": "%Z%n%S%C%n%A%n%O%n%N",
+    "require": "ACSZ"
+  },
+  "TJ": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "TZ": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "TH": {
+    "lfmt": "%N%n%O%n%A%n%D, %C%n%S %Z",
+    "fmt": "%N%n%O%n%A%n%D %C%n%S %Z",
+    "upper": "S"
+  },
+  "TL": {},
+  "TG": {},
+  "TK": {},
+  "TO": {},
+  "TT": {
+    "fmt": "%N%n%O%n%A%n%C%n%Z"
+  },
+  "TN": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "TR": {
+    "fmt": "%N%n%O%n%A%n%Z %C/%S",
+    "require": "ACZ"
+  },
+  "TM": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "TC": {
+    "fmt": "%N%n%O%n%A%n%C%n%Z",
+    "require": "ACZ",
+    "upper": "CZ"
+  },
+  "TV": {
+    "fmt": "%N%n%O%n%A%n%C%n%S",
+    "upper": "ACS"
+  },
+  "UG": {},
+  "UA": {
+    "lfmt": "%N%n%O%n%A%n%C%n%S%n%Z",
+    "fmt": "%N%n%O%n%A%n%C%n%S%n%Z",
+    "require": "ACZ"
+  },
+  "AE": {
+    "lfmt": "%N%n%O%n%A%n%S",
+    "fmt": "%N%n%O%n%A%n%S",
+    "require": "AS"
+  },
+  "GB": {
+    "fmt": "%N%n%O%n%A%n%C%n%Z",
+    "require": "ACZ",
+    "upper": "CZ"
+  },
+  "US": {
+    "fmt": "%N%n%O%n%A%n%C, %S %Z",
+    "require": "ACSZ",
+    "upper": "CS"
+  },
+  "UM": {
+    "fmt": "%N%n%O%n%A%n%C %S %Z",
+    "require": "ACS",
+    "upper": "ACNOS"
+  },
+  "UY": {
+    "fmt": "%N%n%O%n%A%n%Z %C %S",
+    "upper": "CS"
+  },
+  "UZ": {
+    "fmt": "%N%n%O%n%A%n%Z %C%n%S",
+    "upper": "CS"
+  },
+  "VU": {},
+  "VE": {
+    "fmt": "%N%n%O%n%A%n%C %Z, %S",
+    "require": "ACS",
+    "upper": "CS"
+  },
+  "VN": {
+    "lfmt": "%N%n%O%n%A%n%C%n%S %Z",
+    "fmt": "%N%n%O%n%A%n%C%n%S %Z",
+    "require": "AS"
+  },
+  "VG": {
+    "fmt": "%N%n%O%n%A%n%C%n%Z",
+    "require": "A"
+  },
+  "VI": {
+    "fmt": "%N%n%O%n%A%n%C %S %Z",
+    "require": "ACSZ",
+    "upper": "ACNOS"
+  },
+  "WF": {
+    "fmt": "%O%n%N%n%A%n%Z %C %X",
+    "require": "ACZ",
+    "upper": "ACX"
+  },
+  "EH": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "YE": {},
+  "ZM": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "ZW": {},
+  "AX": {
+    "fmt": "%O%n%N%n%A%nAX-%Z %C%nÅLAND",
+    "require": "ACZ"
+  },
+  "BQ": {},
+  "CW": {},
+  "GG": {
+    "fmt": "%N%n%O%n%A%n%C%nGUERNSEY%n%Z",
+    "require": "ACZ",
+    "upper": "CZ"
+  },
+  "IM": {
+    "fmt": "%N%n%O%n%A%n%C%n%Z",
+    "require": "ACZ",
+    "upper": "CZ"
+  },
+  "JE": {
+    "fmt": "%N%n%O%n%A%n%C%nJERSEY%n%Z",
+    "require": "ACZ",
+    "upper": "CZ"
+  },
+  "ME": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "BL": {
+    "fmt": "%O%n%N%n%A%n%Z %C %X",
+    "require": "ACZ",
+    "upper": "ACX"
+  },
+  "MF": {
+    "fmt": "%O%n%N%n%A%n%Z %C %X",
+    "require": "ACZ",
+    "upper": "ACX"
+  },
+  "RS": {
+    "fmt": "%N%n%O%n%A%n%Z %C"
+  },
+  "SX": {},
+  "SS": {}
+}

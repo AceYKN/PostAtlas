@@ -1,0 +1,92 @@
+import { expect, it, describe } from 'vitest'
+import { quote, operators, origin, bands } from '../packages/calculator'
+import samples from '../packages/postal-data/samples.json'
+import areas from '../packages/postal-data/areas.json'
+import directory from '../packages/postal-data/directory.json'
+import address from '../packages/postal-data/address.json'
+import { layout, formatAddress } from '../packages/address'
+import { getAlpha2Codes } from 'i18n-iso-countries'
+
+const ISO = Object.keys(getAlpha2Codes())
+  .filter((c) => c !== 'XK')
+  .sort()
+const snapshot = '2026-12-13'
+const forRelease = process.env.VERIFY_RELEASE === 'yes'
+const date = forRelease ? undefined : snapshot
+it('covers each ISO area with a sourced operator or a specific special-territory disposition', () => {
+  expect(ISO.length).toBeGreaterThanOrEqual(249)
+  for (const dataset of [areas, directory.entries, address])
+    expect(Object.keys(dataset).sort()).toEqual(ISO)
+  for (const [code, item] of Object.entries(directory.entries)) {
+    expect(
+      item.operator || ('mode' in item && ['reserve', 'station', 'island'].includes(item.mode)),
+      code,
+    ).toBeTruthy()
+    if ('page' in item) expect(item.page >= 1 && item.page <= 21, code).toBe(true)
+    else expect(item.source, code).toMatch(/^https:\/\//)
+    expect(layout(code).order, code).toContain('A')
+  }
+  expect(directory.entries.BA.operator.split(' / ')).toHaveLength(3)
+  for (const special of ['AQ', 'BV', 'HM', 'UM'])
+    expect(quote('DE', special, 'letter', 10, date).rows).toEqual([])
+})
+it('has at least thirty distinct pricing origins with separate cases', () => {
+  expect(Object.keys(samples).length).toBeGreaterThanOrEqual(30)
+  expect(Object.keys(samples).sort()).toEqual(Object.keys(operators).sort())
+})
+describe('Independent domestic and cross-border tariff examples', () => {
+  for (const [from, fixture] of Object.entries(samples)) {
+    for (const side of ['domestic', 'international'] as const)
+      it(from + ' ' + side, () => {
+        if (!origin(from)) throw new Error('Operator not loaded')
+        const { to, service, minor, grams, reference } = fixture[side]
+        expect(from === to).toBe(side === 'domestic')
+        expect(reference).toMatch(/^https:\/\//)
+        expect(fixture.currency).toBe(operators[from].currency)
+        const row = quote(from, to, 'letter', grams, date).rows.find((r) => r.service === service)
+        expect(row?.price).toBe(minor)
+        expect(row?.source).toMatch(/^https:\/\//)
+        expect(row?.limit).toBeGreaterThanOrEqual(grams)
+        expect(bands(from, to)).toContain(row?.limit)
+      })
+  }
+})
+it('verifies repeat weights, destinations, additional fees and exceptions', () => {
+  const q = (a: string, b: string, g: number) =>
+    quote(a, b, 'letter', g, snapshot).rows.map((r) => r.price)
+  expect(q('TW', 'US', 10.001)).toEqual([2800, 9300])
+  expect(q('TW', 'CN', 20)).toEqual([900, 7400])
+  expect(q('SG', 'MY', 101)).toEqual([255, 615])
+  expect(q('SG', 'TW', 21)).toEqual([120, 480])
+  expect(q('SG', 'AU', 21)).toEqual([190, 550])
+  expect(q('CN', 'CN', 101)).toEqual([520, 800, 820, 1100])
+  expect(q('CN', 'DE', 20.1)).toEqual([780, 2380])
+  expect(q('CN', 'TW', 20)).toEqual([150, 250, 1850])
+  expect(q('US', 'CA', 2 * 28.349523125)).toEqual([235])
+  expect(q('US', 'CA', 56.7)).toEqual([295])
+  expect(q('HK', 'US', 20)).toEqual([])
+  expect(q('HK', 'TW', 20.1)).toEqual([670])
+  expect(q('TW', 'NG', 20)).toEqual([])
+  expect(q('US', 'HT', 20)).toEqual([])
+  expect(q('GB', 'SD', 20)).toEqual([])
+  const local = quote('SG', 'SG', 'letter', 20, snapshot).rows
+  expect(local[1].price - local[0].price).toBe(616)
+  expect(local[1].method).toBe('desk')
+  expect(q('ES', 'JP', 20)).toEqual([265])
+  expect(q('JE', 'GB', 20)).toEqual([140])
+  expect(quote('FR', 'US', 'letter', 20, '2027-01-01').rows).toEqual([])
+  expect(quote('HK', 'HK', 'letter', 20, '2026-04-12').rows).toEqual([])
+  expect(quote('GB', 'US', 'letter', 101, snapshot).rows).toEqual([])
+})
+it('checks local and international address order, no orphan delimiters', () => {
+  expect(formatAddress('CN', { Z: '100000', N: '张', C: '北京', D: '东城', A: '路' }, false)).toBe(
+    '100000\n北京东城\n路\n张',
+  )
+  expect(formatAddress('US', { N: 'A', C: 'Denver', S: 'CO', Z: '80201' }, true)).toMatch(
+    /DENVER, CO 80201\nUNITED STATES/i,
+  )
+  expect(formatAddress('DE', { C: 'Berlin', Z: '10115' }, true)).toMatch(/10115 BERLIN\nGERMANY/i)
+  expect(formatAddress('JP', { Z: '100-0001', A: '丸の内' }, false)).toBe('〒100-0001\n丸の内')
+  for (const code of ISO)
+    expect(formatAddress(code, { N: 'Test', A: 'Main 1' }, true)).not.toMatch(/%[A-Z]/)
+})

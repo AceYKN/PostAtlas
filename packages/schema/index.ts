@@ -60,3 +60,50 @@ export const britain = base.extend({
   limit: money,
   trackedDestinations: region.array(),
 })
+export const rateBook = base
+  .omit({ home: true, tracking: true, buy: true, review: true })
+  .extend({
+    zone: z.string().min(3),
+    validFrom: z.iso.date().optional(),
+    expiry: z.iso.date().optional(),
+    rules: z
+      .array(
+        z
+          .object({
+            to: z.string().min(2),
+            name: z.string().min(1),
+            service: z.enum([
+              'air',
+              'sea',
+              'plain',
+              'registered',
+              'tracked',
+              'economy',
+              'priority',
+              'first',
+              'second',
+              'localLetter',
+              'otherLetter',
+              'localLetterReg',
+              'otherLetterReg',
+            ]),
+            method: z.enum(['box', 'desk', 'branch', 'label']),
+            format: z.string().optional(),
+            bands: z
+              .array(z.tuple([z.number().positive(), money]))
+              .min(1)
+              .refine(
+                (b) => b.every(([g], i) => i === 0 || g > b[i - 1][0]),
+                'Weight limits must increase',
+              ),
+            card: money.optional(),
+            source: website.optional(),
+            extraSource: website.optional(),
+            extra: money.optional(),
+            step: z.tuple([money, money, money]).optional(),
+          })
+          .strict(),
+      )
+      .min(2),
+  })
+  .strict()

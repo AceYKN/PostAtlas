@@ -1,0 +1,35 @@
+name: Review postal sources
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '38 5 * * 2,5'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Read last available fingerprints
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          run=$(gh run list --workflow sources.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+          if [ -n "$run" ]; then
+            gh run download "$run" --name postal-fingerprints --dir previous || echo 'Previous report unavailable'
+          fi
+      - run: node scripts/monitor.mjs
+      - uses: actions/upload-artifact@v7
+        with:
+          name: postal-fingerprints
+          path: report.json
+          retention-days: 28
+      - run: npm ci && npm run release:check

@@ -1,0 +1,113 @@
+import { rateBook } from '../schema'
+import availability from '../postal-data/availability.json'
+import data from '../postal-data/tariffs.json'
+import type { Kind, Row } from './index'
+import { z } from 'zod'
+export type Book = z.infer<typeof rateBook>
+export const books = Object.fromEntries(
+  Object.entries(data).map(([k, v]) => [k, rateBook.parse(v)]),
+) as Record<keyof typeof data, Book>
+
+// Explicit sets for confirmed tariff bands. A destination absent here has no standard-table quote.
+const countries = (s: string) => s.split(' ')
+const europe = countries(
+  'AL AD AT BE BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT MC NL MK NO PL PT RO SM SK SI ES SE CH GB VA RS ME BA MD',
+)
+const asia = countries(
+  'BD BT BN KH CN HK IN ID JP KZ KG KR LA MO MY MV MN NP PK PH SG LK TW TH TJ TM UZ VN',
+)
+const pacific = countries('AU NZ FJ WS TO VU SB PG KI TV NR')
+const latin = countries('AR BB BO BR BZ CL CO CR DO EC GT HN JM MX PA PY PE SR TT UY')
+const africa = countries('DZ BW BJ BF CM CV CI EG ET GA GH KE MG MW MU MA NA NG RW SN ZA TZ TN UG ZM')
+const overseas = [
+  ...asia,
+  ...pacific,
+  ...africa,
+  ...latin,
+  ...countries('US CA AE BH IL JO KW OM QA SA'),
+]
+const groups: Record<string, string[]> = {
+  europe,
+  asia,
+  overseas,
+  international: [...europe, ...overseas],
+  asiaPacific: [...asia, ...pacific],
+  southAfricaAmerica: [...africa, ...latin],
+  outsidePacific: [...europe, ...asia, ...africa, ...latin, 'US', 'CA'],
+  europeAfricaLatin: [...europe, ...latin, ...africa],
+}
+function match(book: Book, to: string) {
+  const { rules, code } = book
+  if (code === to) return rules.filter((r) => r.to === 'domestic')
+  // Specific exceptions override a broader zone.
+  if (code === 'US' && ['PR', 'AS', 'GU', 'MP', 'VI', 'FM', 'PW', 'MH'].includes(to)) return []
+  if (
+    (code === 'CH' && to === 'LI') ||
+    (code === 'LI' && to === 'CH') ||
+    (code === 'IT' && ['SM', 'VA'].includes(to)) ||
+    (code === 'FR' && to === 'MC') ||
+    (code === 'ES' && to === 'AD')
+  )
+    return []
+  if (code === 'SG' && ['AU', 'JP', 'NZ'].includes(to))
+    return rules.filter((r) => r.to === 'international')
+  if (code === 'TW' && to === 'CN') return rules.filter((r) => r.to === 'CN')
+  const group =
+    rules.find((r) => r.to.split(' ').includes(to))?.to ??
+    rules.find((r) => groups[r.to]?.includes(to))?.to
+  return rules.filter((r) => r.to === group)
+}
+export function limits(book: Book, to: string) {
+  const grams = new Set<number>()
+  for (const rule of match(book, to)) {
+    for (const [g] of rule.bands) grams.add(g)
+    if (rule.step) {
+      const [inc, , max] = rule.step
+      for (let g = rule.bands.at(-1)![0] + inc; g <= max; g += inc) grams.add(g)
+    }
+  }
+  return Array.from(grams).sort((a, b) => a - b)
+}
+export function standardQuote(
+  book: Book,
+  to: string,
+  kind: Kind,
+  g: number,
+): { rows: Row[]; error?: 'outside' | 'unpriced' } {
+  const rows: Row[] = []
+  const card = kind === 'card'
+  const rules = match(book, to).filter((r) => !card || r.card !== undefined)
+  for (const rule of rules) {
+    if (book.code === 'TW' && availability.TW.ordinaryOnly.includes(to) && rule.service === 'registered')
+      continue
+    const last = rule.bands.at(-1)!
+    let band = rule.bands.find(([limit]) => g <= limit)
+    if (!band && rule.step && g <= rule.step[2]) {
+      const [inc, fee] = rule.step
+      const count = Math.ceil((g - last[0]) / inc)
+      band = [last[0] + inc * count, last[1] + fee * count]
+    }
+    if (!card && !band) continue
+    const extra = rule.extra ?? 0
+    const service = card && rule.service === 'localLetter' ? 'plain' : rule.service
+    rows.push({
+      service,
+      original: card ? '' : rule.name,
+      price: (card ? rule.card! : band![1]) + extra,
+      extra,
+      method: rule.method,
+      proof:
+        service === 'tracked'
+          ? 'tracked'
+          : service === 'registered' || service.endsWith('Reg')
+            ? 'depends'
+            : 'none',
+      extraSource: rule.extraSource,
+      source: rule.source ?? (book.code === to ? book.domestic : book.international),
+      limit: card ? null : band![0],
+      format: card ? '' : (rule.format ?? ''),
+    })
+  }
+  if (!rows.length) return { rows, error: rules.length ? 'outside' : 'unpriced' }
+  return { rows: rows.sort((a, b) => a.price - b.price) }
+}

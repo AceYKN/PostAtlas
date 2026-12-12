@@ -1,0 +1,1044 @@
+{
+  "checked": "2026-12-13",
+  "registerDate": "2026-02-05",
+  "register": "https://www.upu.int/getmedia/6ce17858-561f-44dd-9180-74445e45b21e/20260205dPRMListOfEntities_EN",
+  "entries": {
+    "AD": {
+      "operator": "Correos / La Poste",
+      "source": "https://www.govern.ad/documents/d/guest/guia-practica-d-acollida-per-a-persones-nouvingudes-1?download=true#page=15",
+      "mode": "operator"
+    },
+    "AE": {
+      "operator": "Emirates Post Group Company PJSC (7X)",
+      "page": 18
+    },
+    "AF": {
+      "operator": "Afghan Post State Enterprise",
+      "page": 1
+    },
+    "AG": {
+      "operator": "Antigua and Barbuda Postal Service",
+      "page": 1
+    },
+    "AI": {
+      "operator": "General Post Office",
+      "page": 19
+    },
+    "AL": {
+      "operator": "Posta Shqiptare sh.a.",
+      "page": 1
+    },
+    "AM": {
+      "operator": "HayPost CJSC",
+      "page": 1
+    },
+    "AO": {
+      "operator": "Empresa Nacional de Correios de Angola",
+      "page": 1
+    },
+    "AQ": {
+      "operator": null,
+      "source": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/",
+      "mode": "station"
+    },
+    "AR": {
+      "operator": "Correo Oficial de la República Argentina S.A.",
+      "page": 1
+    },
+    "AS": {
+      "operator": "United States Postal Service",
+      "page": 20,
+      "section": "5"
+    },
+    "AT": {
+      "operator": "Österreichische Post AG",
+      "page": 2
+    },
+    "AU": {
+      "operator": "Australia Post",
+      "page": 2
+    },
+    "AW": {
+      "operator": "Post Aruba N.V.",
+      "page": 1
+    },
+    "AX": {
+      "operator": "Posten Åland Ab",
+      "page": 7
+    },
+    "AZ": {
+      "operator": "Azerpost LLC",
+      "page": 2
+    },
+    "BA": {
+      "operator": "BH Pošta / Hrvatska pošta Mostar / Pošte Srpske",
+      "page": 3
+    },
+    "BB": {
+      "operator": "Barbados Postal Service",
+      "page": 2
+    },
+    "BD": {
+      "operator": "Bangladesh Post",
+      "page": 2
+    },
+    "BE": {
+      "operator": "bpost",
+      "page": 2
+    },
+    "BF": {
+      "operator": "La Poste BF",
+      "page": 3
+    },
+    "BG": {
+      "operator": "Bulgarian Posts",
+      "page": 3
+    },
+    "BH": {
+      "operator": "Bahrain Post",
+      "page": 2
+    },
+    "BI": {
+      "operator": "Régie nationale des postes (RNP)",
+      "page": 4
+    },
+    "BJ": {
+      "operator": "La Poste du Bénin S.A",
+      "page": 2
+    },
+    "BL": {
+      "operator": "La Poste",
+      "source": "https://www.laposte.fr/mon-timbre-en-ligne/tarifs",
+      "mode": "operator"
+    },
+    "BM": {
+      "operator": "Bermuda Post Office",
+      "page": 19
+    },
+    "BN": {
+      "operator": "PosBru Sdn Bhd",
+      "page": 3
+    },
+    "BO": {
+      "operator": "Agencia Boliviana de Correos",
+      "page": 3
+    },
+    "BQ": {
+      "operator": "Flamingo Express Dutch Caribbean N.V.",
+      "page": 13
+    },
+    "BR": {
+      "operator": "Empresa Brasileira de Correios e Telégrafos (ECT)",
+      "page": 3
+    },
+    "BS": {
+      "operator": "Bahamas Postal Services",
+      "page": 2
+    },
+    "BT": {
+      "operator": "Bhutan Postal Corporation LTD",
+      "page": 2
+    },
+    "BV": {
+      "operator": null,
+      "source": "https://npolar.no/en/regulations-bouvetoya-nature-reserve/",
+      "mode": "reserve"
+    },
+    "BW": {
+      "operator": "BotswanaPost",
+      "page": 3
+    },
+    "BY": {
+      "operator": "EUR Belpochta",
+      "page": 2
+    },
+    "BZ": {
+      "operator": "Belize Postal Service",
+      "page": 2
+    },
+    "CA": {
+      "operator": "Canada Post Corporation",
+      "page": 4
+    },
+    "CC": {
+      "operator": "Australia Post",
+      "source": "https://auspost.com.au/content/dam/auspost_corp/media/documents/domestic-parcels-guide.pdf#page=30",
+      "mode": "operator"
+    },
+    "CD": {
+      "operator": "Société congolaise des postes et des télécommunications S.à.r.l. (SCPT)",
+      "page": 6
+    },
+    "CF": {
+      "operator": "Société Centrafricaine des Postes (SOCAPOST)",
+      "page": 4
+    },
+    "CG": {
+      "operator": "Direction générale de la Société des postes et de l’épargne du Congo LA POSTE",
+      "page": 5
+    },
+    "CH": {
+      "operator": "La Poste Suisse",
+      "page": 17
+    },
+    "CI": {
+      "operator": "La Poste de Côte d’Ivoire",
+      "page": 5
+    },
+    "CK": {
+      "operator": "Vodafone Cook Islands · Postal Services",
+      "source": "https://www.vodafone.co.ck/postal",
+      "mode": "operator"
+    },
+    "CL": {
+      "operator": "Empresa Correos Chile",
+      "page": 4
+    },
+    "CM": {
+      "operator": "CAMPOST",
+      "page": 4
+    },
+    "CN": {
+      "operator": "China Post Group Co., Ltd",
+      "page": 4
+    },
+    "CO": {
+      "operator": "Servicios Postales Nacionales S.A.",
+      "page": 5
+    },
+    "CR": {
+      "operator": "Correos de Costa Rica S.A.",
+      "page": 5
+    },
+    "CU": {
+      "operator": "Grupo Empresarial Correos de Cuba",
+      "page": 5
+    },
+    "CV": {
+      "operator": "Correios de Cabo Verde, S.A.R.L.",
+      "page": 4
+    },
+    "CW": {
+      "operator": "Cpost International N.V.",
+      "page": 1
+    },
+    "CX": {
+      "operator": "Australia Post",
+      "source": "https://auspost.com.au/content/dam/auspost_corp/media/documents/domestic-parcels-guide.pdf#page=30",
+      "mode": "operator"
+    },
+    "CY": {
+      "operator": "Department of Postal Services (Cyprus Post)",
+      "page": 5
+    },
+    "CZ": {
+      "operator": "Česká pošta, s.p.",
+      "page": 5
+    },
+    "DE": {
+      "operator": "Deutsche Post AG",
+      "page": 8
+    },
+    "DJ": {
+      "operator": "La Poste de Djibouti",
+      "page": 6
+    },
+    "DK": {
+      "operator": "dao",
+      "source": "https://www.trafikstyrelsen.dk/post-og-koerekort/landsdaekkende-omdeling-af-breve/hvordan-sender-du-et-brev-fra-1-januar-2026",
+      "mode": "operator"
+    },
+    "DM": {
+      "operator": "Dominica Postal Service",
+      "page": 6
+    },
+    "DO": {
+      "operator": "Instituto Postal Dominicano (INPOSDOM)",
+      "page": 6
+    },
+    "DZ": {
+      "operator": "Algérie Poste",
+      "page": 1
+    },
+    "EC": {
+      "operator": "Empresa Pública Servicios Postales del Ecuador",
+      "page": 6
+    },
+    "EE": {
+      "operator": "Estonian Post Ltd",
+      "page": 6
+    },
+    "EG": {
+      "operator": "Organisme national des postes",
+      "page": 6
+    },
+    "EH": {
+      "operator": "Poste Maroc · Laâyoune / Dakhla",
+      "source": "https://www.codepostal.ma/annuaire.pdf#page=199",
+      "mode": "special"
+    },
+    "ER": {
+      "operator": "Eritrean Postal Service",
+      "page": 6
+    },
+    "ES": {
+      "operator": "Sociedad Estatal Correos y Telégrafos",
+      "page": 16
+    },
+    "ET": {
+      "operator": "Ethiopost",
+      "page": 7
+    },
+    "FI": {
+      "operator": "Posti Jakelu Ltd",
+      "page": 7
+    },
+    "FJ": {
+      "operator": "Post Fiji Pte Ltd",
+      "page": 7
+    },
+    "FK": {
+      "operator": "Post Office",
+      "page": 20
+    },
+    "FM": {
+      "operator": "United States Postal Service",
+      "page": 20,
+      "section": "5"
+    },
+    "FO": {
+      "operator": "Posta",
+      "source": "https://www.posta.fo/en/private/help-information/practicalinfo/",
+      "mode": "operator"
+    },
+    "FR": {
+      "operator": "La Poste",
+      "page": 7
+    },
+    "GA": {
+      "operator": "La Poste S.A",
+      "page": 7
+    },
+    "GB": {
+      "operator": "Royal Mail",
+      "page": 19
+    },
+    "GD": {
+      "operator": "Grenada Postal Corporation",
+      "page": 8
+    },
+    "GE": {
+      "operator": "Georgian Post Ltd",
+      "page": 8
+    },
+    "GF": {
+      "operator": "La Poste",
+      "source": "https://www.laposte.fr/mon-timbre-en-ligne/tarifs",
+      "mode": "operator"
+    },
+    "GG": {
+      "operator": "Guernsey Post",
+      "page": 19
+    },
+    "GH": {
+      "operator": "Ghana Post Company Ltd",
+      "page": 8
+    },
+    "GI": {
+      "operator": "Royal Gibraltar Post Office",
+      "page": 20
+    },
+    "GL": {
+      "operator": "Tusass",
+      "source": "https://www.tusass.gl/en/letters-stamps/",
+      "mode": "operator"
+    },
+    "GM": {
+      "operator": "Gambia Postal Services Corporation",
+      "page": 8
+    },
+    "GN": {
+      "operator": "La Poste Guinéenne SA",
+      "page": 8
+    },
+    "GP": {
+      "operator": "La Poste",
+      "source": "https://www.laposte.fr/mon-timbre-en-ligne/tarifs",
+      "mode": "operator"
+    },
+    "GQ": {
+      "operator": "Guinea Ecuatorial de Correos y Telecommunicaciones GECOTEL",
+      "page": 6
+    },
+    "GR": {
+      "operator": "Hellenic Post S.A. (ELTA)",
+      "page": 8
+    },
+    "GS": {
+      "operator": "South Georgia Post Office",
+      "source": "https://gov.gs/wp-content/uploads/2026/05/GSGSSI-Post-Office-Application-and-Information-Pack-2026-2027.pdf#page=4",
+      "mode": "special"
+    },
+    "GT": {
+      "operator": "Dirección General de Correos y Telégrafos",
+      "page": 8
+    },
+    "GU": {
+      "operator": "United States Postal Service",
+      "page": 20,
+      "section": "5"
+    },
+    "GW": {
+      "operator": "Direcçao Geral dos Correios",
+      "page": 8
+    },
+    "GY": {
+      "operator": "Guyana Post Office Corporation",
+      "page": 8
+    },
+    "HK": {
+      "operator": "Hongkong Post",
+      "page": 4
+    },
+    "HM": {
+      "operator": null,
+      "source": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/",
+      "mode": "reserve"
+    },
+    "HN": {
+      "operator": "Empresa de Correos de Honduras (HONDUCOR)",
+      "page": 8
+    },
+    "HR": {
+      "operator": "Croatian Post Inc.",
+      "page": 5
+    },
+    "HT": {
+      "operator": "Office des Postes d’Haïti",
+      "page": 8
+    },
+    "HU": {
+      "operator": "Magyar Posta/Hungarian Post",
+      "page": 9
+    },
+    "ID": {
+      "operator": "PT Pos Indonesia",
+      "page": 9
+    },
+    "IE": {
+      "operator": "An Post",
+      "page": 9
+    },
+    "IL": {
+      "operator": "Israel Postal Company Ltd",
+      "page": 9
+    },
+    "IM": {
+      "operator": "Isle of Man Post Office",
+      "page": 19
+    },
+    "IN": {
+      "operator": "Department of Posts, Ministry of Communications, Government of India",
+      "page": 9
+    },
+    "IO": {
+      "operator": "BIOT Post Office",
+      "source": "https://www.biot.gov.io/stamps-and-coins/",
+      "mode": "special"
+    },
+    "IQ": {
+      "operator": "Iraq Post and Savings Public Company",
+      "page": 9
+    },
+    "IR": {
+      "operator": "Iran National Post Company",
+      "page": 9
+    },
+    "IS": {
+      "operator": "Iceland Post",
+      "page": 9
+    },
+    "IT": {
+      "operator": "Poste Italiane S.P.A.",
+      "page": 9
+    },
+    "JE": {
+      "operator": "Jersey Post International Ltd",
+      "page": 19
+    },
+    "JM": {
+      "operator": "Post and Telecommunications Department",
+      "page": 9
+    },
+    "JO": {
+      "operator": "Jordan Post Company",
+      "page": 10
+    },
+    "JP": {
+      "operator": "Japan Post Co., Ltd",
+      "page": 9
+    },
+    "KE": {
+      "operator": "Postal Corporation of Kenya",
+      "page": 10
+    },
+    "KG": {
+      "operator": "Kyrgyz Post / Kyrgyz Express Post",
+      "page": 10
+    },
+    "KH": {
+      "operator": "Cambodia Post",
+      "page": 4
+    },
+    "KI": {
+      "operator": "Postal Division",
+      "page": 10
+    },
+    "KM": {
+      "operator": "Société nationale des postes et des services financiers (SNPSF)",
+      "page": 5
+    },
+    "KN": {
+      "operator": "St. Christopher (St. Kitts) and Nevis Postal Service",
+      "page": 15
+    },
+    "KP": {
+      "operator": "Pyongyang International Post Service Center",
+      "page": 5
+    },
+    "KR": {
+      "operator": "Korea Post",
+      "page": 10
+    },
+    "KW": {
+      "operator": "Ministry of Communications",
+      "page": 10
+    },
+    "KY": {
+      "operator": "Cayman Islands Postal Service",
+      "page": 19
+    },
+    "KZ": {
+      "operator": "Kazpost JSC",
+      "page": 10
+    },
+    "LA": {
+      "operator": "Lao Post Company Limited",
+      "page": 10
+    },
+    "LB": {
+      "operator": "Saradar Group",
+      "page": 10
+    },
+    "LC": {
+      "operator": "Saint Lucia Postal Service",
+      "page": 15
+    },
+    "LI": {
+      "operator": "Liechtensteinische Post AG",
+      "page": 11
+    },
+    "LK": {
+      "operator": "Department of Post",
+      "page": 16
+    },
+    "LR": {
+      "operator": "Liberia Posts",
+      "page": 11
+    },
+    "LS": {
+      "operator": "Lesotho Post",
+      "page": 10
+    },
+    "LT": {
+      "operator": "AB Lietuvos Paštas",
+      "page": 11
+    },
+    "LU": {
+      "operator": "POST Luxembourg",
+      "page": 11
+    },
+    "LV": {
+      "operator": "SJSC Latvijas Pasts",
+      "page": 10
+    },
+    "LY": {
+      "operator": "Libya Post Company",
+      "page": 11
+    },
+    "MA": {
+      "operator": "Poste Maroc",
+      "page": 12
+    },
+    "MC": {
+      "operator": "La Poste Monaco",
+      "page": 12
+    },
+    "MD": {
+      "operator": "State Enterprise Posta Moldovei",
+      "page": 12
+    },
+    "ME": {
+      "operator": "Post of Montenegro",
+      "page": 12
+    },
+    "MF": {
+      "operator": "La Poste",
+      "source": "https://www.laposte.fr/mon-timbre-en-ligne/tarifs",
+      "mode": "operator"
+    },
+    "MG": {
+      "operator": "Paositra Malagasy",
+      "page": 11
+    },
+    "MH": {
+      "operator": "United States Postal Service",
+      "page": 20,
+      "section": "5"
+    },
+    "MK": {
+      "operator": "State-Owned Joint-Stock Company for Postal Traffic Post of North Macedonia",
+      "page": 13
+    },
+    "ML": {
+      "operator": "La Poste du Mali",
+      "page": 11
+    },
+    "MM": {
+      "operator": "Myanmar Post",
+      "page": 12
+    },
+    "MN": {
+      "operator": "Mongol Post",
+      "page": 12
+    },
+    "MO": {
+      "operator": "Direcção dos Serviços de Correios e Telecomunicações",
+      "page": 5
+    },
+    "MP": {
+      "operator": "United States Postal Service",
+      "page": 20,
+      "section": "5"
+    },
+    "MQ": {
+      "operator": "La Poste",
+      "source": "https://www.laposte.fr/mon-timbre-en-ligne/tarifs",
+      "mode": "operator"
+    },
+    "MR": {
+      "operator": "Société Mauritanienne des Postes (Mauripost)",
+      "page": 12
+    },
+    "MS": {
+      "operator": "Montserrat Postal Services",
+      "page": 20
+    },
+    "MT": {
+      "operator": "Maltapost plc.",
+      "page": 12
+    },
+    "MU": {
+      "operator": "Mauritius Post Ltd",
+      "page": 12
+    },
+    "MV": {
+      "operator": "Maldives Post Limited",
+      "page": 11
+    },
+    "MW": {
+      "operator": "Malawi Posts Corporation",
+      "page": 11
+    },
+    "MX": {
+      "operator": "Servicio Postal Mexicano",
+      "page": 12
+    },
+    "MY": {
+      "operator": "Pos Malaysia",
+      "page": 11
+    },
+    "MZ": {
+      "operator": "Correio Expresso de Moçambique SA",
+      "page": 12
+    },
+    "NA": {
+      "operator": "Namibia Post Ltd",
+      "page": 12
+    },
+    "NC": {
+      "operator": "Office des postes et télécommunications de Nouvelle- Caledonie (OPT-NC)",
+      "page": 7
+    },
+    "NE": {
+      "operator": "Niger Post SA",
+      "page": 13
+    },
+    "NF": {
+      "operator": "Australia Post",
+      "source": "https://auspost.com.au/content/dam/auspost_corp/media/documents/domestic-parcels-guide.pdf#page=30",
+      "mode": "operator"
+    },
+    "NG": {
+      "operator": "Nigerian Postal Service",
+      "page": 13
+    },
+    "NI": {
+      "operator": "Correos de Nicaragua",
+      "page": 13
+    },
+    "NL": {
+      "operator": "Post NL",
+      "page": 13
+    },
+    "NO": {
+      "operator": "Posten Bring AS",
+      "page": 13
+    },
+    "NP": {
+      "operator": "Postal Services Department",
+      "page": 13
+    },
+    "NR": {
+      "operator": "Naoero Postal Services Corporation, trading as NAURU POST",
+      "page": 13
+    },
+    "NU": {
+      "operator": "Niue Post Office",
+      "source": "https://www.gov.nu/media-releases/government-of-niue-launches-asyhub-post-cds-project-advancing-digital-customs-modernization",
+      "mode": "operator"
+    },
+    "NZ": {
+      "operator": "New Zealand Post Ltd",
+      "page": 13
+    },
+    "OM": {
+      "operator": "Oman Post Company",
+      "page": 13
+    },
+    "PA": {
+      "operator": "Dirección Nacional de Correos y Telégrafos",
+      "page": 14
+    },
+    "PE": {
+      "operator": "Servicios Postales del Perú S.A.",
+      "page": 14
+    },
+    "PF": {
+      "operator": "Office des postes et télécommunications de Polynésie française (OPT-PF)",
+      "page": 7
+    },
+    "PG": {
+      "operator": "Post PNG Ltd",
+      "page": 14
+    },
+    "PH": {
+      "operator": "Philippine Postal Corporation",
+      "page": 14
+    },
+    "PK": {
+      "operator": "Pakistan Post",
+      "page": 13
+    },
+    "PL": {
+      "operator": "Polish Post Ltd",
+      "page": 14
+    },
+    "PM": {
+      "operator": "La Poste",
+      "source": "https://www.laposte.fr/mon-timbre-en-ligne/tarifs",
+      "mode": "operator"
+    },
+    "PN": {
+      "operator": "Pitcairn Islands General Post Office (PIGPO)",
+      "page": 20
+    },
+    "PR": {
+      "operator": "United States Postal Service",
+      "page": 20,
+      "section": "5"
+    },
+    "PS": {
+      "operator": "Palestine Post",
+      "source": "https://www.palpost.ps/",
+      "mode": "operator"
+    },
+    "PT": {
+      "operator": "CTT",
+      "page": 14
+    },
+    "PW": {
+      "operator": "United States Postal Service",
+      "page": 20,
+      "section": "5"
+    },
+    "PY": {
+      "operator": "Dirección Nacional de Correos del Paraguay (DINACOPA)",
+      "page": 14
+    },
+    "QA": {
+      "operator": "Qatar Postal Services Company",
+      "page": 14
+    },
+    "RE": {
+      "operator": "La Poste",
+      "source": "https://www.laposte.fr/mon-timbre-en-ligne/tarifs",
+      "mode": "operator"
+    },
+    "RO": {
+      "operator": "Compania Nationala Posta Romana S.A.",
+      "page": 14
+    },
+    "RS": {
+      "operator": "Public Enterprise Pošta Srbije Belgrade",
+      "page": 15
+    },
+    "RU": {
+      "operator": "Joint Stock Company Russian Post",
+      "page": 14
+    },
+    "RW": {
+      "operator": "Office national des postes (ONP)",
+      "page": 14
+    },
+    "SA": {
+      "operator": "Saudi Post Corporation",
+      "page": 15
+    },
+    "SB": {
+      "operator": "Solomon Islands Postal Corporation",
+      "page": 16
+    },
+    "SC": {
+      "operator": "Seychelles Postal Services",
+      "page": 15
+    },
+    "SD": {
+      "operator": "SudaPost",
+      "page": 16
+    },
+    "SE": {
+      "operator": "PostNord Group AB",
+      "page": 17
+    },
+    "SG": {
+      "operator": "Singapore Post Ltd",
+      "page": 16
+    },
+    "SH": {
+      "operator": "Ascension Island Government Post Office / Post and Customer Services Centre Post Office / Post Office and Philatelic Bureau, Government of Tristan da Cunha",
+      "page": 19,
+      "pages": [
+        19,
+        20
+      ]
+    },
+    "SI": {
+      "operator": "Pošta Slovenije d.o.o.",
+      "page": 16
+    },
+    "SJ": {
+      "operator": "Posten Bring",
+      "source": "https://www.posten.no/en/sending/domestic/svalbard",
+      "mode": "operator"
+    },
+    "SK": {
+      "operator": "Slovenská pošta, a.s",
+      "page": 16
+    },
+    "SL": {
+      "operator": "Sierra Leone Postal Services Ltd (SALPOST)",
+      "page": 15
+    },
+    "SM": {
+      "operator": "Poste San Marino",
+      "page": 15
+    },
+    "SN": {
+      "operator": "SN LA POSTE",
+      "page": 15
+    },
+    "SO": {
+      "operator": "Somali National Postal Service (SNPS)",
+      "page": 16
+    },
+    "SR": {
+      "operator": "Suriname Postal Corporation SURPOST",
+      "page": 16
+    },
+    "SS": {
+      "operator": "Ministry of Information, Communications Technology and Postal Services",
+      "page": 16
+    },
+    "ST": {
+      "operator": "Empresa de Correios de S. Tomé e Princípe",
+      "page": 15
+    },
+    "SV": {
+      "operator": "Dirección General de Correos de El Salvador",
+      "page": 6
+    },
+    "SX": {
+      "operator": "Postal Services Sint Maarten (PSS)",
+      "page": 1
+    },
+    "SY": {
+      "operator": "Etablissement général des postes",
+      "page": 17
+    },
+    "SZ": {
+      "operator": "Eswatini Posts and Telecommunications Corp. (EPTC)",
+      "page": 7
+    },
+    "TC": {
+      "operator": "General Post Office",
+      "page": 20
+    },
+    "TD": {
+      "operator": "Société Tchadienne des Postes et de l’Épargne (STPE)",
+      "page": 4
+    },
+    "TF": {
+      "operator": "Postes des TAAF",
+      "source": "https://taaf.fr/espace-philatelie/postes-et-philatelie/",
+      "mode": "special"
+    },
+    "TG": {
+      "operator": "Société des postes du Togo",
+      "page": 17
+    },
+    "TH": {
+      "operator": "Thailand Post Co., Ltd",
+      "page": 17
+    },
+    "TJ": {
+      "operator": "Unitary State Enterprise TAJIK POST",
+      "page": 17
+    },
+    "TK": {
+      "operator": "Tokelau Post Office",
+      "source": "https://www.legislation.govt.nz/regulation/public/1991/0003/1.0/DLM144516.html",
+      "mode": "operator"
+    },
+    "TL": {
+      "operator": "CTL",
+      "page": 17
+    },
+    "TM": {
+      "operator": "Turkmenpost Postal Service Company",
+      "page": 18
+    },
+    "TN": {
+      "operator": "La Poste Tunisienne",
+      "page": 17
+    },
+    "TO": {
+      "operator": "Tonga Post Limited",
+      "page": 17
+    },
+    "TR": {
+      "operator": "Turkish Post Corporation (PTT)",
+      "page": 18
+    },
+    "TT": {
+      "operator": "Trinidad and Tobago Postal Corporation",
+      "page": 17
+    },
+    "TV": {
+      "operator": "Tuvalu Post and Travel Limited, Ministry of Finance and Economic Planning",
+      "page": 18
+    },
+    "TW": {
+      "operator": "中華郵政",
+      "source": "https://www.post.gov.tw/post/internet/Postal/index.jsp?ID=2020204&sectioninfo=5096607",
+      "mode": "operator"
+    },
+    "TZ": {
+      "operator": "Tanzania Posts Corporation",
+      "page": 17
+    },
+    "UA": {
+      "operator": "JSC “Ukrposhta”",
+      "page": 18
+    },
+    "UG": {
+      "operator": "Uganda Post Ltd (Posta Uganda)",
+      "page": 18
+    },
+    "UM": {
+      "operator": null,
+      "source": "https://www.doi.gov/oia/islands/politicatypes",
+      "mode": "island"
+    },
+    "US": {
+      "operator": "United States Postal Service",
+      "page": 20
+    },
+    "UY": {
+      "operator": "Administración Nacional de Correos (Correo Uruguayo)",
+      "page": 20
+    },
+    "UZ": {
+      "operator": "JSC Uzbekiston Pochtasi",
+      "page": 21
+    },
+    "VA": {
+      "operator": "Servizio Poste e Filatelia",
+      "page": 21
+    },
+    "VC": {
+      "operator": "St Vincent and the Grenadines Postal Corporation",
+      "page": 15
+    },
+    "VE": {
+      "operator": "Instituto Postal Telegráfico de Venezuela (IPOSTEL)",
+      "page": 21
+    },
+    "VG": {
+      "operator": "BVI Post",
+      "page": 19
+    },
+    "VI": {
+      "operator": "United States Postal Service",
+      "page": 20,
+      "section": "5"
+    },
+    "VN": {
+      "operator": "Viet Nam Post Corporation",
+      "page": 21
+    },
+    "VU": {
+      "operator": "Vanuatu Post Ltd",
+      "page": 21
+    },
+    "WF": {
+      "operator": "Service des postes et télécommunications",
+      "page": 7
+    },
+    "WS": {
+      "operator": "SAMOAPOST LIMITED",
+      "page": 15
+    },
+    "YE": {
+      "operator": "Organisme public des postes et de l’épargne postale",
+      "page": 21
+    },
+    "YT": {
+      "operator": "La Poste",
+      "source": "https://www.laposte.fr/mon-timbre-en-ligne/tarifs",
+      "mode": "operator"
+    },
+    "ZA": {
+      "operator": "South African Post Office Ltd",
+      "page": 16
+    },
+    "ZM": {
+      "operator": "Zambia Postal Services Corporation",
+      "page": 21
+    },
+    "ZW": {
+      "operator": "Zimbabwe Post (Pvt) Ltd. (ZIMPOST)",
+      "page": 21
+    }
+  }
+}

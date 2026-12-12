@@ -1,3 +1,8 @@
+import { revealTheme, swapMotion, useMarker } from '../../../packages/ui/motion'
+import { useRates } from '../../../packages/ui/useRates'
+import { currencies, exchange } from '../../../packages/calculator/fx'
+import Envelope from '../../../packages/ui/Envelope'
+import postal from '../../../packages/postal-data/directory.json'
 import { useEffect, useState, Fragment } from 'react'
 import {
   ArrowLeftRight,
@@ -36,7 +41,8 @@ const filters = ['all', 'box', 'registered', 'tracked'] as const
 type Filter = (typeof filters)[number]
 function matches(row: Row, f: Filter) {
   if (f === 'box') return ['label', 'box'].includes(row.method)
-  if (f === 'registered') return ['registered', 'simple', 'drop'].includes(row.service)
+  if (f === 'registered')
+    return ['registered', 'simple', 'drop', 'localLetterReg', 'otherLetterReg'].includes(row.service)
   if (f === 'tracked')
     return (
       ['tracked', 'receipt'].includes(row.proof) ||
@@ -68,6 +74,10 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
   const [sheets, paper] = useState('2'),
     [gsm, paperWeight] = useState('80'),
     [env, envelope] = useState('5')
+  const navMarker = useMarker(tab)
+  const rateMarker = useMarker(tab + '-' + filter)
+  const [fx, setFx] = useState('')
+  const referenceRates = useRates(currencies.includes(fx))
   const [ready, init] = useState(false)
   const grams = Number(weight) * units[unit]
   const card = kind === 'card',
@@ -78,10 +88,14 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
   const result = quote(from, to, kind, tiered ? 1 : grams)
   const rows = result.rows.filter((r) => matches(r, filter))
   const amount = (value: number) => (origin(from) ? priceLabel(value, from, lang) : '')
-  const address = areas[to as keyof typeof areas]
+  const area = postal.entries[from as keyof typeof postal.entries]
+
   const params = new URLSearchParams({ from, to, kind, w: weight, unit, tab })
   useEffect(() => {
     theme(document.documentElement.dataset.theme === 'dark')
+    try {
+      setFx(localStorage.getItem('fx') || '')
+    } catch {}
     let p = new URLSearchParams(location.search)
     try {
       if (!p.size) p = new URLSearchParams(localStorage.getItem('lastRoute') || '')
@@ -96,7 +110,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
     if (Object.hasOwn(areas, b)) setTo(b)
     if (type === 'card') setKind(type)
     if (Object.hasOwn(units, u)) change(u as Unit)
-    if (w !== null && /^\d{0,7}(\.\d{1,6})?$/.test(w)) weigh(w)
+    if (w !== null && /^\d{0,7}(\.\d{1,10})?$/.test(w)) weigh(w)
     if (tabs.includes(page as Tab)) go(page as Tab)
     init(true)
   }, [])
@@ -145,16 +159,22 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
   const pickFrom = <AreaPicker lang={lang} code={from} set={setFrom} label={t('from')} />
   const pickTo = <AreaPicker lang={lang} code={to} set={setTo} label={t('to')} />
   const directory = (
-    <Link
-      url={
-        address
-          ? 'https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/' + address + 'En.pdf'
-          : 'https://www.upu.int/en/Postal-Solutions/Programmes-Services/Addressing-Solutions'
-      }
-      title={address ? t('address') + ' · ' + region(to, lang) : t('addressList')}
-    />
+    <button
+      className="aslink"
+      onClick={() => {
+        go('guide')
+        requestAnimationFrame(() =>
+          document.querySelector('.address-tool')?.scrollIntoView({ block: 'start' }),
+        )
+      }}
+    >
+      {t('address')} · {region(to, lang)}
+      <ChevronRight size={15} />
+    </button>
   )
-  const pay = from === 'JP' ? t('jpPay') : from === 'DE' ? t('dePay') : t('gbPay')
+  const pay = from === 'JP' ? t('jpPay') : from === 'DE' ? t('dePay') : from === 'GB' ? t('gbPay') : ''
+  const refURL = 'source' in area ? area.source : postal.register + '#page=' + area.page
+  const title = op?.operator || area.operator || ('mode' in area ? t(area.mode as Label) : '')
   return (
     <>
       <header>
@@ -174,6 +194,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                 >
                   <Icon size={19} />
                   {t(key)}
+                  {tab === key && <span aria-hidden ref={navMarker} className="marker" />}
                 </button>
               )
             })}
@@ -197,7 +218,11 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                 ))}
               </select>
             </label>
-            <button className="icon" aria-label={t('theme')} onClick={mode}>
+            <button
+              className="icon"
+              aria-label={t('theme')}
+              onClick={(event) => revealTheme(event.currentTarget, mode)}
+            >
               {dark ? <Sun /> : <Moon />}
             </button>
           </div>
@@ -205,7 +230,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
       </header>
       <main className="frame">
         <div className="line heading">
-          <h1>{t(tab)}</h1>
+          <h1 key={tab}>{t(tab)}</h1>
           {tab === 'rates' && (
             <button className="share" onClick={share}>
               {copied ? <Check size={16} /> : <Link2 size={16} />}
@@ -221,7 +246,8 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                 <button
                   className="swap"
                   aria-label={t('swap')}
-                  onClick={() => {
+                  onClick={(event) => {
+                    swapMotion(event.currentTarget)
                     setFrom(to)
                     setTo(from)
                   }}
@@ -279,6 +305,23 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
               {op ? (
                 <span>
                   {op.operator} · {op.currency}
+                  <label className="currency">
+                    <select
+                      aria-label={t('reference')}
+                      value={fx}
+                      onChange={(e) => {
+                        setFx(e.target.value)
+                        try {
+                          localStorage.setItem('fx', e.target.value)
+                        } catch {}
+                      }}
+                    >
+                      <option value="">{t('reference')}</option>
+                      {currencies.map((c) => (
+                        <option key={c}>{c}</option>
+                      ))}
+                    </select>
+                  </label>
                 </span>
               ) : (
                 <span />
@@ -308,6 +351,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                 {filters.map((f) => (
                   <button aria-pressed={filter === f} key={f} onClick={() => select(f)}>
                     {t(f)}
+                    {filter === f && <span aria-hidden ref={rateMarker} className="marker" />}
                   </button>
                 ))}
               </div>
@@ -315,9 +359,9 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
             {result.error || !rows.length ? (
               <div className="missing" role="status">
                 <h2>{t(result.error || 'empty')}</h2>
-                {op && (
-                  <Link url={from === to ? op.domestic : op.international} title={op.operator} />
-                )}{' '}
+                <button className="aslink" onClick={() => go('guide')}>
+                  {title} <ChevronRight size={15} />
+                </button>{' '}
                 {directory}
               </div>
             ) : tiered ? (
@@ -341,7 +385,8 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                               change('g')
                             }}
                           >
-                            {g} g <ChevronRight size={13} />
+                            {g.toLocaleString(lang, { maximumFractionDigits: 3 })} g{' '}
+                            <ChevronRight size={13} />
                           </button>
                         </th>
                         {quote(from, to, kind, g)
@@ -375,10 +420,13 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                         ? 'airCard'
                         : card && r.service === 'sea'
                           ? 'seaCard'
-                          : from === 'JP' && to !== 'JP' && r.service === 'registered'
+                          : ['CN', 'TW', 'JP'].includes(from) &&
+                              to !== from &&
+                              r.service === 'registered'
                             ? 'airReg'
                             : r.service
                   const title = t(name)
+                  const converted = op && exchange(op.currency, fx, r.price, lang, referenceRates)
                   return (
                     <Fragment key={r.service}>
                       <button
@@ -388,11 +436,14 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                       >
                         <span className="service">
                           <strong>{title}</strong>
-                          {r.original !== title && <small>{r.original}</small>}
+                          {r.original && r.original !== title && <small>{r.original}</small>}
                         </span>
                         <span className="proof">{t(r.proof)}</span>
                         <span className="method">{t(r.method)}</span>
-                        <bdi className="amount">{amount(r.price)}</bdi>
+                        <bdi className="amount" key={[from, to, kind, r.price, fx].join('-')}>
+                          {amount(r.price)}
+                          {converted && <small>≈ {converted.display}</small>}
+                        </bdi>
                         <ChevronDown className="chevron" size={17} />
                       </button>
                       {active && op && (
@@ -409,14 +460,23 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                                     : 'stepDesk',
                               )}
                             </p>
-                            <p>{pay}</p>
-                            <Link url={op.buy} title={t('pay')} />
+                            {pay && <p>{pay}</p>}
+                            {from === 'TW' && r.method === 'box' && kind === 'letter' && (
+                              <p>{t(from === to ? 'greenBox' : 'redBox')}</p>
+                            )}
+                            <button className="aslink" onClick={() => go('guide')}>
+                              {t('guide')}
+                              <ChevronRight size={14} />
+                            </button>
                           </div>
                           <div>
                             <h3>{t('format')}</h3>
                             <p>
-                              {r.format || t('card')}
-                              {r.limit && ' · ≤ ' + r.limit + ' g'}
+                              {r.format || t(card ? 'card' : 'standardSize')}
+                              {r.limit &&
+                                ' · ≤ ' +
+                                  r.limit.toLocaleString(lang, { maximumFractionDigits: 3 }) +
+                                  ' g'}
                             </p>
                             {r.limit && (
                               <p>
@@ -437,6 +497,11 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                               <Link url={r.source} title={t('source')} />
                               {r.extraSource && <Link url={r.extraSource} title={t('conditions')} />}
                             </div>
+                            {converted && (
+                              <small>
+                                {t('fxDate')} · {converted.date}
+                              </small>
+                            )}
                             <small>
                               {t('checked')} · {op.checked}
                             </small>
@@ -463,30 +528,65 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
               {pickFrom}
               {pickTo}
             </section>
-            <div className="guide">
+            <div className="guide country-guide">
+              <h2>{title}</h2>
+              {pay && <p>{pay}</p>}
+              {from === 'TW' && kind === 'letter' && <p>{t(from === to ? 'greenBox' : 'redBox')}</p>}
+              {'mode' in area && area.mode === 'special' && <p>{t('special')}</p>}
               {op && (
-                <>
-                  <h2>{op.operator}</h2>
-                  <p>{pay}</p>
-                  <Link url={op.buy} title={t('pay')} />
-                  <Link url={op.domestic} title={t('domestic')} />
-                  <Link url={op.international} title={t('foreign')} />
-                </>
+                <div className="letter-actions">
+                  <button
+                    onClick={() => {
+                      setTo(from)
+                      go('rates')
+                    }}
+                  >
+                    {t('domestic')}
+                    <ChevronRight size={15} />
+                  </button>
+                  {to !== from && (
+                    <button onClick={() => go('rates')}>
+                      {t('foreign')}
+                      <ChevronRight size={15} />
+                    </button>
+                  )}
+                </div>
               )}
-              {directory}
+              <details>
+                <summary>{t('evidence')}</summary>
+                <Link url={refURL} title={title} />
+                {op && (
+                  <>
+                    <Link url={op.domestic} title={t('domestic')} />
+                    <Link url={op.international} title={t('foreign')} />
+                    {'buy' in op && <Link url={op.buy} title={t('pay')} />}
+                  </>
+                )}
+              </details>
             </div>
+            <Envelope key={to} from={from} to={to} lang={lang} />
           </>
         )}
         {tab === 'track' && (
           <div className="guide">
-            {Object.values(operators).map((o) => (
-              <Link key={o.code} url={o.tracking} title={region(o.code, lang) + ' · ' + o.operator} />
-            ))}
+            {Object.values(operators).map(
+              (o) =>
+                'tracking' in o && (
+                  <Link
+                    key={o.code}
+                    url={o.tracking}
+                    title={region(o.code, lang) + ' · ' + o.operator}
+                  />
+                ),
+            )}
           </div>
         )}
         {tab === 'tools' && (
           <section>
-            <h2>{t('estimate')}</h2>
+            <div className="line">
+              <h2>{t('estimate')}</h2>
+              {directory}
+            </div>
             <div className="calc">
               {(
                 [

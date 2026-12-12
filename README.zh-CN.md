@@ -4,8 +4,12 @@
 
 PostAtlas 是一个纯前端邮政查询工具。选择寄出地、目的地、类型和重量，即可比较邮资与交寄方式。展开服务可查看尺寸、附加费和官方依据。
 
-当前为开发预览。已录入日本、德国、英国的部分国内与国际信件和明信片费率，等待复核。支持五种界面语言、信件估重、地址指南和官方查件入口。暂未启用统计和定位。
+[打开网站](https://aceykn.github.io/PostAtlas/zh-cn/) · [日本寄中国明信片](https://aceykn.github.io/PostAtlas/zh-tw/?from=JP&to=CN&kind=card&w=20&unit=g&tab=rates)
 
-使用 Node.js 24，在仓库根目录运行 `npm ci` 和 `npm run dev`。执行 `npm run build` 可生成静态站点。运行 `node scripts/release.mjs --report` 查看覆盖情况。
+邮政目录覆盖 249 个国家和地区，单独记录特殊邮区。31 个寄出地有国内与跨境信件[计价样例](packages/postal-data/samples.json)，可查产品、目的地和重量范围各异。详见[核对记录](packages/postal-data/audit.json)。
 
-正式发布需要同时完成全球邮政基础目录审核和至少 30 个寄出地的计价审核。欢迎通过 GitHub Issues 提供运营商官方资费表、服务限制与实际计费样例。
+支持简体中文、繁体中文、英语、德语和日语。地址按目的地在本机排版，可直接复制、打印。完成离线缓存后可断网计价。选择参考币种后按日刷新汇率，断网时沿用带日期的快照。路线、资费和信封动效跟随系统的减少动态效果设置。暂未启用统计和定位。
+
+使用 Node.js 24，在仓库根目录运行 `npm ci` 和 `npm run dev`。执行 `npm run build` 可生成静态站点。运行 `npm run release:check` 查看覆盖情况。
+
+发布检查核对全球邮区清单、来源、数据指纹、复核期限及至少 30 个寄出地的计价样例。欢迎通过 GitHub Issues 提供运营商官方资费表、服务限制与实际计费样例。

@@ -1,3 +1,6 @@
+import { books, limits, standardQuote } from './standard'
+import availability from '../postal-data/availability.json'
+import directory from '../postal-data/directory.json'
 import { japan, germany, britain } from '../schema'
 import japanData from '../postal-data/JP.json'
 import germanData from '../postal-data/DE.json'
@@ -7,12 +10,19 @@ import areas from '../postal-data/areas.json'
 const jp = japan.parse(japanData),
   de = germany.parse(germanData),
   gb = britain.parse(britishData)
-export const operators = { JP: jp, DE: de, GB: gb }
+export const operators = { JP: jp, DE: de, GB: gb, ...books }
 export type Origin = keyof typeof operators
 export type Kind = 'letter' | 'card'
 type Proof = 'none' | 'partial' | 'tracked' | 'signed' | 'receipt' | 'depends'
 export type Method = 'box' | 'desk' | 'label' | 'branch'
 export type Service =
+  | 'economy'
+  | 'priority'
+  | 'localLetter'
+  | 'otherLetter'
+  | 'localLetterReg'
+  | 'otherLetterReg'
+  | 'tracked'
   | 'air'
   | 'sea'
   | 'plain'
@@ -45,27 +55,55 @@ export function origin(value: string): value is Origin {
   return Object.hasOwn(operators, value)
 }
 export function bands(from: string, to: string): number[] {
+  if (origin(from)) {
+    const book = operators[from]
+    if ('rules' in book) return limits(book, to)
+  }
   if (from === 'JP') return to === 'JP' ? [jp.standardLimit] : jp.weights
   if (from === 'DE') return de.weights
   return from === 'GB' ? [gb.limit] : []
+}
+const calendars = new Map<string, Intl.DateTimeFormat>()
+function today(zone: string) {
+  let calendar = calendars.get(zone)
+  if (!calendar) {
+    calendar = new Intl.DateTimeFormat('sv-SE', { timeZone: zone })
+    calendars.set(zone, calendar)
+  }
+  return calendar.format(new Date())
 }
 export function quote(from: string, to: string, kind: Kind, grams: number, date?: string): Result {
   const rows: Row[] = []
   const reject = (error: Result['error']): Result => ({ rows: [], error })
   if (!origin(from) || !Object.hasOwn(areas, to)) return reject('unpriced')
-  const postingDate =
-    date ??
-    new Intl.DateTimeFormat('sv-SE', {
-      timeZone: { JP: 'Asia/Tokyo', DE: 'Europe/Berlin', GB: 'Europe/London' }[from],
-    }).format(new Date())
-  if (
-    operators[from].review === 'conflict' ||
-    (from === 'DE' && (postingDate < '2026-01-01' || postingDate > de.expiry))
-  )
-    return reject('unpriced')
+  const book = operators[from]
   const local = from === to,
     card = kind === 'card'
   if (!card && (!Number.isFinite(grams) || grams <= 0)) return reject('invalid')
+  const destination = directory.entries[to as keyof typeof directory.entries]
+  if (!destination?.operator || ('mode' in destination && destination.mode === 'special'))
+    return reject('unpriced')
+  if ((from === 'US' || from === 'GB') && availability[from].suspended.includes(to))
+    return reject('suspended')
+  if (from === 'TW' && !local && !availability.TW.airLetters.includes(to)) return reject('unpriced')
+  const zone =
+    'zone' in book
+      ? book.zone
+      : from === 'JP'
+        ? 'Asia/Tokyo'
+        : from === 'DE'
+          ? 'Europe/Berlin'
+          : 'Europe/London'
+  const postingDate = date ?? today(zone)
+  if (
+    ('expiry' in book && book.expiry && postingDate > book.expiry) ||
+    ('validFrom' in book && book.validFrom && postingDate < book.validFrom)
+  )
+    return reject('unpriced')
+  if ('rules' in book) return standardQuote(book, to, kind, grams)
+  if (book.review === 'conflict' || (from === 'DE' && postingDate < '2026-01-01'))
+    return reject('unpriced')
+  if (!local && from === 'GB' && ['GG', 'IM', 'JE'].includes(to)) return reject('unpriced')
   const weights = bands(from, to)
   const i = card ? 0 : weights.findIndex((limit) => grams <= limit)
   if (i < 0) return reject('outside')
@@ -260,5 +298,6 @@ export function priceLabel(value: number, from: Origin, lang: string) {
     style: 'currency',
     currency,
     currencyDisplay: 'narrowSymbol',
-  }).format(value / (currency === 'JPY' ? 1 : 100))
+    ...(currency === 'TWD' ? { maximumFractionDigits: 0, minimumFractionDigits: 0 } : {}),
+  }).format(value / (['JPY', 'ISK', 'KRW'].includes(currency) ? 1 : 100))
 }

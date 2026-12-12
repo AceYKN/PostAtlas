@@ -1,0 +1,2545 @@
+{
+  "US": {
+    "code": "US",
+    "currency": "USD",
+    "zone": "America/New_York",
+    "operator": "USPS",
+    "checked": "2026-12-13",
+    "domestic": "https://pe.usps.com/cpim/ftp/manuals/dmm300/notice123.pdf#page=6",
+    "international": "https://pe.usps.com/text/DMM300/Notice123.htm",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "First-Class Mail · Stamped",
+        "bands": [
+          [
+            28.349523125,
+            82
+          ],
+          [
+            56.69904625,
+            111
+          ],
+          [
+            85.048569375,
+            140
+          ],
+          [
+            99.2233309375,
+            169
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "card": 65
+      },
+      {
+        "to": "CA",
+        "name": "First-Class Mail International",
+        "bands": [
+          [
+            28.349523125,
+            175
+          ],
+          [
+            56.69904625,
+            235
+          ],
+          [
+            85.048569375,
+            295
+          ],
+          [
+            99.2233309375,
+            350
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "card": 175
+      },
+      {
+        "to": "MX",
+        "name": "First-Class Mail International",
+        "bands": [
+          [
+            28.349523125,
+            175
+          ],
+          [
+            56.69904625,
+            260
+          ],
+          [
+            85.048569375,
+            350
+          ],
+          [
+            99.2233309375,
+            415
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "card": 175
+      },
+      {
+        "to": "international",
+        "name": "First-Class Mail International",
+        "bands": [
+          [
+            28.349523125,
+            175
+          ],
+          [
+            56.69904625,
+            350
+          ],
+          [
+            85.048569375,
+            525
+          ],
+          [
+            99.2233309375,
+            575
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "card": 175
+      }
+    ],
+    "validFrom": "2026-07-12"
+  },
+  "CA": {
+    "code": "CA",
+    "currency": "CAD",
+    "zone": "America/Toronto",
+    "operator": "Canada Post",
+    "checked": "2026-12-13",
+    "domestic": "https://www.canadapost-postescanada.ca/cpc/en/personal/stamp-prices.page",
+    "international": "https://www.canadapost-postescanada.ca/cpc/en/personal/stamp-prices.page",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Standard Lettermail",
+        "bands": [
+          [
+            30,
+            144
+          ],
+          [
+            50,
+            175
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "card": 144
+      },
+      {
+        "to": "US",
+        "name": "Letter-post · USA",
+        "bands": [
+          [
+            30,
+            175
+          ],
+          [
+            50,
+            261
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "card": 175,
+        "source": "https://www.canadapost-postescanada.ca/cpc/doc/en/support/prices/consumer-prices.pdf#page=36"
+      },
+      {
+        "to": "international",
+        "name": "Letter-post · International",
+        "bands": [
+          [
+            30,
+            365
+          ],
+          [
+            50,
+            521
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "card": 365
+      }
+    ]
+  },
+  "AU": {
+    "code": "AU",
+    "currency": "AUD",
+    "zone": "Australia/Sydney",
+    "operator": "Australia Post",
+    "checked": "2026-12-13",
+    "domestic": "https://auspost.com.au/disruptions-and-updates/pricing-updates/bpr-letter-pricing-update",
+    "international": "https://auspost.com.au/disruptions-and-updates/pricing-updates/apr-pricing-update-2026",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Small letter · Regular",
+        "bands": [
+          [
+            250,
+            185
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "format": "≤240 × 130 × 5 mm"
+      },
+      {
+        "to": "NZ",
+        "name": "International Economy Air",
+        "bands": [
+          [
+            250,
+            345
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 350,
+        "format": "≤240 × 130 × 5 mm"
+      },
+      {
+        "to": "asiaPacific",
+        "name": "International Economy Air",
+        "bands": [
+          [
+            250,
+            375
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 350,
+        "format": "≤240 × 130 × 5 mm"
+      },
+      {
+        "to": "US CA",
+        "name": "International Economy Air",
+        "bands": [
+          [
+            250,
+            440
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 350,
+        "format": "≤240 × 130 × 5 mm"
+      },
+      {
+        "to": "europe",
+        "name": "International Economy Air",
+        "bands": [
+          [
+            250,
+            470
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 350,
+        "format": "≤240 × 130 × 5 mm"
+      },
+      {
+        "to": "southAfricaAmerica",
+        "name": "International Economy Air",
+        "bands": [
+          [
+            250,
+            515
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 350,
+        "format": "≤240 × 130 × 5 mm"
+      }
+    ],
+    "validFrom": "2026-09-01"
+  },
+  "NZ": {
+    "code": "NZ",
+    "currency": "NZD",
+    "zone": "Pacific/Auckland",
+    "operator": "NZ Post",
+    "checked": "2026-12-13",
+    "domestic": "https://www.nzpost.co.nz/personal/sending-within-nz/letters-documents/kiwistamp-postage-stamp",
+    "international": "https://www.nzpost.co.nz/about-us/international-may-2026",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Standard Post · Medium",
+        "bands": [
+          [
+            500,
+            360
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "format": "≤235 × 130 × 6 mm"
+      },
+      {
+        "to": "AU FJ WS TO CK NU TK",
+        "name": "Economy Letters · Medium",
+        "bands": [
+          [
+            100,
+            420
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 290,
+        "format": "≤235 × 130 × 5 mm"
+      },
+      {
+        "to": "outsidePacific",
+        "name": "Economy Letters · Medium",
+        "bands": [
+          [
+            100,
+            490
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 290,
+        "format": "≤235 × 130 × 5 mm"
+      }
+    ]
+  },
+  "FR": {
+    "code": "FR",
+    "currency": "EUR",
+    "zone": "Europe/Paris",
+    "operator": "La Poste",
+    "checked": "2026-12-13",
+    "domestic": "https://www.laposte.fr/tarif-lettre-verte",
+    "international": "https://www.laposte.fr/tarifs-postaux-courrier-lettres-timbres",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Lettre verte",
+        "bands": [
+          [
+            20,
+            152
+          ],
+          [
+            100,
+            310
+          ],
+          [
+            250,
+            524
+          ],
+          [
+            500,
+            741
+          ],
+          [
+            1000,
+            929
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "card": 152
+      },
+      {
+        "to": "international",
+        "name": "Lettre internationale",
+        "bands": [
+          [
+            20,
+            202
+          ],
+          [
+            100,
+            360
+          ],
+          [
+            250,
+            574
+          ],
+          [
+            500,
+            791
+          ],
+          [
+            1000,
+            979
+          ],
+          [
+            2000,
+            1164
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 202
+      },
+      {
+        "to": "international",
+        "name": "Lettre suivie internationale",
+        "bands": [
+          [
+            20,
+            505
+          ],
+          [
+            100,
+            765
+          ],
+          [
+            250,
+            1445
+          ],
+          [
+            500,
+            1940
+          ],
+          [
+            1000,
+            3450
+          ]
+        ],
+        "service": "tracked",
+        "method": "branch"
+      }
+    ],
+    "validFrom": "2026-01-01",
+    "expiry": "2026-12-31"
+  },
+  "BE": {
+    "code": "BE",
+    "currency": "EUR",
+    "zone": "Europe/Brussels",
+    "operator": "bpost",
+    "checked": "2026-12-13",
+    "domestic": "https://www.bpost.be/sites/default/files/pricing/2026/Praktische_gids_voor_particuliere_zendingen_2026_FR.pdf#page=9",
+    "international": "https://www.bpost.be/sites/default/files/pricing/2026/Praktische_gids_voor_particuliere_zendingen_2026_FR.pdf#page=19",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Non Prior · unité",
+        "bands": [
+          [
+            50,
+            163
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "format": "140–235 × 90–125 × ≤5 mm"
+      },
+      {
+        "to": "europe",
+        "name": "Europe · unité",
+        "bands": [
+          [
+            50,
+            307
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "format": "140–235 × 90–125 × ≤5 mm"
+      },
+      {
+        "to": "overseas",
+        "name": "World · unité",
+        "bands": [
+          [
+            50,
+            329
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "format": "140–235 × 90–125 × ≤5 mm"
+      }
+    ],
+    "validFrom": "2026-01-01",
+    "expiry": "2026-12-31"
+  },
+  "FI": {
+    "code": "FI",
+    "currency": "EUR",
+    "zone": "Europe/Helsinki",
+    "operator": "Posti",
+    "checked": "2026-12-13",
+    "domestic": "https://www.posti.fi/en/sending/letters-and-postcards/letter-price-lists",
+    "international": "https://www.posti.fi/en/sending/letters-and-postcards/letter-price-lists",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Kotimaan ikimerkki",
+        "bands": [
+          [
+            50,
+            300
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 300
+      },
+      {
+        "to": "europe",
+        "name": "Priority",
+        "bands": [
+          [
+            20,
+            335
+          ],
+          [
+            50,
+            425
+          ],
+          [
+            100,
+            670
+          ]
+        ],
+        "service": "priority",
+        "method": "branch",
+        "card": 335
+      },
+      {
+        "to": "europe",
+        "name": "Economy",
+        "bands": [
+          [
+            20,
+            300
+          ],
+          [
+            50,
+            395
+          ],
+          [
+            100,
+            600
+          ]
+        ],
+        "service": "economy",
+        "method": "branch",
+        "card": 300
+      },
+      {
+        "to": "overseas",
+        "name": "Priority",
+        "bands": [
+          [
+            20,
+            335
+          ],
+          [
+            50,
+            670
+          ],
+          [
+            100,
+            1340
+          ]
+        ],
+        "service": "priority",
+        "method": "branch",
+        "card": 335
+      },
+      {
+        "to": "overseas",
+        "name": "Economy",
+        "bands": [
+          [
+            20,
+            300
+          ],
+          [
+            50,
+            455
+          ],
+          [
+            100,
+            700
+          ]
+        ],
+        "service": "economy",
+        "method": "branch",
+        "card": 300
+      }
+    ],
+    "validFrom": "2026-06-02"
+  },
+  "NO": {
+    "code": "NO",
+    "currency": "NOK",
+    "zone": "Europe/Oslo",
+    "operator": "Posten",
+    "checked": "2026-12-13",
+    "domestic": "https://www.posten.no/priser/utskriftsvennlige-prislister-2026/Priser-post-betalt-med-frimerker_01022026.pdf#page=1",
+    "international": "https://www.posten.no/priser/utskriftsvennlige-prislister-2026/Priser-post-betalt-med-frimerker_01022026.pdf#page=1",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Lite · frimerke",
+        "bands": [
+          [
+            2000,
+            2800
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "format": "140–250 × 90–176 × ≤5 mm"
+      },
+      {
+        "to": "europe",
+        "name": "Lite · frimerke",
+        "bands": [
+          [
+            2000,
+            3700
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "format": "140–250 × 90–176 × ≤5 mm"
+      },
+      {
+        "to": "overseas",
+        "name": "Lite · frimerke",
+        "bands": [
+          [
+            2000,
+            4400
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "format": "140–250 × 90–176 × ≤5 mm"
+      }
+    ],
+    "validFrom": "2026-02-01"
+  },
+  "NL": {
+    "code": "NL",
+    "currency": "EUR",
+    "zone": "Europe/Amsterdam",
+    "operator": "PostNL",
+    "checked": "2026-12-13",
+    "domestic": "https://www.postnl.nl/api/assets/blt43aa441bfc1e29f2/blt90874f5ca0857405/def-tarievenfolder-2026.pdf#page=2",
+    "international": "https://www.postnl.nl/api/assets/blt43aa441bfc1e29f2/blt5e65605bca8690e0/tarievenboekje-12-juli-2026.pdf#page=6",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Brief · C4",
+        "bands": [
+          [
+            20,
+            140
+          ],
+          [
+            50,
+            280
+          ],
+          [
+            350,
+            435
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "card": 140
+      },
+      {
+        "to": "international",
+        "name": "Brief Internationaal",
+        "bands": [
+          [
+            20,
+            211
+          ],
+          [
+            50,
+            422
+          ],
+          [
+            100,
+            633
+          ],
+          [
+            350,
+            844
+          ],
+          [
+            2000,
+            1055
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "card": 211
+      }
+    ],
+    "validFrom": "2026-07-12",
+    "expiry": "2026-12-31"
+  },
+  "CH": {
+    "code": "CH",
+    "currency": "CHF",
+    "zone": "Europe/Zurich",
+    "operator": "Die Schweizerische Post",
+    "checked": "2026-12-13",
+    "domestic": "https://www.post.ch/fr/expedier-des-lettres/lettres-suisse/lettre-en-courrier-a",
+    "international": "https://www.post.ch/fr/expedier-des-lettres/documents-international/documents-international?shortcut=documents-international",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "A-Post",
+        "bands": [
+          [
+            100,
+            120
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "format": "≤250 × 176 × 20 mm"
+      },
+      {
+        "to": "europe",
+        "name": "Documents International",
+        "bands": [
+          [
+            20,
+            190
+          ],
+          [
+            50,
+            310
+          ],
+          [
+            100,
+            430
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "format": "≤250 × 176 × 5 mm"
+      },
+      {
+        "to": "overseas",
+        "name": "Documents International",
+        "bands": [
+          [
+            20,
+            250
+          ],
+          [
+            50,
+            420
+          ],
+          [
+            100,
+            550
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "format": "≤250 × 176 × 5 mm"
+      }
+    ]
+  },
+  "IE": {
+    "code": "IE",
+    "currency": "EUR",
+    "zone": "Europe/Dublin",
+    "operator": "An Post",
+    "checked": "2026-12-13",
+    "domestic": "https://www.anpost.com/getmedia/ac38dfd2-ff56-4920-a16c-3d5e1a7beab1/Bilingual-Postal-Rates-Feb2026.pdf#page=1",
+    "international": "https://www.anpost.com/getmedia/ac38dfd2-ff56-4920-a16c-3d5e1a7beab1/Bilingual-Postal-Rates-Feb2026.pdf#page=1",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Standard Post",
+        "bands": [
+          [
+            100,
+            185
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "card": 185
+      },
+      {
+        "to": "europe",
+        "name": "Standard Post",
+        "bands": [
+          [
+            100,
+            350
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "card": 350
+      },
+      {
+        "to": "overseas",
+        "name": "Standard Post",
+        "bands": [
+          [
+            100,
+            395
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "card": 395
+      }
+    ],
+    "validFrom": "2026-02-03"
+  },
+  "SE": {
+    "code": "SE",
+    "currency": "SEK",
+    "zone": "Europe/Stockholm",
+    "operator": "PostNord",
+    "checked": "2026-12-13",
+    "domestic": "https://www.postnord.se/privat/priser-och-villkor/portotabeller/portotabell-brev",
+    "international": "https://www.postnord.se/om-oss/nyheter-press-och-artiklar/priser-och-villkor/nya-priser-och-villkor-januari-2026/",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Brev inrikes",
+        "bands": [
+          [
+            50,
+            2200
+          ],
+          [
+            100,
+            4400
+          ],
+          [
+            250,
+            6600
+          ],
+          [
+            500,
+            8800
+          ],
+          [
+            1000,
+            13200
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "international",
+        "name": "Brev utrikes",
+        "bands": [
+          [
+            50,
+            4400
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      }
+    ],
+    "validFrom": "2026-01-01",
+    "expiry": "2026-12-31"
+  },
+  "SG": {
+    "code": "SG",
+    "currency": "SGD",
+    "zone": "Asia/Singapore",
+    "operator": "SingPost",
+    "checked": "2026-12-13",
+    "domestic": "https://www.singpost.com/delivery-rates",
+    "international": "https://www.singpost.com/dam/files/documents/2026-01/Delivery_Rates_and_Mailing_Guidelines_V202601_for_website.pdf#page=3",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Basic Mail · Regular",
+        "bands": [
+          [
+            500,
+            62
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "card": 62,
+        "format": "≤240 × 162 × 6 mm"
+      },
+      {
+        "to": "MY BN",
+        "name": "Basic Mail · Airmail",
+        "bands": [
+          [
+            20,
+            85
+          ],
+          [
+            50,
+            105
+          ],
+          [
+            100,
+            145
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 75,
+        "step": [
+          100,
+          110,
+          2000
+        ]
+      },
+      {
+        "to": "MY BN",
+        "name": "Registered Service",
+        "bands": [
+          [
+            20,
+            85
+          ],
+          [
+            50,
+            105
+          ],
+          [
+            100,
+            145
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 360,
+        "step": [
+          100,
+          110,
+          2000
+        ]
+      },
+      {
+        "to": "asiaPacific",
+        "name": "Basic Mail · Airmail",
+        "bands": [
+          [
+            20,
+            95
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 85,
+        "step": [
+          10,
+          25,
+          2000
+        ]
+      },
+      {
+        "to": "asiaPacific",
+        "name": "Registered Service",
+        "bands": [
+          [
+            20,
+            95
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 360,
+        "step": [
+          10,
+          25,
+          2000
+        ]
+      },
+      {
+        "to": "international",
+        "name": "Basic Mail · Airmail",
+        "bands": [
+          [
+            20,
+            155
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 85,
+        "step": [
+          10,
+          35,
+          2000
+        ]
+      },
+      {
+        "to": "international",
+        "name": "Registered Service",
+        "bands": [
+          [
+            20,
+            155
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 360,
+        "step": [
+          10,
+          35,
+          2000
+        ]
+      },
+      {
+        "to": "domestic",
+        "name": "Registered Service",
+        "bands": [
+          [
+            500,
+            62
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "format": "≤240 × 162 × 6 mm",
+        "extra": 616
+      }
+    ]
+  },
+  "AT": {
+    "code": "AT",
+    "currency": "EUR",
+    "zone": "Europe/Vienna",
+    "operator": "Österreichische Post",
+    "checked": "2026-12-13",
+    "domestic": "https://www.post.at/p/c/tarife-brief-und-paket",
+    "international": "https://www.post.at/p/c/tarife-brief-und-paket",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Brief S / M",
+        "bands": [
+          [
+            20,
+            100
+          ],
+          [
+            75,
+            155
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "format": "≤235 × 162 × 5 mm"
+      },
+      {
+        "to": "europe",
+        "name": "Brief PRIO S / M",
+        "bands": [
+          [
+            20,
+            145
+          ],
+          [
+            75,
+            240
+          ]
+        ],
+        "service": "priority",
+        "method": "branch",
+        "format": "≤235 × 162 × 5 mm"
+      },
+      {
+        "to": "europe",
+        "name": "Brief ECO S / M",
+        "bands": [
+          [
+            20,
+            125
+          ],
+          [
+            75,
+            200
+          ]
+        ],
+        "service": "economy",
+        "method": "branch",
+        "format": "≤235 × 162 × 5 mm"
+      },
+      {
+        "to": "overseas",
+        "name": "Brief PRIO S / M",
+        "bands": [
+          [
+            20,
+            220
+          ],
+          [
+            75,
+            300
+          ]
+        ],
+        "service": "priority",
+        "method": "branch",
+        "format": "≤235 × 162 × 5 mm"
+      },
+      {
+        "to": "overseas",
+        "name": "Brief ECO S / M",
+        "bands": [
+          [
+            20,
+            200
+          ],
+          [
+            75,
+            280
+          ]
+        ],
+        "service": "economy",
+        "method": "branch",
+        "format": "≤235 × 162 × 5 mm"
+      }
+    ]
+  },
+  "LU": {
+    "code": "LU",
+    "currency": "EUR",
+    "zone": "Europe/Luxembourg",
+    "operator": "POST Luxembourg",
+    "checked": "2026-12-13",
+    "domestic": "https://www.post.lu/documents/20125/2560773/post-courrier-colis-telechargements-Liste-de-prix.pdf/de6d664e-a27c-be81-0db4-5e4ed16d425a?t=1727339949299#page=2",
+    "international": "https://www.post.lu/documents/20125/2560773/post-courrier-colis-telechargements-Liste-de-prix.pdf/de6d664e-a27c-be81-0db4-5e4ed16d425a?t=1727339949299#page=2",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Documents XS",
+        "bands": [
+          [
+            50,
+            120
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "format": "140–235 × 90–162 × ≤5 mm"
+      },
+      {
+        "to": "europe",
+        "name": "Documents XS",
+        "bands": [
+          [
+            50,
+            170
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "format": "140–235 × 90–162 × ≤5 mm"
+      },
+      {
+        "to": "overseas",
+        "name": "Documents XS",
+        "bands": [
+          [
+            50,
+            240
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "format": "140–235 × 90–162 × ≤5 mm"
+      }
+    ]
+  },
+  "GG": {
+    "code": "GG",
+    "currency": "GBP",
+    "zone": "Europe/Guernsey",
+    "operator": "Guernsey Post",
+    "checked": "2026-12-13",
+    "domestic": "https://www.guernseypost.com/letters",
+    "international": "https://www.guernseypost.com/letters",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Letter",
+        "bands": [
+          [
+            100,
+            75
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 75
+      },
+      {
+        "to": "GB IM JE",
+        "name": "Letter",
+        "bands": [
+          [
+            100,
+            145
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 145
+      },
+      {
+        "to": "europe",
+        "name": "Letter",
+        "bands": [
+          [
+            100,
+            296
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 154
+      },
+      {
+        "to": "overseas",
+        "name": "Letter",
+        "bands": [
+          [
+            100,
+            486
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 190
+      }
+    ],
+    "validFrom": "2026-04-01"
+  },
+  "JE": {
+    "code": "JE",
+    "currency": "GBP",
+    "zone": "Europe/Jersey",
+    "operator": "Jersey Post",
+    "checked": "2026-12-13",
+    "domestic": "https://jerseypost.com/letters-and-parcels/sending/letters/",
+    "international": "https://jerseypost.com/letters-and-parcels/sending/letters/",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Letter",
+        "bands": [
+          [
+            100,
+            82
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "GB IM GG",
+        "name": "Letter",
+        "bands": [
+          [
+            100,
+            140
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "europe",
+        "name": "Letter",
+        "bands": [
+          [
+            100,
+            235
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "overseas",
+        "name": "Letter",
+        "bands": [
+          [
+            100,
+            310
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      }
+    ],
+    "expiry": "2026-12-31"
+  },
+  "ES": {
+    "code": "ES",
+    "currency": "EUR",
+    "zone": "Europe/Madrid",
+    "operator": "Correos",
+    "checked": "2026-12-13",
+    "domestic": "https://www.market.correos.es/category/sellos-para-enviar",
+    "international": "https://www.market.correos.es/category/sellos-para-enviar",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Tarifa A / A2",
+        "bands": [
+          [
+            20,
+            96
+          ],
+          [
+            50,
+            115
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 96
+      },
+      {
+        "to": "US CA JP AU NZ",
+        "name": "Tarifa D",
+        "bands": [
+          [
+            20,
+            265
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 265
+      },
+      {
+        "to": "europe",
+        "name": "Tarifa B",
+        "bands": [
+          [
+            20,
+            200
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 200
+      },
+      {
+        "to": "overseas",
+        "name": "Tarifa C",
+        "bands": [
+          [
+            20,
+            210
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 210
+      }
+    ],
+    "validFrom": "2026-01-01",
+    "expiry": "2026-12-31"
+  },
+  "TW": {
+    "code": "TW",
+    "currency": "TWD",
+    "zone": "Asia/Taipei",
+    "operator": "中華郵政",
+    "checked": "2026-12-13",
+    "domestic": "https://www.post.gov.tw/post/APP/a_mail/index.jsp?ID=12102",
+    "international": "https://www.post.gov.tw/post/internet/Postal/index.jsp?ID=2020204&sectioninfo=5096607",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "普通信函",
+        "bands": [
+          [
+            20,
+            800
+          ],
+          [
+            50,
+            1600
+          ],
+          [
+            100,
+            2400
+          ],
+          [
+            250,
+            4000
+          ],
+          [
+            500,
+            7200
+          ],
+          [
+            1000,
+            11200
+          ],
+          [
+            2000,
+            16000
+          ]
+        ],
+        "service": "plain",
+        "method": "box",
+        "card": 500
+      },
+      {
+        "to": "domestic",
+        "name": "普通掛號",
+        "bands": [
+          [
+            20,
+            800
+          ],
+          [
+            50,
+            1600
+          ],
+          [
+            100,
+            2400
+          ],
+          [
+            250,
+            4000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 2000
+      },
+      {
+        "to": "CN",
+        "name": "航空信函",
+        "bands": [
+          [
+            20,
+            900
+          ]
+        ],
+        "service": "air",
+        "method": "box",
+        "card": 600,
+        "source": "https://www.post.gov.tw/post/internet/Postal/index.jsp?ID=2050501&c_id_temp_tabs=61",
+        "step": [
+          20,
+          600,
+          2000
+        ]
+      },
+      {
+        "to": "HK MO",
+        "name": "航空信函",
+        "bands": [
+          [
+            20,
+            900
+          ]
+        ],
+        "service": "air",
+        "method": "box",
+        "card": 600,
+        "source": "https://www.post.gov.tw/post/APP/a_mail/index.jsp?ID=12202",
+        "step": [
+          20,
+          600,
+          2000
+        ]
+      },
+      {
+        "to": "US CA",
+        "name": "航空信函",
+        "bands": [
+          [
+            10,
+            1500
+          ]
+        ],
+        "service": "air",
+        "method": "box",
+        "card": 1100,
+        "source": "https://www.post.gov.tw/post/APP/a_mail/index.jsp?ID=12202",
+        "step": [
+          10,
+          1300,
+          2000
+        ]
+      },
+      {
+        "to": "asiaPacific",
+        "name": "航空信函",
+        "bands": [
+          [
+            10,
+            1300
+          ]
+        ],
+        "service": "air",
+        "method": "box",
+        "card": 1000,
+        "source": "https://www.post.gov.tw/post/APP/a_mail/index.jsp?ID=12202",
+        "step": [
+          10,
+          900,
+          2000
+        ]
+      },
+      {
+        "to": "europeAfricaLatin",
+        "name": "航空信函",
+        "bands": [
+          [
+            10,
+            1700
+          ]
+        ],
+        "service": "air",
+        "method": "box",
+        "card": 1200,
+        "source": "https://www.post.gov.tw/post/APP/a_mail/index.jsp?ID=12202",
+        "step": [
+          10,
+          1400,
+          2000
+        ]
+      },
+      {
+        "to": "CN",
+        "name": "航空掛號信函",
+        "bands": [
+          [
+            20,
+            900
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://www.post.gov.tw/post/internet/Postal/index.jsp?ID=2050501&c_id_temp_tabs=61",
+        "step": [
+          20,
+          600,
+          2000
+        ],
+        "extra": 6500
+      },
+      {
+        "to": "HK MO",
+        "name": "航空掛號信函",
+        "bands": [
+          [
+            20,
+            900
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://www.post.gov.tw/post/APP/a_mail/index.jsp?ID=12202",
+        "step": [
+          20,
+          600,
+          2000
+        ],
+        "extra": 6500
+      },
+      {
+        "to": "US CA",
+        "name": "航空掛號信函",
+        "bands": [
+          [
+            10,
+            1500
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://www.post.gov.tw/post/APP/a_mail/index.jsp?ID=12202",
+        "step": [
+          10,
+          1300,
+          2000
+        ],
+        "extra": 6500
+      },
+      {
+        "to": "asiaPacific",
+        "name": "航空掛號信函",
+        "bands": [
+          [
+            10,
+            1300
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://www.post.gov.tw/post/APP/a_mail/index.jsp?ID=12202",
+        "step": [
+          10,
+          900,
+          2000
+        ],
+        "extra": 6500
+      },
+      {
+        "to": "europeAfricaLatin",
+        "name": "航空掛號信函",
+        "bands": [
+          [
+            10,
+            1700
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://www.post.gov.tw/post/APP/a_mail/index.jsp?ID=12202",
+        "step": [
+          10,
+          1400,
+          2000
+        ],
+        "extra": 6500
+      }
+    ]
+  },
+  "CN": {
+    "code": "CN",
+    "currency": "CNY",
+    "zone": "Asia/Shanghai",
+    "operator": "中国邮政",
+    "checked": "2026-12-13",
+    "domestic": "https://www.spb.gov.cn/gjyzj/c200092/201612/da9c512599244df1a273b2174d420f4a.shtml",
+    "international": "https://www.chinapost.com.cn/cn/report/1910/11959-1.htm",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "本埠",
+        "bands": [
+          [
+            20,
+            80
+          ],
+          [
+            40,
+            160
+          ],
+          [
+            60,
+            240
+          ],
+          [
+            80,
+            320
+          ],
+          [
+            100,
+            400
+          ]
+        ],
+        "service": "localLetter",
+        "method": "box",
+        "card": 80,
+        "step": [
+          100,
+          120,
+          2000
+        ]
+      },
+      {
+        "to": "domestic",
+        "name": "本埠挂号",
+        "bands": [
+          [
+            20,
+            80
+          ],
+          [
+            40,
+            160
+          ],
+          [
+            60,
+            240
+          ],
+          [
+            80,
+            320
+          ],
+          [
+            100,
+            400
+          ]
+        ],
+        "service": "localLetterReg",
+        "method": "desk",
+        "extra": 300,
+        "step": [
+          100,
+          120,
+          2000
+        ]
+      },
+      {
+        "to": "domestic",
+        "name": "外埠",
+        "bands": [
+          [
+            20,
+            120
+          ],
+          [
+            40,
+            240
+          ],
+          [
+            60,
+            360
+          ],
+          [
+            80,
+            480
+          ],
+          [
+            100,
+            600
+          ]
+        ],
+        "service": "otherLetter",
+        "method": "box",
+        "step": [
+          100,
+          200,
+          2000
+        ]
+      },
+      {
+        "to": "domestic",
+        "name": "外埠挂号",
+        "bands": [
+          [
+            20,
+            120
+          ],
+          [
+            40,
+            240
+          ],
+          [
+            60,
+            360
+          ],
+          [
+            80,
+            480
+          ],
+          [
+            100,
+            600
+          ]
+        ],
+        "service": "otherLetterReg",
+        "method": "desk",
+        "extra": 300,
+        "step": [
+          100,
+          200,
+          2000
+        ]
+      },
+      {
+        "to": "HK MO TW",
+        "name": "港澳台基本资费",
+        "bands": [
+          [
+            20,
+            150
+          ],
+          [
+            50,
+            280
+          ],
+          [
+            100,
+            400
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "card": 350,
+        "source": "https://www.chinapost.com.cn/cn/report/1910/11784-1.html"
+      },
+      {
+        "to": "HK MO TW",
+        "name": "港澳台航空",
+        "bands": [
+          [
+            10,
+            200
+          ],
+          [
+            20,
+            250
+          ],
+          [
+            30,
+            430
+          ],
+          [
+            40,
+            480
+          ],
+          [
+            50,
+            530
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 400,
+        "source": "https://www.chinapost.com.cn/cn/report/1910/11784-1.html"
+      },
+      {
+        "to": "MN VN JP KR KZ KG TJ UZ TM",
+        "name": "航空信函",
+        "bands": [
+          [
+            20,
+            500
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 500,
+        "step": [
+          10,
+          100,
+          2000
+        ]
+      },
+      {
+        "to": "asia",
+        "name": "航空信函",
+        "bands": [
+          [
+            20,
+            550
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 500,
+        "step": [
+          10,
+          150,
+          2000
+        ]
+      },
+      {
+        "to": "US CA AU NZ",
+        "name": "航空信函",
+        "bands": [
+          [
+            20,
+            600
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 500,
+        "step": [
+          10,
+          180,
+          2000
+        ]
+      },
+      {
+        "to": "europe",
+        "name": "航空信函",
+        "bands": [
+          [
+            20,
+            600
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 500,
+        "step": [
+          10,
+          180,
+          2000
+        ]
+      },
+      {
+        "to": "southAfricaAmerica",
+        "name": "航空信函",
+        "bands": [
+          [
+            20,
+            700
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 500,
+        "step": [
+          10,
+          230,
+          2000
+        ]
+      },
+      {
+        "to": "HK MO TW",
+        "name": "航空挂号信函",
+        "bands": [
+          [
+            10,
+            200
+          ],
+          [
+            20,
+            250
+          ],
+          [
+            30,
+            430
+          ],
+          [
+            40,
+            480
+          ],
+          [
+            50,
+            530
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://www.chinapost.com.cn/cn/report/1910/11784-1.html",
+        "extra": 1600
+      },
+      {
+        "to": "MN VN JP KR KZ KG TJ UZ TM",
+        "name": "航空挂号信函",
+        "bands": [
+          [
+            20,
+            500
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "step": [
+          10,
+          100,
+          2000
+        ],
+        "extra": 1600
+      },
+      {
+        "to": "asia",
+        "name": "航空挂号信函",
+        "bands": [
+          [
+            20,
+            550
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "step": [
+          10,
+          150,
+          2000
+        ],
+        "extra": 1600
+      },
+      {
+        "to": "US CA AU NZ",
+        "name": "航空挂号信函",
+        "bands": [
+          [
+            20,
+            600
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "step": [
+          10,
+          180,
+          2000
+        ],
+        "extra": 1600
+      },
+      {
+        "to": "europe",
+        "name": "航空挂号信函",
+        "bands": [
+          [
+            20,
+            600
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "step": [
+          10,
+          180,
+          2000
+        ],
+        "extra": 1600
+      },
+      {
+        "to": "southAfricaAmerica",
+        "name": "航空挂号信函",
+        "bands": [
+          [
+            20,
+            700
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "step": [
+          10,
+          230,
+          2000
+        ],
+        "extra": 1600
+      }
+    ]
+  },
+  "CZ": {
+    "code": "CZ",
+    "currency": "CZK",
+    "zone": "Europe/Prague",
+    "operator": "Česká pošta",
+    "checked": "2026-12-13",
+    "domestic": "https://www.ceskaposta.cz/documents/d/guest/kompletni-cenik-pdf#page=49",
+    "international": "https://www.ceskaposta.cz/documents/d/guest/kompletni-cenik-pdf#page=49",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "B · ekonomické",
+        "bands": [
+          [
+            50,
+            3100
+          ]
+        ],
+        "service": "economy",
+        "method": "branch"
+      },
+      {
+        "to": "domestic",
+        "name": "A · prioritní",
+        "bands": [
+          [
+            50,
+            3600
+          ]
+        ],
+        "service": "priority",
+        "method": "branch"
+      },
+      {
+        "to": "europe",
+        "name": "E · Evropa",
+        "bands": [
+          [
+            50,
+            4800
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "overseas",
+        "name": "Z · mimo Evropu",
+        "bands": [
+          [
+            50,
+            5400
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      }
+    ],
+    "expiry": "2026-12-31"
+  },
+  "SK": {
+    "code": "SK",
+    "currency": "EUR",
+    "zone": "Europe/Bratislava",
+    "operator": "Slovenská pošta",
+    "checked": "2026-12-13",
+    "domestic": "https://www.posta.sk/files/693fdc87578bb5d18da18ba6/cennik-vnutrostatneho-styku-od-1.-1.-2026.pdf#page=28",
+    "international": "https://www.posta.sk/files/693fdc93578bb5d18da18bad/cennik-medzinarodneho-styku-od-1.-1.-2026.pdf#page=4",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "List 2. triedy",
+        "bands": [
+          [
+            50,
+            140
+          ],
+          [
+            500,
+            240
+          ]
+        ],
+        "service": "second",
+        "method": "branch"
+      },
+      {
+        "to": "domestic",
+        "name": "List 1. triedy",
+        "bands": [
+          [
+            50,
+            190
+          ],
+          [
+            500,
+            290
+          ]
+        ],
+        "service": "first",
+        "method": "branch"
+      },
+      {
+        "to": "CZ",
+        "name": "List · ČR",
+        "bands": [
+          [
+            50,
+            250
+          ],
+          [
+            500,
+            410
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "europe",
+        "name": "List · Európa",
+        "bands": [
+          [
+            50,
+            320
+          ],
+          [
+            500,
+            540
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "overseas",
+        "name": "List · svet",
+        "bands": [
+          [
+            50,
+            360
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      }
+    ],
+    "validFrom": "2026-01-01"
+  },
+  "PT": {
+    "code": "PT",
+    "currency": "EUR",
+    "zone": "Europe/Lisbon",
+    "operator": "CTT",
+    "checked": "2026-12-13",
+    "domestic": "https://www.ctt.pt/contentAsset/raw-data/7e40d86e-5bf6-46b2-8d7e-b7a1e40d6294/file/92eaf147-8f99-40ab-a655-1b9cbdffa2c0/export/tarifario_2025_revisto.pdf#page=3",
+    "international": "https://www.ctt.pt/contentAsset/raw-data/67a2c94d-1224-450d-8c9a-c62269cb1717/file/67fdc0bf-48ec-4ee2-affa-d610150215e9/export/tarifario_2026_MSV4_16_01.pdf#page=12",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Correio Normal",
+        "bands": [
+          [
+            20,
+            73
+          ],
+          [
+            50,
+            115
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "europe",
+        "name": "Correio Normal · Europa",
+        "bands": [
+          [
+            20,
+            130
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "overseas",
+        "name": "Correio Normal · Mundo",
+        "bands": [
+          [
+            20,
+            145
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      }
+    ],
+    "validFrom": "2026-01-01",
+    "expiry": "2026-12-31"
+  },
+  "IS": {
+    "code": "IS",
+    "currency": "ISK",
+    "zone": "Atlantic/Reykjavik",
+    "operator": "Pósturinn",
+    "checked": "2026-12-13",
+    "domestic": "https://posturinn.is/frettir/almennar-frettir/2026/breytingar-a-verdskra-1-agust/",
+    "international": "https://posturinn.is/frettir/almennar-frettir/2026/breytingar-a-verdskra-1-agust/",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Bréf innanlands",
+        "bands": [
+          [
+            50,
+            365
+          ],
+          [
+            250,
+            445
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "europe",
+        "name": "Til Evrópu",
+        "bands": [
+          [
+            50,
+            435
+          ],
+          [
+            100,
+            680
+          ],
+          [
+            250,
+            1080
+          ],
+          [
+            500,
+            1595
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "overseas",
+        "name": "Utan Evrópu",
+        "bands": [
+          [
+            50,
+            555
+          ],
+          [
+            100,
+            1070
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      }
+    ],
+    "validFrom": "2026-08-01"
+  },
+  "SI": {
+    "code": "SI",
+    "currency": "EUR",
+    "zone": "Europe/Ljubljana",
+    "operator": "Pošta Slovenije",
+    "checked": "2026-12-13",
+    "domestic": "https://www.posta.si/zasebno-site/Documents/Ceniki/Izvlecek-cenika-notranji-promet_2026.pdf#page=1",
+    "international": "https://www.posta.si/zasebno-site/Documents/Ceniki/Izvlecek-cenika-mednarodni-promet_2026.pdf#page=1",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Navadno pismo",
+        "bands": [
+          [
+            50,
+            130
+          ],
+          [
+            100,
+            151
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "international",
+        "name": "Navadno pismo",
+        "bands": [
+          [
+            50,
+            221
+          ],
+          [
+            100,
+            282
+          ],
+          [
+            350,
+            456
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      }
+    ],
+    "expiry": "2026-12-31"
+  },
+  "IT": {
+    "code": "IT",
+    "currency": "EUR",
+    "zone": "Europe/Rome",
+    "operator": "Poste Italiane",
+    "checked": "2026-12-13",
+    "domestic": "https://www.poste.it/lettera/posta-ordinaria/",
+    "international": "https://www.poste.it/lettera/postamail-internazionale/",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Posta Ordinaria · B",
+        "bands": [
+          [
+            20,
+            130
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "AU NZ",
+        "name": "Postamail Internazionale · Zona 3",
+        "bands": [
+          [
+            20,
+            335
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "europe",
+        "name": "Postamail Internazionale · Zona 1",
+        "bands": [
+          [
+            20,
+            135
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "US CA BR AR MX JP CN KR TW SG IN HK",
+        "name": "Postamail Internazionale · Zona 2",
+        "bands": [
+          [
+            20,
+            255
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      }
+    ]
+  },
+  "EE": {
+    "code": "EE",
+    "currency": "EUR",
+    "zone": "Europe/Tallinn",
+    "operator": "Omniva",
+    "checked": "2026-12-13",
+    "domestic": "https://www.omniva.ee/wp-content/uploads/sites/7/2025/08/UUS-01.02.2026-hinnakiri-universaalse-postiteenuse-kiri-era-en-2026-1.pdf#page=1",
+    "international": "https://www.omniva.ee/wp-content/uploads/sites/7/2025/08/UUS-01.02.2026-hinnakiri-universaalse-postiteenuse-kiri-era-en-2026-1.pdf#page=2",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Standardkiri · D+3",
+        "bands": [
+          [
+            250,
+            180
+          ]
+        ],
+        "service": "plain",
+        "method": "box"
+      },
+      {
+        "to": "domestic",
+        "name": "Standardkiri · D+1",
+        "bands": [
+          [
+            250,
+            310
+          ]
+        ],
+        "service": "priority",
+        "method": "branch"
+      },
+      {
+        "to": "domestic",
+        "name": "Tähtkiri",
+        "bands": [
+          [
+            250,
+            830
+          ]
+        ],
+        "service": "registered",
+        "method": "desk"
+      },
+      {
+        "to": "international",
+        "name": "Standardkiri",
+        "bands": [
+          [
+            250,
+            390
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "international",
+        "name": "Tähtkiri",
+        "bands": [
+          [
+            250,
+            880
+          ]
+        ],
+        "service": "registered",
+        "method": "desk"
+      }
+    ],
+    "validFrom": "2026-02-01"
+  },
+  "HK": {
+    "code": "HK",
+    "currency": "HKD",
+    "zone": "Asia/Hong_Kong",
+    "operator": "香港郵政",
+    "checked": "2026-12-13",
+    "domestic": "https://gia.info.gov.hk/general/202603/23/P2026032300246_536830_1_1774236463607.pdf#page=1",
+    "international": "https://gia.info.gov.hk/general/202603/23/P2026032300246_536830_1_1774236463607.pdf#page=3",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "小型信件 P",
+        "bands": [
+          [
+            30,
+            240
+          ],
+          [
+            50,
+            350
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "CN TW",
+        "name": "空郵小型信件 P",
+        "bands": [
+          [
+            20,
+            390
+          ],
+          [
+            30,
+            670
+          ],
+          [
+            40,
+            860
+          ],
+          [
+            50,
+            1040
+          ]
+        ],
+        "service": "air",
+        "method": "branch"
+      }
+    ],
+    "validFrom": "2026-04-13"
+  }
+}

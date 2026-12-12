@@ -10,6 +10,9 @@ export function getStaticPaths() {
 }
 const { locale } = Astro.props
 const t = translate(locale)
+const site = (process.env.SITE_URL || 'https://aceykn.github.io/PostAtlas').replace(/\/$/, '')
+const canonical = site + '/' + locale.toLowerCase() + '/'
+const description = [t('rates'), t('table'), t('guide'), t('address'), t('estimate')].join(' · ')
 const base = import.meta.env.BASE_URL.replace(/\/$/, '')
 ---
 
@@ -18,7 +21,30 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '')
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="robots" content="noindex" />
+    <link rel="canonical" href={canonical} />
+    <meta name="description" content={description} />
+    <meta property="og:title" content={t('rates') + ' · PostAtlas'} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:description" content={description} />
+    <meta name="theme-color" content="#172b4d" />
+    {Object.keys(languages).map((l) => (
+      <link rel="alternate" hreflang={l} href={site + '/' + l.toLowerCase() + '/'} />
+    ))}
+    <link rel="alternate" hreflang="x-default" href={site + '/'} />
+    <link rel="manifest" href={base + '/manifest.webmanifest'} />
+    <script
+      is:inline
+      type="application/ld+json"
+      set:html={JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'WebApplication',
+        name: 'PostAtlas',
+        url: canonical,
+        applicationCategory: 'UtilitiesApplication',
+        inLanguage: locale,
+        isAccessibleForFree: true,
+      })}
+    ></script>
     <link rel="icon" href={base + '/mark.svg'} />
     <title>{t('rates')} · PostAtlas</title>
     <script is:inline>
@@ -31,5 +57,12 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '')
   </head>
   <body>
     <App client:load lang={locale} base={base} />
+    {import.meta.env.PROD && <script is:inline define:vars={{ base }}>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () =>
+          navigator.serviceWorker.register(base + '/sw.js').catch(() => {}),
+        )
+      }
+    </script>}
   </body>
 </html>

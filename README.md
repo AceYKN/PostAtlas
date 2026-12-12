@@ -4,9 +4,11 @@
 
 Compare postage, check how to send a letter and find the local postal service. PostAtlas is a static Astro and React app. It calculates in local currency on the device.
 
-**Development preview.** This first build supports selected domestic and international letter and postcard rates from Japan, Germany and the United Kingdom. It includes a weight estimator, official tracking links, a destination address directory, and five interface languages. Rates are pending review. Size limits shown in details assume an eligible format. Destination coverage varies by service.
+[Open PostAtlas](https://aceykn.github.io/PostAtlas/en/) · [Sample quote](https://aceykn.github.io/PostAtlas/en/?from=JP&to=DE&kind=letter&w=20)
 
-Publication requires a complete reviewed postal directory and 30 reviewed pricing origins. The directory of region names and address formats does not count as reviewed service coverage.
+The directory covers 249 ISO areas, including special territories. The calculator has domestic and international letter examples for **31 origins**. Products, destinations and weight bands vary. See [evidence cases](packages/postal-data/samples.json) and the [review log](packages/postal-data/audit.json).
+
+The interface is available in English, Simplified Chinese, Traditional Chinese, German and Japanese. Format, copy or print a destination address on the device. Previously loaded builds support offline quotes and a dated exchange snapshot. Selecting a reference currency enables daily exchange table updates. Route and price transitions respect reduced motion.
 
 ## Run locally
 
@@ -26,10 +28,10 @@ npm test
 npm run build
 npx playwright install chromium
 CI=1 npm run e2e
-node scripts/release.mjs --report
+npm run release:check
 ```
 
-The static build is in `apps/web/dist`. Set `BASE_PATH=/PostAtlas` for the repository subpath. CI uploads a preview build. The manual publish workflow checks the release criteria before deployment. Cloudflare Pages requires the postatlas project and account secrets. GitHub Pages requires Actions as its source. No analytics or geolocation is active in this preview.
+The static build is in `apps/web/dist`. Set `BASE_PATH=/PostAtlas` for the repository subpath. CI uploads a preview build. The manual publish workflow checks the release criteria before deployment. Cloudflare Pages requires the postatlas project and account secrets. GitHub Pages requires Actions as its source. No analytics or geolocation is active by default.
 
 ## Contribute
 

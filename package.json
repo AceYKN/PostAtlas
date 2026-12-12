@@ -8,13 +8,14 @@
   ],
   "scripts": {
     "dev": "astro dev --root apps/web",
-    "build": "astro build --root apps/web",
+    "build": "astro build --root apps/web && node scripts/static.mjs",
     "preview": "astro preview --root apps/web",
-    "test": "vitest run tests/rates.test.ts",
+    "test": "vitest run tests/rates.test.ts tests/coverage.test.ts",
     "check": "tsc --noEmit",
     "e2e": "playwright test",
     "release:check": "node scripts/release.mjs",
-    "lint": "eslint packages tests apps/web/src scripts"
+    "lint": "eslint packages tests apps/web/src scripts",
+    "fx": "node scripts/fx.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.10",
