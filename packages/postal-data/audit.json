@@ -99,7 +99,7 @@
     "ES": {
       "date": "2026-12-13",
       "recheck": "2026-12-31",
-      "digest": "8385e0a4a4973fdc63b179f20c3006245163242e09fd6b9263b9f445df313696"
+      "digest": "7e39808721b32e3b7bc604f05af8bb8560bcc4c924e3f94537ebdecf24d6ee4c"
     },
     "TW": {
       "date": "2026-12-13",
@@ -396,6 +396,17 @@
       "date": "2026-12-13",
       "recheck": "2026-12-31",
       "digest": "626664d6093ea81b9e0d073b25c8e70291fd47085b43bd439094e6cf4f1455ae"
+    },
+    "GR": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "period": {
+        "observedAt": "2026-12-12T20:02:16.535Z",
+        "source": "https://media.elta.gr/uploads/media/etairia/timokatalogos_2025/timokatalogos-epistolikou-english-2024_compressed_4_new.pdf",
+        "locator": "ELTA Price List of Letter Mail items, page 1, upper-right effective date, domestic and Zone 1/2 small letters, special charges and Postcards Worldwide.",
+        "effectiveFrom": "2023-07-27"
+      },
+      "digest": "8a0ddab576341c591dbd9928a5a89722dd9415a74639186eb39f2805baa54eee"
     }
   }
 }

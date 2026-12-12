@@ -1,0 +1,429 @@
+{
+  "GR": {
+    "operator": "ELTA · Hellenic Post",
+    "sources": {
+      "enprices": {
+        "url": "https://media.elta.gr/uploads/media/etairia/timokatalogos_2025/timokatalogos-epistolikou-english-2024_compressed_4_new.pdf",
+        "locator": "Price List of Letter Mail items, p.1. Small letters in the first two rows only. Domestic and each of Zones 1 and 2 give service totals; left side gives add-ons. Zone 1 is the exact printed list, not all Europe. Postcards Worldwide and the size diagrams are separate.",
+        "sha256": "f11365d7a37cdddd4f124f30ff8fd0e30d9765e7f5c01bf27f2735cc51993c9a"
+      },
+      "cards": {
+        "url": "https://media.elta.gr/uploads/media/epixeiriseis/mail-english/postcards_worldwide.pdf",
+        "locator": "Postcards Worldwide, single page: rectangular rigid paper/cardboard, no protrusions; Postcard or Carte Postale marked on front; not wrapped or enclosed. Worldwide price equal to International Economy B, Zone 1, first unit.",
+        "sha256": "9a1fde30f2553e08aef2257e64764becd869b82db06d8d5d5f930086fddf3a1e"
+      },
+      "dest": {
+        "url": "https://media.elta.gr/uploads/media/etairia/timokatalogoi_2024_/destinations_served_may_2025_eng.pdf",
+        "locator": "Destinations Served, May 2025, nos. 1–228. Current link in the operator letter page; cross-checked against the newer service notices and tracking table.",
+        "sha256": "f9bc72dc74b0ce220d5d1f43eca77811bab830b8305b0dba162db518263cbe88"
+      },
+      "sp": {
+        "url": "https://media.elta.gr/uploads/media/etairia/timokatalogos_2025/special_services_for_letters_english_updated_01.01.2026.pdf",
+        "locator": "Special Services for Letters, January 2026, TRACKED column. Do not use the M Bags or declared-value columns as evidence for small letters.",
+        "sha256": "9fc6befee0324405c385ff3dcc76c9757a348d78e295e9c23f9ff75448ede0f7"
+      },
+      "pri": {
+        "url": "https://media.elta.gr/uploads/media/etairia/timokatalogos_2025/a__priority__en.pdf",
+        "locator": "First-class Priority: small letter price rows 20 and 50 g, posting points, upper-left priority indication.",
+        "sha256": "49c0894414245112e3d2dc5d27a28b7ac690f5ae0c8f7ec6fa83f94cf9cc2867"
+      },
+      "eco": {
+        "url": "https://media.elta.gr/uploads/media/epixeiriseis/mail-english/b__economy_outbound.pdf",
+        "locator": "International Second-class Economy: no special services, acceptance at post offices/rural distributors/agencies, two foreign price columns.",
+        "sha256": "885f1c9d380ecda7f4aa0ff248723ce7b8a9a9682ef71275c0918cd6e9215072"
+      },
+      "term": {
+        "url": "https://media.elta.gr/uploads/media/etairia/timokatalogos_2025/specialservicesforinternationalmailenglishupdated20260302.pdf",
+        "locator": "Special Services for International Letter Mail, RE and LL. First-class documents only. Registration and tracking are alternatives and must not be combined. LL does not imply signature or tracking at every stage.",
+        "sha256": "fb569c7a82302276ac6232c22b20d1332a08920f7a281250d293f77a6604cb15"
+      },
+      "loca": {
+        "url": "https://media.elta.gr/uploads/media/etairia/timokatalogoi_2024_/_proteraiotita_standard_14112024gr14112024.pdf",
+        "locator": "Domestic Standard A, small letters, mailbox permitted with class indication.",
+        "sha256": "38259a4e55ecf6d4db65a5eaff3fbc25766b36d75a324d7ddd58a5ec82453398"
+      },
+      "locb": {
+        "url": "https://media.elta.gr/uploads/media/etairia/timokatalogoi_2024_/_proteraiotita_economy_14112024gr.pdf",
+        "locator": "Domestic Economy B, small letters. Requires full sender and addressee details and a correct postal code, otherwise Standard A fee applies.",
+        "sha256": "d5579332348adc42d0316bd74088d7c49d45c7cfff3887034763330a3ba533c8"
+      },
+      "locreg": {
+        "url": "https://media.elta.gr/uploads/media/etairia/timokatalogi0723/eidikesdiaxeirisisesoterikoy.pdf",
+        "locator": "Domestic special services: registration and tracking separate fees, available on A and B. A only activated for extras in this book.",
+        "sha256": "5e5051935b73acefc15b7c32c273c3453e465a00062ad552b27f3a4570ec6b81"
+      },
+      "locen": {
+        "url": "https://www.elta.gr/en/epistoles-esoterikou",
+        "locator": "Domestic service overview, standard and economy letters."
+      },
+      "posted": {
+        "url": "https://media.elta.gr/uploads/media/etairia/timokatalogos_2025/timokatalogos-epistolikou-2024_compressed_1_new.pdf",
+        "locator": "Greek edition, p.1. Same table, date and named zone. Compare the ordinary, registered, tracked and Economy columns with the English table.",
+        "sha256": "69f08bf6fca02edb5205b9ac92e545202756e9491ddc991343cbe6eb3ef2c6a6"
+      },
+      "index": {
+        "url": "https://www.elta.gr/en/timokatalogoi",
+        "locator": "Operator list, Letter Mail. The HTML image-preview link can return a JPEG; source URLs here refer to the published ELTA media PDFs with matching document names."
+      },
+      "intl": {
+        "url": "https://www.elta.gr/en/epistoles-exoterikou-2",
+        "locator": "International Letter Mail, active notice on Cuba, Iran, Oman, Syria and Kuwait. January 2026 rules for registered documents and insured contents. United States goods provisions do not apply to this paper-only entry."
+      },
+      "greekIntl": {
+        "url": "https://www.elta.gr/epistoles-exoterikou-2",
+        "locator": "Greek original of the notices, with Cuba suspension dated 7 September 2026. This supersedes the destination list for affected routes."
+      },
+      "estamp": {
+        "url": "https://e-stamp.elta.gr/",
+        "locator": "Current domestic small Standard A e-stamp, including postcards up to 20 g. The physical Postcards Worldwide domestic pricing text is less specific; digital e-stamp not substituted."
+      },
+      "res": {
+        "url": "https://media.elta.gr/uploads/media/2025/kanonismoi/___2025.pdf#page=51",
+        "locator": "ELTA 2025 customer charter, p.51 §B2.1.2: Postcards Worldwide are the explicit exception to the foreign Economy postbox restriction. Postage is the first Zone 1 Economy unit. The card uses the box-eligible rule solely for the shared method field, not the letter price or Priority service. The emitted card service is plain.",
+        "sha256": "0dbbd8622dd00baee52fe10c6b88b17f2b6c9d81fe1446ff0601e1eb919a8498"
+      },
+      "destlocal": {
+        "url": "https://media.elta.gr/uploads/media/etairia/timokatalogoi_2024_/exipiretoumenoi_proorismoi_el_updated_may_2025_gr.pdf",
+        "locator": "Greek original, p.3 no. 97, ΚΟΡΕΑ NOTIA (South Korea). Resolves English no. 112. Check against Korea South under TRACKED.",
+        "sha256": "d65a180a3fb701ddb6036f73dffb59d60c6e599cba42a985119539d85b9efa1b"
+      }
+    },
+    "officialPriceEffectiveFrom": "2023-07-27",
+    "officialEnd": null,
+    "observedAt": "2026-12-12T20:02:16.535Z",
+    "observedDate": "2026-12-12",
+    "releaseThrough": "2026-12-31",
+    "scope": "Retail small paper letters (documents only), 140–245 × 90–165 mm, 0.15–5 mm thick and ≤50 g; not large letters or small packets. Open foreign postcards only. No special handling, bulk discount or proof of delivery option on the ordinary products. Separate registered and tracked quotes are based solely on the first class.",
+    "dateNote": "The price-list document prints 27 July 2023; this is not the date at which all country, service or acceptance rules took effect. Eligibility here begins on the local observation day, not retroactively. The editorial recheck cutoff is not a postal expiry.",
+    "tax": "EUR cents as printed. The price list marks VAT-applicable services with an asterisk. None of the quoted cells is starred. No inferred fee, markup or tax adjustment.",
+    "transport": {
+      "priority": "International Priority allows a PRIORITY or AIR MAIL marking. The service is labelled Priority, not a guarantee of flight or delivery time.",
+      "economy": "Economy is not assumed to mean surface or SAL.",
+      "surface": null,
+      "SAL": null
+    },
+    "verification": {
+      "smallGramsInclusive": [
+        20,
+        50
+      ],
+      "columnOrder": [
+        "Economy B ordinary",
+        "Standard A inland / Priority A international ordinary",
+        "A tracked total",
+        "A registered total"
+      ],
+      "tariffCentsByColumn": [
+        [
+          [
+            120,
+            170
+          ],
+          [
+            220,
+            270
+          ],
+          [
+            240,
+            290
+          ],
+          [
+            500,
+            550
+          ]
+        ],
+        [
+          [
+            200,
+            250
+          ],
+          [
+            300,
+            350
+          ],
+          [
+            600,
+            650
+          ],
+          [
+            650,
+            700
+          ]
+        ],
+        [
+          [
+            250,
+            350
+          ],
+          [
+            400,
+            450
+          ],
+          [
+            700,
+            750
+          ],
+          [
+            750,
+            800
+          ]
+        ]
+      ],
+      "domesticExtraBNotPublishedInApp": {
+        "trackedTotal": [
+          140,
+          190
+        ],
+        "registeredTotal": [
+          400,
+          450
+        ]
+      },
+      "foreignCardCents": 200
+    },
+    "zones": {
+      "Zone1": [
+        "AL",
+        "AT",
+        "BE",
+        "BG",
+        "CH",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "HR",
+        "HU",
+        "IE",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "MK",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SI",
+        "SK"
+      ],
+      "Zone2": [
+        "AD",
+        "AE",
+        "AF",
+        "AG",
+        "AI",
+        "AM",
+        "AO",
+        "AR",
+        "AS",
+        "AU",
+        "AW",
+        "AZ",
+        "BA",
+        "BB",
+        "BD",
+        "BF",
+        "BH",
+        "BI",
+        "BJ",
+        "BM",
+        "BN",
+        "BO",
+        "BQ",
+        "BR",
+        "BS",
+        "BT",
+        "BW",
+        "BZ",
+        "CA",
+        "CC",
+        "CD",
+        "CF",
+        "CG",
+        "CI",
+        "CK",
+        "CL",
+        "CM",
+        "CN",
+        "CO",
+        "CR",
+        "CV",
+        "CW",
+        "CX",
+        "DJ",
+        "DM",
+        "DO",
+        "DZ",
+        "EC",
+        "EG",
+        "ER",
+        "ET",
+        "FJ",
+        "FK",
+        "FM",
+        "FO",
+        "GA",
+        "GD",
+        "GE",
+        "GF",
+        "GG",
+        "GH",
+        "GI",
+        "GL",
+        "GM",
+        "GN",
+        "GP",
+        "GQ",
+        "GT",
+        "GU",
+        "GW",
+        "GY",
+        "HK",
+        "HN",
+        "HT",
+        "ID",
+        "IL",
+        "IM",
+        "IN",
+        "IQ",
+        "IS",
+        "JE",
+        "JM",
+        "JO",
+        "JP",
+        "KE",
+        "KG",
+        "KH",
+        "KI",
+        "KM",
+        "KN",
+        "KR",
+        "KW",
+        "KY",
+        "KZ",
+        "LA",
+        "LB",
+        "LC",
+        "LI",
+        "LK",
+        "LR",
+        "LS",
+        "LY",
+        "MA",
+        "MC",
+        "MD",
+        "ME",
+        "MG",
+        "ML",
+        "MM",
+        "MN",
+        "MO",
+        "MP",
+        "MQ",
+        "MR",
+        "MS",
+        "MT",
+        "MU",
+        "MV",
+        "MW",
+        "MX",
+        "MY",
+        "MZ",
+        "NA",
+        "NC",
+        "NE",
+        "NG",
+        "NI",
+        "NP",
+        "NR",
+        "NU",
+        "NZ",
+        "PA",
+        "PE",
+        "PF",
+        "PG",
+        "PH",
+        "PK",
+        "PM",
+        "PN",
+        "PR",
+        "PW",
+        "PY",
+        "QA",
+        "RE",
+        "RS",
+        "RW",
+        "SA",
+        "SB",
+        "SC",
+        "SG",
+        "SH",
+        "SL",
+        "SM",
+        "SN",
+        "SR",
+        "ST",
+        "SV",
+        "SX",
+        "SZ",
+        "TC",
+        "TD",
+        "TG",
+        "TH",
+        "TJ",
+        "TK",
+        "TM",
+        "TN",
+        "TO",
+        "TR",
+        "TT",
+        "TV",
+        "TW",
+        "TZ",
+        "UA",
+        "UG",
+        "US",
+        "UY",
+        "UZ",
+        "VA",
+        "VC",
+        "VE",
+        "VG",
+        "VI",
+        "VN",
+        "VU",
+        "WF",
+        "WS",
+        "YT",
+        "ZA",
+        "ZM",
+        "ZW"
+      ]
+    },
+    "coverage": {
+      "listEntries": 228,
+      "mappedForeign": 221,
+      "domesticLetter": true,
+      "domesticCard": false
+    },
+    "availability": "Published tariff and named service list minus posted suspensions. Not a guarantee of current dispatch. Do not use this list to claim resumed service or guaranteed delivery times.",
+    "exceptions": {
+      "CU IR OM SY": "Withheld because the current ELTA product page shows a suspension; SY was already absent from the May list. No pricing inference for these routes. Kuwait is explicitly re-enabled from 1 May 2026.",
+      "IO GS": "Special postal entries in the product directory; no general public quotation.",
+      "KR KP": "Greek May 2025 list p.3 no. 97 confirms South Korea (English no. 112). Track table also lists Korea South. Do not infer North Korean eligibility solely from a tracked-service table.",
+      "AC XK SH": "Row 1 Ascension Island and row 113 Kosovo have no separate ISO 3166-1 alpha-2 code here. The distinct row 175 maps to SH; no duplicate.",
+      "PT CC NA": "Synonyms cross-checked in tracked column: Portugal & Azores; Cocos (Keeling) Islands; Namibia.",
+      "GR cards": "Price sheet says handled as Standard A domestically; the separate worldwide price sentence and domestic digital stamp do not clearly fix a single physical product total, so domestic card pricing is withheld.",
+      "GR Economy add-ons": "Published separately, but the current app allows only one registered and one tracked service for each route. Do not replace the Standard A add-ons with Economy or mix the bases.",
+      "other": "No unlisted destinations; no mapping of larger formats by weight alone. C4 large 100/250 g rows are recorded as a different product. Printed rows for 500/1000/2000 g are small packets."
+    }
+  }
+}

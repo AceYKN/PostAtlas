@@ -111,3 +111,8 @@ The expanded ordinary letter lists include 192 destinations matched against the 
 ## Additional operator tariffs · batch 7
 
 - [Bahamas Order, Regulations and operator rate book](../../docs/tariff-evidence/bahamas-2026-12-13.json): BS. Water/surface and airmail letter rates follow published ounce bands; foreign airmail registration is an add-on. Nine named foreign destinations verified against both official sources. Excluded or unclear routes are not automatically considered suspended.
+
+## Additional operator tariffs · batch 8
+
+- [ELTA bilingual tariff schedules, destination notices and consumer charter](../../docs/tariff-evidence/greece-2026-12-13.json): GR. Domestic and foreign small letters only; the foreign postcard slot is separately priced and eligible for a mailbox, unlike Economy letters.
+- [Correos 2026 schedules and official destination zones](../../docs/tariff-evidence/spain-zones-2026-12-13.json): ES. Five specifically listed destinations move to Zone 2 for ordinary small letters and postcards only.

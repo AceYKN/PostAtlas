@@ -1290,5 +1290,22 @@
       "minor": 130,
       "reference": "https://cdn.bahamas.gov.bs/tenant/tenantpostalservice/documents/All%20Documents/PostalRateBook-3-20240426071002.pdf#page=3"
     }
+  },
+  "GR": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "GR",
+      "service": "priority",
+      "grams": 20,
+      "minor": 220,
+      "reference": "https://media.elta.gr/uploads/media/etairia/timokatalogos_2025/timokatalogos-epistolikou-english-2024_compressed_4_new.pdf"
+    },
+    "international": {
+      "to": "CN",
+      "service": "registered",
+      "grams": 50,
+      "minor": 800,
+      "reference": "https://media.elta.gr/uploads/media/etairia/timokatalogos_2025/timokatalogos-epistolikou-english-2024_compressed_4_new.pdf"
+    }
   }
 }

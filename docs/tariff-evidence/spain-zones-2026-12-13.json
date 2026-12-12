@@ -1,0 +1,67 @@
+{
+  "ES": {
+    "operator": "Correos · España",
+    "change": "Five explicit Zone 2 overrides only. The generic europe group had mispriced ordinary letters up to 20 g and normalised postcards at 200 instead of 210 cents. Applies to Spain-origin quotations only.",
+    "sources": {
+      "Peninsula_y_Baleares": {
+        "url": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Peninsula_y_Baleares.pdf#page=6",
+        "sha256": "20f81914acb720ef6b8bca2215545929e2d549fdaf18b48298dac8818b5f06dc",
+        "locator": "Servicios postales - Internacional. Left: Cartas y tarjetas postales. Zone 1 names exclusions; Zone 2 covers destinations outside Zones 1 and 3; Zone 3 is enumerated. Hasta 20 g normalizadas, PVP, not prepaid envelopes or registered letters."
+      },
+      "Ceuta": {
+        "url": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Ceuta.pdf#page=6",
+        "sha256": "05781e7332c2d2d9e6e19197251b123f07d2852c2ea2313f956190dac161db70",
+        "locator": "Servicios postales - Internacional. Left: Cartas y tarjetas postales. Zone 1 names exclusions; Zone 2 covers destinations outside Zones 1 and 3; Zone 3 is enumerated. Hasta 20 g normalizadas, PVP, not prepaid envelopes or registered letters."
+      },
+      "Melilla": {
+        "url": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Melilla.pdf#page=6",
+        "sha256": "163d97009a7775abcb1dcc3609729930af9278516fb912a9bce9c8c8d597b7b6",
+        "locator": "Servicios postales - Internacional. Left: Cartas y tarjetas postales. Zone 1 names exclusions; Zone 2 covers destinations outside Zones 1 and 3; Zone 3 is enumerated. Hasta 20 g normalizadas, PVP, not prepaid envelopes or registered letters."
+      },
+      "Canarias": {
+        "url": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Canarias.pdf#page=6",
+        "sha256": "45137ae2bb7d949f5231d00558f71f4457946b685f557db4f01b3aa09379d6e0",
+        "locator": "Servicios postales - Internacional. Left: Cartas y tarjetas postales. Zone 1 names exclusions; Zone 2 covers destinations outside Zones 1 and 3; Zone 3 is enumerated. Hasta 20 g normalizadas, PVP, not prepaid envelopes or registered letters."
+      },
+      "directory": {
+        "url": "https://www.correos.es/es/es/tarifas",
+        "locator": "All four published Spanish-origin tariff regions; Andorra is a different origin."
+      },
+      "zones": {
+        "url": "https://www.correos.es/es/es/particulares/enviar/enviar-al-extranjero/zonas-internacionales",
+        "locator": "ZONAS PARA ENVÍO DE CARTA, PUBLICORREO, LIBRO Y PUBLICACIONES PERIÓDICAS. First list only; not the parcel maps. Albania, Bosnia Herzegovina, Chipre, Moldavia and Malta appear only in Zone 2."
+      },
+      "specifications": {
+        "url": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/burofax-cartas/carta/carta-ordinaria",
+        "locator": "Normalised rectangular letter or card. 14 × 9 to 23.5 × 12 cm, thickness ≤5 mm, 20 g maximum. Observe colour, legibility and addressing requirements."
+      },
+      "singleStamp": {
+        "url": "https://www.correos.es/es/es/particulares/enviar/comprar-sellos",
+        "locator": "Tarifa C: normalized ordinary international letter or postcard up to 20 g. This stamp overview alone does not list the European exceptions. Use the annual zone schedule and named letter list instead of inferring the country from continent."
+      }
+    },
+    "scope": {
+      "from": "ES",
+      "destinations": [
+        "AL",
+        "BA",
+        "CY",
+        "MD",
+        "MT"
+      ],
+      "letterG": [
+        0,
+        20
+      ],
+      "lowerInclusive": false,
+      "upperInclusive": true,
+      "cardMaxGrams": 20,
+      "currency": "EUR",
+      "newMinor": 210,
+      "previousMinor": 200,
+      "registration": "not changed",
+      "date": "2026 tariff; existing review and year-end range unchanged",
+      "other": "No additional routes. AM and GE are listed in Zone 2 by the operator, but they were not formerly priced by the generic europe rule. Deliberately not expanded. No change to the unresolved Serbia and North Macedonia overlap in the online list. Tariff evidence is not a live service check."
+    }
+  }
+}

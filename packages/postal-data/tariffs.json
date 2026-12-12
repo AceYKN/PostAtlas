@@ -1388,6 +1388,24 @@
         "card": 265
       },
       {
+        "to": "AL BA CY MD MT",
+        "name": "Tarifa C · Zona 2",
+        "bands": [
+          [
+            20,
+            210
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Peninsula_y_Baleares.pdf#page=6",
+        "format": "Normalizada · 140–235 × 90–120 × ≤5 mm",
+        "card": 210,
+        "cardMaxGrams": 20,
+        "cardFormat": "Normalizada · 140–235 × 90–120 × ≤5 mm",
+        "cardSource": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Peninsula_y_Baleares.pdf#page=6"
+      },
+      {
         "to": "europe",
         "name": "Tarifa B",
         "bands": [
@@ -31939,6 +31957,243 @@
         ],
         "extra": 150,
         "extraSource": "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/SUBORDINATE/1973/1973-0084/1973-0084.pdf#page=8"
+      }
+    ]
+  },
+  "GR": {
+    "code": "GR",
+    "operator": "ELTA · Hellenic Post",
+    "currency": "EUR",
+    "zone": "Europe/Athens",
+    "checked": "2026-12-13",
+    "validFrom": "2026-12-12",
+    "expiry": "2026-12-31",
+    "domestic": "https://media.elta.gr/uploads/media/etairia/timokatalogos_2025/timokatalogos-epistolikou-english-2024_compressed_4_new.pdf",
+    "international": "https://media.elta.gr/uploads/media/etairia/timokatalogos_2025/timokatalogos-epistolikou-english-2024_compressed_4_new.pdf",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Economy B′ · Small",
+        "service": "economy",
+        "method": "branch",
+        "format": "DL / C6 / C5 · 140–245 × 90–165 × 0.15–5 mm · Τ.Κ. · Postal code",
+        "bands": [
+          [
+            20,
+            120
+          ],
+          [
+            50,
+            170
+          ]
+        ]
+      },
+      {
+        "to": "domestic",
+        "name": "Standard A′ · Small",
+        "service": "priority",
+        "method": "box",
+        "format": "DL / C6 / C5 · 140–245 × 90–165 × 0.15–5 mm · Α ΠΡΟΤΕΡΑΙΟΤΗΤΑ",
+        "bands": [
+          [
+            20,
+            220
+          ],
+          [
+            50,
+            270
+          ]
+        ]
+      },
+      {
+        "to": "domestic",
+        "name": "Standard A′ · Tracking · Small",
+        "service": "tracked",
+        "method": "branch",
+        "format": "DL / C6 / C5 · 140–245 × 90–165 × 0.15–5 mm",
+        "bands": [
+          [
+            20,
+            220
+          ],
+          [
+            50,
+            270
+          ]
+        ],
+        "extra": 20,
+        "extraSource": "https://media.elta.gr/uploads/media/etairia/timokatalogi0723/eidikesdiaxeirisisesoterikoy.pdf"
+      },
+      {
+        "to": "domestic",
+        "name": "Standard A′ · Registered RE · Small",
+        "service": "registered",
+        "method": "branch",
+        "format": "DL / C6 / C5 · 140–245 × 90–165 × 0.15–5 mm",
+        "bands": [
+          [
+            20,
+            220
+          ],
+          [
+            50,
+            270
+          ]
+        ],
+        "extra": 280,
+        "extraSource": "https://media.elta.gr/uploads/media/etairia/timokatalogi0723/eidikesdiaxeirisisesoterikoy.pdf"
+      },
+      {
+        "to": "AL AT BE BG CH CY CZ DE DK EE ES FI FR GB HR HU IE IT LT LU LV MK NL NO PL PT RO SE SI SK",
+        "name": "Economy B′ · Small · Z1",
+        "service": "economy",
+        "method": "branch",
+        "format": "DL / C6 / C5 · 140–245 × 90–165 × 0.15–5 mm",
+        "bands": [
+          [
+            20,
+            200
+          ],
+          [
+            50,
+            250
+          ]
+        ]
+      },
+      {
+        "to": "AL AT BE BG CH CY CZ DE DK EE ES FI FR GB HR HU IE IT LT LU LV MK NL NO PL PT RO SE SI SK",
+        "name": "Priority A′ · Small · Z1",
+        "service": "priority",
+        "method": "box",
+        "format": "DL / C6 / C5 · 140–245 × 90–165 × 0.15–5 mm · PRIORITY",
+        "bands": [
+          [
+            20,
+            300
+          ],
+          [
+            50,
+            350
+          ]
+        ],
+        "card": 200,
+        "cardService": "plain",
+        "cardSource": "https://media.elta.gr/uploads/media/etairia/timokatalogos_2025/timokatalogos-epistolikou-english-2024_compressed_4_new.pdf",
+        "cardFormat": "Postcards Worldwide · Carte Postale / Postcard"
+      },
+      {
+        "to": "AL AT BE BG CH CY CZ DE DK EE ES FI FR GB HR HU IE IT LT LU LV MK NL NO PL PT RO SE SI SK",
+        "name": "Priority A′ · Tracking · Small · Z1",
+        "service": "tracked",
+        "method": "branch",
+        "format": "DL / C6 / C5 · 140–245 × 90–165 × 0.15–5 mm",
+        "bands": [
+          [
+            20,
+            300
+          ],
+          [
+            50,
+            350
+          ]
+        ],
+        "extra": 300,
+        "extraSource": "https://media.elta.gr/uploads/media/etairia/timokatalogos_2025/specialservicesforinternationalmailenglishupdated20260302.pdf"
+      },
+      {
+        "to": "AL AT BE BG CH CY CZ DE DK EE ES FI FR GB HR HU IE IT LT LU LV MK NL NO PL PT RO SE SI SK",
+        "name": "Priority A′ · Registered RE · Small · Z1",
+        "service": "registered",
+        "method": "branch",
+        "format": "DL / C6 / C5 · 140–245 × 90–165 × 0.15–5 mm",
+        "bands": [
+          [
+            20,
+            300
+          ],
+          [
+            50,
+            350
+          ]
+        ],
+        "extra": 350,
+        "extraSource": "https://media.elta.gr/uploads/media/etairia/timokatalogos_2025/specialservicesforinternationalmailenglishupdated20260302.pdf"
+      },
+      {
+        "to": "AD AE AF AG AI AM AO AR AS AU AW AZ BA BB BD BF BH BI BJ BM BN BO BQ BR BS BT BW BZ CA CC CD CF CG CI CK CL CM CN CO CR CV CW CX DJ DM DO DZ EC EG ER ET FJ FK FM FO GA GD GE GF GG GH GI GL GM GN GP GQ GT GU GW GY HK HN HT ID IL IM IN IQ IS JE JM JO JP KE KG KH KI KM KN KR KW KY KZ LA LB LC LI LK LR LS LY MA MC MD ME MG ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NG NI NP NR NU NZ PA PE PF PG PH PK PM PN PR PW PY QA RE RS RW SA SB SC SG SH SL SM SN SR ST SV SX SZ TC TD TG TH TJ TK TM TN TO TR TT TV TW TZ UA UG US UY UZ VA VC VE VG VI VN VU WF WS YT ZA ZM ZW",
+        "name": "Economy B′ · Small · Z2",
+        "service": "economy",
+        "method": "branch",
+        "format": "DL / C6 / C5 · 140–245 × 90–165 × 0.15–5 mm",
+        "bands": [
+          [
+            20,
+            250
+          ],
+          [
+            50,
+            350
+          ]
+        ]
+      },
+      {
+        "to": "AD AE AF AG AI AM AO AR AS AU AW AZ BA BB BD BF BH BI BJ BM BN BO BQ BR BS BT BW BZ CA CC CD CF CG CI CK CL CM CN CO CR CV CW CX DJ DM DO DZ EC EG ER ET FJ FK FM FO GA GD GE GF GG GH GI GL GM GN GP GQ GT GU GW GY HK HN HT ID IL IM IN IQ IS JE JM JO JP KE KG KH KI KM KN KR KW KY KZ LA LB LC LI LK LR LS LY MA MC MD ME MG ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NG NI NP NR NU NZ PA PE PF PG PH PK PM PN PR PW PY QA RE RS RW SA SB SC SG SH SL SM SN SR ST SV SX SZ TC TD TG TH TJ TK TM TN TO TR TT TV TW TZ UA UG US UY UZ VA VC VE VG VI VN VU WF WS YT ZA ZM ZW",
+        "name": "Priority A′ · Small · Z2",
+        "service": "priority",
+        "method": "box",
+        "format": "DL / C6 / C5 · 140–245 × 90–165 × 0.15–5 mm · PRIORITY",
+        "bands": [
+          [
+            20,
+            400
+          ],
+          [
+            50,
+            450
+          ]
+        ],
+        "card": 200,
+        "cardService": "plain",
+        "cardSource": "https://media.elta.gr/uploads/media/etairia/timokatalogos_2025/timokatalogos-epistolikou-english-2024_compressed_4_new.pdf",
+        "cardFormat": "Postcards Worldwide · Carte Postale / Postcard"
+      },
+      {
+        "to": "AD AE AF AG AI AM AO AR AS AU AW AZ BA BB BD BF BH BI BJ BM BN BO BQ BR BS BT BW BZ CA CC CD CF CG CI CK CL CM CN CO CR CV CW CX DJ DM DO DZ EC EG ER ET FJ FK FM FO GA GD GE GF GG GH GI GL GM GN GP GQ GT GU GW GY HK HN HT ID IL IM IN IQ IS JE JM JO JP KE KG KH KI KM KN KR KW KY KZ LA LB LC LI LK LR LS LY MA MC MD ME MG ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NG NI NP NR NU NZ PA PE PF PG PH PK PM PN PR PW PY QA RE RS RW SA SB SC SG SH SL SM SN SR ST SV SX SZ TC TD TG TH TJ TK TM TN TO TR TT TV TW TZ UA UG US UY UZ VA VC VE VG VI VN VU WF WS YT ZA ZM ZW",
+        "name": "Priority A′ · Tracking · Small · Z2",
+        "service": "tracked",
+        "method": "branch",
+        "format": "DL / C6 / C5 · 140–245 × 90–165 × 0.15–5 mm",
+        "bands": [
+          [
+            20,
+            400
+          ],
+          [
+            50,
+            450
+          ]
+        ],
+        "extra": 300,
+        "extraSource": "https://media.elta.gr/uploads/media/etairia/timokatalogos_2025/specialservicesforinternationalmailenglishupdated20260302.pdf"
+      },
+      {
+        "to": "AD AE AF AG AI AM AO AR AS AU AW AZ BA BB BD BF BH BI BJ BM BN BO BQ BR BS BT BW BZ CA CC CD CF CG CI CK CL CM CN CO CR CV CW CX DJ DM DO DZ EC EG ER ET FJ FK FM FO GA GD GE GF GG GH GI GL GM GN GP GQ GT GU GW GY HK HN HT ID IL IM IN IQ IS JE JM JO JP KE KG KH KI KM KN KR KW KY KZ LA LB LC LI LK LR LS LY MA MC MD ME MG ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NG NI NP NR NU NZ PA PE PF PG PH PK PM PN PR PW PY QA RE RS RW SA SB SC SG SH SL SM SN SR ST SV SX SZ TC TD TG TH TJ TK TM TN TO TR TT TV TW TZ UA UG US UY UZ VA VC VE VG VI VN VU WF WS YT ZA ZM ZW",
+        "name": "Priority A′ · Registered RE · Small · Z2",
+        "service": "registered",
+        "method": "branch",
+        "format": "DL / C6 / C5 · 140–245 × 90–165 × 0.15–5 mm",
+        "bands": [
+          [
+            20,
+            400
+          ],
+          [
+            50,
+            450
+          ]
+        ],
+        "extra": 350,
+        "extraSource": "https://media.elta.gr/uploads/media/etairia/timokatalogos_2025/specialservicesforinternationalmailenglishupdated20260302.pdf"
       }
     ]
   }
