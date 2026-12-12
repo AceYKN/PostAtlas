@@ -9,7 +9,7 @@ const { surface, sal } = book
 // Rate-table facts, not services: these cannot be used as a Row in quote(),
 // filtered for tracking, ranked by price, or counted as an available route.
 type ReferenceLine = {
-  service: 'sea' | 'sal' | 'seaCard' | 'salCard'
+  service: 'sea' | 'sal' | 'air' | 'seaCard' | 'salCard' | 'airCard'
   minor: number | null
   formula?: { first: number; step: number }
 }
@@ -18,12 +18,15 @@ export function chinaTariff(to: string, kind: Kind, grams: number | null, day: s
   // Do not infer historic validity from the tariff's publication date.
   if (['CN', 'HK', 'MO', 'TW'].includes(to) || day < book.checked || day > book.recheck) return
   const items: ReferenceLine[] = []
+  // Only destinations without a regular air quote are in the reference table.
+  const air = book.air.letters.find((group) => group.to.includes(to))
   if (kind === 'card') {
     items.push({ service: 'seaCard', minor: surface.card })
     if (sal.card.to.includes(to)) items.push({ service: 'salCard', minor: sal.card.price })
+    if (air) items.push({ service: 'airCard', minor: book.air.card })
   } else {
     if (grams !== null && (!Number.isFinite(grams) || grams <= 0 || grams > calculationCeiling)) return
-    function add(service: 'sea' | 'sal', { first, step }: typeof surface.standard) {
+    function add(service: 'sea' | 'sal' | 'air', { first, step }: typeof surface.standard) {
       // An empty weight shows the published formula, never a one-gram total.
       const count = grams === null ? null : Math.max(0, Math.ceil((grams - firstGrams) / stepGrams))
       items.push({
@@ -35,6 +38,7 @@ export function chinaTariff(to: string, kind: Kind, grams: number | null, day: s
     add('sea', surface.reduced.to.includes(to) ? surface.reduced : surface.standard)
     const zone = sal.letters.find((group) => group.to.includes(to))
     if (zone) add('sal', zone)
+    if (air) add('air', air)
   }
   return {
     source: book.source,

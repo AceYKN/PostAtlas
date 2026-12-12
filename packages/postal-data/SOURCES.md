@@ -14,7 +14,7 @@ Address templates in address.json are adapted from [Google libaddressinput Regio
 
 ## Price and availability review
 
-The initial snapshot is dated 13 December 2026. JP, DE and GB keep individual calculators. The other 29 origins use ordered weight brackets in tariffs.json. The service name, format, band and route in each rule identify the tariff line. Where available, rule-level source and extraSource override the corresponding book references. For TWD, amounts use cents internally and display whole dollars. ISK and JPY use whole units.
+The initial snapshot is dated 13 December 2026. JP, DE and GB keep individual calculators. The remaining origins use ordered weight brackets in tariffs.json. The service name, format, band and route in each rule identify the tariff line. Where available, rule-level source and extraSource override the corresponding book references. For TWD, amounts use cents internally and display whole dollars. ISK and JPY use whole units.
 
 For a proposed change, record the operator's publication, applicable route, effective window and service constraints. Compare domestic and international examples in samples.json with the operator table separately. Exercise the boundaries and check the largest quoted weight. Resolve conflicting sources before restoring pricing. For the review record, use SHA-256 over UTF-8 JSON.stringify([book, samples[code]]) and over each of directory.json and availability.json parsed and serialized individually. A fingerprint only detects changes. Reconcile changes with the published tariff, repeat boundary checks, then update the record and rerun CI. This process requires no human sign-off.
 
@@ -48,14 +48,35 @@ A dated [Frankfurter](https://frankfurter.dev/methodology/) reference table ship
 
 Macao uses the [CTT correspondence tariff](https://www.ctt.gov.mo/MacauPost/Contents/CorresPostage.aspx?lang=zh-CN), [format limits](https://www.ctt.gov.mo/MacauPost/Contents/corressizelimit.aspx) and selected destinations in the [18 September service notice](https://www.ctt.gov.mo/News/Details/MPW/11323?culture=zh-tw&pm=11323). The two transport modes have separate zones. The published surface increment for mainland China, Hong Kong and Taiwan changes above 1 kg, so the first version stops that service at 1 kg. For Hong Kong small letters, the [government circular](https://gia.info.gov.hk/general/202603/23/P2026032300246_536830_1_1774236463607.pdf) covers local service on p. 1, airmail on p. 3 and surface on p. 7.
 
-## China Post: international reference rates, not availability
+## China Post international reference rates
 
-[China Post international letter-post tariff](https://www.chinapost.com.cn/cn/report/1910/11959-1.html), §§2–3, published 2019-10-29, checked 2026-12-13. This publication does not establish an effective window or which services are accepted today. `CN-reference.json` keeps both validity dates null and acceptance unverified. It contains ordinary letter and postcard tariffs in fen only. The dated reference panel is separate from priced services, filters, rankings and the release route counts. New acceptance evidence would require a separate review.
+[China Post international letter-post tariff](https://www.chinapost.com.cn/cn/report/1910/11959-1.html), §§1–3, published 2019-10-29, checked 2026-12-13. This publication does not establish an effective window or which services are accepted today. `CN-reference.json` keeps both validity dates null and acceptance unverified. It contains ordinary letter and postcard tariffs in fen only. The dated reference panel is separate from priced services, filters, rankings and the release route counts. New acceptance evidence would require a separate review.
 
+- §1, air: 120 additional destinations have reference prices only. The ten named neighboring destinations take precedence over the broader groups. [UN M49 regions](https://unstats.un.org/unsd/methodology/m49/) guide assignments for other Asian, European, American, African and Pacific destinations. Christmas Island and the Cocos Islands are outside the Pacific island mapping. The tests check for overlaps with regular airmail quotes.
 - §2, SAL: the first four groups are for letters. The postcard row following the second header is one price across that table's three groups, transcribed separately. At ISO level, Portugal has two letter rates (mainland vs Azores/Madeira); omit the ambiguous letter total but retain the common postcard price. Ascension and Tristan da Cunha do not stand for all of SH. An unlisted destination such as India or Malaysia is not priced for SAL or treated as suspended.
 - §3, surface: use the ordinary international tariff and the 27 explicitly listed reductions for letters only. Exclude special or operator-less areas, domestic mail and the [separate HK/MO/TW tariff](https://www.chinapost.com.cn/cn/report/1910/11784-1.html).
 - Both letter tables price the first 20 g, then every started 10 g. The 2 kg calculation ceiling is the document-letter category in the [UPU Convention Manual, June 2026, art. 17 §2.2](https://www.upu.int/UPU/media/upu/files/aboutUpu/acts/06-manualsInThreeVolumes/actInThreeVolumesConventionManual202606_En.pdf#page=100), not evidence of a specific route's acceptance limit. Do not borrow airmail zones, extras, tracking, or drop-off conditions.
 - The release replay checks the SHA-256 of the serialized reference file (`chinaReferenceDigest`), scope and numeric fixtures. The reference panel is withheld after its review deadline; the scheduled monitor checks both documents and reports the deadline separately.
+
+## Regional China Post letters
+
+[Hong Kong, Macao and Taiwan](https://www.chinapost.com.cn/cn/report/1910/11784-1.html) use seven basic weight brackets through 2 kg. For air letters add 50 fen per started 10 g from the first gram. Postcards use a flat supplement. Registered air letters include 1,600 fen for registration.
+
+## Standard postcards
+
+The following sources were checked on 13 December 2026. The prices apply to ordinary postcard formats within the indicated tariff class.
+
+- Switzerland — [Swiss Post magazine, May 2026, p. 36](https://www.post.ch/-/media/portal-opp/k/dokumente/prio/prio-01-2026.pdf?hash=174B8FC7C41BC8EFD3015C3B0A98B216&sc_lang=de&vs=1#page=36) lists domestic A-Post and both international postcard prices.
+- Norway — [Posten's instructions for postcards](https://www.posten.no/en/sending/sending-abroad/letters-abroad) and the [stamped small format](https://www.posten.no/priser/utskriftsvennlige-prislister-2026/Priser-post-betalt-med-frimerker_01022026.pdf).
+- Sweden — [PostNord's letter definition](https://www.postnord.se/siteassets/pdf/villkor/pav-och-pakn/pav_2026_1.pdf#page=1) includes postcards. Use the [first weight step](https://www.postnord.se/privat/priser-och-villkor/portotabeller/portotabell-brev) for stamped mail.
+- Slovakia — unwrapped postcards qualify as ordinary [domestic](https://www.posta.sk/posielanie/list) and [international](https://www.posta.sk/posielanie/list-do-zahranicia) letters. The Czech Republic has its own rate.
+- Slovenia — the domestic and international tariff PDFs linked in the SI record have explicit Dopisnica rows on page 1, stamps B and D respectively.
+
+## Poland
+
+[Poczta Polska's universal service tariff](https://www.poczta-polska.pl/wp-content/uploads/2024/05/cennik_uslug_powszechnych_w_obrocie_krajowym_i_zagranicznym_022025.pdf), effective 1 March 2025, covers domestic S economy and priority (pp. 2, 4), international priority letters through 2 kg and postcards up to 50 g (pp. 6–7). For both ordinary and registered letters the third step ends at 350 g (pp. 6–8). The route table on pp. 12–18 assigns zones, combining A1–A5 into A for letters.
+
+The expanded ordinary letter lists include 192 destinations matched against the ordinary-letter column of the [19 November 2026 service list](https://www.poczta-polska.pl/wp-content/uploads/2026/08/lista-krajow-do-ktorych-swiadczone-sa-uslugi-poczty-polskiej_2026-11-19_argentyna_wznowienie.pdf). Only correspondence is covered. The earlier United Arab Emirates entry and existing registered services retain their separate tariff evidence. Missing or ambiguous routes and suspensions remain unpriced.
 
 ## Additional posting origins, 2026-12-13
 
