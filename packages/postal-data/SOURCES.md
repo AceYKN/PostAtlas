@@ -22,6 +22,24 @@ Availability sources for US, GB and TW are recorded in availability.json. Japan'
 
 The read-only source workflow compares document hashes twice weekly and reports changes, failed requests and approaching review dates. Dynamic HTML can change without a price change. A failed automated fetch needs inspection. The workflow cannot modify or publish a tariff.
 
+## Royal Mail service interruptions
+
+[Royal Mail international incident bulletin](https://www.royalmail.com/international-incident-bulletin), checked 2026-12-13. availability.json (GB) records the following nationwide export suspensions for the supported letters and postcards:
+
+| Destination | Since | Bulletin basis |
+| --- | --- | --- |
+| AF Afghanistan | 2021-08-09 | Start date |
+| HT Haiti | 2024-11-10 | Start date |
+| IR Iran | 2026-03-01 | Start date; last updated 2026-10-06 |
+| SD Sudan | 2025-01-06 | Affecting Postings, not the earlier incident date |
+| SO Somalia | 1991-10 | Month only |
+| SY Syria | 2012-12 | Month only |
+| YE Yemen | 2015-03 | Month only |
+
+When the day is unknown, the onset month returns no price (`unpriced`); later months report `suspended`. An optional `resumed` is the **first day open**, in the posting origin's local time. Close an interval only on official evidence of resumption.
+
+This is a manual snapshot, not a live availability feed. It does not model regional restrictions, temporary delays or all destination-specific conditions; absence from the list is not proof of service.
+
 ## Currency
 
 A dated [Frankfurter](https://frankfurter.dev/methodology/) reference table ships with the app. Run `npm run fx` to rebuild the offline snapshot. When conversion is selected, the browser requests the same EUR table for all routes without credentials or a referrer. It keeps a local copy and retries on reconnection. Amounts in the postal currency remain authoritative.

@@ -1,7 +1,7 @@
 import { books, limits, standardQuote } from './standard'
 import availability from '../postal-data/availability.json'
 import directory from '../postal-data/directory.json'
-import { japan, germany, britain } from '../schema'
+import { japan, germany, britain, royalMailSuspensions } from '../schema'
 import japanData from '../postal-data/JP.json'
 import germanData from '../postal-data/DE.json'
 import britishData from '../postal-data/GB.json'
@@ -72,6 +72,16 @@ function today(zone: string) {
   }
   return calendar.format(new Date())
 }
+const gbSuspensions = royalMailSuspensions.parse(availability.GB.suspended)
+export function serviceInterruption(periods: typeof gbSuspensions, destination: string, day: string) {
+  const stop = periods.find(
+    ({ to, since, resumed }) => to === destination && day >= since && (!resumed || day < resumed),
+  )
+  if (!stop) return
+  // A month-only onset gives no exact day. Withhold the quote in that month
+  // without claiming the suspension was already in effect on a specific day.
+  return day.slice(0, 7) === stop.since ? 'unpriced' : 'suspended'
+}
 export function quote(from: string, to: string, kind: Kind, grams: number, date?: string): Result {
   const rows: Row[] = []
   const reject = (error: Result['error']): Result => ({ rows: [], error })
@@ -83,8 +93,7 @@ export function quote(from: string, to: string, kind: Kind, grams: number, date?
   const destination = directory.entries[to as keyof typeof directory.entries]
   if (!destination?.operator || ('mode' in destination && destination.mode === 'special'))
     return reject('unpriced')
-  if ((from === 'US' || from === 'GB') && availability[from].suspended.includes(to))
-    return reject('suspended')
+  if (from === 'US' && availability.US.suspended.includes(to)) return reject('suspended')
   if (from === 'TW' && !local && !availability.TW.airLetters.includes(to)) return reject('unpriced')
   const zone =
     'zone' in book
@@ -95,6 +104,10 @@ export function quote(from: string, to: string, kind: Kind, grams: number, date?
           ? 'Europe/Berlin'
           : 'Europe/London'
   const postingDate = date ?? today(zone)
+  if (from === 'GB') {
+    const interruption = serviceInterruption(gbSuspensions, to, postingDate)
+    if (interruption) return reject(interruption)
+  }
   if (
     ('expiry' in book && book.expiry && postingDate > book.expiry) ||
     ('validFrom' in book && book.validFrom && postingDate < book.validFrom)

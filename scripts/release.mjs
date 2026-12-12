@@ -16,7 +16,8 @@ const now = new Date().toISOString().slice(0, 10)
 const live = (day) => typeof day === 'string' && day >= now
 const web = (url) => typeof url === 'string' && url.startsWith('https://')
 const tables = read('tariffs.json')
-for (const code of ['JP', 'DE', 'GB']) tables[code] = read(code + '.json')
+const dedicated = ['JP', 'DE', 'GB']
+for (const code of dedicated) tables[code] = read(code + '.json')
 const covered = iso.filter((code) => {
   const record = directory.entries[code]
   if (!record) return false
@@ -39,7 +40,7 @@ const verified = Object.keys(tables).filter((code) => {
     book.code === code &&
     fixture &&
     book.currency === fixture.currency &&
-    book.review !== 'conflict' &&
+    (dedicated.includes(code) ? book.review === 'reviewed' : !('review' in book)) &&
     web(book.domestic) &&
     web(book.international) &&
     book.checked === review?.date &&

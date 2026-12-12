@@ -2,6 +2,7 @@ import { revealTheme, swapMotion, useMarker } from '../../../packages/ui/motion'
 import { useRates } from '../../../packages/ui/useRates'
 import { currencies, exchange } from '../../../packages/calculator/fx'
 import Envelope from '../../../packages/ui/Envelope'
+import availability from '../../../packages/postal-data/availability.json'
 import postal from '../../../packages/postal-data/directory.json'
 import { useEffect, useState, Fragment } from 'react'
 import {
@@ -39,6 +40,11 @@ type Tab = (typeof tabs)[number]
 type Unit = keyof typeof units
 const filters = ['all', 'box', 'registered', 'tracked'] as const
 type Filter = (typeof filters)[number]
+// Use the same HTML number grammar for typed, shared and saved weights.
+// An explicit but malformed weight must never silently become the default 20 g.
+function parseWeight(raw: string) {
+  return /^-?(?:\d+(?:\.\d+)?|\.\d+)(?:[eE][+-]?\d+)?$/.test(raw) ? Number(raw) : NaN
+}
 function matches(row: Row, f: Filter) {
   if (f === 'box') return ['label', 'box'].includes(row.method)
   if (f === 'registered')
@@ -79,7 +85,8 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
   const [fx, setFx] = useState('')
   const referenceRates = useRates(currencies.includes(fx))
   const [ready, init] = useState(false)
-  const grams = Number(weight) * units[unit]
+  const parsedWeight = parseWeight(weight)
+  const grams = parsedWeight * units[unit]
   const card = kind === 'card',
     tiered = !card && !weight
   const estimated =
@@ -110,7 +117,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
     if (Object.hasOwn(areas, b)) setTo(b)
     if (type === 'card') setKind(type)
     if (Object.hasOwn(units, u)) change(u as Unit)
-    if (w !== null && /^\d{0,7}(\.\d{1,10})?$/.test(w)) weigh(w)
+    if (w !== null) weigh(w)
     if (tabs.includes(page as Tab)) go(page as Tab)
     init(true)
   }, [])
@@ -284,7 +291,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                       type="number"
                       inputMode="decimal"
                       aria-label={t('weight')}
-                      value={weight}
+                      value={Number.isFinite(parsedWeight) ? weight : ''}
                       onChange={(e) => weigh(e.target.value)}
                       placeholder="—"
                     />
@@ -359,6 +366,9 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
             {result.error || !rows.length ? (
               <div className="missing" role="status">
                 <h2>{t(result.error || 'empty')}</h2>
+                {result.error === 'suspended' && from === 'GB' && (
+                  <Link url={availability.GB.source} title={t('source')} />
+                )}
                 <button className="aslink" onClick={() => go('guide')}>
                   {title} <ChevronRight size={15} />
                 </button>{' '}

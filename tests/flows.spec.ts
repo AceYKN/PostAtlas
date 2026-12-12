@@ -138,3 +138,67 @@ test('conversion only fetches the generic daily table after selection', async ({
   await expect(page.locator('.amount small').first()).toContainText('2.50')
   expect(requests).toEqual(['https://api.frankfurter.dev/v2/rates'])
 })
+
+test('weights survive sharing, reload, language changes and locally saved routes', async ({ page }) => {
+  await page.goto('/en/')
+  await page.waitForURL(/from=JP/)
+  const weight = page.getByRole('spinbutton')
+  for (const [input, price] of [
+    ['1e2', '880'],
+    ['1e+2', '880'],
+    ['25.0000001', '680'],
+    ['25.00000000001', '680'],
+  ]) {
+    await weight.fill(input)
+    await expect(page.locator('.amount').last()).toContainText(price)
+    await page.waitForURL((url) => url.searchParams.get('w') === input)
+    const shared = page.url()
+    await page.reload()
+    await expect(weight).toHaveValue(input)
+    await expect(page.locator('.amount').last()).toContainText(price)
+    await page.locator('.lang select').selectOption('ja')
+    await expect(weight).toHaveValue(input)
+    await expect(page.locator('.amount').last()).toContainText(price)
+    await page.goto('/en/')
+    await expect(weight).toHaveValue(input)
+    await expect(page.locator('.amount').last()).toContainText(price)
+    await page.goto(shared)
+    await expect(weight).toHaveValue(input)
+    await expect(page.locator('.amount').last()).toContainText(price)
+  }
+  await page.goto('/en/?from=JP&to=DE&w=.05&unit=kg')
+  await expect(weight).toHaveValue('.05')
+  await expect(page.locator('.amount').last()).toContainText('680')
+  await weight.fill('')
+  await expect(page.locator('tbody tr')).toHaveCount(7)
+  await page.reload()
+  await expect(page.locator('tbody tr')).toHaveCount(7)
+})
+
+test('invalid shared weights never fall back to a 20 g quote', async ({ page }) => {
+  await page.goto('/en/?from=JP&to=DE&unit=g')
+  await page.waitForURL(/w=20/)
+  await expect(page.locator('.amount').last()).toContainText('600')
+  for (const input of ['0x14', '1e999', 'NaN', '-10', '0']) {
+    await page.goto('/en/?from=JP&to=DE&w=' + input + '&unit=g')
+    await expect(page.locator('.missing')).toContainText('Enter a valid weight')
+    await expect(page.locator('.amount')).toHaveCount(0)
+  }
+  await page.getByRole('spinbutton').fill('26')
+  await expect(page.locator('.amount').last()).toContainText('680')
+})
+
+test('suspended Royal Mail routes point to the incident bulletin instead of a price', async ({
+  page,
+}) => {
+  await page.goto('/en/?from=GB&to=IR&kind=letter&w=20&unit=g')
+  await expect(page.locator('.missing')).toContainText('Service suspended')
+  await expect(page.locator('.amount')).toHaveCount(0)
+  await expect(page.locator('.missing a[href*=international-incident-bulletin]')).toHaveAttribute(
+    'href',
+    'https://www.royalmail.com/international-incident-bulletin',
+  )
+  await page.locator('.type select').selectOption('card')
+  await expect(page.locator('.missing')).toContainText('Service suspended')
+  await expect(page.locator('.amount')).toHaveCount(0)
+})

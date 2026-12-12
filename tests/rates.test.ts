@@ -1,5 +1,5 @@
 import { it, expect, describe } from 'vitest'
-import { quote, operators } from '../packages/calculator'
+import { quote, operators, serviceInterruption } from '../packages/calculator'
 const prices = (a: string, b: string, g: number) =>
   quote(a, b, 'letter', g, '2026-12-13').rows.map((row) => row.price)
 describe('operator tariff examples in minor units', () => {
@@ -35,5 +35,26 @@ describe('operator tariff examples in minor units', () => {
   it('validates all Japanese zone mappings', () => {
     for (const k of [...operators.JP.air, ...operators.JP.surface])
       expect(operators.JP.zones[k]).toBeDefined()
+  })
+})
+
+describe('Royal Mail incident bulletin', () => {
+  it('blocks nationwide suspensions before adding letters or cards', () => {
+    for (const to of ['AF', 'HT', 'IR', 'SD', 'SO', 'SY', 'YE'])
+      for (const kind of ['letter', 'card'] as const)
+        expect(quote('GB', to, kind, 20, '2026-12-13')).toEqual({ rows: [], error: 'suspended' })
+    expect(prices('GB', 'FR', 20)).toEqual([360, 860])
+    expect(prices('GB', 'SE', 20)).toEqual([360, 860])
+  })
+  it('uses inclusive suspension and exclusive reopening dates', () => {
+    expect(quote('GB', 'SO', 'card', 0, '1991-10-12').error).toBe('unpriced')
+    expect(quote('GB', 'SO', 'card', 0, '1991-11-01').error).toBe('suspended')
+    const period = [{ to: 'FR', since: '2026-05-01', resumed: '2026-05-20' }]
+    expect(serviceInterruption(period, 'FR', '2026-04-30')).toBeUndefined()
+    expect(serviceInterruption(period, 'FR', '2026-05-01')).toBe('suspended')
+    expect(serviceInterruption(period, 'FR', '2026-05-19')).toBe('suspended')
+    expect(serviceInterruption(period, 'FR', '2026-05-20')).toBeUndefined()
+    expect(quote('GB', 'IR', 'letter', 20, '2026-03-01').error).toBe('suspended')
+    expect(quote('GB', 'SD', 'letter', 20, '2025-01-06').error).toBe('suspended')
   })
 })
