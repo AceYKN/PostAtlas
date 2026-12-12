@@ -1,3 +1,4 @@
+import { chinaTariff } from './chinaReference'
 import { books, limits, standardQuote } from './standard'
 import availability from '../postal-data/availability.json'
 import directory from '../postal-data/directory.json'
@@ -72,6 +73,20 @@ function today(zone: string) {
   }
   return calendar.format(new Date())
 }
+function regularDestination(to: string) {
+  const dest = directory.entries[to as keyof typeof directory.entries]
+  return !!dest?.operator && !('mode' in dest && dest.mode === 'special')
+}
+export function referenceTariffs(
+  from: string,
+  to: string,
+  kind: Kind,
+  grams: number | null,
+  date?: string,
+) {
+  if (from !== 'CN' || !Object.hasOwn(areas, to) || !regularDestination(to)) return
+  return chinaTariff(to, kind, grams, date ?? today(books.CN.zone))
+}
 const gbSuspensions = royalMailSuspensions.parse(availability.GB.suspended)
 export function serviceInterruption(periods: typeof gbSuspensions, destination: string, day: string) {
   const stop = periods.find(
@@ -90,9 +105,7 @@ export function quote(from: string, to: string, kind: Kind, grams: number, date?
   const local = from === to,
     card = kind === 'card'
   if (!card && (!Number.isFinite(grams) || grams <= 0)) return reject('invalid')
-  const destination = directory.entries[to as keyof typeof directory.entries]
-  if (!destination?.operator || ('mode' in destination && destination.mode === 'special'))
-    return reject('unpriced')
+  if (!regularDestination(to)) return reject('unpriced')
   if (from === 'US' && availability.US.suspended.includes(to)) return reject('suspended')
   if (from === 'TW' && !local && !availability.TW.airLetters.includes(to)) return reject('unpriced')
   const zone =

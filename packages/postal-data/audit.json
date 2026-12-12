@@ -2,6 +2,7 @@
   "method": "Initial official-source transcription, separate numeric evidence comparison and route replay by Codex. No human sign-off implied.",
   "availabilityDigest": "6e14875471a5a64539d35d2ffd0728b0899137b60e3af14ef7d9be6e6fcadbe7",
   "directoryDigest": "6e485a06411a53b244c05d41398789147e68e7de3ec0d561364b5c6ee8a9b5ee",
+  "chinaReferenceDigest": "e7c7f82f4f696332bedd07fb4935bfdc5018fd132378848a103cb6f3370a5a7a",
   "origins": {
     "US": {
       "date": "2026-12-13",
@@ -26,7 +27,7 @@
     "FR": {
       "date": "2026-12-13",
       "recheck": "2026-12-31",
-      "digest": "9eae01036073c5af7268a2fa73203dcb33b47481c9fe438eb010a4b7b6f72dd0"
+      "digest": "fe2801f6105e7675d6e22de1d22a943c627f93b4ee3a822a9ddd758bb11cbb4f"
     },
     "BE": {
       "date": "2026-12-13",

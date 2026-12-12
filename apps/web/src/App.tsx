@@ -26,6 +26,7 @@ import { AreaPicker, region } from '../../../packages/ui/AreaPicker'
 import {
   bands,
   quote,
+  referenceTariffs,
   origin,
   operators,
   priceLabel,
@@ -93,6 +94,10 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
     Math.ceil((Math.max(0, +sheets) * Math.max(0, +gsm) * 0.21 * 0.297 + Math.max(0, +env)) * 10) / 10
   const op = origin(from) ? operators[from] : undefined
   const result = quote(from, to, kind, tiered ? 1 : grams)
+  const reference =
+    filter === 'all' && (!result.error || result.error === 'unpriced')
+      ? referenceTariffs(from, to, kind, tiered ? null : grams)
+      : undefined
   const rows = result.rows.filter((r) => matches(r, filter))
   const amount = (value: number) => (origin(from) ? priceLabel(value, from, lang) : '')
   const area = postal.entries[from as keyof typeof postal.entries]
@@ -373,7 +378,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                 ))}
               </div>
             )}
-            {result.error || !rows.length ? (
+            {reference && !rows.length ? null : result.error || !rows.length ? (
               <div className="missing" role="status">
                 <h2>{t(result.error || 'empty')}</h2>
                 {result.error === 'suspended' && from === 'GB' && (
@@ -531,6 +536,43 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                     </Fragment>
                   )
                 })}
+              </section>
+            )}
+            {reference && op && (
+              <section className="tariff-reference" aria-label={t('tariffReference')}>
+                <h2>{t('tariffReference')}</h2>
+                {reference.items.map(({ service, minor, formula }) => {
+                  const converted =
+                    minor !== null && exchange(op.currency, fx, minor, lang, referenceRates)
+                  return (
+                    <div key={service} className="line">
+                      <div>
+                        {t(service)}
+                        {formula && (
+                          <small>
+                            ≤ {reference.firstGrams} g {amount(formula.first)} · +{amount(formula.step)}{' '}
+                            {t('perStep').replace('{step}', String(reference.stepGrams))}
+                          </small>
+                        )}
+                      </div>
+                      {minor !== null && (
+                        <bdi>
+                          {amount(minor)}
+                          {converted && <small>≈ {converted.display}</small>}
+                        </bdi>
+                      )}
+                    </div>
+                  )
+                })}
+                <div className="sources">
+                  <Link url={reference.source} title={t('source')} />
+                  <small>
+                    {t('published')} · {reference.published}
+                  </small>
+                  <small>
+                    {t('checked')} · {reference.checked}
+                  </small>
+                </div>
               </section>
             )}
             <div className="endlinks">

@@ -45,7 +45,7 @@ function match(book: Book, to: string) {
     (code === 'CH' && to === 'LI') ||
     (code === 'LI' && to === 'CH') ||
     (code === 'IT' && ['SM', 'VA'].includes(to)) ||
-    (code === 'FR' && to === 'MC') ||
+    (code === 'FR' && ['AD', 'MC'].includes(to)) ||
     (code === 'ES' && to === 'AD')
   )
     return []

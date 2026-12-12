@@ -58,3 +58,48 @@ describe('Royal Mail incident bulletin', () => {
     expect(quote('GB', 'SD', 'letter', 20, '2025-01-06').error).toBe('suspended')
   })
 })
+
+describe('La Poste 2026: stamped Lettre internationale, not domestic Lettre verte suivie', () => {
+  it('quotes a ≤20 g international postcard and preserves the domestic tariff and date gates', () => {
+    const card = (to: string, date: string) => quote('FR', to, 'card', 0, date).rows
+    expect(card('FR', '2026-12-31').map((r) => r.price)).toEqual([152])
+    for (const to of ['DE', 'US', 'CN']) {
+      for (const date of ['2026-01-01', '2026-12-31']) {
+        expect(card(to, date)).toMatchObject([
+          { service: 'plain', price: 225, source: 'https://www.laposte.fr/tarifs-postaux-etranger' },
+        ])
+      }
+      expect(card(to, '2025-12-31')).toEqual([])
+      expect(card(to, '2027-01-01')).toEqual([])
+    }
+  })
+  it('prices each inclusive retail weight and its next fraction without repricing tracked mail', () => {
+    const cases = [
+      [20, [225, 505]],
+      [100, [485, 765]],
+      [250, [1165, 1445]],
+      [500, [1660, 1940]],
+      [1000, [3170, 3450]],
+      [2000, [3170]],
+    ] as const
+    for (const to of ['DE', 'US', 'CN']) {
+      let lower = 0
+      for (const [limit, amounts] of cases) {
+        for (const weight of [lower + 0.01, limit]) {
+          const rows = quote('FR', to, 'letter', weight, '2026-12-31').rows
+          expect(rows.map((r) => r.price)).toEqual(amounts)
+          expect(rows[0]).toMatchObject({ service: 'plain', limit })
+          if (amounts.length > 1) expect(rows[1].service).toBe('tracked')
+        }
+        lower = limit
+      }
+      expect(quote('FR', to, 'letter', 2000.01, '2026-12-31').error).toBe('outside')
+    }
+  })
+  it('does not charge the world rate to Andorra, Monaco or French overseas departments', () => {
+    for (const to of ['AD', 'MC', 'GP', 'MQ', 'GF', 'RE', 'YT']) {
+      for (const kind of ['card', 'letter'] as const)
+        expect(quote('FR', to, kind, 20, '2026-12-31').error).toBe('unpriced')
+    }
+  })
+})

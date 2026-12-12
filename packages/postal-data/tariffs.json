@@ -402,32 +402,33 @@
         "bands": [
           [
             20,
-            202
+            225
           ],
           [
             100,
-            360
+            485
           ],
           [
             250,
-            574
+            1165
           ],
           [
             500,
-            791
+            1660
           ],
           [
             1000,
-            979
+            3170
           ],
           [
             2000,
-            1164
+            3170
           ]
         ],
         "service": "plain",
         "method": "branch",
-        "card": 202
+        "card": 225,
+        "source": "https://www.laposte.fr/tarifs-postaux-etranger"
       },
       {
         "to": "international",

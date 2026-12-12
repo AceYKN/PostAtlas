@@ -14,11 +14,12 @@ function collect(input) {
       links.add(url.href)
   } else if (input && typeof input === 'object') Object.values(input).forEach(collect)
 }
-for (const file of ['directory', 'availability', 'JP', 'DE', 'GB', 'tariffs'])
+for (const file of ['directory', 'availability', 'JP', 'DE', 'GB', 'tariffs', 'CN-reference'])
   collect(read(dir + file + '.json'))
 const audit = read(dir + 'audit.json')
 const soon = new Date(Date.now() + 7 * 86400000).toISOString().slice(0, 10)
 const due = Object.keys(audit.origins).filter((code) => audit.origins[code].recheck <= soon)
+if (read(dir + 'CN-reference.json').recheck <= soon) due.push('CN-reference')
 const report = {}
 const pending = Array.from(links)
 async function scan() {

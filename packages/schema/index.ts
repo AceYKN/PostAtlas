@@ -116,3 +116,30 @@ export const rateBook = base
       .min(2),
   })
   .strict()
+
+const letterStep = z.object({ first: money, step: money }).strict()
+const destinations = z
+  .string()
+  .regex(/^[A-Z]{2}( [A-Z]{2})*$/)
+  .transform((s) => s.split(' '))
+const zoneStep = letterStep.extend({ to: destinations })
+export const chinaReference = z.strictObject({
+  source: website,
+  published: z.iso.date(),
+  validFrom: z.null(),
+  expiry: z.null(),
+  checked: z.iso.date(),
+  recheck: z.iso.date(),
+  acceptance: z.literal('unverified'),
+  letter: z.strictObject({
+    firstGrams: money,
+    stepGrams: money,
+    calculationCeiling: money,
+    ceilingSource: website,
+  }),
+  sal: z.strictObject({
+    letters: zoneStep.array().length(4),
+    card: z.strictObject({ to: destinations, price: money }),
+  }),
+  surface: z.strictObject({ standard: letterStep, reduced: zoneStep, card: money }),
+})

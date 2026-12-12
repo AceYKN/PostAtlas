@@ -1,5 +1,8 @@
 import { expect, it, describe } from 'vitest'
-import { quote, operators, origin, bands } from '../packages/calculator'
+import { createHash } from 'node:crypto'
+import audit from '../packages/postal-data/audit.json'
+import cn from '../packages/postal-data/CN-reference.json'
+import { quote, operators, origin, bands, referenceTariffs } from '../packages/calculator'
 import samples from '../packages/postal-data/samples.json'
 import areas from '../packages/postal-data/areas.json'
 import directory from '../packages/postal-data/directory.json'
@@ -191,3 +194,78 @@ it('replays every priced corridor at each weight limit and just beyond it', () =
       ' weight boundaries',
   )
 }, 60000)
+
+describe('China Post §2 SAL and §3 surface, reference tariffs only', () => {
+  const letter = (to: string, grams: number | null) =>
+    referenceTariffs('CN', to, 'letter', grams, snapshot)?.items.map((item) => item.minor)
+  const card = (to: string) =>
+    referenceTariffs('CN', to, 'card', 0, snapshot)?.items.map((item) => item.minor)
+
+  it('checks source, scope and current review without counting extra services', () => {
+    expect(createHash('sha256').update(JSON.stringify(cn)).digest('hex')).toBe(
+      audit.chinaReferenceDigest,
+    )
+    expect(referenceTariffs('CN', 'JP', 'letter', 20, date)).toMatchObject({
+      published: '2019-10-29',
+      source: 'https://www.chinapost.com.cn/cn/report/1910/11959-1.html',
+      acceptance: 'unverified',
+    })
+    const letters = cn.sal.letters.flatMap((r) => r.to.split(' '))
+    const cards = cn.sal.card.to.split(' ')
+    const reduced = cn.surface.reduced.to.split(' ')
+    for (const [list, size] of [
+      [letters, 66],
+      [cards, 67],
+      [reduced, 27],
+    ] as const) {
+      expect(list).toHaveLength(size)
+      expect(new Set(list).size).toBe(size)
+      expect(list.every((code) => ISO.includes(code))).toBe(true)
+    }
+    expect(ISO.filter((to) => letter(to, 20))).toHaveLength(237)
+    expect(ISO.filter((to) => letter(to, 20)?.length === 2).sort()).toEqual(letters.sort())
+    expect(ISO.filter((to) => card(to)?.length === 2).sort()).toEqual(cards.sort())
+    expect(ISO.filter((to) => letter(to, 20)?.[0] === 350).sort()).toEqual(reduced.sort())
+    expect(quote('CN', 'JP', 'letter', 20, snapshot).rows.map((r) => r.price)).toEqual([500, 2100])
+    expect(quote('CN', 'US', 'card', 0, snapshot).rows.map((r) => r.price)).toEqual([500])
+    expect(quote('CN', 'RU', 'letter', 20, snapshot)).toEqual({ rows: [], error: 'unpriced' })
+    expect(letter('RU', 20)).toEqual([400, 550])
+  })
+
+  it.each([
+    ['IN', [350], [390], [430], [350]],
+    ['MY', [350], [390], [430], [350]],
+    ['US', [400, 550], [450, 620], [500, 690], [350, 450]],
+    ['AU', [350, 550], [390, 620], [430, 690], [350, 450]],
+    ['JP', [350, 450], [390, 500], [430, 550], [350, 450]],
+    ['CY', [400, 500], [450, 560], [500, 620], [350, 450]],
+    ['BR', [400, 650], [450, 730], [500, 810], [350, 450]],
+    ['PT', [400], [450], [500], [350, 450]],
+    ['SH', [400], [450], [500], [350]],
+  ] as const)(
+    '%s: first 20 g, each started 10 g and independent flat postcard',
+    (to, first, second, third, flat) => {
+      expect(letter(to, 20)).toEqual(first)
+      expect(letter(to, 20.000001)).toEqual(second)
+      expect(letter(to, 30)).toEqual(second)
+      expect(letter(to, 30.000001)).toEqual(third)
+      expect(card(to)).toEqual(flat)
+    },
+  )
+
+  it('keeps unknown weight, invalid input, reference ceiling and review cutoff distinct', () => {
+    expect(letter('JP', null)).toEqual([null, null])
+    expect(letter('JP', 2000)).toEqual([8270, 10350])
+    for (const g of [-1, 0, NaN, Infinity, 2000.000001]) expect(letter('US', g)).toBeUndefined()
+    for (const to of ['CN', 'HK', 'MO', 'TW', 'AQ', 'EH', 'ZZ']) {
+      expect(letter(to, 20)).toBeUndefined()
+      expect(card(to)).toBeUndefined()
+    }
+    expect(referenceTariffs('JP', 'CN', 'letter', 20, snapshot)).toBeUndefined()
+    expect(referenceTariffs('CN', 'JP', 'letter', 20, '2019-10-29')).toBeUndefined()
+    expect(referenceTariffs('CN', 'JP', 'card', 0, cn.recheck)).toBeDefined()
+    const after = new Date(cn.recheck)
+    after.setUTCDate(after.getUTCDate() + 1)
+    expect(referenceTariffs('CN', 'JP', 'card', 0, after.toISOString().slice(0, 10))).toBeUndefined()
+  })
+})
