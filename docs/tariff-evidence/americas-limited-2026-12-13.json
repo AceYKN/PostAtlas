@@ -1,0 +1,875 @@
+{
+  "GT": {
+    "operator": "Correos de Guatemala",
+    "reviewDateTaipei": "2026-12-13",
+    "reviewedAt": "2026-12-12T20:42:14.782Z",
+    "observedDateLocal": "2026-12-12",
+    "officialEffectiveFrom": null,
+    "reviewCutoffLocal": "2026-12-31",
+    "documents": {
+      "gtRateA": {
+        "url": "https://correos.gob.gt/wp-content/uploads/2025/06/Tarifario-Descargar.pdf",
+        "sha256": "958fc4bbc29523f3779385aebd8c223ad4862d2558f02b7225dc6e6873e1775b",
+        "size": 546257,
+        "observedAt": "2026-12-12T20:41:06.879Z"
+      },
+      "gtRateB": {
+        "url": "https://correos.gob.gt/wp-content/uploads/2025/06/Tarifarios-descarga.pdf",
+        "sha256": "2808fbcac26b723418b51a9098b2755a01c0428c71f24fda43e29fc5cc254627",
+        "size": 878333,
+        "observedAt": "2026-12-12T20:41:07.122Z"
+      },
+      "gtHome": {
+        "url": "https://correos.gob.gt/tarifarios/",
+        "sha256": "f9e19c76da15c65ba5ccb53e6c22861e26bbf8e84bca5eeba59a5bece52f4b5a",
+        "size": 148989,
+        "observedAt": "2026-12-12T20:41:07.459Z"
+      },
+      "gtIntl": {
+        "url": "https://correos.gob.gt/envios-internacionales/",
+        "sha256": "3b942853d8a90de28e231983ade06b860e0b72234969cc7ed369d9b048bd3456",
+        "size": 207332,
+        "observedAt": "2026-12-12T20:41:21.216Z"
+      },
+      "gtDist": {
+        "url": "https://correos.gob.gt/wp-content/uploads/2025/06/Lista-de-paises-Envios-internacionales-copia.pdf",
+        "sha256": "7cbe031bc292cdef43c4a7c1e73e79d9d919c38324101fec2e7fe9253023d5a2",
+        "size": 5199297,
+        "observedAt": "2026-12-12T20:42:14.782Z"
+      },
+      "gtOld": {
+        "url": "https://correos.gob.gt/Documentos/Tarifario%20Postal.pdf",
+        "sha256": "2631522db4d3261ddd6bc7b984c4023a7cddea97f2cce4ac68a1650e0113dd67",
+        "size": 2062823,
+        "observedAt": "2026-12-12T20:44:46.965Z"
+      },
+      "gtOldTab": {
+        "url": "https://correos.gob.gt/Documentos/TARIFARIO_SERVICIOS%20POSTALES_TABLOIDE_PRIORIZADAS.pdf",
+        "sha256": "5bb6ef4a75b8c9b85742566a56f04e521492c80dcdbff84a28d77ba4bded1273",
+        "size": 706354,
+        "observedAt": "2026-12-12T20:44:46.886Z"
+      }
+    },
+    "references": {
+      "ministerial": {
+        "url": "https://radiotgw.gob.gt/wp-content/uploads/2020/12/TARIFAS-ACUERDO-2096-2018-.pdf",
+        "locator": "Acuerdo Ministerial 2096-2018 art.2. Published text on Radio TGW government portal, pp.2 and 3: base postage and separate service charge. Read as a cross-check against the operator’s live download, not as a statement that an older legal schedule sets current retail totals."
+      },
+      "current": {
+        "url": "https://guatemala.gob.gt/correos-combina-tecnologia-tradicion-y-conexion-entre-familias-en-sus-envios/",
+        "locator": "Government release, 9 Dec 2026, domestic postal service and international operations. A count of 180 is not a list of named destinations."
+      },
+      "us": {
+        "url": "https://www.prensa.gob.gt/comunicado/reactivacion-parcial-de-envios-postales-estados-unidos-de-america",
+        "locator": "DGCT notice: postcards, letters, documents and printed matter to the US again from 25 September 2025. Do not infer a goods route."
+      },
+      "usBranches": {
+        "url": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/correos-reactiva-envio-de-cartas-a-estados-unidos/",
+        "locator": "Official gazette newspaper: first-phase branches in Guatemala, Antigua Guatemala, Quetzaltenango, San Marcos, Huehuetenango, Alta Verapaz and Izabal. Availability at a specific branch is not asserted."
+      }
+    },
+    "scope": "Counter documents only. Operator matrix and tariff coverage are not live branch or airline availability. Neither transport class nor transit time is inferred. Cards use only the shared ≤20 g bracket; this is not a statement of a universal maximum weight. All money in this evidence table is GTQ; application stores centavos.",
+    "weightsGInclusive": [
+      20,
+      50,
+      100,
+      250,
+      500,
+      1000,
+      2000
+    ],
+    "domestic": {
+      "baseLocalNational": [
+        [
+          1,
+          5,
+          6,
+          8,
+          11,
+          17,
+          21
+        ],
+        [
+          1,
+          6,
+          8,
+          12,
+          21,
+          30,
+          38
+        ]
+      ],
+      "extraRegistered": 9,
+      "registeredTotalsLocalNational": [
+        [
+          10,
+          14,
+          15,
+          17,
+          20,
+          26,
+          30
+        ],
+        [
+          10,
+          15,
+          17,
+          21,
+          30,
+          39,
+          47
+        ]
+      ],
+      "quotedThroughG": 20,
+      "rationale": "Current index gtHome links gtRateA p.2: separate Certificado Q9 (not Q7 acknowledgment). Both columns Q1 to 20 g, then diverge; nothing heavier is quoted. gtOldTab lists Q9 under Servicios adicionales; gtRateB p.2 equals both base columns plus Q9 on all 14 cells. No district/county assumption."
+    },
+    "international": {
+      "index": "gtIntl links gtDist p.1. Manually read both columns; 42 names, 40 activated. Do not extrapolate from the separate claim of 180 possible destinations.",
+      "mapping": [
+        {
+          "line": 1,
+          "label": "Alemania",
+          "iso": "DE",
+          "group": "C"
+        },
+        {
+          "line": 2,
+          "label": "Argentina",
+          "iso": "AR",
+          "group": "B"
+        },
+        {
+          "line": 3,
+          "label": "Bélgica",
+          "iso": "BE",
+          "group": "C"
+        },
+        {
+          "line": 4,
+          "label": "Bolivia",
+          "iso": "BO",
+          "group": "B"
+        },
+        {
+          "line": 5,
+          "label": "Brasil",
+          "iso": "BR",
+          "group": "B"
+        },
+        {
+          "line": 6,
+          "label": "Canadá",
+          "iso": "CA",
+          "group": "B"
+        },
+        {
+          "line": 7,
+          "label": "Chile",
+          "iso": "CL",
+          "group": "B"
+        },
+        {
+          "line": 8,
+          "label": "China",
+          "iso": "CN",
+          "group": "C"
+        },
+        {
+          "line": 9,
+          "label": "Colombia",
+          "iso": "CO",
+          "group": "B"
+        },
+        {
+          "line": 10,
+          "label": "Corea",
+          "iso": null,
+          "group": "hold"
+        },
+        {
+          "line": 11,
+          "label": "Costa Rica",
+          "iso": "CR",
+          "group": "A"
+        },
+        {
+          "line": 12,
+          "label": "Cuba",
+          "iso": "CU",
+          "group": "B"
+        },
+        {
+          "line": 13,
+          "label": "Dinamarca",
+          "iso": "DK",
+          "group": "C"
+        },
+        {
+          "line": 14,
+          "label": "Ecuador",
+          "iso": "EC",
+          "group": "B"
+        },
+        {
+          "line": 15,
+          "label": "El Salvador",
+          "iso": "SV",
+          "group": "A"
+        },
+        {
+          "line": 16,
+          "label": "Estados Unidos",
+          "iso": "US",
+          "group": "B"
+        },
+        {
+          "line": 17,
+          "label": "España",
+          "iso": "ES",
+          "group": "C"
+        },
+        {
+          "line": 18,
+          "label": "Filipinas",
+          "iso": "PH",
+          "group": "C"
+        },
+        {
+          "line": 19,
+          "label": "Francia",
+          "iso": "FR",
+          "group": "C"
+        },
+        {
+          "line": 20,
+          "label": "Gran Bretaña",
+          "iso": "GB",
+          "group": "C"
+        },
+        {
+          "line": 21,
+          "label": "Holanda",
+          "iso": "NL",
+          "group": "C"
+        },
+        {
+          "line": 22,
+          "label": "Honduras",
+          "iso": "HN",
+          "group": "A"
+        },
+        {
+          "line": 23,
+          "label": "Hong Kong",
+          "iso": "HK",
+          "group": "C"
+        },
+        {
+          "line": 24,
+          "label": "India",
+          "iso": "IN",
+          "group": "C"
+        },
+        {
+          "line": 25,
+          "label": "Irlanda",
+          "iso": "IE",
+          "group": "C"
+        },
+        {
+          "line": 26,
+          "label": "Italia",
+          "iso": "IT",
+          "group": "C"
+        },
+        {
+          "line": 27,
+          "label": "Japón",
+          "iso": "JP",
+          "group": "C"
+        },
+        {
+          "line": 28,
+          "label": "Malasia",
+          "iso": "MY",
+          "group": "C"
+        },
+        {
+          "line": 29,
+          "label": "México",
+          "iso": "MX",
+          "group": "hold"
+        },
+        {
+          "line": 30,
+          "label": "Nicaragua",
+          "iso": "NI",
+          "group": "A"
+        },
+        {
+          "line": 31,
+          "label": "Panamá",
+          "iso": "PA",
+          "group": "A"
+        },
+        {
+          "line": 32,
+          "label": "Paraguay",
+          "iso": "PY",
+          "group": "B"
+        },
+        {
+          "line": 33,
+          "label": "Perú",
+          "iso": "PE",
+          "group": "B"
+        },
+        {
+          "line": 34,
+          "label": "Portugal",
+          "iso": "PT",
+          "group": "C"
+        },
+        {
+          "line": 35,
+          "label": "República Dominicana",
+          "iso": "DO",
+          "group": "B"
+        },
+        {
+          "line": 36,
+          "label": "Serbia",
+          "iso": "RS",
+          "group": "C"
+        },
+        {
+          "line": 37,
+          "label": "Singapur",
+          "iso": "SG",
+          "group": "C"
+        },
+        {
+          "line": 38,
+          "label": "Suecia",
+          "iso": "SE",
+          "group": "C"
+        },
+        {
+          "line": 39,
+          "label": "Suiza",
+          "iso": "CH",
+          "group": "C"
+        },
+        {
+          "line": 40,
+          "label": "Tailandia",
+          "iso": "TH",
+          "group": "C"
+        },
+        {
+          "line": 41,
+          "label": "Uruguay",
+          "iso": "UY",
+          "group": "B"
+        },
+        {
+          "line": 42,
+          "label": "Vietnam",
+          "iso": "VN",
+          "group": "C"
+        }
+      ],
+      "rationale": "gtHome links gtRateA p.1. Footnote explicitly includes international registration for tracking; gtRateB p.1 agrees. Ministerial price plus Q17 is an independent cross-check, never add Q17 to the retail price. Two legacy discrepancies block those cells and later tiers because the present calculator has continuous bands only. Do not interpret a withholding cutoff as an operator weight limit.",
+      "excluded": "Corea ambiguous; neither KP nor KR activated. México is named but no country-specific zone settlement was identified. Gran Bretaña → GB only, Holanda → NL only, Hong Kong → HK only. All other unlisted destinations held.",
+      "groups": {
+        "A": {
+          "name": "Centroamérica y Panamá",
+          "iso": [
+            "CR",
+            "HN",
+            "NI",
+            "PA",
+            "SV"
+          ],
+          "retailIncludingCertification": [
+            28,
+            28,
+            32,
+            51,
+            63,
+            132,
+            226
+          ],
+          "crossCheckBase": [
+            11,
+            11,
+            15,
+            34,
+            63,
+            115,
+            209
+          ],
+          "certificationAlreadyIncluded": 17,
+          "quotedThroughG": 250
+        },
+        "B": {
+          "name": "Resto de América y Caribe",
+          "iso": [
+            "AR",
+            "BO",
+            "BR",
+            "CA",
+            "CL",
+            "CO",
+            "CU",
+            "DO",
+            "EC",
+            "PE",
+            "PY",
+            "US",
+            "UY"
+          ],
+          "retailIncludingCertification": [
+            31,
+            31,
+            59,
+            101,
+            164,
+            262,
+            487
+          ],
+          "crossCheckBase": [
+            14,
+            14,
+            42,
+            84,
+            147,
+            262,
+            470
+          ],
+          "certificationAlreadyIncluded": 17,
+          "quotedThroughG": 500
+        },
+        "C": {
+          "name": "Europa y resto del mundo",
+          "iso": [
+            "BE",
+            "CH",
+            "CN",
+            "DE",
+            "DK",
+            "ES",
+            "FR",
+            "GB",
+            "HK",
+            "IE",
+            "IN",
+            "IT",
+            "JP",
+            "MY",
+            "NL",
+            "PH",
+            "PT",
+            "RS",
+            "SE",
+            "SG",
+            "TH",
+            "VN"
+          ],
+          "retailIncludingCertification": [
+            34,
+            47,
+            70,
+            141,
+            205,
+            320,
+            602
+          ],
+          "crossCheckBase": [
+            17,
+            30,
+            53,
+            124,
+            188,
+            303,
+            585
+          ],
+          "certificationAlreadyIncluded": 17,
+          "quotedThroughG": 2000
+        }
+      },
+      "disputed": [
+        {
+          "zone": "A",
+          "upper": 500,
+          "posted": 63,
+          "base": 63,
+          "expected": 80
+        },
+        {
+          "zone": "B",
+          "upper": 1000,
+          "posted": 262,
+          "base": 262,
+          "expected": 279
+        }
+      ]
+    },
+    "coverage": "Each GT rule uses afterLastBand=unpriced. The two domestic columns diverge beyond 20 g; groups A and B are deliberately truncated before discrepancies; C ends at the last published row. A final published 2 kg row is not independently documented as a hard limit. All out-of-coverage letter requests therefore return unpriced, not a refusal or weight-limit judgment. Spec 3–4, 19–21, 48, 49, 50 and 52.",
+    "dates": "No effective date is printed in the linked current PDF. The observation is not its start date; the recheck cutoff is not an official withdrawal date."
+  },
+  "BB": {
+    "notes": "BBD. 13 Dec 2026 Taipei retrieval (12 Dec in Barbados); no uniform effective date. Domestic: BPS Posting Locally rate image (Letters, Postcards column) and calculator match 2011 S.I.39 p.4. Use current 0.1 g lower limits; return unpriced inside the published gaps, not a finding of non-acceptance. Domestic card view discloses the 0.1–20 g bracket only. Both letters stop at BPS Integrated Product Plan document cap 2 kg, not the 5 kg outer tariff ceiling. International: 2011 S.I.48 p.4 Priority items, first 10 g and each further 10 g or part. All four rates and exact named destination groups cross-matched with BPS public Letters & Documents (Air) data loaded in Dec 2026. Statutory and named rates agree for this conservative subset only. Calculator HTML has a generic parcel kg placeholder, but letter table explicitly indexes grams as in p.4; do not key kg amounts in its letter branch. BPS calls its calculator approximate, confirm item class, weight and postage at post office. No surface/SAL/airform/EMS, international card, premium, late posting, insurance, goods or registration; optional registration BBD 4 local and 6 overseas not added. No inference of current acceptance from tariff. U.S. agency notice 17 Aug 2026 specifically resumed letters/documents to USA without goods, not extended to dependencies.",
+    "documents": [
+      {
+        "k": "BBY0",
+        "url": "https://bps.gov.bb/calculate-local-postage/",
+        "final": "https://bps.gov.bb/calculate-local-postage/",
+        "sha256": "a2d834de03331e124220a26dcbb58968a3ee5b236e330d56a4771c9e45a47f5a",
+        "size": 41920,
+        "checked": "2026-12-12 20:43:13.443173+00:00",
+        "date": "Sat, 12 Dec 2026 20:43:11 GMT",
+        "modified": null
+      },
+      {
+        "k": "BBY1",
+        "url": "https://bps.gov.bb/calculate-international-postage/",
+        "final": "https://bps.gov.bb/calculate-international-postage/",
+        "sha256": "c1902154ab1524d64a1c67ddd9087f39874d05daebe40ba8a526627d26f80273",
+        "size": 43531,
+        "checked": "2026-12-12 20:43:13.070513+00:00",
+        "date": "Sat, 12 Dec 2026 20:43:12 GMT",
+        "modified": null
+      },
+      {
+        "k": "BBY2",
+        "url": "https://bps.gov.bb/posting-locally/",
+        "final": "https://bps.gov.bb/posting-locally/",
+        "sha256": "61cd23664469e04293e60064e0458110ba8afeb3dfdaa52c59883b5d21946dd2",
+        "size": 55950,
+        "checked": "2026-12-12 20:43:12.559831+00:00",
+        "date": "Sat, 12 Dec 2026 20:43:12 GMT",
+        "modified": null
+      },
+      {
+        "k": "BBIN",
+        "url": "https://bps.gov.bb/wp-content/uploads/2024/03/Inland-Postage-Rates.png",
+        "final": "https://bps.gov.bb/wp-content/uploads/2024/03/Inland-Postage-Rates.png",
+        "sha256": "2c2f2e0cb7ede5dcb97a2bef6ed7fea1532d238723c69f2155f708b97ffb5a4c",
+        "size": 21628,
+        "checked": "2026-12-12 20:44:31.664921+00:00",
+        "date": "Sat, 12 Dec 2026 20:44:31 GMT",
+        "modified": "Sun, 16 Mar 2025 13:49:56 GMT"
+      },
+      {
+        "k": "BBL",
+        "url": "https://bps.gov.bb/wp-content/themes/bps-remodel/scripts/calculatelocalpostage.js?ver=1.0.0",
+        "final": "https://bps.gov.bb/wp-content/themes/bps-remodel/scripts/calculatelocalpostage.js?ver=1.0.0",
+        "sha256": "05601825c2ff2cf07b164cfcf5cc04c372dcab5c929e905f681519d36d01a983",
+        "size": 2791,
+        "checked": "2026-12-12 20:43:43.243917+00:00",
+        "date": "Sat, 12 Dec 2026 20:43:43 GMT",
+        "modified": "Mon, 02 Feb 2026 14:34:04 GMT"
+      },
+      {
+        "k": "BBA",
+        "url": "https://bps.gov.bb/wp-content/themes/bps-remodel/scripts/rates/lettersdocuments-air.js?ver=1.0.0",
+        "final": "https://bps.gov.bb/wp-content/themes/bps-remodel/scripts/rates/lettersdocuments-air.js?ver=1.0.0",
+        "sha256": "6250b0cc5853752d53a3752a88aed7bd002bb246227cc3264b3ff20194f66fa7",
+        "size": 38214,
+        "checked": "2026-12-12 20:43:42.937020+00:00",
+        "date": "Sat, 12 Dec 2026 20:43:42 GMT",
+        "modified": "Mon, 02 Feb 2026 14:34:04 GMT"
+      },
+      {
+        "k": "BBI",
+        "url": "https://bps.gov.bb/wp-content/themes/bps-remodel/scripts/calculateinternationalpostage.js?ver=1.0.0",
+        "final": "https://bps.gov.bb/wp-content/themes/bps-remodel/scripts/calculateinternationalpostage.js?ver=1.0.0",
+        "sha256": "06b0a8365c7f31374273ad0b759cb6aaba775ff8c63ee725ee2271e37ba303ad",
+        "size": 13832,
+        "checked": "2026-12-12 20:43:42.900802+00:00",
+        "date": "Sat, 12 Dec 2026 20:43:42 GMT",
+        "modified": "Mon, 02 Feb 2026 14:34:04 GMT"
+      },
+      {
+        "k": "BBN6",
+        "url": "https://bps.gov.bb/posting-internationally/",
+        "final": "https://bps.gov.bb/posting-internationally/",
+        "sha256": "80ad3e4969f9673a822b640d6e754eeff6606c0f222beb75bfcde8506f4707da",
+        "size": 59755,
+        "checked": "2026-12-12 20:43:43.444894+00:00",
+        "date": "Sat, 12 Dec 2026 20:43:42 GMT",
+        "modified": null
+      },
+      {
+        "k": "BBLP4",
+        "url": "https://bps.gov.bb/integrated-product-plan/",
+        "final": "https://bps.gov.bb/integrated-product-plan/",
+        "sha256": "fb7f51bfed00335257f0ea15543726c2cb154b815a31d0bebd01c41cedd2213f",
+        "size": 55861,
+        "checked": "2026-12-12 20:48:15.765386+00:00",
+        "date": "Sat, 12 Dec 2026 20:48:14 GMT",
+        "modified": null
+      },
+      {
+        "k": "BBLAW1",
+        "url": "https://oag.gov.bb/attachments/Post%20Office%20(Inland%20Letter%20Post)%20(Amendment)%20Regulations%2C%202011-SI%20No.%2039.pdf",
+        "final": "https://oag.gov.bb/attachments/Post%20Office%20(Inland%20Letter%20Post)%20(Amendment)%20Regulations%2C%202011-SI%20No.%2039.pdf",
+        "sha256": "a6feda0169e54417af498a8a6b3ff82e8d49b11c3886d69ef00fb95a19671689",
+        "size": 156685,
+        "checked": "2026-12-12 20:46:18.763104+00:00",
+        "date": "Sat, 12 Dec 2026 20:46:17 GMT",
+        "modified": "Wed, 13 Oct 2021 11:14:48 GMT"
+      },
+      {
+        "k": "BBLAW2",
+        "url": "https://oag.gov.bb/attachments/Post%20Office%20(Overseas%20Letter%20Post)%20(Amendment)%20Regulations%2C%202011-SI%20No.%2048.pdf",
+        "final": "https://oag.gov.bb/attachments/Post%20Office%20(Overseas%20Letter%20Post)%20(Amendment)%20Regulations%2C%202011-SI%20No.%2048.pdf",
+        "sha256": "f64293d397dfc92980fdc64ec34f6b2af7e9b6ec7202174bcbdf1d73918b7467",
+        "size": 142859,
+        "checked": "2026-12-12 20:46:18.723039+00:00",
+        "date": "Sat, 12 Dec 2026 20:46:17 GMT",
+        "modified": "Wed, 13 Oct 2021 11:14:48 GMT"
+      },
+      {
+        "k": "BBCP0",
+        "url": "https://oag.gov.bb/Laws/Annuals/2011/Statutory-Instruments-Annual/",
+        "final": "https://oag.gov.bb/Laws/Annuals/2011/Statutory-Instruments-Annual/",
+        "sha256": "ebb41d8c588f205df9916c41c807ee4c85e7a3fb2c3b037156b927268349e4a3",
+        "size": 114298,
+        "checked": "2026-12-12 20:45:49.486110+00:00",
+        "date": "Sat, 12 Dec 2026 20:45:49 GMT",
+        "modified": null
+      }
+    ],
+    "airDestinationLabels": {
+      "AG": "Antigua & Barbuda",
+      "DM": "Dominica",
+      "GD": "Grenada",
+      "JM": "Jamaica",
+      "KN": "Saint Kitts & Nevis",
+      "LC": "Saint Lucia",
+      "VC": "Saint Vincent & The Grenadines",
+      "TT": "Trinidad & Tobago",
+      "AW": "Aruba",
+      "CA": "Canada",
+      "CU": "Cuba",
+      "CW": "Curacao",
+      "DO": "Dominican Republic",
+      "HT": "Haiti",
+      "MX": "Mexico",
+      "US": "United States of America",
+      "AL": "Albania",
+      "AD": "Andorra",
+      "AT": "Austria",
+      "BG": "Bulgaria",
+      "CR": "Costa Rica",
+      "HR": "Croatia",
+      "CZ": "Czech Republic",
+      "DK": "Denmark",
+      "SV": "El Salvador",
+      "EE": "Estonia",
+      "FI": "Finland",
+      "FR": "France",
+      "DE": "Germany",
+      "GI": "Gibraltar",
+      "GR": "Greece",
+      "GT": "Guatemala",
+      "GG": "Guernsey",
+      "HU": "Hungary",
+      "IS": "Iceland",
+      "IE": "Ireland (Irish Republic)",
+      "IM": "Isle of Man",
+      "IT": "Italy",
+      "JE": "Jersey",
+      "LI": "Liechtenstein",
+      "LU": "Luxembourg",
+      "MT": "Malta",
+      "MC": "Monaco",
+      "ME": "Montenegro",
+      "NL": "Netherlands",
+      "NI": "Nicaragua",
+      "NO": "Norway",
+      "PA": "Panama (Republic of)",
+      "PL": "Poland",
+      "PT": "Portugal",
+      "RO": "Romania",
+      "SM": "San Marino",
+      "RS": "Serbia",
+      "SK": "Slovakia",
+      "SI": "Slovenia",
+      "ES": "Spain",
+      "SE": "Sweden",
+      "CH": "Switzerland",
+      "GB": "United Kingdom of Great Britain",
+      "VA": "Vatican City",
+      "DZ": "Algeria",
+      "AO": "Angola",
+      "BH": "Bahrain",
+      "BD": "Bangladesh",
+      "BJ": "Benin",
+      "BT": "Bhutan",
+      "BW": "Botswana",
+      "BN": "Brunei Darussalam",
+      "BF": "Burkina Faso",
+      "BI": "Burundi",
+      "KH": "Cambodia",
+      "CM": "Cameroon",
+      "CV": "Cape Verde",
+      "CF": "Central African Republic",
+      "TD": "Chad",
+      "CN": "China (People's Republic)",
+      "KM": "Comoros",
+      "CD": "Congo (Dem Rep of)",
+      "CG": "Congo (Rep. of)",
+      "CI": "Cote D'Ivoire (Ivory Coast)",
+      "DJ": "Djibouti",
+      "EG": "Egypt",
+      "GA": "Gabon",
+      "GM": "Gambia",
+      "GH": "Ghana",
+      "GN": "Guinea",
+      "GW": "Guinea - Bissau",
+      "HK": "Hong Kong",
+      "IN": "India",
+      "ID": "Indonesia",
+      "JP": "Japan",
+      "JO": "Jordan",
+      "KZ": "Kazakhstan",
+      "KE": "Kenya",
+      "KR": "Korea, Rep. of (South)",
+      "KW": "Kuwait",
+      "KG": "Kyrgyzstan",
+      "LA": "Lao, Peo. Dem Rep of",
+      "LS": "Lesotho",
+      "LR": "Liberia",
+      "MO": "Macao",
+      "MG": "Madagascar, Dem Rep of",
+      "MW": "Malawi",
+      "MY": "Malaysia",
+      "MV": "Maldives",
+      "ML": "Mali",
+      "MR": "Mauritania",
+      "MU": "Mauritius",
+      "MN": "Mongolia",
+      "MA": "Morocco",
+      "MZ": "Mozambique",
+      "NA": "Namibia",
+      "NP": "Nepal",
+      "NE": "Niger Republic",
+      "NG": "Nigeria",
+      "OM": "Oman",
+      "PK": "Pakistan",
+      "RW": "Rwanda",
+      "ST": "Sao Tome & Principe",
+      "SA": "Saudi Arabia",
+      "SN": "Senegal",
+      "SC": "Seychelles",
+      "SG": "Singapore",
+      "ZA": "South Africa",
+      "LK": "Sri Lanka",
+      "TW": "Taiwan",
+      "TJ": "Tajikistan",
+      "TZ": "Tanzania",
+      "TH": "Thailand",
+      "TL": "Timor-Leste (East Timor)",
+      "TG": "Togo",
+      "TN": "Tunisia",
+      "TM": "Turkmenistan",
+      "UG": "Uganda",
+      "AE": "United Arab Emirates",
+      "UZ": "Uzbekistan",
+      "VN": "Vietnam",
+      "ZM": "Zambia",
+      "ZW": "Zimbabwe"
+    },
+    "usDocumentsOnlyNotice": "https://gisbarbados.gov.bb/blog/bps-resumes-acceptance-of-letters-and-documents-to-the-usa/",
+    "reviewScope": "The 2012–2020 statutory instrument indices linked from the 2011 index contain no later named inland/overseas letter-post amendment. Later primary-site searches did not identify one either; not an exhaustive legal opinion. Current BPS rates and restrictions were checked independently of the historical index."
+  },
+  "AR": {
+    "notes": "ARS retail, Persona only. Operator site domestic index destino=18 and international index destino=19 both have active Persona and point to the four specific products. Posted consumer prices as shown; no separately payable VAT disclosed, no VAT rate or exemption assumed. No added receipt (domestic 9900, international 17300), declared value or insurance. Registered rows use full stated prices, not a registration surcharge. Domestic up to 500 g: Carta Simple ≤100g then ≤500g; Carta Certificada Plus ≤150g then ≤500g. Not a quote for any old 20g basic universal service. International documents in rectangular envelopes only up to 2000 g: Carta Simple and Carta Certificada, first explicitly marked Limítrofes column. Five neighbors identified by the Argentine national limits page; a tariff mapping only, not an inference of current acceptance. Registered international tracking is only promised inside Argentina, no end-to-end claim. No other broad regions, postcards, rolls, express or air/surface assumption. Live rate pages observed Dec 12 Buenos Aires time; no publication/effective dates specified. HTTP modified headers are not effective dates.",
+    "documents": [
+      {
+        "k": "ARLDOM",
+        "url": "https://www.correoargentino.com.ar/servicios/postales?destino=18",
+        "final": "https://www.correoargentino.com.ar/servicios/postales?destino=18",
+        "sha256": "481c771153d7b52b36a7c5fdf2ab9c4c99f792d51bb10daff4e9b55b5a0fcc73",
+        "size": 48866,
+        "checked": "2026-12-12 20:43:13.481343+00:00",
+        "date": "Sat, 12 Dec 2026 20:43:12 GMT",
+        "modified": "Sat, 12 Dec 2026 20:43:12 GMT"
+      },
+      {
+        "k": "ARINT",
+        "url": "https://www.correoargentino.com.ar/servicios/postales?destino=19",
+        "final": "https://www.correoargentino.com.ar/servicios/postales?destino=19",
+        "sha256": "a0d3f9d8d96cae44b931f5a61dcc0d0d65ffcc67b9387374171b93a45fd6a048",
+        "size": 41884,
+        "checked": "2026-12-12 20:42:17.274965+00:00",
+        "date": "Sat, 12 Dec 2026 20:42:16 GMT",
+        "modified": "Sat, 12 Dec 2026 19:25:16 GMT"
+      },
+      {
+        "k": "ARX1",
+        "url": "https://www.correoargentino.com.ar/servicios/postales/carta-simple-0",
+        "final": "https://www.correoargentino.com.ar/servicios/postales/carta-simple-0",
+        "sha256": "3ad393fdf0e61c730f415398832047e7a99e1f818770d1815e6072c469c3e321",
+        "size": 39460,
+        "checked": "2026-12-12 20:41:30.935396+00:00",
+        "date": "Sat, 12 Dec 2026 20:41:30 GMT",
+        "modified": "Sat, 12 Dec 2026 19:01:13 GMT"
+      },
+      {
+        "k": "ARLREG",
+        "url": "https://www.correoargentino.com.ar/servicios/postales/carta-certificada-plus",
+        "final": "https://www.correoargentino.com.ar/servicios/postales/carta-certificada-plus",
+        "sha256": "0df5a763d7c06f3325f75869eefd75042ba709242db4ceec8e1da5a8fc097434",
+        "size": 40934,
+        "checked": "2026-12-12 20:43:13.637607+00:00",
+        "date": "Sat, 12 Dec 2026 20:43:13 GMT",
+        "modified": "Sat, 12 Dec 2026 19:15:27 GMT"
+      },
+      {
+        "k": "ARX0",
+        "url": "https://www.correoargentino.com.ar/servicios/postales/carta-simple-2",
+        "final": "https://www.correoargentino.com.ar/servicios/postales/carta-simple-2",
+        "sha256": "82389fba9da2a578e6f6bafa0f70b8fea46bd3b6bb5925c54c1b19563c6a6688",
+        "size": 38030,
+        "checked": "2026-12-12 20:41:30.821712+00:00",
+        "date": "Sat, 12 Dec 2026 20:41:30 GMT",
+        "modified": "Sat, 12 Dec 2026 19:24:12 GMT"
+      },
+      {
+        "k": "ARX2",
+        "url": "https://www.correoargentino.com.ar/servicios/postales/carta-certificada-0",
+        "final": "https://www.correoargentino.com.ar/servicios/postales/carta-certificada-0",
+        "sha256": "0070f38071bfedb59133adf624dcfba3d2c3397eba76975da0279f82475d0449",
+        "size": 41054,
+        "checked": "2026-12-12 20:41:30.851140+00:00",
+        "date": "Sat, 12 Dec 2026 20:41:30 GMT",
+        "modified": "Sat, 12 Dec 2026 19:06:19 GMT"
+      }
+    ],
+    "neighbors": {
+      "BO": "Bolivia",
+      "BR": "Brasil",
+      "CL": "Chile",
+      "PY": "Paraguay",
+      "UY": "Uruguay"
+    },
+    "officialReferences": [
+      {
+        "url": "https://www.argentina.gob.ar/pais/territorio/limites",
+        "scope": "Five named neighboring countries, not a routing notice."
+      },
+      {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-1187-1993-13490/actualizacion",
+        "scope": "Current text as amended by Decreto 1005/2024: universal letter scope up to 100 g; article 3 pricing, superseding the old regulator FAQ 20 g context."
+      },
+      {
+        "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/319787/20250117",
+        "scope": "Resolución 4/2025 arts. 1–2: retail price presentation in pesos, displayed price final, USD possible for international services. The operator uses Argentine grouping (e.g. receipt 17.300,00, not 17.30) and does not mark any table as USD. This does not establish a VAT breakdown."
+      }
+    ]
+  }
+}

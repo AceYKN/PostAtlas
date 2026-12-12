@@ -428,6 +428,36 @@
         "locator": "Correo Uruguayo ventanilla, pp.1,4–5,16, UYU cash. Prices effective 1 Nov; destination evidence limited to 9 Dec onward, as per https://www.correo.com.uy/paises-habilitados. US registered letters only.",
         "effectiveFrom": "2026-11-01"
       }
+    },
+    "GT": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "period": {
+        "observedAt": "2026-12-12T20:42:14.782Z",
+        "source": "https://correos.gob.gt/wp-content/uploads/2025/06/Tarifario-Descargar.pdf",
+        "locator": "Correos de Guatemala, Tarifario de Servicios Postales pp.1–2. Cartas y tarjetas postales; p.1 international certification included. Review timestamp is the later of the current price and destination downloads; no effective date assumed from the upload path."
+      },
+      "digest": "6f7578e8f72385256bc2d4589304d29f3bfae0b5a9953824c22b4cc59d60b1bd"
+    },
+    "BB": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "a49bde30e5d10a6e241e55fc054f6bf458209040836f016f11eff0394ce40d24",
+      "period": {
+        "observedAt": "2026-12-12T20:48:15.765Z",
+        "source": "https://oag.gov.bb/attachments/Post%20Office%20(Overseas%20Letter%20Post)%20(Amendment)%20Regulations%2C%202011-SI%20No.%2048.pdf#page=4",
+        "locator": "S.I. 2011 No. 48 p.4 priority 10 g + part; BPS Letters & Documents (Air) destination table; Posting Locally table; BPS Integrated Product Plan 2 kg cap. Confirm at office. Snapshot only."
+      }
+    },
+    "AR": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "25a3e203e99f8337be9b3814d1417d547af09f9856978b974d712b8f7e0bfed8",
+      "period": {
+        "observedAt": "2026-12-12T20:43:13.637Z",
+        "source": "https://www.correoargentino.com.ar/servicios/postales/carta-simple-2",
+        "locator": "Persona: Carta Simple and Carta Certificada, first international column Limítrofes only; Carta Simple and Carta Certificada Plus domestic. Current listed consumer prices; no published common effective date."
+      }
     }
   }
 }

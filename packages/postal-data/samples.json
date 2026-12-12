@@ -1341,5 +1341,56 @@
       "minor": 59400,
       "reference": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=5"
     }
+  },
+  "GT": {
+    "currency": "GTQ",
+    "domestic": {
+      "to": "GT",
+      "service": "registered",
+      "grams": 20,
+      "minor": 1000,
+      "reference": "https://correos.gob.gt/wp-content/uploads/2025/06/Tarifario-Descargar.pdf#page=2"
+    },
+    "international": {
+      "to": "CN",
+      "service": "registered",
+      "grams": 20,
+      "minor": 3400,
+      "reference": "https://correos.gob.gt/wp-content/uploads/2025/06/Tarifario-Descargar.pdf#page=1"
+    }
+  },
+  "BB": {
+    "currency": "BBD",
+    "domestic": {
+      "to": "BB",
+      "service": "plain",
+      "grams": 20,
+      "minor": 65,
+      "reference": "https://bps.gov.bb/posting-locally/"
+    },
+    "international": {
+      "to": "US",
+      "service": "air",
+      "grams": 10,
+      "minor": 180,
+      "reference": "https://oag.gov.bb/attachments/Post%20Office%20(Overseas%20Letter%20Post)%20(Amendment)%20Regulations%2C%202011-SI%20No.%2048.pdf#page=4"
+    }
+  },
+  "AR": {
+    "currency": "ARS",
+    "domestic": {
+      "to": "AR",
+      "service": "plain",
+      "grams": 100,
+      "minor": 450000,
+      "reference": "https://www.correoargentino.com.ar/servicios/postales/carta-simple-0"
+    },
+    "international": {
+      "to": "UY",
+      "service": "registered",
+      "grams": 20,
+      "minor": 2400000,
+      "reference": "https://www.correoargentino.com.ar/servicios/postales/carta-certificada-0"
+    }
   }
 }

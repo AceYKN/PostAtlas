@@ -181,7 +181,18 @@ it('replays every priced corridor at each weight limit and just beyond it', () =
         const bdFloor = previous === 0 && from === 'BD' && to !== 'BD'
         if (bdFloor && quote(from, to, 'letter', 0.009999, date).rows.length)
           throw new Error(label + ' quotes below the Bangladesh Post minimum')
-        const inside = quote(from, to, 'letter', bdFloor ? 0.01 : previous + 0.000001, date).rows
+        // For BPS inland, the next published interval starts 0.1 g above the
+        // previous limit. Check the gap before checking that inclusive start.
+        const bbInland = from === 'BB' && to === 'BB'
+        if (bbInland) {
+          for (const gap of [0.000001, 0.099999]) {
+            const absent = quote(from, to, 'letter', previous + gap, date)
+            if (absent.rows.length || absent.error !== 'unpriced')
+              throw new Error(label + ' must leave sub-tenth gaps unpriced after ' + previous)
+          }
+        }
+        const start = bdFloor ? 0.01 : previous + (bbInland ? 0.1 : 0.000001)
+        const inside = quote(from, to, 'letter', start, date).rows
         if (
           at.length !== inside.length ||
           at.some(

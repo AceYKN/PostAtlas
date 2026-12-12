@@ -80,6 +80,13 @@ export function standardQuote(
   const rows: Row[] = []
   const card = kind === 'card'
   const rules = match(book, to).filter((r) => !card || r.card !== undefined)
+  // BPS publishes 0.1–20.0 g, 20.1–100.0 g, etc., with no rounding rule
+  // for finer readings. This is an unknown rate, not a refusal to carry mail.
+  if (!card && book.code === 'BB' && to === 'BB' && rules.length) {
+    const bands = rules[0]!.bands
+    const band = bands.findIndex(([max]) => g <= max)
+    if (band >= 0 && g < (band ? bands[band - 1]![0] : 0) + 0.1) return { rows, error: 'unpriced' }
+  }
   // Bangladesh Post's Air LETTER(R) table and calculator both require >= 0.01 g.
   // Check after matching so a missing destination remains unpriced, not outside.
   if (!card && book.code === 'BD' && to !== 'BD' && rules.length && g < 0.01)
@@ -127,6 +134,11 @@ export function standardQuote(
       format: card ? [rule.cardFormat, cardLimit].filter(Boolean).join(' · ') : (rule.format ?? ''),
     })
   }
-  if (!rows.length) return { rows, error: rules.length ? 'outside' : 'unpriced' }
+  if (!rows.length) {
+    // Some sources establish a price for only part of the weight range. An empty
+    // result beyond that coverage says nothing about whether the item is accepted.
+    const unknown = !rules.length || (!card && rules.some((r) => r.afterLastBand === 'unpriced'))
+    return { rows, error: unknown ? 'unpriced' : 'outside' }
+  }
   return { rows: rows.sort((a, b) => a.price - b.price) }
 }

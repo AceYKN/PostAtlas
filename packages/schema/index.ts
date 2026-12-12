@@ -105,6 +105,8 @@ export const rateBook = base
                 (b) => b.every(([g], i) => i === 0 || g > b[i - 1][0]),
                 'Weight limits must increase',
               ),
+            // A truncated evidence range is not an operator weight restriction.
+            afterLastBand: z.literal('unpriced').optional(),
             airPer10: money.optional(),
             card: money.optional(),
             cardSource: website.optional(),

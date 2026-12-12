@@ -124,3 +124,7 @@ The expanded ordinary letter lists include 192 destinations matched against the 
 ## Additional operator tariffs · batch 10
 
 - [Correo Uruguayo pay-at-counter prices and destination table](../../docs/tariff-evidence/uruguay-2026-12-13.json): 2026-11-01 rates with the 2026-12-09 acceptance snapshot. International price includes fuel; registration quotes are totals. United States: registered documents only in this dataset.
+
+## Additional operator tariffs · batch 13
+
+- [Official postal tariffs and scope checks](../../docs/tariff-evidence/americas-limited-2026-12-13.json): GT, BB and AR. Guatemala shows registered international totals for 40 verified tariff directions; conflicting or unresolved bands are unpriced. Barbados shows indicative ordinary airmail for 139 named destinations and the verified domestic products. Argentina shows published consumer rates for domestic letters and five explicitly identified neighboring countries. A published price does not confirm current acceptance.

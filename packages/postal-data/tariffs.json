@@ -33056,5 +33056,406 @@
       }
     ],
     "validFrom": "2026-12-09"
+  },
+  "GT": {
+    "code": "GT",
+    "operator": "Correos de Guatemala",
+    "currency": "GTQ",
+    "zone": "America/Guatemala",
+    "checked": "2026-12-13",
+    "validFrom": "2026-12-12",
+    "expiry": "2026-12-31",
+    "domestic": "https://correos.gob.gt/wp-content/uploads/2025/06/Tarifario-Descargar.pdf#page=2",
+    "international": "https://correos.gob.gt/wp-content/uploads/2025/06/Tarifario-Descargar.pdf#page=1",
+    "rules": [
+      {
+        "to": "domestic",
+        "service": "plain",
+        "method": "branch",
+        "name": "Carta",
+        "format": "Local / Nacional",
+        "bands": [
+          [
+            20,
+            100
+          ]
+        ],
+        "card": 100,
+        "cardMaxGrams": 20,
+        "cardSource": "https://correos.gob.gt/wp-content/uploads/2025/06/Tarifario-Descargar.pdf#page=2",
+        "afterLastBand": "unpriced"
+      },
+      {
+        "to": "domestic",
+        "service": "registered",
+        "method": "branch",
+        "name": "Carta certificada",
+        "format": "Local / Nacional",
+        "bands": [
+          [
+            20,
+            100
+          ]
+        ],
+        "card": 100,
+        "cardMaxGrams": 20,
+        "cardSource": "https://correos.gob.gt/wp-content/uploads/2025/06/Tarifario-Descargar.pdf#page=2",
+        "extra": 900,
+        "extraSource": "https://correos.gob.gt/wp-content/uploads/2025/06/Tarifario-Descargar.pdf#page=2",
+        "afterLastBand": "unpriced"
+      },
+      {
+        "to": "CR HN NI PA SV",
+        "service": "registered",
+        "method": "branch",
+        "name": "Carta certificada · Centroamérica y Panamá",
+        "format": "Documentos",
+        "bands": [
+          [
+            20,
+            2800
+          ],
+          [
+            50,
+            2800
+          ],
+          [
+            100,
+            3200
+          ],
+          [
+            250,
+            5100
+          ]
+        ],
+        "card": 2800,
+        "cardMaxGrams": 20,
+        "cardSource": "https://correos.gob.gt/wp-content/uploads/2025/06/Tarifario-Descargar.pdf#page=1",
+        "afterLastBand": "unpriced"
+      },
+      {
+        "to": "AR BO BR CA CL CO CU DO EC PE PY US UY",
+        "service": "registered",
+        "method": "branch",
+        "name": "Carta certificada · Resto de América y Caribe",
+        "format": "Documentos",
+        "bands": [
+          [
+            20,
+            3100
+          ],
+          [
+            50,
+            3100
+          ],
+          [
+            100,
+            5900
+          ],
+          [
+            250,
+            10100
+          ],
+          [
+            500,
+            16400
+          ]
+        ],
+        "card": 3100,
+        "cardMaxGrams": 20,
+        "cardSource": "https://correos.gob.gt/wp-content/uploads/2025/06/Tarifario-Descargar.pdf#page=1",
+        "afterLastBand": "unpriced"
+      },
+      {
+        "to": "BE CH CN DE DK ES FR GB HK IE IN IT JP MY NL PH PT RS SE SG TH VN",
+        "service": "registered",
+        "method": "branch",
+        "name": "Carta certificada · Europa y resto del mundo",
+        "format": "Documentos",
+        "bands": [
+          [
+            20,
+            3400
+          ],
+          [
+            50,
+            4700
+          ],
+          [
+            100,
+            7000
+          ],
+          [
+            250,
+            14100
+          ],
+          [
+            500,
+            20500
+          ],
+          [
+            1000,
+            32000
+          ],
+          [
+            2000,
+            60200
+          ]
+        ],
+        "card": 3400,
+        "cardMaxGrams": 20,
+        "cardSource": "https://correos.gob.gt/wp-content/uploads/2025/06/Tarifario-Descargar.pdf#page=1",
+        "afterLastBand": "unpriced"
+      }
+    ]
+  },
+  "BB": {
+    "code": "BB",
+    "currency": "BBD",
+    "zone": "America/Barbados",
+    "operator": "Barbados Postal Service",
+    "checked": "2026-12-13",
+    "domestic": "https://bps.gov.bb/posting-locally/",
+    "international": "https://bps.gov.bb/calculate-international-postage/",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Letters & Postcards",
+        "bands": [
+          [
+            20,
+            65
+          ],
+          [
+            100,
+            140
+          ],
+          [
+            250,
+            260
+          ],
+          [
+            500,
+            505
+          ],
+          [
+            1000,
+            855
+          ],
+          [
+            2000,
+            1350
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 65,
+        "extraSource": "https://bps.gov.bb/integrated-product-plan/",
+        "format": "0.1–2000 g",
+        "cardMaxGrams": 20,
+        "cardFormat": "≥ 0.1 g"
+      },
+      {
+        "to": "AG DM GD JM KN LC TT VC",
+        "name": "Letters & Documents (Air)",
+        "bands": [
+          [
+            10,
+            150
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "step": [
+          10,
+          60,
+          2000
+        ],
+        "source": "https://oag.gov.bb/attachments/Post%20Office%20(Overseas%20Letter%20Post)%20(Amendment)%20Regulations%2C%202011-SI%20No.%2048.pdf#page=4",
+        "extraSource": "https://bps.gov.bb/posting-internationally/",
+        "format": "Documents ≤ 2 kg · Confirm at post office"
+      },
+      {
+        "to": "AW CA CU CW DO HT MX US",
+        "name": "Letters & Documents (Air)",
+        "bands": [
+          [
+            10,
+            180
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "step": [
+          10,
+          100,
+          2000
+        ],
+        "source": "https://oag.gov.bb/attachments/Post%20Office%20(Overseas%20Letter%20Post)%20(Amendment)%20Regulations%2C%202011-SI%20No.%2048.pdf#page=4",
+        "extraSource": "https://bps.gov.bb/posting-internationally/",
+        "format": "Documents ≤ 2 kg · Confirm at post office"
+      },
+      {
+        "to": "AD AL AT BG CH CR CZ DE DK EE ES FI FR GB GG GI GR GT HR HU IE IM IS IT JE LI LU MC ME MT NI NL NO PA PL PT RO RS SE SI SK SM SV VA",
+        "name": "Letters & Documents (Air)",
+        "bands": [
+          [
+            10,
+            220
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "step": [
+          10,
+          120,
+          2000
+        ],
+        "source": "https://oag.gov.bb/attachments/Post%20Office%20(Overseas%20Letter%20Post)%20(Amendment)%20Regulations%2C%202011-SI%20No.%2048.pdf#page=4",
+        "extraSource": "https://bps.gov.bb/posting-internationally/",
+        "format": "Documents ≤ 2 kg · Confirm at post office"
+      },
+      {
+        "to": "AE AO BD BF BH BI BJ BN BT BW CD CF CG CI CM CN CV DJ DZ EG GA GH GM GN GW HK ID IN JO JP KE KG KH KM KR KW KZ LA LK LR LS MA MG ML MN MO MR MU MV MW MY MZ NA NE NG NP OM PK RW SA SC SG SN ST TD TG TH TJ TL TM TN TW TZ UG UZ VN ZA ZM ZW",
+        "name": "Letters & Documents (Air)",
+        "bands": [
+          [
+            10,
+            275
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "step": [
+          10,
+          150,
+          2000
+        ],
+        "source": "https://oag.gov.bb/attachments/Post%20Office%20(Overseas%20Letter%20Post)%20(Amendment)%20Regulations%2C%202011-SI%20No.%2048.pdf#page=4",
+        "extraSource": "https://bps.gov.bb/posting-internationally/",
+        "format": "Documents ≤ 2 kg · Confirm at post office"
+      }
+    ]
+  },
+  "AR": {
+    "code": "AR",
+    "currency": "ARS",
+    "zone": "America/Argentina/Buenos_Aires",
+    "operator": "Correo Argentino",
+    "checked": "2026-12-13",
+    "domestic": "https://www.correoargentino.com.ar/servicios/postales/carta-simple-0",
+    "international": "https://www.correoargentino.com.ar/servicios/postales/carta-simple-2",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Carta Simple",
+        "bands": [
+          [
+            100,
+            450000
+          ],
+          [
+            500,
+            680000
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "format": "10 × 7 cm – 25 × 35.6 × 1 cm"
+      },
+      {
+        "to": "domestic",
+        "name": "Carta Certificada Plus",
+        "bands": [
+          [
+            150,
+            2240000
+          ],
+          [
+            500,
+            2960000
+          ]
+        ],
+        "service": "registered",
+        "method": "branch",
+        "source": "https://www.correoargentino.com.ar/servicios/postales/carta-certificada-plus",
+        "format": "10 × 7 cm – 25 × 35.6 × 1 cm"
+      },
+      {
+        "to": "BO BR CL PY UY",
+        "name": "Carta Simple · Limítrofes",
+        "bands": [
+          [
+            20,
+            910000
+          ],
+          [
+            150,
+            1860000
+          ],
+          [
+            250,
+            2640000
+          ],
+          [
+            500,
+            3520000
+          ],
+          [
+            1000,
+            6150000
+          ],
+          [
+            1500,
+            8430000
+          ],
+          [
+            2000,
+            10890000
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "format": "Sobre ≥ 14 × 9 cm · L + W + H ≤ 90 cm · max 60 cm"
+      },
+      {
+        "to": "BO BR CL PY UY",
+        "name": "Carta Certificada · Limítrofes",
+        "bands": [
+          [
+            20,
+            2400000
+          ],
+          [
+            150,
+            3240000
+          ],
+          [
+            250,
+            3770000
+          ],
+          [
+            500,
+            5020000
+          ],
+          [
+            1000,
+            7640000
+          ],
+          [
+            1500,
+            10110000
+          ],
+          [
+            2000,
+            12390000
+          ]
+        ],
+        "service": "registered",
+        "method": "branch",
+        "source": "https://www.correoargentino.com.ar/servicios/postales/carta-certificada-0",
+        "format": "Sobre ≥ 14 × 9 cm · L + W + H ≤ 90 cm · max 60 cm"
+      }
+    ]
   }
 }

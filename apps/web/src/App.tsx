@@ -43,8 +43,13 @@ const filters = ['all', 'box', 'registered', 'tracked'] as const
 type Filter = (typeof filters)[number]
 // Use the same HTML number grammar for typed, shared and saved weights.
 // An explicit but malformed weight must never silently become the default 20 g.
-function parseWeight(raw: string) {
-  return /^-?(?:\d+(?:\.\d+)?|\.\d+)(?:[eE][+-]?\d+)?$/.test(raw) ? Number(raw) : NaN
+function parseWeight(raw: string, unit: Unit | '') {
+  const value = /^-?(?:\d+(?:\.\d+)?|\.\d+)(?:[eE][+-]?\d+)?$/.test(raw) ? Number(raw) : NaN
+  if (unit !== 'kg' || !Number.isFinite(value)) return { value, grams: unit ? value * units[unit] : NaN }
+  // Scale the validated decimal before rounding to binary: 0.5001 * 1000
+  // falls just below 500.1 g. Never round weights that really are in a tariff gap.
+  const [coefficient, exponent = '0'] = raw.split(/[eE]/)
+  return { value, grams: Number(`${coefficient}e${Number(exponent) + 3}`) }
 }
 // A rounded gram label can put an exact Bahamas half-ounce limit in the next
 // price band. Preserve the tariff unit both on screen and when a tier is selected.
@@ -103,8 +108,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
   const [fx, setFx] = useState('')
   const referenceRates = useRates(currencies.includes(fx))
   const [ready, init] = useState(false)
-  const parsedWeight = parseWeight(weight)
-  const grams = unit ? parsedWeight * units[unit] : NaN
+  const { value: parsedWeight, grams } = parseWeight(weight, unit)
   const card = kind === 'card',
     tiered = !card && !weight
   const estimated =
