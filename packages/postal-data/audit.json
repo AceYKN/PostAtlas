@@ -499,6 +499,16 @@
         "locator": "Postal Corporation of Kenya, Postage Rates (VAT Exempted), pp.1–3 and 5. Mail Services → Downloads → Postage Rates. Origin-local review observation only; no effective date stated in the six pages."
       },
       "digest": "c60466c9985c618ec65edd4365155f8d8616ce123b63c5a9dcf61c5eb9438044"
+    },
+    "SN": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "period": {
+        "observedAt": "2026-12-12T21:29:32.199Z",
+        "source": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/",
+        "locator": "La Poste Sénégal → Simulateur de Tarifs → Courrier → Pays de destination + Poids (en grammes); ordinary with no option or Envoi Recommandé only. Current retail calculator observation, not an asserted effective date."
+      },
+      "digest": "4beff8e3697be5d4a76da9d093c5c4919c21a27e24ddfb4f65a55d1e490605b5"
     }
   }
 }

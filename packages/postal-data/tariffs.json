@@ -38915,5 +38915,534 @@
         "cardFormat": "Standard · ≤ 150 × 107 mm"
       }
     ]
+  },
+  "SN": {
+    "code": "SN",
+    "operator": "La Poste Sénégal",
+    "currency": "XOF",
+    "zone": "Africa/Dakar",
+    "checked": "2026-12-13",
+    "validFrom": "2026-12-12",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/",
+    "international": "https://www.laposte.sn/services/envoi-international/",
+    "rules": [
+      {
+        "to": "domestic",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            20000
+          ],
+          [
+            20,
+            20000
+          ],
+          [
+            40,
+            42500
+          ],
+          [
+            60,
+            42500
+          ],
+          [
+            80,
+            42500
+          ],
+          [
+            100,
+            42500
+          ],
+          [
+            250,
+            72500
+          ],
+          [
+            500,
+            110500
+          ]
+        ],
+        "source": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/",
+        "afterLastBand": "unpriced",
+        "service": "plain",
+        "name": "Lettre ordinaire"
+      },
+      {
+        "to": "domestic",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            20000
+          ],
+          [
+            20,
+            20000
+          ],
+          [
+            40,
+            42500
+          ],
+          [
+            60,
+            42500
+          ],
+          [
+            80,
+            42500
+          ],
+          [
+            100,
+            42500
+          ],
+          [
+            250,
+            72500
+          ],
+          [
+            500,
+            110500
+          ]
+        ],
+        "source": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/",
+        "afterLastBand": "unpriced",
+        "service": "registered",
+        "name": "Lettre recommandée",
+        "extra": 150000,
+        "extraSource": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/"
+      },
+      {
+        "to": "BF BJ CI CV GH GN GW LR ML MR NE NG SL TG",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            30000
+          ],
+          [
+            20,
+            40000
+          ],
+          [
+            40,
+            70000
+          ],
+          [
+            60,
+            80000
+          ],
+          [
+            80,
+            85000
+          ],
+          [
+            100,
+            95000
+          ],
+          [
+            250,
+            165000
+          ],
+          [
+            500,
+            220000
+          ]
+        ],
+        "source": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/",
+        "afterLastBand": "unpriced",
+        "service": "plain",
+        "name": "Lettre internationale"
+      },
+      {
+        "to": "BF BJ CI CV GH GN GW LR ML MR NE NG SL TG",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            30000
+          ],
+          [
+            20,
+            40000
+          ],
+          [
+            40,
+            70000
+          ],
+          [
+            60,
+            80000
+          ],
+          [
+            80,
+            85000
+          ],
+          [
+            100,
+            95000
+          ],
+          [
+            250,
+            165000
+          ],
+          [
+            500,
+            220000
+          ]
+        ],
+        "source": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/",
+        "afterLastBand": "unpriced",
+        "service": "registered",
+        "name": "Lettre internationale · Recommandée",
+        "extra": 150000,
+        "extraSource": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/"
+      },
+      {
+        "to": "BI CF CM DZ EG FR GA GQ LY MA RW TD TN",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            45000
+          ],
+          [
+            20,
+            52500
+          ],
+          [
+            40,
+            100000
+          ],
+          [
+            60,
+            115000
+          ],
+          [
+            80,
+            130000
+          ],
+          [
+            100,
+            145000
+          ],
+          [
+            250,
+            310000
+          ],
+          [
+            500,
+            400000
+          ]
+        ],
+        "source": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/",
+        "afterLastBand": "unpriced",
+        "service": "plain",
+        "name": "Lettre internationale"
+      },
+      {
+        "to": "BI CF CM DZ EG FR GA GQ LY MA RW TD TN",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            45000
+          ],
+          [
+            20,
+            52500
+          ],
+          [
+            40,
+            100000
+          ],
+          [
+            60,
+            115000
+          ],
+          [
+            80,
+            130000
+          ],
+          [
+            100,
+            145000
+          ],
+          [
+            250,
+            310000
+          ],
+          [
+            500,
+            400000
+          ]
+        ],
+        "source": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/",
+        "afterLastBand": "unpriced",
+        "service": "registered",
+        "name": "Lettre internationale · Recommandée",
+        "extra": 150000,
+        "extraSource": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/"
+      },
+      {
+        "to": "AE AL AO AT BA BE BG BH BW CH CY CZ DE DJ DK EE ER ES ET FI GG GI GR HR HU IE IL IT JE JO KE KM KW LB LI LS LT LU LV MD MG MT MU MV MW MZ NA NL NO OM PL PT QA RE RO RU SA SC SD SE SI SK SO SY TR TZ UA UG VA YT ZA ZM ZW",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            50000
+          ],
+          [
+            20,
+            55000
+          ],
+          [
+            40,
+            110000
+          ],
+          [
+            60,
+            120000
+          ],
+          [
+            80,
+            135000
+          ],
+          [
+            100,
+            150000
+          ],
+          [
+            250,
+            325000
+          ],
+          [
+            500,
+            455000
+          ]
+        ],
+        "source": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/",
+        "afterLastBand": "unpriced",
+        "service": "plain",
+        "name": "Lettre internationale"
+      },
+      {
+        "to": "AE AL AO AT BA BE BG BH BW CH CY CZ DE DJ DK EE ER ES ET FI GG GI GR HR HU IE IL IT JE JO KE KM KW LB LI LS LT LU LV MD MG MT MU MV MW MZ NA NL NO OM PL PT QA RE RO RU SA SC SD SE SI SK SO SY TR TZ UA UG VA YT ZA ZM ZW",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            50000
+          ],
+          [
+            20,
+            55000
+          ],
+          [
+            40,
+            110000
+          ],
+          [
+            60,
+            120000
+          ],
+          [
+            80,
+            135000
+          ],
+          [
+            100,
+            150000
+          ],
+          [
+            250,
+            325000
+          ],
+          [
+            500,
+            455000
+          ]
+        ],
+        "source": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/",
+        "afterLastBand": "unpriced",
+        "service": "registered",
+        "name": "Lettre internationale · Recommandée",
+        "extra": 150000,
+        "extraSource": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/"
+      },
+      {
+        "to": "AI AR BB BM BO BR BS BZ CA CL CO CR CU DM DO EC FK GD GF GP GT GY HN HT JM KY LC MQ MS MX NI PA PM PR SR SV US UY VE",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            55000
+          ],
+          [
+            20,
+            65000
+          ],
+          [
+            40,
+            120000
+          ],
+          [
+            60,
+            145000
+          ],
+          [
+            80,
+            165000
+          ],
+          [
+            100,
+            185000
+          ],
+          [
+            250,
+            415000
+          ],
+          [
+            500,
+            495000
+          ]
+        ],
+        "source": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/",
+        "afterLastBand": "unpriced",
+        "service": "plain",
+        "name": "Lettre internationale"
+      },
+      {
+        "to": "AI AR BB BM BO BR BS BZ CA CL CO CR CU DM DO EC FK GD GF GP GT GY HN HT JM KY LC MQ MS MX NI PA PM PR SR SV US UY VE",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            55000
+          ],
+          [
+            20,
+            65000
+          ],
+          [
+            40,
+            120000
+          ],
+          [
+            60,
+            145000
+          ],
+          [
+            80,
+            165000
+          ],
+          [
+            100,
+            185000
+          ],
+          [
+            250,
+            415000
+          ],
+          [
+            500,
+            495000
+          ]
+        ],
+        "source": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/",
+        "afterLastBand": "unpriced",
+        "service": "registered",
+        "name": "Lettre internationale · Recommandée",
+        "extra": 150000,
+        "extraSource": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/"
+      },
+      {
+        "to": "AF AM AU AZ BD BN BT BY CN FJ GE GU HK ID IN IQ IR JP KG KI KZ LA MH MM MN MO MY NC NR NZ PF PH PK SB SG TH TJ TM TO TV TW UZ VN VU WF WS YE",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            65000
+          ],
+          [
+            20,
+            90000
+          ],
+          [
+            40,
+            165000
+          ],
+          [
+            60,
+            210000
+          ],
+          [
+            80,
+            250000
+          ],
+          [
+            100,
+            295000
+          ],
+          [
+            250,
+            685000
+          ],
+          [
+            500,
+            755000
+          ]
+        ],
+        "source": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/",
+        "afterLastBand": "unpriced",
+        "service": "plain",
+        "name": "Lettre internationale"
+      },
+      {
+        "to": "AF AM AU AZ BD BN BT BY CN FJ GE GU HK ID IN IQ IR JP KG KI KZ LA MH MM MN MO MY NC NR NZ PF PH PK SB SG TH TJ TM TO TV TW UZ VN VU WF WS YE",
+        "method": "branch",
+        "bands": [
+          [
+            10,
+            65000
+          ],
+          [
+            20,
+            90000
+          ],
+          [
+            40,
+            165000
+          ],
+          [
+            60,
+            210000
+          ],
+          [
+            80,
+            250000
+          ],
+          [
+            100,
+            295000
+          ],
+          [
+            250,
+            685000
+          ],
+          [
+            500,
+            755000
+          ]
+        ],
+        "source": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/",
+        "afterLastBand": "unpriced",
+        "service": "registered",
+        "name": "Lettre internationale · Recommandée",
+        "extra": 150000,
+        "extraSource": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/"
+      }
+    ]
   }
 }

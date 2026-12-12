@@ -1,0 +1,433 @@
+{
+  "code": "SN",
+  "reference": "La Poste Sénégal",
+  "source": {
+    "snSim": {
+      "url": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/",
+      "sha256": "3125b99b81764c26141a7362d58edbb1c8fb45922f29e7d612a3dc64cb696a79"
+    },
+    "snInt": {
+      "url": "https://www.laposte.sn/services/envoi-international/",
+      "sha256": "6d7c25cc6d5bff0ed7aa1671a56dbcb026d6d36ed622fef11fa56a3ccd341645"
+    },
+    "snLoc": {
+      "url": "https://www.laposte.sn/services/envoi-regions-senegal/",
+      "sha256": "d2aa4569d128853a2b9c2cbb409b8387c3f17bbc55d3644ce1e49c03850e2f7f"
+    },
+    "snFaq": {
+      "url": "https://www.laposte.sn/faq/",
+      "sha256": "cac3c7d0d554af0cfb94e7acd02df08e7b6b1b6f60c8d2ce5fab3d650d55d3ae"
+    }
+  },
+  "period": {
+    "observedAt": "2026-12-12T21:29:32.199Z",
+    "source": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/",
+    "locator": "La Poste Sénégal → Simulateur de Tarifs → Courrier → Pays de destination + Poids (en grammes); ordinary with no option or Envoi Recommandé only. Current retail calculator observation, not an asserted effective date."
+  },
+  "recheck": "2026-12-31",
+  "currency": {
+    "unit": "XOF",
+    "name": "West African CFA franc (FCFA)",
+    "official": "https://www.bceao.int/fr/content/histoire-du-Franc-cfa",
+    "codeSource": "https://intellectual-property-helpdesk.ec.europa.eu/system/files/2022-12/Africa_IP-Country-Fiche_Senegal.pdf#page=2",
+    "storage": "Amounts below are whole XOF. As for PYG in this repository, stored integers are 100 × the whole-unit amounts; no claim of fractional XOF. Intl displays zero decimal places. No currency utility change."
+  },
+  "evidence": "Two public calculator pages on one operator site expose identical mail tariff tables, destination names, weight steps and registration charge. They are not independent schedules. A 2024 table label is not an effective date. The snapshot is observed Dec 12 locally and Dec 13 in Taipei; cutoff is a project review date. No operator tax or effective period invented.",
+  "operatorForm": "Select Courrier, use the exact destination in the suggestions, enter grams, select Envoi Recommandé only if wanted, Calculer le tarif. The amount is the operator’s indicated mail estimate, not a real-time acceptance commitment.",
+  "product": "Ordinary documents and ordinary documents plus registration only. Domestic: snLoc → Nos solutions d’envoi national, Lettres et Paquets. International: snInt → La Lettre Internationale, correspondence up to 500 g. snFaq §§4, 5 and 8 describe ordinary mail, counter service and size: sum of dimensions ≤90 cm, longest ≤60 cm. No acceptance or dispatch promise. No insured, express (+1550 is not the basic registration fee), receipt, contents, parcel, card or transport assumption.",
+  "limitedScope": "Domestic and international mail quoted only for whole 1–500 g. The international page specifically mentions letters through 500 g. This is a conservative evidence ceiling, NOT a postal prohibition; the general 2/3 kg mail/packet caps are not used to extend letter rates. Domestic 1 kg, 2 kg and 3 kg mail entries exist in the mixed table, not modeled as confirmed letter-only prices.",
+  "input": "The number control has min 1, max 3000, no explicit step. In the live form, ArrowUp changed 20 to 21 and 20.1 had a stepMismatch with 20 and 21 offered as valid neighbors. Fractions are unpriced, not rounded or refused by the operator.",
+  "fees": {
+    "registeredSurcharge": 1500,
+    "extraOptionsExcluded": [
+      "Avis de Réception",
+      "Distribution par Exprès",
+      "Recommandé Express"
+    ]
+  },
+  "coverage": {
+    "operatorLabels": 204,
+    "mappedInternational": 186,
+    "mappedByZone": {
+      "nat": {
+        "SENEGAL": "SN"
+      },
+      "z1": {
+        "BENIN": "BJ",
+        "BURKINA FASO": "BF",
+        "CAP-VERT": "CV",
+        "COTE D'IVOIRE": "CI",
+        "GHANA": "GH",
+        "GUINEE": "GN",
+        "GUINEE-BISSAU": "GW",
+        "LIBERIA": "LR",
+        "MALI": "ML",
+        "MAURITANIE": "MR",
+        "NIGER": "NE",
+        "NIGERIA": "NG",
+        "SIERRA-LEONE": "SL",
+        "TOGO": "TG"
+      },
+      "z2": {
+        "ALGERIE": "DZ",
+        "BURUNDI": "BI",
+        "CAMEROUN": "CM",
+        "CENTRAFRIQUE": "CF",
+        "EGYPTE": "EG",
+        "FRANCE": "FR",
+        "GABON": "GA",
+        "GUINEE EQUATORIALE": "GQ",
+        "LIBYE": "LY",
+        "MAROC": "MA",
+        "RWANDA": "RW",
+        "TCHAD": "TD",
+        "TUNISIE": "TN"
+      },
+      "z3": {
+        "AFRIQUE DU SUD": "ZA",
+        "ALBANIE": "AL",
+        "ALLEMAGNE": "DE",
+        "ANGOLA": "AO",
+        "ARABIE SAOUDITE": "SA",
+        "AUTRICHE": "AT",
+        "BAHREIN": "BH",
+        "BELGIQUE": "BE",
+        "BOSNIE HERZEGOVINE": "BA",
+        "BOTSWANA": "BW",
+        "BULGARIE": "BG",
+        "CHYPRE": "CY",
+        "COMORES": "KM",
+        "CROATIE": "HR",
+        "DANEMARK": "DK",
+        "DJIBOUTI": "DJ",
+        "EMIRATS ARABES": "AE",
+        "ERYTHREE": "ER",
+        "ESPAGNE": "ES",
+        "ESTONIE": "EE",
+        "ETHIOPIE": "ET",
+        "FINLANDE": "FI",
+        "GIBRALTAR": "GI",
+        "GRECE": "GR",
+        "GUERNESEY": "GG",
+        "HONGRIE": "HU",
+        "IRLANDE": "IE",
+        "ISRAEL": "IL",
+        "ITALIE": "IT",
+        "JERSEY": "JE",
+        "JORDANIE": "JO",
+        "KENYA": "KE",
+        "KOWEIT": "KW",
+        "LESOTHO": "LS",
+        "LETTONIE": "LV",
+        "LIBAN": "LB",
+        "LIECHTENSTEIN": "LI",
+        "LITUANIE": "LT",
+        "LUXEMBOURG": "LU",
+        "MADAGASCAR": "MG",
+        "MALAWI": "MW",
+        "MALDIVES": "MV",
+        "MALTE": "MT",
+        "MAURICE": "MU",
+        "MAYOTTE": "YT",
+        "MOLDAVIE": "MD",
+        "MOZAMBIQUE": "MZ",
+        "NAMIBIE": "NA",
+        "NORVEGE": "NO",
+        "OMAN": "OM",
+        "OUGANDA": "UG",
+        "PAYS BAS": "NL",
+        "POLOGNE": "PL",
+        "PORTUGAL": "PT",
+        "QATAR": "QA",
+        "REPUBLIQUE TCHEQUE": "CZ",
+        "REUNION": "RE",
+        "ROUMANIE": "RO",
+        "RUSSIE": "RU",
+        "SEYCHELLES": "SC",
+        "SLOVAQUIE": "SK",
+        "SLOVENIE": "SI",
+        "SOMALIE": "SO",
+        "SOUDAN": "SD",
+        "SUEDE": "SE",
+        "SUISSE": "CH",
+        "SYRIE": "SY",
+        "TANZANIE": "TZ",
+        "TURQUIE": "TR",
+        "UKRAINE": "UA",
+        "VATICAN": "VA",
+        "ZAMBIE": "ZM",
+        "ZIMBABWE": "ZW"
+      },
+      "z4": {
+        "ANGUILLA": "AI",
+        "ARGENTINE": "AR",
+        "BAHAMAS": "BS",
+        "BARBADE": "BB",
+        "BELIZE": "BZ",
+        "BERMUDES": "BM",
+        "BOLIVIE": "BO",
+        "BRESIL": "BR",
+        "CANADA": "CA",
+        "CAYMAN": "KY",
+        "CHILI": "CL",
+        "COLOMBIE": "CO",
+        "COSTA RICA": "CR",
+        "CUBA": "CU",
+        "DOMINIQUE": "DM",
+        "EQUATEUR": "EC",
+        "ETATS-UNIS": "US",
+        "FALKLAND": "FK",
+        "GRENADE": "GD",
+        "GUADELOUPE": "GP",
+        "GUATEMALA": "GT",
+        "GUYANA": "GY",
+        "GUYANE FRANÇAISE": "GF",
+        "HAITI": "HT",
+        "HONDURAS": "HN",
+        "JAMAIQUE": "JM",
+        "MARTINIQUE": "MQ",
+        "MEXIQUE": "MX",
+        "MONTSERRAT": "MS",
+        "NICARAGUA": "NI",
+        "PANAMA": "PA",
+        "PORTO RICO": "PR",
+        "REPUBLIQUE DOMINICAINE": "DO",
+        "SAINT PIERRE ET MIQUELON": "PM",
+        "SAINTE LUCIE": "LC",
+        "SALVADOR": "SV",
+        "SURINAM": "SR",
+        "URUGUAY": "UY",
+        "VENEZUELA": "VE"
+      },
+      "z5": {
+        "AFGHANISTAN": "AF",
+        "ARMENIE": "AM",
+        "AUSTRALIE": "AU",
+        "AZERBAIDJAN": "AZ",
+        "BANGLADESH": "BD",
+        "BELARUS": "BY",
+        "BHOUTAN": "BT",
+        "BRUNEI": "BN",
+        "CHINE": "CN",
+        "FIDJI": "FJ",
+        "GEORGIE": "GE",
+        "GUAM": "GU",
+        "HONG KONG": "HK",
+        "INDE": "IN",
+        "INDONESIE": "ID",
+        "IRAK": "IQ",
+        "IRAN": "IR",
+        "JAPON": "JP",
+        "KAZAKHSTAN": "KZ",
+        "KIRGHIZISTAN": "KG",
+        "KIRIBATI": "KI",
+        "LAOS": "LA",
+        "MACAO": "MO",
+        "MALAISIE": "MY",
+        "MARSHALL": "MH",
+        "MONGOLIE": "MN",
+        "MYANMAR": "MM",
+        "NAURU": "NR",
+        "NOUVELLE CALEDONIE": "NC",
+        "NOUVELLE ZELANDE": "NZ",
+        "OUZBEKISTAN": "UZ",
+        "PAKISTAN": "PK",
+        "PHILIPPINES": "PH",
+        "POLYNESIE FRANÇAISE": "PF",
+        "SALOMON": "SB",
+        "SAMOA": "WS",
+        "SINGAPOUR": "SG",
+        "TADJIKISTAN": "TJ",
+        "TAIWAN": "TW",
+        "THAÏLANDE": "TH",
+        "TONGA": "TO",
+        "TURKMENISTAN": "TM",
+        "TUVALU": "TV",
+        "VANUATU": "VU",
+        "VIETNAM": "VN",
+        "WALLIS ET FUTUNA": "WF",
+        "YEMEN": "YE"
+      }
+    },
+    "withheld": {
+      "nat": [],
+      "z1": [],
+      "z2": [
+        "CONGO",
+        "SAO TOME",
+        "ZAIRE"
+      ],
+      "z3": [
+        "GRANDE BRETAGNE",
+        "MACEDOINE",
+        "SWAZILAND"
+      ],
+      "z4": [
+        "ANTIGUA",
+        "ANTILLES",
+        "SAINT CHRISTOPHE",
+        "SAINT MARTIN",
+        "SAINT VINCENT",
+        "TRINITE"
+      ],
+      "z5": [
+        "COREE",
+        "KAMPUCHEA",
+        "MICRONESIE",
+        "NEPALT",
+        "PAPOUASIE"
+      ]
+    },
+    "uncertainty": "Do not broaden shortened or ambiguous region names, old country labels or apparent spellings; in particular COREE cannot identify KR vs KP and GRANDE BRETAGNE is not the whole GB territory. No quote for any unmapped destination."
+  },
+  "verifiedWeightsGrams": [
+    10,
+    20,
+    40,
+    60,
+    80,
+    100,
+    250,
+    500
+  ],
+  "wholeXofByZone": {
+    "nat": [
+      200,
+      200,
+      425,
+      425,
+      425,
+      425,
+      725,
+      1105
+    ],
+    "z1": [
+      300,
+      400,
+      700,
+      800,
+      850,
+      950,
+      1650,
+      2200
+    ],
+    "z2": [
+      450,
+      525,
+      1000,
+      1150,
+      1300,
+      1450,
+      3100,
+      4000
+    ],
+    "z3": [
+      500,
+      550,
+      1100,
+      1200,
+      1350,
+      1500,
+      3250,
+      4550
+    ],
+    "z4": [
+      550,
+      650,
+      1200,
+      1450,
+      1650,
+      1850,
+      4150,
+      4950
+    ],
+    "z5": [
+      650,
+      900,
+      1650,
+      2100,
+      2500,
+      2950,
+      6850,
+      7550
+    ]
+  },
+  "retailChecks": {
+    "fields": [
+      "displayed destination",
+      "whole grams",
+      "registration selected",
+      "quoted XOF"
+    ],
+    "results": [
+      [
+        "SENEGAL",
+        21,
+        false,
+        425
+      ],
+      [
+        "SENEGAL",
+        20,
+        false,
+        200
+      ],
+      [
+        "SENEGAL",
+        20,
+        true,
+        1700
+      ],
+      [
+        "MALI",
+        10,
+        false,
+        300
+      ],
+      [
+        "FRANCE",
+        11,
+        false,
+        525
+      ],
+      [
+        "ALLEMAGNE",
+        40,
+        false,
+        1100
+      ],
+      [
+        "CANADA",
+        250,
+        false,
+        4150
+      ],
+      [
+        "CHINE",
+        20,
+        true,
+        2400
+      ],
+      [
+        "CHINE",
+        500,
+        false,
+        7550
+      ],
+      [
+        "CHINE",
+        20,
+        false,
+        900
+      ],
+      [
+        "CHINE",
+        21,
+        false,
+        1650
+      ]
+    ]
+  },
+  "availability": "unverified",
+  "otherProducts": "Postcard mentioned, no separate price in this calculator. No mode-specific Air, SAL or surface price established."
+}

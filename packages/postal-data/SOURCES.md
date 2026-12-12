@@ -136,3 +136,7 @@ The expanded ordinary letter lists include 192 destinations matched against the 
 ## Additional operator tariffs · batch 15
 
 - [Correos de México and Posta Kenya tariff evidence](../../docs/tariff-evidence/mexico-kenya-2026-12-13.json): Mexico domestic consumer rates and airmail for non-commercial documents and standard cards to the United States. Kenya domestic consumer rates plus published ordinary air and surface letters and standard cards to Australia. Additional services and destinations not independently identified remain unpriced.
+
+## Additional operator tariffs · batch 16
+
+- [La Poste Sénégal letter tables and observed calculator results](../../docs/tariff-evidence/senegal-2026-12-13.json): domestic and 186 named international standard and registered letter tariff directions, for whole gram inputs up to 500 g. Uncertain destinations, card rates and unverified weights are unpriced, not treated as refused.

@@ -1460,5 +1460,22 @@
       "minor": 68000,
       "reference": "https://posta.co.ke/wp-content/uploads/2026/08/CIRCULAR-ON-REVIEW-OF-POSTAGE-AND-BOX-AND-BAG-RENTAL-RATES-2.pdf#page=2"
     }
+  },
+  "SN": {
+    "currency": "XOF",
+    "domestic": {
+      "to": "SN",
+      "service": "plain",
+      "grams": 20,
+      "minor": 20000,
+      "reference": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/"
+    },
+    "international": {
+      "to": "CN",
+      "service": "registered",
+      "grams": 20,
+      "minor": 240000,
+      "reference": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/"
+    }
   }
 }

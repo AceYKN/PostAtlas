@@ -80,6 +80,9 @@ export function standardQuote(
   const rows: Row[] = []
   const card = kind === 'card'
   const rules = match(book, to).filter((r) => !card || r.card !== undefined)
+  // Senegal's public Courrier form validates whole grams only. A fraction
+  // has no verified tariff here; do not treat truncation as an operator rule.
+  if (!card && book.code === 'SN' && !Number.isInteger(g)) return { rows, error: 'unpriced' }
   // BPS publishes 0.1–20.0 g, 20.1–100.0 g, etc., with no rounding rule
   // for finer readings. This is an unknown rate, not a refusal to carry mail.
   if (!card && book.code === 'BB' && to === 'BB' && rules.length) {
