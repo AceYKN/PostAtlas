@@ -1,0 +1,234 @@
+{
+  "MX": {
+    "notes": "Individual postings in MXN. SEPOMEX 4 Feb 2026 directory links to the 2026 sheets. National tariff effective 24 Feb 2010, international 18 Apr 2016; no common start date. Quote printed TOTAL (TARIFA + IVA), no VAT recalculation; retain MXN 238.99 for >500–1000 g. National letter registration: the directory still labels item 10 as 2025 but the linked PDF, URL and header are 2026. Sheet 4, section V.1, adds MXN 9 per piece; V.2 receipt includes registration, not added. Branch is a channel, not an exclusivity claim. Only first ≤20 g band disclosed for naked cards, not a maximum physical weight. US is explicitly North America in SRE PR-DGAN-16 p.4 and thus A in the international air tariff. SEPOMEX and SRE 12 Sep 2025 explicitly reopen non-commercial letters and postcards; 25 Mar 2026 import notice distinguishes non-commercial documents from goods. This is a postage calculation for non-commercial documents only; it is not a live promise of dispatch, a calculation of customs duties, or a merchandise quote. No unrelated EMS, printed matter, blanket regional, Canadian, Puerto Rican or other destination inference. No international registration: additional Certificado and separate Registrado Plus/Expreso schedules do not establish identical eligibility for this reopened route.",
+    "documents": [
+      {
+        "k": "MXA2",
+        "url": "https://www.gob.mx/correosdemexico/documentos/tarifas-tarifas-de-correos-depositos-individuales",
+        "final": "https://www.gob.mx/correosdemexico/documentos/tarifas-tarifas-de-correos-depositos-individuales",
+        "sha256": "77072a9b81d4f3a38f7e3c61e3273bedacec29d18e12bd502a18034cb74e2f25",
+        "size": 63017,
+        "checked": "2026-12-12 21:13:16.042277+00:00",
+        "date": "Sat, 12 Dec 2026 21:13:15 GMT",
+        "modified": null
+      },
+      {
+        "k": "MXA0",
+        "url": "https://www.gob.mx/cms/uploads/attachment/file/975621/1_Cartas_y_Tarjetas_Postales_2026.pdf#page=1",
+        "final": "https://www.gob.mx/cms/uploads/attachment/file/975621/1_Cartas_y_Tarjetas_Postales_2026.pdf",
+        "sha256": "1077a760838daebce94b67189aacf1fd15192f59c10248ca831760fd37ddca20",
+        "size": 143095,
+        "checked": "2026-12-12 21:13:16.459628+00:00",
+        "date": "Sat, 12 Dec 2026 21:13:16 GMT",
+        "modified": "Wed, 04 Feb 2026 16:56:38 GMT"
+      },
+      {
+        "k": "MXINT",
+        "url": "https://www.gob.mx/cms/uploads/attachment/file/975624/8_INTERNACIONAL_Cartas__Impresos_y_Pequenos_Paquetes_2026.pdf",
+        "final": "https://www.gob.mx/cms/uploads/attachment/file/975624/8_INTERNACIONAL_Cartas__Impresos_y_Pequenos_Paquetes_2026.pdf",
+        "sha256": "77cf0d5aaec0248923c08087bc52a7681be91819f8ea141c1366c594d7aa85de",
+        "size": 193595,
+        "checked": "2026-12-12 21:15:15.133726+00:00",
+        "date": "Sat, 12 Dec 2026 21:15:14 GMT",
+        "modified": "Wed, 04 Feb 2026 16:58:53 GMT"
+      },
+      {
+        "k": "MXDFEE",
+        "url": "https://www.gob.mx/cms/uploads/attachment/file/975630/4_Servicios_Adicionales_Individuales__Nal__2026.pdf",
+        "final": "https://www.gob.mx/cms/uploads/attachment/file/975630/4_Servicios_Adicionales_Individuales__Nal__2026.pdf",
+        "sha256": "873e8f7d0dd93816fdaa32766f05bc2703920b294841c7bbf91b1e1299f63de4",
+        "size": 316575,
+        "checked": "2026-12-12 21:15:15.171094+00:00",
+        "date": "Sat, 12 Dec 2026 21:15:14 GMT",
+        "modified": "Wed, 04 Feb 2026 17:01:29 GMT"
+      },
+      {
+        "k": "MXR0",
+        "url": "https://sre.gob.mx/images/stories/docnormateca/manproce/dgan/dgan/PR-DGAN-16.pdf#page=4",
+        "final": "https://sre.gob.mx/images/stories/docnormateca/manproce/dgan/dgan/PR-DGAN-16.pdf",
+        "sha256": "6a028fd80d8f31e9165bf565af09faac4812b34a926ae06b70a5922fd62bead7",
+        "size": 555359,
+        "checked": "2026-12-12 21:15:54.427689+00:00",
+        "date": "Sat, 12 Dec 2026 21:15:52 GMT",
+        "modified": "Wed, 23 Jan 2019 17:44:37 GMT"
+      },
+      {
+        "k": "MXC6",
+        "url": "https://www.gob.mx/correosdemexico/prensa/correos-de-mexico-reanuda-envio-de-cartas-y-documentos-sin-valor-comercial-a-estados-unidos",
+        "final": "https://www.gob.mx/correosdemexico/prensa/correos-de-mexico-reanuda-envio-de-cartas-y-documentos-sin-valor-comercial-a-estados-unidos",
+        "sha256": "bf0c6df843cff9edd392a8f925424fd31a334daff6afef7b3df3a740af215be6",
+        "size": 56372,
+        "checked": "2026-12-12 21:15:15.115607+00:00",
+        "date": "Sat, 12 Dec 2026 21:15:14 GMT",
+        "modified": null
+      },
+      {
+        "k": "MXC0",
+        "url": "https://www.gob.mx/sre/prensa/correos-de-mexico-reanuda-envio-a-cartas-y-documentos-sin-valor-comercial-a-estados-unidos",
+        "final": "https://www.gob.mx/sre/prensa/correos-de-mexico-reanuda-envio-a-cartas-y-documentos-sin-valor-comercial-a-estados-unidos",
+        "sha256": "1de101717bc81a8e3e2823fc6fa939afad5c1aab3ad67e59e54540180f0e26ea",
+        "size": 56725,
+        "checked": "2026-12-12 21:15:15.891217+00:00",
+        "date": "Sat, 12 Dec 2026 21:15:15 GMT",
+        "modified": null
+      },
+      {
+        "k": "MXC1",
+        "url": "https://www.gob.mx/correosdemexico/acciones-y-programas/nuevas-disposiciones-para-reanudar-envios-de-paqueteria-hacia-estados-unidos",
+        "final": "https://www.gob.mx/correosdemexico/acciones-y-programas/nuevas-disposiciones-para-reanudar-envios-de-paqueteria-hacia-estados-unidos",
+        "sha256": "173391f2eb3d994b660d6ea5d3aa604a595f0e46fb50f2496da5eeace43c5c3b",
+        "size": 54937,
+        "checked": "2026-12-12 21:15:15.146981+00:00",
+        "date": "Sat, 12 Dec 2026 21:15:15 GMT",
+        "modified": null
+      },
+      {
+        "k": "MXREG",
+        "url": "https://www.gob.mx/cms/uploads/attachment/file/975627/11_INTERNACIONAL_Registrado_Plus_y_Expreso_2026.pdf",
+        "final": "https://www.gob.mx/cms/uploads/attachment/file/975627/11_INTERNACIONAL_Registrado_Plus_y_Expreso_2026.pdf",
+        "sha256": "853988bb6c3426ab5f6516b72045074671dcd5011c15eb346aa4bb249a8c05b6",
+        "size": 168428,
+        "checked": "2026-12-12 21:15:15.143431+00:00",
+        "date": "Sat, 12 Dec 2026 21:15:15 GMT",
+        "modified": "Wed, 04 Feb 2026 17:00:19 GMT"
+      },
+      {
+        "k": "MXFEE",
+        "url": "https://www.gob.mx/cms/uploads/attachment/file/975629/13_INTERNACIONAL_Servicios_Internacionales_2026.pdf",
+        "final": "https://www.gob.mx/cms/uploads/attachment/file/975629/13_INTERNACIONAL_Servicios_Internacionales_2026.pdf",
+        "sha256": "8d6cef8d918ee3cb0c4f1df3a831852917a23c18c525373af48fdf7c7e8e003d",
+        "size": 214243,
+        "checked": "2026-12-12 21:15:15.040206+00:00",
+        "date": "Sat, 12 Dec 2026 21:15:14 GMT",
+        "modified": "Wed, 04 Feb 2026 17:00:40 GMT"
+      }
+    ],
+    "weightScope": {
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Ley_del_Servicio_Postal_Mexicano.pdf#page=6",
+      "locator": "Ley del Servicio Postal Mexicano, text last amended 19 Jan 2023, Article 13 (SOBRES, pp.5–6) and Article 29.",
+      "interpretation": "A 1,000 g maximum is stated for ordinary domestic envelopes. It is not a weight statement for postcards. Article 29 subjects international items to international postal agreements. The 2026 air tariff ends at 1,000 g: heavier US letters are explicitly unpriced, not a claim about acceptance.",
+      "verification": "Read via the official Chamber of Deputies text in the public index; no local PDF hash. Prices are from the archived 2026 operator sheets only."
+    }
+  },
+  "code": "KE",
+  "operator": "Postal Corporation of Kenya",
+  "currency": "KES",
+  "amounts": "Whole KES below. Tariff and sample data use 100 minor units per shilling.",
+  "checked": "2026-12-13",
+  "period": {
+    "observedAt": "2026-12-12T21:14:01.611Z",
+    "source": "https://posta.co.ke/wp-content/uploads/2026/08/CIRCULAR-ON-REVIEW-OF-POSTAGE-AND-BOX-AND-BAG-RENTAL-RATES-2.pdf",
+    "locator": "Postal Corporation of Kenya, Postage Rates (VAT Exempted), pp.1–3 and 5. Mail Services → Downloads → Postage Rates. Origin-local review observation only; no effective date stated in the six pages."
+  },
+  "sha256": "edbba75f9e337285cada0121ec7939c30d829ad03fe2738b9eb6da1c605d6c80",
+  "index": "https://posta.co.ke/services/services/",
+  "indexLocator": "Mail Services → Downloads → Postage Rates; operator links to the /2026/08/ circular (retrieved over HTTPS). The international service description explicitly covers air and surface methods.",
+  "previous": {
+    "url": "https://posta.co.ke/wp-content/uploads/2026/02/CIRCULAR-ON-REVIEW-OF-POSTAGE-AND-BOX-AND-BAG-RENTAL-RATES.pdf",
+    "sha256": "eb75a81d01169d0730f2a0e004d62b1796eaed24089888585ced1e52f7b104c8",
+    "comparison": "The five pages of the February-path copy render identically to pp.1–5 of the six-page current copy at 110 dpi (Poppler PNG). The current copy also includes p.6 with the separate surface registration fee. Neither the upload month nor the PDF edit time is used as effective date."
+  },
+  "validity": "No start or end printed. validFrom is the conservative local observation day only; recheck is a project cutoff.",
+  "recheck": "2026-12-31",
+  "acceptance": "unverified",
+  "vat": "The heading expressly labels these postage rates VAT exempt. No claim for other products or costs.",
+  "coverage": "Limited: domestic plus Australia only. In the international tables Australia is named in the last column heading. No blanket inference for other countries or current acceptance. No other-size or registered postcards.",
+  "weightsGramsInclusive": [
+    20,
+    50,
+    100,
+    250,
+    350,
+    500,
+    1000,
+    2000
+  ],
+  "inland": {
+    "page": 1,
+    "letters": [
+      40,
+      65,
+      75,
+      85,
+      150,
+      250,
+      335,
+      435
+    ],
+    "postcardEach": 140,
+    "registration": 200,
+    "letterMaxGrams": 2000
+  },
+  "australia": {
+    "standardCardMM": [
+      150,
+      107
+    ],
+    "air": {
+      "page": 2,
+      "letters": [
+        680,
+        930,
+        1265,
+        2220,
+        2920,
+        3610,
+        5150,
+        6675
+      ],
+      "standardPostcard": 210,
+      "registration": 200,
+      "registrationPage": 3
+    },
+    "surface": {
+      "page": 5,
+      "letters": [
+        375,
+        590,
+        920,
+        1730,
+        2330,
+        2990,
+        4395,
+        5760
+      ],
+      "standardPostcard": 125
+    },
+    "holdUntilDistinctServiceKeys": {
+      "surfaceRegistration": {
+        "page": 6,
+        "fee": 170
+      },
+      "sal": {
+        "page": 3,
+        "letterMaxGrams": 2000,
+        "weights": [
+          20,
+          100,
+          250,
+          500,
+          1000,
+          2000
+        ],
+        "letters": [
+          440,
+          570,
+          730,
+          985,
+          1420,
+          2080
+        ],
+        "standardPostcard": 150,
+        "registration": 200,
+        "registrationPage": 4
+      }
+    },
+    "otherSizeCardsNotModelled": {
+      "air": 240,
+      "surface": 155,
+      "sal": 185
+    }
+  },
+  "limits": "Inland letter limit 2 kg is explicit. Air and surface letters priced through 2 kg only; above those weight rows unknown. No letter limit imported into the card products.",
+  "noMapping": "No operator country index was found defining the other area labels. SAL is a separate Table 3, not Air Mail or Surface Mail. Registered surface at KES 170 cannot share the same registered service key as the KES 200 air addition; quote only registered air alongside both ordinary options. E-Citizen box rental fees, printed materials, small packets and aerogrammes are not ordinary letter rates."
+}

@@ -479,6 +479,26 @@
         "effectiveFrom": "2026-11-10"
       },
       "digest": "325b6a81f938a078e83a3c67f5fc22ee7cfdbd55d41eecf2c34f03f074150548"
+    },
+    "MX": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "f82acf797a1ddbc7fab504cef86bfaaa48728fa65f722daf2feb7ea0611cec8e",
+      "period": {
+        "observedAt": "2026-12-12T21:15:54.427Z",
+        "source": "https://www.gob.mx/correosdemexico/documentos/tarifas-tarifas-de-correos-depositos-individuales",
+        "locator": "Servicio Postal Mexicano • Depósitos Individuales, 4 Feb 2026: PDFs 1 and 8 p.1 Cartas y tarjetas postales, TOTAL; PDF 4 V.1 Registrado. US only: SRE PR-DGAN-16 p.4, SEPOMEX 12 Sep 2025 and 25 Mar 2026. No common start date."
+      }
+    },
+    "KE": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "period": {
+        "observedAt": "2026-12-12T21:14:01.611Z",
+        "source": "https://posta.co.ke/wp-content/uploads/2026/08/CIRCULAR-ON-REVIEW-OF-POSTAGE-AND-BOX-AND-BAG-RENTAL-RATES-2.pdf",
+        "locator": "Postal Corporation of Kenya, Postage Rates (VAT Exempted), pp.1–3 and 5. Mail Services → Downloads → Postage Rates. Origin-local review observation only; no effective date stated in the six pages."
+      },
+      "digest": "c60466c9985c618ec65edd4365155f8d8616ce123b63c5a9dcf61c5eb9438044"
     }
   }
 }

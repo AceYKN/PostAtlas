@@ -38534,5 +38534,386 @@
         "extraSource": "https://www.mauritiuspost.mu/app/uploads/2026/11/Tariff_2026_Nov.pdf"
       }
     ]
+  },
+  "MX": {
+    "code": "MX",
+    "currency": "MXN",
+    "zone": "America/Mexico_City",
+    "operator": "Servicio Postal Mexicano",
+    "checked": "2026-12-13",
+    "domestic": "https://www.gob.mx/cms/uploads/attachment/file/975621/1_Cartas_y_Tarjetas_Postales_2026.pdf#page=1",
+    "international": "https://www.gob.mx/cms/uploads/attachment/file/975624/8_INTERNACIONAL_Cartas__Impresos_y_Pequenos_Paquetes_2026.pdf#page=1",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Cartas y tarjetas postales",
+        "bands": [
+          [
+            20,
+            700
+          ],
+          [
+            40,
+            750
+          ],
+          [
+            60,
+            900
+          ],
+          [
+            80,
+            1000
+          ],
+          [
+            100,
+            1250
+          ],
+          [
+            200,
+            1400
+          ],
+          [
+            300,
+            1550
+          ],
+          [
+            400,
+            1850
+          ],
+          [
+            500,
+            2100
+          ],
+          [
+            1000,
+            2800
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 700,
+        "cardMaxGrams": 20
+      },
+      {
+        "to": "domestic",
+        "name": "Cartas · Registrado",
+        "bands": [
+          [
+            20,
+            700
+          ],
+          [
+            40,
+            750
+          ],
+          [
+            60,
+            900
+          ],
+          [
+            80,
+            1000
+          ],
+          [
+            100,
+            1250
+          ],
+          [
+            200,
+            1400
+          ],
+          [
+            300,
+            1550
+          ],
+          [
+            400,
+            1850
+          ],
+          [
+            500,
+            2100
+          ],
+          [
+            1000,
+            2800
+          ]
+        ],
+        "service": "registered",
+        "method": "branch",
+        "extra": 900,
+        "extraSource": "https://www.gob.mx/cms/uploads/attachment/file/975630/4_Servicios_Adicionales_Individuales__Nal__2026.pdf#page=1"
+      },
+      {
+        "to": "US",
+        "name": "Cartas · Zona A · Sin valor comercial",
+        "bands": [
+          [
+            20,
+            1150
+          ],
+          [
+            50,
+            1800
+          ],
+          [
+            100,
+            2850
+          ],
+          [
+            250,
+            6000
+          ],
+          [
+            500,
+            11950
+          ],
+          [
+            1000,
+            23899
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 1150,
+        "format": "Sin valor comercial",
+        "cardMaxGrams": 20,
+        "cardFormat": "Sin valor comercial",
+        "afterLastBand": "unpriced"
+      }
+    ]
+  },
+  "KE": {
+    "code": "KE",
+    "operator": "Postal Corporation of Kenya",
+    "currency": "KES",
+    "zone": "Africa/Nairobi",
+    "checked": "2026-12-13",
+    "validFrom": "2026-12-13",
+    "expiry": "2026-12-31",
+    "domestic": "https://posta.co.ke/wp-content/uploads/2026/08/CIRCULAR-ON-REVIEW-OF-POSTAGE-AND-BOX-AND-BAG-RENTAL-RATES-2.pdf#page=1",
+    "international": "https://posta.co.ke/wp-content/uploads/2026/08/CIRCULAR-ON-REVIEW-OF-POSTAGE-AND-BOX-AND-BAG-RENTAL-RATES-2.pdf#page=2",
+    "rules": [
+      {
+        "to": "domestic",
+        "service": "plain",
+        "method": "branch",
+        "name": "Letters · Inland",
+        "bands": [
+          [
+            20,
+            4000
+          ],
+          [
+            50,
+            6500
+          ],
+          [
+            100,
+            7500
+          ],
+          [
+            250,
+            8500
+          ],
+          [
+            350,
+            15000
+          ],
+          [
+            500,
+            25000
+          ],
+          [
+            1000,
+            33500
+          ],
+          [
+            2000,
+            43500
+          ]
+        ],
+        "source": "https://posta.co.ke/wp-content/uploads/2026/08/CIRCULAR-ON-REVIEW-OF-POSTAGE-AND-BOX-AND-BAG-RENTAL-RATES-2.pdf#page=1",
+        "card": 14000,
+        "cardSource": "https://posta.co.ke/wp-content/uploads/2026/08/CIRCULAR-ON-REVIEW-OF-POSTAGE-AND-BOX-AND-BAG-RENTAL-RATES-2.pdf#page=1"
+      },
+      {
+        "to": "domestic",
+        "service": "registered",
+        "method": "branch",
+        "name": "Letters · Inland · Registered",
+        "bands": [
+          [
+            20,
+            4000
+          ],
+          [
+            50,
+            6500
+          ],
+          [
+            100,
+            7500
+          ],
+          [
+            250,
+            8500
+          ],
+          [
+            350,
+            15000
+          ],
+          [
+            500,
+            25000
+          ],
+          [
+            1000,
+            33500
+          ],
+          [
+            2000,
+            43500
+          ]
+        ],
+        "source": "https://posta.co.ke/wp-content/uploads/2026/08/CIRCULAR-ON-REVIEW-OF-POSTAGE-AND-BOX-AND-BAG-RENTAL-RATES-2.pdf#page=1",
+        "extra": 20000,
+        "extraSource": "https://posta.co.ke/wp-content/uploads/2026/08/CIRCULAR-ON-REVIEW-OF-POSTAGE-AND-BOX-AND-BAG-RENTAL-RATES-2.pdf#page=1"
+      },
+      {
+        "to": "AU",
+        "service": "air",
+        "method": "branch",
+        "name": "Air Mail · Letters",
+        "bands": [
+          [
+            20,
+            68000
+          ],
+          [
+            50,
+            93000
+          ],
+          [
+            100,
+            126500
+          ],
+          [
+            250,
+            222000
+          ],
+          [
+            350,
+            292000
+          ],
+          [
+            500,
+            361000
+          ],
+          [
+            1000,
+            515000
+          ],
+          [
+            2000,
+            667500
+          ]
+        ],
+        "source": "https://posta.co.ke/wp-content/uploads/2026/08/CIRCULAR-ON-REVIEW-OF-POSTAGE-AND-BOX-AND-BAG-RENTAL-RATES-2.pdf#page=2",
+        "afterLastBand": "unpriced",
+        "card": 21000,
+        "cardSource": "https://posta.co.ke/wp-content/uploads/2026/08/CIRCULAR-ON-REVIEW-OF-POSTAGE-AND-BOX-AND-BAG-RENTAL-RATES-2.pdf#page=2",
+        "cardFormat": "Standard · ≤ 150 × 107 mm"
+      },
+      {
+        "to": "AU",
+        "service": "registered",
+        "method": "branch",
+        "name": "Air Mail · Letters · Registered",
+        "bands": [
+          [
+            20,
+            68000
+          ],
+          [
+            50,
+            93000
+          ],
+          [
+            100,
+            126500
+          ],
+          [
+            250,
+            222000
+          ],
+          [
+            350,
+            292000
+          ],
+          [
+            500,
+            361000
+          ],
+          [
+            1000,
+            515000
+          ],
+          [
+            2000,
+            667500
+          ]
+        ],
+        "source": "https://posta.co.ke/wp-content/uploads/2026/08/CIRCULAR-ON-REVIEW-OF-POSTAGE-AND-BOX-AND-BAG-RENTAL-RATES-2.pdf#page=2",
+        "afterLastBand": "unpriced",
+        "extra": 20000,
+        "extraSource": "https://posta.co.ke/wp-content/uploads/2026/08/CIRCULAR-ON-REVIEW-OF-POSTAGE-AND-BOX-AND-BAG-RENTAL-RATES-2.pdf#page=3"
+      },
+      {
+        "to": "AU",
+        "service": "sea",
+        "method": "branch",
+        "name": "Surface Mail · Letters",
+        "bands": [
+          [
+            20,
+            37500
+          ],
+          [
+            50,
+            59000
+          ],
+          [
+            100,
+            92000
+          ],
+          [
+            250,
+            173000
+          ],
+          [
+            350,
+            233000
+          ],
+          [
+            500,
+            299000
+          ],
+          [
+            1000,
+            439500
+          ],
+          [
+            2000,
+            576000
+          ]
+        ],
+        "source": "https://posta.co.ke/wp-content/uploads/2026/08/CIRCULAR-ON-REVIEW-OF-POSTAGE-AND-BOX-AND-BAG-RENTAL-RATES-2.pdf#page=5",
+        "afterLastBand": "unpriced",
+        "card": 12500,
+        "cardSource": "https://posta.co.ke/wp-content/uploads/2026/08/CIRCULAR-ON-REVIEW-OF-POSTAGE-AND-BOX-AND-BAG-RENTAL-RATES-2.pdf#page=5",
+        "cardFormat": "Standard · ≤ 150 × 107 mm"
+      }
+    ]
   }
 }
