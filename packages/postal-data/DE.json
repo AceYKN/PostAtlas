@@ -1,0 +1,36 @@
+{
+  "code": "DE",
+  "operator": "Deutsche Post",
+  "currency": "EUR",
+  "home": "https://www.deutschepost.de/",
+  "tracking": "https://www.deutschepost.de/de/s/sendungsverfolgung.html?init=true&local=de",
+  "buy": "https://shop.deutschepost.de/briefversand/briefmarken/briefmarken-international",
+  "checked": "2026-12-13",
+  "review": "pending",
+  "domestic": "https://www.deutschepost.de/de/b/briefe-in-deutschland.html",
+  "international": "https://www.deutschepost.de/de/b/briefe-ins-ausland/brief-postkarte-international.html",
+  "registered": "https://www.deutschepost.de/de/e/einschreiben/haeufige-fragen.html",
+  "foreignRegistered": "https://www.deutschepost.de/de/b/briefe-ins-ausland/einschreiben-international.html",
+  "weights": [
+    20,
+    50,
+    500,
+    1000
+  ],
+  "local": [
+    95,
+    110,
+    180,
+    290
+  ],
+  "abroad": [
+    125,
+    180,
+    330,
+    650
+  ],
+  "dropFee": 235,
+  "registerFee": 265,
+  "foreignFee": 370,
+  "expiry": "2026-12-31"
+}

@@ -1,0 +1,35 @@
+---
+import { languages, translate, type Locale } from '../../../../packages/i18n'
+import App from '../App'
+import '../style.css'
+export function getStaticPaths() {
+  return Object.keys(languages).map((locale) => ({
+    params: { lang: locale.toLowerCase() },
+    props: { locale: locale as Locale },
+  }))
+}
+const { locale } = Astro.props
+const t = translate(locale)
+const base = import.meta.env.BASE_URL.replace(/\/$/, '')
+---
+
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href={base + '/mark.svg'} />
+    <title>{t('rates')} · PostAtlas</title>
+    <script is:inline>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem('theme') ||
+          (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light')
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <App client:load lang={locale} base={base} />
+  </body>
+</html>

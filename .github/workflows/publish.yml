@@ -1,0 +1,48 @@
+name: Publish reviewed site
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        type: choice
+        options: [cloudflare, github]
+        required: true
+        description: Hosting provider
+permissions:
+  contents: read
+jobs:
+  validate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm run release:check
+      - run: npm ci
+      - run: npm run check && npm run lint && npm test && npm run build
+      - run: npx playwright install --with-deps chromium && npm run e2e
+      - name: Build for repository path
+        if: inputs.target == 'github'
+        run: BASE_PATH=/PostAtlas npm run build
+      - uses: actions/upload-pages-artifact@v3
+        if: inputs.target == 'github'
+        with:
+          path: apps/web/dist
+      - uses: cloudflare/wrangler-action@v3
+        if: inputs.target == 'cloudflare'
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy apps/web/dist --project-name=postatlas --branch=main
+  github:
+    needs: validate
+    if: inputs.target == 'github'
+    environment: github-pages
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/deploy-pages@v4

@@ -1,0 +1,31 @@
+{
+  "code": "GB",
+  "operator": "Royal Mail",
+  "currency": "GBP",
+  "home": "https://www.royalmail.com/",
+  "tracking": "https://www.royalmail.com/track-your-item",
+  "buy": "https://www.royalmail.com/sending/uk",
+  "checked": "2026-12-13",
+  "review": "pending",
+  "domestic": "https://www.royalmail.com/current-postage-prices",
+  "international": "https://www.royalmail.com/sending/international/international-standard",
+  "foreignTracked": "https://www.royalmail.com/sending/international/international-tracked-signed",
+  "first": 180,
+  "second": 91,
+  "signFee": 200,
+  "standard": 360,
+  "tracked": 860,
+  "limit": 100,
+  "trackedDestinations": [
+    "IE",
+    "FR",
+    "DE",
+    "ES",
+    "NL",
+    "CH",
+    "BE",
+    "SE",
+    "AT",
+    "LU"
+  ]
+}

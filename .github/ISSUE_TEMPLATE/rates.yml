@@ -1,0 +1,16 @@
+name: Rate correction
+description: Report a tariff change or a service restriction
+body:
+  - type: textarea
+    id: route
+    attributes:
+      label: Origin, destination, product, weight and date
+      description: Omit personal addresses and tracking numbers.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Expected price or rule and official source
+    validations:
+      required: true

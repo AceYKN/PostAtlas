@@ -1,0 +1,8 @@
+{
+  "compilerOptions":{
+    "target":"ES2022","module":"ESNext","moduleResolution":"Bundler","jsx":"react-jsx","strict":true,
+    "types":["node","astro/client"],"allowSyntheticDefaultImports":true,"skipLibCheck":true,
+    "resolveJsonModule":true,"noEmit":true
+  },
+  "include":["packages","apps/web/src","tests","playwright.config.ts"]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "postatlas",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "astro dev --root apps/web",
+    "build": "astro build --root apps/web",
+    "preview": "astro preview --root apps/web",
+    "test": "vitest run tests/rates.test.ts",
+    "check": "tsc --noEmit",
+    "e2e": "playwright test",
+    "release:check": "node scripts/release.mjs",
+    "lint": "eslint packages tests apps/web/src scripts"
+  },
+  "dependencies": {
+    "@astrojs/react": "^7.1.10",
+    "astro": "^7.5.1",
+    "i18n-iso-countries": "^7.14.0",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "prettier": "^3.10.2",
+    "prettier-plugin-astro": "^1.1.2",
+    "typescript": "5.9",
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  }
+}

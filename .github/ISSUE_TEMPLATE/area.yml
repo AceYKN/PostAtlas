@@ -1,0 +1,15 @@
+name: Add a postal area
+description: Contribute sources for an operator or a territory
+body:
+  - type: input
+    id: area
+    attributes:
+      label: Postal area and operator
+    validations:
+      required: true
+  - type: textarea
+    id: tariffs
+    attributes:
+      label: Official website, tariffs, dates and restrictions
+    validations:
+      required: true

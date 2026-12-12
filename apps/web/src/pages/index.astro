@@ -1,0 +1,26 @@
+---
+const base = import.meta.env.BASE_URL.replace(/\/$/, '')
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PostAtlas</title>
+    <script is:inline define:vars={{ base }}>
+      const locale = navigator.language.toLowerCase()
+      const lang = locale.startsWith('zh')
+        ? /tw|hk|hant|mo/.test(locale)
+          ? 'zh-TW'
+          : 'zh-CN'
+        : ['ja', 'de'].includes(locale.slice(0, 2))
+          ? locale.slice(0, 2)
+          : 'en'
+      location.replace(base + '/' + lang.toLowerCase() + '/' + location.search + location.hash)
+    </script>
+  </head>
+  <body>
+    <a href={base + '/en/'}>PostAtlas</a>
+  </body>
+</html>

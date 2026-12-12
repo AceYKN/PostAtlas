@@ -1,0 +1,36 @@
+name: PostAtlas checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      ASTRO_TELEMETRY_DISABLED: 1
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run check && npm run lint && npm test
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run e2e
+      - name: Report reviewed coverage
+        run: node scripts/release.mjs --report >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: postatlas-static-preview
+          path: apps/web/dist
+          retention-days: 7
+      - name: Verify GitHub Pages base path
+        run: |
+          BASE_PATH=/PostAtlas npm run build
+          grep -q '/PostAtlas/_astro/' apps/web/dist/en/index.html
