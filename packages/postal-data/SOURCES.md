@@ -107,3 +107,7 @@ The expanded ordinary letter lists include 192 destinations matched against the 
 ## Additional operator tariffs · batch 6
 
 - [Official MaltaPost rates and routing evidence](../../docs/tariff-evidence/malta-2026-12-13.json): MT. Registered letter up to 1 kg internationally, standard letter up to 2 kg; postcard is the separately priced foreign product, not a domestic or registered letter proxy.
+
+## Additional operator tariffs · batch 7
+
+- [Bahamas Order, Regulations and operator rate book](../../docs/tariff-evidence/bahamas-2026-12-13.json): BS. Water/surface and airmail letter rates follow published ounce bands; foreign airmail registration is an add-on. Nine named foreign destinations verified against both official sources. Excluded or unclear routes are not automatically considered suspended.

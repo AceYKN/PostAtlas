@@ -1,0 +1,101 @@
+{
+  "BS": {
+    "sources": {
+      "statuteIndex": {
+        "url": "https://laws.bahamas.gov.bs/cms/legislation/index/by-category.html",
+        "locator": "Government legislation index dated 2026-12-12, Post - Telephone and Broadcasting: 1973-0084 Post Office (Postage Rates) Order and 1949-0054 Post Office Rules."
+      },
+      "order": {
+        "url": "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/SUBORDINATE/1973/1973-0084/1973-0084.pdf",
+        "locator": "Chapter 300. §2, First Schedule Parts I, II (p.2), air first class and regular-size postcards, domestic and foreign surface. §5, Fourth Schedule p.8: foreign registration excludes postage."
+      },
+      "postalRules": {
+        "url": "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/SUBORDINATE/1949/1949-0054/1949-0054.pdf",
+        "locator": "Rules 8(1), 8(5): Order sets the rate; letter maximum 4 lb. Rule 9: regular-size unenclosed postcard. Rule 14(1), (2) and (12): registration per Order, prepay fee and postage at counter. Rule 42: air mail."
+      },
+      "operator": {
+        "url": "https://cdn.bahamas.gov.bs/tenant/tenantpostalservice/documents/All%20Documents/PostalRateBook-3-20240426071002.pdf",
+        "locator": "Post Office BH 250A Postage Rates Book. PDF pp.3 and 4 (printed pp.2–3) air, surface; pp.5–6 standard letters and postcards; final printed p.20 special charges. Matches First Schedule on quoted amounts; ambiguous local items excluded."
+      },
+      "unit": {
+        "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=200329#page=17",
+        "locator": "1 avoirdupois oz = 28.349523125 g. ½ oz = 14.1747615625 g."
+      },
+      "usNotice": {
+        "url": "https://znsbahamas.com/outgoing-postal-mail-to-the-united-states-of-america/",
+        "locator": "Statement by the Post Office Department, reported 2025-10-08: US partner airline interruption. Not evidence of present status. No US rate activated."
+      }
+    },
+    "observedDate": "2026-12-12",
+    "operatorBookDate": "1999-07-01",
+    "operatorEffectiveFrom": null,
+    "operatorEffectiveThrough": null,
+    "releaseThrough": "2026-12-31",
+    "operatorDateNote": "The book cover says effective 1-7-99. This is not the effective date of every legal rule or a 2024 update. Use the currently indexed Order as the legal basis, cross-checked against the published operator manual only for the matching products, not a historical quotation. The last review date is editorial, not an official sunset.",
+    "scope": "Civilian paper letter without goods and open regular-size postcard only; nine specifically named foreign destinations. Use first-class letter column, not aerogrammes. Commercial mail, insurance, customs presentation, merchandise and advice of delivery excluded.",
+    "tax": "Retail stamp charges in Bahamian cents as printed. Do not add an inferred surcharge. Special fee is separate from postage.",
+    "transport": {
+      "air": "First class letter, regular postcard and registered first class letter only on named external routes.",
+      "SAL": null,
+      "surface": "Domestic and named foreign letters and regular-size postcards."
+    },
+    "availability": "Statutory tariff only, not real-time dispatch availability.",
+    "exclusions": {
+      "US PR VI": "No verified current resumption after the US disruption. No inference about present acceptance.",
+      "otherDestinations": "Do not expand geographic headings into unverified route lists.",
+      "domesticAir": "Interinsular service is route-specific. The Order says 25 cents/oz while the operator book prints 25 cents/half ounce.",
+      "domesticRegistered": "Fourth Schedule local figure and BH 250A local $1 registration disagree. Withheld, not selected by lower price.",
+      "otherRegistered": "Only the unambiguous additional foreign fee applied to first-class airmail letters is included. No duplicate registered service IDs; no registered card pricing inferred.",
+      "RU": "The tariff table includes Russia in the 80-cent group; current acceptance was not verified, so the quote is withheld."
+    },
+    "verification": {
+      "maximumOunces": 64,
+      "gramFactor": 28.349523125,
+      "airHalfOunceCents": {
+        "CA": 65,
+        "BM FK GB IE IS MT": 70,
+        "AU NZ": 80
+      },
+      "foreignPostcardsCents": {
+        "air": 50,
+        "surface": 35
+      },
+      "foreignSurfaceBandsOzCents": [
+        [
+          1,
+          50
+        ],
+        [
+          4,
+          110
+        ],
+        [
+          8,
+          220
+        ],
+        [
+          16,
+          430
+        ],
+        [
+          32,
+          750
+        ],
+        [
+          64,
+          1225
+        ]
+      ],
+      "internationalRegistrationAdditionalCents": 150,
+      "domesticSurfaceLetterCentsPerOunce": 15,
+      "domesticSurfaceCardCents": 15,
+      "rounding": "The next step starts strictly above the upper limit. Generate thresholds with the same unit multiplication as the input (n/2 × units.oz). Do not round gram limits for display or rebill by dividing and rounding grams."
+    },
+    "internationalDirections": 9,
+    "serviceCoverage": [
+      "air",
+      "sea",
+      "registered"
+    ]
+  }
+}

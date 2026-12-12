@@ -1273,5 +1273,22 @@
       "minor": 988,
       "reference": "https://www.maltapost.com/file.aspx?f=74147"
     }
+  },
+  "BS": {
+    "currency": "BSD",
+    "domestic": {
+      "to": "BS",
+      "service": "sea",
+      "grams": 29,
+      "minor": 30,
+      "reference": "https://cdn.bahamas.gov.bs/tenant/tenantpostalservice/documents/All%20Documents/PostalRateBook-3-20240426071002.pdf#page=4"
+    },
+    "international": {
+      "to": "CA",
+      "service": "air",
+      "grams": 20,
+      "minor": 130,
+      "reference": "https://cdn.bahamas.gov.bs/tenant/tenantpostalservice/documents/All%20Documents/PostalRateBook-3-20240426071002.pdf#page=3"
+    }
   }
 }

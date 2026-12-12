@@ -46,6 +46,23 @@ type Filter = (typeof filters)[number]
 function parseWeight(raw: string) {
   return /^-?(?:\d+(?:\.\d+)?|\.\d+)(?:[eE][+-]?\d+)?$/.test(raw) ? Number(raw) : NaN
 }
+// A rounded gram label can put an exact Bahamas half-ounce limit in the next
+// price band. Preserve the tariff unit both on screen and when a tier is selected.
+function displayBand(from: string, grams: number, lang: Locale) {
+  if (from === 'BS') {
+    const halves = Math.round((2 * grams) / units.oz)
+    if (halves > 0 && (halves / 2) * units.oz === grams) {
+      const value = halves / 2
+      const label = halves % 2 ? (halves === 1 ? '½' : Math.floor(value) + '½') : String(value)
+      return { label: label + ' oz', value: String(value), unit: 'oz' as const }
+    }
+  }
+  return {
+    label: grams.toLocaleString(lang, { maximumFractionDigits: 3 }) + ' g',
+    value: String(grams),
+    unit: 'g' as const,
+  }
+}
 function matches(row: Row, f: Filter) {
   if (f === 'box') return ['label', 'box'].includes(row.method)
   if (f === 'registered')
@@ -432,17 +449,17 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                         quote(from, to, kind, g).rows.map((row) => [row.service, row.price]),
                       )
                       if (!rows.some((row) => prices.has(row.service))) return null
+                      const cap = displayBand(from, g, lang)
                       return (
                         <tr key={g}>
                           <th>
                             <button
                               onClick={() => {
-                                weigh(String(g))
-                                change('g')
+                                weigh(cap.value)
+                                change(cap.unit)
                               }}
                             >
-                              {g.toLocaleString(lang, { maximumFractionDigits: 3 })} g{' '}
-                              <ChevronRight size={13} />
+                              {cap.label} <ChevronRight size={13} />
                             </button>
                           </th>
                           {rows.map(({ service }) => {
@@ -524,10 +541,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                             <h3>{t('format')}</h3>
                             <p>
                               {r.format || t(card ? 'card' : 'standardSize')}
-                              {r.limit &&
-                                ' · ≤ ' +
-                                  r.limit.toLocaleString(lang, { maximumFractionDigits: 3 }) +
-                                  ' g'}
+                              {r.limit && ' · ≤ ' + displayBand(from, r.limit, lang).label}
                             </p>
                             {r.limit && (
                               <p>
