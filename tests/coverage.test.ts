@@ -114,3 +114,71 @@ it('distinguishes Macao surface and air routes and chargeable increments', () =>
   expect(prices('AF', 20)).toEqual([])
   expect(quote('HK', 'MO', 'letter', 20, snapshot).rows.map((x) => x.price)).toEqual([300])
 })
+
+// Exercise the public query path, including routing, closures, add-ons and
+// repeated steps. These invariants complement the independent price fixtures.
+it('replays every priced corridor at each weight limit and just beyond it', () => {
+  let corridors = 0,
+    cards = 0,
+    boundaries = 0
+  for (const from of Object.keys(operators)) {
+    for (const to of ISO) {
+      const label = from + ' → ' + to
+      function validate(rows: ReturnType<typeof quote>['rows']) {
+        const seen = new Set<string>()
+        let previous = 0
+        for (const r of rows) {
+          if (
+            seen.has(r.service) ||
+            r.price < previous ||
+            r.price <= r.extra ||
+            !Number.isSafeInteger(r.price)
+          )
+            throw new Error(label + ' invalid or duplicate ' + r.service + ' at ' + r.limit)
+          previous = r.price
+          seen.add(r.service)
+        }
+      }
+      const postcards = quote(from, to, 'card', 0, date).rows
+      validate(postcards)
+      if (postcards.length) cards++
+      const limits = bands(from, to)
+      if (!limits.length) continue
+      let previous = 0,
+        active = false
+      for (const g of limits) {
+        const at = quote(from, to, 'letter', g, date).rows
+        validate(at)
+        const inside = quote(from, to, 'letter', previous + 0.000001, date).rows
+        if (
+          at.length !== inside.length ||
+          at.some(
+            (row, i) =>
+              row.service !== inside[i].service ||
+              row.price !== inside[i].price ||
+              !row.limit ||
+              row.limit < g,
+          )
+        )
+          throw new Error(label + ' has an unlisted price boundary between ' + previous + ' and ' + g)
+        if (at.length) {
+          active = true
+          boundaries++
+        }
+        previous = g
+      }
+      if (active) corridors++
+      if (quote(from, to, 'letter', previous + 0.000001, date).rows.length)
+        throw new Error(label + ' quotes beyond its final band')
+    }
+  }
+  console.log(
+    'Route matrix: ' +
+      corridors +
+      ' letter routes, ' +
+      cards +
+      ' postcard routes, ' +
+      boundaries +
+      ' weight boundaries',
+  )
+}, 60000)

@@ -68,7 +68,7 @@ const eligible =
   verified.length >= 30
 const tests = spawnSync(
   process.execPath,
-  ['node_modules/vitest/vitest.mjs', 'run', 'tests/coverage.test.ts'],
+  ['node_modules/vitest/vitest.mjs', 'run', 'tests/coverage.test.ts', '--reporter=verbose'],
   { encoding: 'utf8', env: { ...process.env, VERIFY_RELEASE: 'yes' } },
 )
 const success = eligible && tests.status === 0
@@ -81,6 +81,8 @@ console.log(
     verified.length +
     ' (minimum 30)',
 )
+const matrix = tests.stdout?.match(/Route matrix: [^\r\n]+/)
+if (matrix) console.log(matrix[0])
 console.log('Current domestic & international samples: ' + (tests.status === 0 ? 'passed' : 'failed'))
 if (!success) {
   console.log('Publication blocked. Inspect the directory, current rates and review records.')
