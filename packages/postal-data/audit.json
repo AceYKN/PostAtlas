@@ -417,6 +417,17 @@
         "locator": "Tarifas Correos 2026. Andorra, pp.5–6. Servicios postales nacional/internacional. Cartas y tarjetas postales vs Cartas certificadas. No exact beginning or end day inferred from the annual title."
       },
       "digest": "b95c951c8d42c6ca675135e3e62093f498efbc4d0723b346c05a815bf81cde9c"
+    },
+    "UY": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "ef3dae26c45f1164da72c7d4e9889fdda5080ff77ecfa25ed153678297088449",
+      "period": {
+        "observedAt": "2026-12-12T20:25:57.955Z",
+        "source": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2",
+        "locator": "Correo Uruguayo ventanilla, pp.1,4–5,16, UYU cash. Prices effective 1 Nov; destination evidence limited to 9 Dec onward, as per https://www.correo.com.uy/paises-habilitados. US registered letters only.",
+        "effectiveFrom": "2026-11-01"
+      }
     }
   }
 }

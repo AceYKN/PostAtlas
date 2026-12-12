@@ -1,0 +1,55 @@
+{
+  "UY": {
+    "notes": "UYU cash counter rates, effective 2026-11-01. P.1 letters and domestic postcards: postcard view labels only the first ≤20 g bracket, not a claim that heavier cards cannot be sent. Pp.4–5 include fuel. Registro is a table of full totals, not a surcharge. International postcard ordinary UYU 100 p.5; no registered postcard abroad computed. Receipt confirmations, QSLs, customs and destination charges not included. P.16 printed groups strictly intersected with Carta / impreso / tarjeta postal on the Dec 9 admission list. 153 destinations included (US registered documents only); no inference from continents or Express LT status. Exclude 11 X and absent/ambiguous entries. FK by Malvinas Is, NU by .NU Niue. IE by Irlanda only, not Irak. Congo CG is not CD, Talu not assumed TV. Nothing inferred about acceptance before the Dec 9 notice or actual delivery.",
+    "documents": [
+      {
+        "k": "UYB3",
+        "url": "https://www.correo.com.uy/tarifas-nacionales-e-internacionales",
+        "final": "https://www.correo.com.uy/tarifas-nacionales-e-internacionales",
+        "sha256": "ff27516998fff0886291e665c12517eee89ce96f5f4ff48fc2463cc7c9e3e431",
+        "size": 43702,
+        "checked": "2026-12-12 20:24:33.525807+00:00",
+        "date": "Sat, 12 Dec 2026 20:24:47 GMT",
+        "modified": null
+      },
+      {
+        "k": "UYCASH",
+        "url": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2",
+        "final": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2",
+        "sha256": "6ba2d37150bb8db6d50fadac4e8af8aa3dec20afe86282acdac2829965e239c2",
+        "size": 390998,
+        "checked": "2026-12-12 20:25:57.955063+00:00",
+        "date": "Sat, 12 Dec 2026 20:26:11 GMT",
+        "modified": "Thu, 05 Nov 2026 20:04:42 GMT"
+      },
+      {
+        "k": "UYB1",
+        "url": "https://www.correo.com.uy/documents/20182/2118550/Tarifario%2BVentanilla%2Bvigente%2Bdesde%2Bel%2B1%2Bde%2Bnoviembre%2Bde%2B%2B2026.pdf/71495f63-d3e2-4987-9abc-132bf4ab98c1#page=4",
+        "final": "https://www.correo.com.uy/documents/20182/2118550/Tarifario%2BVentanilla%2Bvigente%2Bdesde%2Bel%2B1%2Bde%2Bnoviembre%2Bde%2B%2B2026.pdf/71495f63-d3e2-4987-9abc-132bf4ab98c1",
+        "sha256": "dfa727c77973e936a7301bb0a568da56625b70253b36f3a851458d8718f55ee0",
+        "size": 366739,
+        "checked": "2026-12-12 20:24:33.078850+00:00",
+        "date": "Sat, 12 Dec 2026 20:24:46 GMT",
+        "modified": "Tue, 03 Nov 2026 16:22:19 GMT"
+      },
+      {
+        "k": "UYAV3",
+        "url": "https://www.correo.com.uy/documents/20182/2056825/Destinos%2BInternacionales%2Bhabilitados%2Bpor%2Bproducto%2BDiciembre_2026%2B%281%29%2B%282%29.pdf/6e2141d0-4db7-4c21-b5db-7c2d63e87330#page=1",
+        "final": "https://www.correo.com.uy/documents/20182/2056825/Destinos%2BInternacionales%2Bhabilitados%2Bpor%2Bproducto%2BDiciembre_2026%2B%281%29%2B%282%29.pdf/6e2141d0-4db7-4c21-b5db-7c2d63e87330",
+        "sha256": "c2199af6748fd00ebed3d904682ead72892a75e00aabf16369ca94f790c7d893",
+        "size": 103858,
+        "checked": "2026-12-12 20:25:57.636880+00:00",
+        "date": "Sat, 12 Dec 2026 20:26:11 GMT",
+        "modified": "Wed, 09 Dec 2026 13:11:22 GMT"
+      }
+    ],
+    "admission": {
+      "notice": "https://www.correo.com.uy/paises-habilitados",
+      "published": "2026-12-09",
+      "matrix": "https://www.correo.com.uy/documents/20182/2056825/Destinos%2BInternacionales%2Bhabilitados%2Bpor%2Bproducto%2BDiciembre_2026%2B%281%29%2B%282%29.pdf/6e2141d0-4db7-4c21-b5db-7c2d63e87330",
+      "qualified": 153,
+      "ordinaryAndCard": 152,
+      "documentException": "United States: letter documents accepted as registered or EMS, not ordinary."
+    }
+  }
+}

@@ -120,3 +120,7 @@ The expanded ordinary letter lists include 192 destinations matched against the 
 ## Additional operator tariffs · batch 9
 
 - [Correos Andorra 2026 price schedule](../../docs/tariff-evidence/andorra-2026-12-13.json): Andorra-origin Correos only, not La Poste. Domestic and international letter tariffs and standard postcard prices; foreign registered document-letter totals are not merchandise rates. Unresolved zone overlaps are withheld.
+
+## Additional operator tariffs · batch 10
+
+- [Correo Uruguayo pay-at-counter prices and destination table](../../docs/tariff-evidence/uruguay-2026-12-13.json): 2026-11-01 rates with the 2026-12-09 acceptance snapshot. International price includes fuel; registration quotes are totals. United States: registered documents only in this dataset.

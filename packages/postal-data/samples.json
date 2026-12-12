@@ -1324,5 +1324,22 @@
       "minor": 725,
       "reference": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Andorra.pdf#page=6"
     }
+  },
+  "UY": {
+    "currency": "UYU",
+    "domestic": {
+      "to": "UY",
+      "service": "plain",
+      "grams": 20,
+      "minor": 4000,
+      "reference": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=1"
+    },
+    "international": {
+      "to": "CN",
+      "service": "registered",
+      "grams": 20,
+      "minor": 59400,
+      "reference": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=5"
+    }
   }
 }

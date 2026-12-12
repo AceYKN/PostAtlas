@@ -32489,5 +32489,572 @@
         "format": "Correos · Si ≤20 g: solo normalizadas (140–235 × 90–120 × ≤5 mm) · Documentos"
       }
     ]
+  },
+  "UY": {
+    "code": "UY",
+    "currency": "UYU",
+    "zone": "America/Montevideo",
+    "operator": "Correo Uruguayo",
+    "checked": "2026-12-13",
+    "domestic": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=1",
+    "international": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=4",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Carta simple · Nacional",
+        "bands": [
+          [
+            20,
+            4000
+          ],
+          [
+            100,
+            6500
+          ],
+          [
+            250,
+            8500
+          ],
+          [
+            500,
+            10500
+          ],
+          [
+            1000,
+            14500
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=1",
+        "card": 4000,
+        "cardMaxGrams": 20
+      },
+      {
+        "to": "domestic",
+        "name": "Carta certificada · Nacional",
+        "bands": [
+          [
+            20,
+            12000
+          ],
+          [
+            100,
+            13500
+          ],
+          [
+            250,
+            14500
+          ],
+          [
+            500,
+            15000
+          ],
+          [
+            1000,
+            17000
+          ]
+        ],
+        "service": "registered",
+        "method": "branch",
+        "source": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=1",
+        "card": 12000,
+        "cardMaxGrams": 20
+      },
+      {
+        "to": "AR",
+        "name": "Carta simple · Grupo 1",
+        "bands": [
+          [
+            20,
+            10000
+          ],
+          [
+            100,
+            19800
+          ],
+          [
+            250,
+            39600
+          ],
+          [
+            500,
+            42900
+          ],
+          [
+            1000,
+            62700
+          ],
+          [
+            1500,
+            91800
+          ],
+          [
+            2000,
+            127600
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=4",
+        "card": 10000,
+        "cardSource": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=5"
+      },
+      {
+        "to": "AR",
+        "name": "Carta certificada · Grupo 1",
+        "bands": [
+          [
+            20,
+            23100
+          ],
+          [
+            100,
+            38000
+          ],
+          [
+            250,
+            52300
+          ],
+          [
+            500,
+            62700
+          ],
+          [
+            1000,
+            84200
+          ],
+          [
+            1500,
+            114400
+          ],
+          [
+            2000,
+            152400
+          ]
+        ],
+        "service": "registered",
+        "method": "branch",
+        "source": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=4"
+      },
+      {
+        "to": "BO BR CL PY",
+        "name": "Carta simple · Grupo 2",
+        "bands": [
+          [
+            20,
+            10000
+          ],
+          [
+            100,
+            19800
+          ],
+          [
+            250,
+            41200
+          ],
+          [
+            500,
+            54400
+          ],
+          [
+            1000,
+            64300
+          ],
+          [
+            1500,
+            91900
+          ],
+          [
+            2000,
+            129800
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=4",
+        "card": 10000,
+        "cardSource": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=5"
+      },
+      {
+        "to": "BO BR CL PY",
+        "name": "Carta certificada · Grupo 2",
+        "bands": [
+          [
+            20,
+            23100
+          ],
+          [
+            100,
+            39600
+          ],
+          [
+            250,
+            56100
+          ],
+          [
+            500,
+            76500
+          ],
+          [
+            1000,
+            88000
+          ],
+          [
+            1500,
+            118300
+          ],
+          [
+            2000,
+            155100
+          ]
+        ],
+        "service": "registered",
+        "method": "branch",
+        "source": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=4"
+      },
+      {
+        "to": "US",
+        "name": "Carta certificada · Grupo 3",
+        "bands": [
+          [
+            20,
+            51200
+          ],
+          [
+            100,
+            76500
+          ],
+          [
+            250,
+            84700
+          ],
+          [
+            500,
+            133100
+          ],
+          [
+            1000,
+            155100
+          ],
+          [
+            1500,
+            171100
+          ],
+          [
+            2000,
+            205200
+          ]
+        ],
+        "service": "registered",
+        "method": "branch",
+        "source": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=4"
+      },
+      {
+        "to": "AW BS BZ CA CO CR DM GT MX PA PE",
+        "name": "Carta simple · Grupo 4",
+        "bands": [
+          [
+            20,
+            10000
+          ],
+          [
+            100,
+            27500
+          ],
+          [
+            250,
+            56700
+          ],
+          [
+            500,
+            84200
+          ],
+          [
+            1000,
+            96300
+          ],
+          [
+            1500,
+            115000
+          ],
+          [
+            2000,
+            152900
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=4",
+        "card": 10000,
+        "cardSource": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=5"
+      },
+      {
+        "to": "AW BS BZ CA CO CR DM GT MX PA PE",
+        "name": "Carta certificada · Grupo 4",
+        "bands": [
+          [
+            20,
+            51200
+          ],
+          [
+            100,
+            76500
+          ],
+          [
+            250,
+            103400
+          ],
+          [
+            500,
+            137000
+          ],
+          [
+            1000,
+            160100
+          ],
+          [
+            1500,
+            174900
+          ],
+          [
+            2000,
+            229400
+          ]
+        ],
+        "service": "registered",
+        "method": "branch",
+        "source": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=4"
+      },
+      {
+        "to": "ES",
+        "name": "Carta simple · Grupo 5",
+        "bands": [
+          [
+            20,
+            10000
+          ],
+          [
+            100,
+            29200
+          ],
+          [
+            250,
+            58300
+          ],
+          [
+            500,
+            85300
+          ],
+          [
+            1000,
+            99000
+          ],
+          [
+            1500,
+            117200
+          ],
+          [
+            2000,
+            167800
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=5",
+        "card": 10000,
+        "cardSource": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=5"
+      },
+      {
+        "to": "ES",
+        "name": "Carta certificada · Grupo 5",
+        "bands": [
+          [
+            20,
+            53900
+          ],
+          [
+            100,
+            84200
+          ],
+          [
+            250,
+            107300
+          ],
+          [
+            500,
+            146900
+          ],
+          [
+            1000,
+            162300
+          ],
+          [
+            1500,
+            183700
+          ],
+          [
+            2000,
+            237100
+          ]
+        ],
+        "service": "registered",
+        "method": "branch",
+        "source": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=5"
+      },
+      {
+        "to": "AD AL AM AT AZ BA BE BG BY CH CY CZ DE DK EE FI FK FR GB GE GR HR HU IE IS IT KZ LI LT LU LV MC MD MK MT NL NO PL PT SE SI SK UA",
+        "name": "Carta simple · Grupo 6",
+        "bands": [
+          [
+            20,
+            10000
+          ],
+          [
+            100,
+            30800
+          ],
+          [
+            250,
+            59400
+          ],
+          [
+            500,
+            90200
+          ],
+          [
+            1000,
+            107300
+          ],
+          [
+            1500,
+            127600
+          ],
+          [
+            2000,
+            183700
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=5",
+        "card": 10000,
+        "cardSource": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=5"
+      },
+      {
+        "to": "AD AL AM AT AZ BA BE BG BY CH CY CZ DE DK EE FI FK FR GB GE GR HR HU IE IS IT KZ LI LT LU LV MC MD MK MT NL NO PL PT SE SI SK UA",
+        "name": "Carta certificada · Grupo 6",
+        "bands": [
+          [
+            20,
+            56700
+          ],
+          [
+            100,
+            87500
+          ],
+          [
+            250,
+            115000
+          ],
+          [
+            500,
+            152400
+          ],
+          [
+            1000,
+            171100
+          ],
+          [
+            1500,
+            190900
+          ],
+          [
+            2000,
+            244800
+          ]
+        ],
+        "service": "registered",
+        "method": "branch",
+        "source": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=5"
+      },
+      {
+        "to": "AE AO AU BD BF BH BI BJ BN BT BW CF CI CM CN CV DJ DZ EG ER ET GA GH GM GN GQ GW ID IL IN JO JP KE KG KH KP KR KW LA LB LK LR LS MA MG MN MR MU MV MW MY MZ NA NE NG NP NR NU NZ OM PG PH PK QA RS RU RW SB SG SL SN SO ST SZ TD TG TH TM TN TO TR TW TZ UG UZ VN VU WF WS ZA ZM ZW",
+        "name": "Carta simple · Grupo 7",
+        "bands": [
+          [
+            20,
+            10000
+          ],
+          [
+            100,
+            33600
+          ],
+          [
+            250,
+            60500
+          ],
+          [
+            500,
+            106200
+          ],
+          [
+            1000,
+            116600
+          ],
+          [
+            1500,
+            144100
+          ],
+          [
+            2000,
+            190900
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=5",
+        "card": 10000,
+        "cardSource": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=5"
+      },
+      {
+        "to": "AE AO AU BD BF BH BI BJ BN BT BW CF CI CM CN CV DJ DZ EG ER ET GA GH GM GN GQ GW ID IL IN JO JP KE KG KH KP KR KW LA LB LK LR LS MA MG MN MR MU MV MW MY MZ NA NE NG NP NR NU NZ OM PG PH PK QA RS RU RW SB SG SL SN SO ST SZ TD TG TH TM TN TO TR TW TZ UG UZ VN VU WF WS ZA ZM ZW",
+        "name": "Carta certificada · Grupo 7",
+        "bands": [
+          [
+            20,
+            59400
+          ],
+          [
+            100,
+            91900
+          ],
+          [
+            250,
+            123200
+          ],
+          [
+            500,
+            161700
+          ],
+          [
+            1000,
+            209000
+          ],
+          [
+            1500,
+            225000
+          ],
+          [
+            2000,
+            251400
+          ]
+        ],
+        "service": "registered",
+        "method": "branch",
+        "source": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2#page=5"
+      }
+    ],
+    "validFrom": "2026-12-09"
   }
 }

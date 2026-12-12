@@ -10,7 +10,7 @@
     "dev": "astro dev --root apps/web",
     "build": "astro build --root apps/web && node scripts/static.mjs",
     "preview": "astro preview --root apps/web",
-    "test": "vitest run tests/rates.test.ts tests/coverage.test.ts tests/europe-retail.test.ts tests/europe-extra.test.ts tests/europe-caucasus.test.ts tests/caribbean-retail.test.ts tests/tariff-window.test.ts tests/caribbean-extra.test.ts tests/tariff-batch-4.test.ts tests/armenia-retail.test.ts tests/gcc-letter.test.ts tests/malta-retail.test.ts tests/bahamas-retail.test.ts tests/greece-retail.test.ts tests/spain-zones.test.ts tests/andorra-retail.test.ts",
+    "test": "vitest run tests/rates.test.ts tests/coverage.test.ts tests/europe-retail.test.ts tests/europe-extra.test.ts tests/europe-caucasus.test.ts tests/caribbean-retail.test.ts tests/tariff-window.test.ts tests/caribbean-extra.test.ts tests/tariff-batch-4.test.ts tests/armenia-retail.test.ts tests/gcc-letter.test.ts tests/malta-retail.test.ts tests/bahamas-retail.test.ts tests/greece-retail.test.ts tests/spain-zones.test.ts tests/andorra-retail.test.ts tests/uruguay-retail.test.ts",
     "check": "tsc --noEmit",
     "e2e": "playwright test",
     "release:check": "node scripts/release.mjs",
