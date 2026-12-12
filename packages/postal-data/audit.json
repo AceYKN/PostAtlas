@@ -407,6 +407,16 @@
         "effectiveFrom": "2023-07-27"
       },
       "digest": "8a0ddab576341c591dbd9928a5a89722dd9415a74639186eb39f2805baa54eee"
+    },
+    "AD": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "period": {
+        "observedAt": "2026-12-12T20:09:11.360Z",
+        "source": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Andorra.pdf",
+        "locator": "Tarifas Correos 2026. Andorra, pp.5–6. Servicios postales nacional/internacional. Cartas y tarjetas postales vs Cartas certificadas. No exact beginning or end day inferred from the annual title."
+      },
+      "digest": "b95c951c8d42c6ca675135e3e62093f498efbc4d0723b346c05a815bf81cde9c"
     }
   }
 }

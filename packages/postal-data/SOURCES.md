@@ -116,3 +116,7 @@ The expanded ordinary letter lists include 192 destinations matched against the 
 
 - [ELTA bilingual tariff schedules, destination notices and consumer charter](../../docs/tariff-evidence/greece-2026-12-13.json): GR. Domestic and foreign small letters only; the foreign postcard slot is separately priced and eligible for a mailbox, unlike Economy letters.
 - [Correos 2026 schedules and official destination zones](../../docs/tariff-evidence/spain-zones-2026-12-13.json): ES. Five specifically listed destinations move to Zone 2 for ordinary small letters and postcards only.
+
+## Additional operator tariffs · batch 9
+
+- [Correos Andorra 2026 price schedule](../../docs/tariff-evidence/andorra-2026-12-13.json): Andorra-origin Correos only, not La Poste. Domestic and international letter tariffs and standard postcard prices; foreign registered document-letter totals are not merchandise rates. Unresolved zone overlaps are withheld.

@@ -1,0 +1,401 @@
+{
+  "AD": {
+    "operator": "Correos · Andorra",
+    "sources": {
+      "tariff": {
+        "url": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Andorra.pdf",
+        "sha256": "ea9342c548b8f8e8438361647176a05e427c8341e452baa5accfe9af7840dbdc",
+        "locator": "Correos 2026 Andorra print schedule pp.5–6, §01. Left PVP for Cartas y tarjetas postales; right PVP for Cartas certificadas (footnote 1, documents only for international). First rows normalised up to 20 g; six inclusive tiers up to 2 kg. Exclude pre-paid products, non-standard ≤20 g items and flat-rate envelopes."
+      },
+      "index": {
+        "url": "https://www.correos.es/es/es/tarifas",
+        "locator": "Tarifas Andorra download. Not the Península y Baleares table."
+      },
+      "scope": {
+        "url": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/burofax-cartas/carta/carta-ordinaria",
+        "locator": "Ámbito Nacional includes Andorra. Normalised envelope or card: rectangular, 14 × 9 to 23.5 × 12 cm, thickness ≤5 mm and ≤20 g; observe colour, labelling and preparation conditions."
+      },
+      "stamp": {
+        "url": "https://www.correos.es/es/es/particulares/filatelia/productos-filatelicos/sellos/andorra/2026/nadal",
+        "locator": "Andorra 2026 Nadal, 10 November 2026, €0.96 local issue. Corroboration, not the tariff source."
+      },
+      "history": {
+        "url": "https://www.museupostal.ad/es/historia-del-museo",
+        "locator": "Postal Museum of Andorra confirms mail in the Principality stopped being free in 2008. Historical context only."
+      },
+      "operator": {
+        "url": "https://www.govern.ad/documents/d/guest/guia-practica-d-acollida-per-a-persones-nouvingudes-1?download=true#page=15",
+        "locator": "Two operators. This is a Correos-only book."
+      },
+      "zones": {
+        "url": "https://www.correos.es/es/es/particulares/enviar/enviar-al-extranjero/zonas-internacionales",
+        "locator": "First section only: ZONAS PARA ENVÍO DE CARTA, PUBLICORREO, LIBRO Y PUBLICACIONES PERIÓDICAS. Intersect with Andorra letter PDF p.6. Do not borrow the following package or EMS maps."
+      },
+      "registered": {
+        "url": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/burofax-cartas/carta/carta-certificada",
+        "locator": "Documents only internationally; no merchandise from 1 January 2026. Registration, signature and any additional proof of delivery are separate concepts."
+      },
+      "interruptions": {
+        "url": "https://www.correos.es/es/es/atencion-al-cliente/situaciones-especiales-distribucion",
+        "locator": "Iran admission suspended. Ukraine and Russia notices concern restrictions or delays and do not certify a delivery day."
+      }
+    },
+    "observedAt": "2026-12-12T20:09:11.360Z",
+    "observedDate": "2026-12-12",
+    "officialPriceEffectiveFrom": null,
+    "officialPriceEffectiveThrough": null,
+    "releaseThrough": "2026-12-31",
+    "dateNote": "The 2026 edition is explicitly named. Restrict to the reviewed range. Do not infer official commencement or end day from title or PDF timestamps.",
+    "scope": "Correos branches only. Not a La Poste quotation, a transferable stamp or a price comparison. Domestic AD only. Foreign tariffs are named document destinations only, not confirmation of live acceptance. Do not use this book for Spain as origin. No Spain-bound rate assumed.",
+    "coverage": {
+      "foreign": 196,
+      "perForeignZone": [
+        38,
+        152,
+        6
+      ],
+      "domesticLetters": true,
+      "domesticPostcards": true
+    },
+    "zones": {
+      "Z1": [
+        "AT",
+        "BE",
+        "BG",
+        "CH",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "FI",
+        "FO",
+        "FR",
+        "GB",
+        "GG",
+        "GI",
+        "GL",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IS",
+        "IT",
+        "JE",
+        "LI",
+        "LT",
+        "LU",
+        "LV",
+        "MC",
+        "ME",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SI",
+        "SK",
+        "SM",
+        "VA"
+      ],
+      "Z2": [
+        "AE",
+        "AF",
+        "AG",
+        "AL",
+        "AM",
+        "AO",
+        "AR",
+        "AW",
+        "AZ",
+        "BA",
+        "BB",
+        "BD",
+        "BF",
+        "BH",
+        "BI",
+        "BJ",
+        "BM",
+        "BN",
+        "BO",
+        "BR",
+        "BS",
+        "BT",
+        "BW",
+        "BZ",
+        "CD",
+        "CF",
+        "CG",
+        "CI",
+        "CL",
+        "CM",
+        "CN",
+        "CO",
+        "CR",
+        "CU",
+        "CV",
+        "CW",
+        "CY",
+        "DJ",
+        "DM",
+        "DO",
+        "DZ",
+        "EC",
+        "EG",
+        "ER",
+        "ET",
+        "FJ",
+        "GA",
+        "GD",
+        "GE",
+        "GH",
+        "GM",
+        "GN",
+        "GQ",
+        "GT",
+        "GW",
+        "GY",
+        "HK",
+        "HN",
+        "HT",
+        "ID",
+        "IL",
+        "IN",
+        "IQ",
+        "JM",
+        "JO",
+        "KE",
+        "KG",
+        "KH",
+        "KI",
+        "KM",
+        "KN",
+        "KP",
+        "KR",
+        "KW",
+        "KY",
+        "KZ",
+        "LA",
+        "LB",
+        "LC",
+        "LK",
+        "LR",
+        "LS",
+        "LY",
+        "MA",
+        "MD",
+        "MG",
+        "MH",
+        "ML",
+        "MM",
+        "MN",
+        "MO",
+        "MR",
+        "MT",
+        "MV",
+        "MW",
+        "MX",
+        "MY",
+        "MZ",
+        "NC",
+        "NE",
+        "NG",
+        "NI",
+        "NP",
+        "NR",
+        "OM",
+        "PA",
+        "PE",
+        "PG",
+        "PH",
+        "PK",
+        "PS",
+        "PW",
+        "PY",
+        "QA",
+        "RW",
+        "SA",
+        "SB",
+        "SC",
+        "SD",
+        "SG",
+        "SL",
+        "SN",
+        "SO",
+        "SR",
+        "SS",
+        "SV",
+        "SY",
+        "SZ",
+        "TD",
+        "TG",
+        "TH",
+        "TJ",
+        "TL",
+        "TM",
+        "TN",
+        "TO",
+        "TT",
+        "TV",
+        "TW",
+        "TZ",
+        "UG",
+        "UY",
+        "UZ",
+        "VC",
+        "VE",
+        "VN",
+        "VU",
+        "WS",
+        "YE",
+        "ZA",
+        "ZM",
+        "ZW"
+      ],
+      "Z3": [
+        "AU",
+        "CA",
+        "JP",
+        "NZ",
+        "RU",
+        "US"
+      ]
+    },
+    "smallLetterCondition": "The displayed dimensions are conditional on an item of 20 g or less. These are not limits for the heavier weight bands. Up to 20 g, only normalised items. Non-normalised items at this weight pay the second band and are outside the quoted format. 20+ g letter tiers use the actual higher weight bands. No inference for goods, additional proof or printed matter.",
+    "cardCondition": "First normalised ordinary band up to 20 g; weight is a disclosed product cap, not a letter-to-postcard conversion. Registered postcard unavailable in this book.",
+    "taxes": "PVP in EUR cents. Each tariff and total was compared to the printed IGI (zero) for both columns on both pages. No percentage or independent inferred registration fee used.",
+    "transport": {
+      "air": null,
+      "SAL": null,
+      "surface": null,
+      "note": "Registered document label mentions PRIORITARIO. No assumption that one of these transport modes is guaranteed."
+    },
+    "checks": {
+      "inclusiveGrams": [
+        20,
+        50,
+        100,
+        500,
+        1000,
+        2000
+      ],
+      "productColumns": [
+        "ordinary",
+        "registered total"
+      ],
+      "minorByZone": {
+        "national": [
+          [
+            96,
+            574
+          ],
+          [
+            115,
+            593
+          ],
+          [
+            175,
+            653
+          ],
+          [
+            370,
+            848
+          ],
+          [
+            690,
+            1168
+          ],
+          [
+            745,
+            1223
+          ]
+        ],
+        "Z1": [
+          [
+            200,
+            715
+          ],
+          [
+            230,
+            745
+          ],
+          [
+            310,
+            825
+          ],
+          [
+            740,
+            1255
+          ],
+          [
+            1400,
+            1915
+          ],
+          [
+            2210,
+            2725
+          ]
+        ],
+        "Z2": [
+          [
+            210,
+            725
+          ],
+          [
+            260,
+            775
+          ],
+          [
+            430,
+            945
+          ],
+          [
+            1108,
+            1623
+          ],
+          [
+            2230,
+            2745
+          ],
+          [
+            3840,
+            4355
+          ]
+        ],
+        "Z3": [
+          [
+            265,
+            780
+          ],
+          [
+            300,
+            815
+          ],
+          [
+            500,
+            1015
+          ],
+          [
+            1108,
+            1623
+          ],
+          [
+            2230,
+            2745
+          ],
+          [
+            3840,
+            4355
+          ]
+        ]
+      }
+    },
+    "exclusions": {
+      "ES": "The Spanish destination relationship is not modelled in this origin. Do not infer Zone 1, domestic postage or reciprocity from ES to AD.",
+      "IR": "Explicitly suspended by Correos. No price emitted.",
+      "BY MK RS TR UA": "Operator letter list repeats these names in Zones 1 and 2. No automatic preference for a cheaper band or the first occurrence.",
+      "XK NA": "Kosovo not ISO 3166-1 alpha-2 here. Naminia ambiguous spelling in the postal zone list; no extrapolation.",
+      "other": "Unlisted destinations and all La Poste options are excluded. Zone 3 follows the tariff and named list, not a generic European rule. Russia subject to published restrictions; no guarantee of timing or acceptance."
+    }
+  }
+}

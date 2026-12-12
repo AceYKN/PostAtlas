@@ -32196,5 +32196,298 @@
         "extraSource": "https://media.elta.gr/uploads/media/etairia/timokatalogos_2025/specialservicesforinternationalmailenglishupdated20260302.pdf"
       }
     ]
+  },
+  "AD": {
+    "code": "AD",
+    "operator": "Correos · Andorra",
+    "currency": "EUR",
+    "zone": "Europe/Andorra",
+    "checked": "2026-12-13",
+    "validFrom": "2026-12-12",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Andorra.pdf#page=5",
+    "international": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Andorra.pdf#page=6",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Correos · Cartas · Nacional",
+        "bands": [
+          [
+            20,
+            96
+          ],
+          [
+            50,
+            115
+          ],
+          [
+            100,
+            175
+          ],
+          [
+            500,
+            370
+          ],
+          [
+            1000,
+            690
+          ],
+          [
+            2000,
+            745
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "format": "Correos · Si ≤20 g: solo normalizadas (140–235 × 90–120 × ≤5 mm)",
+        "card": 96,
+        "cardMaxGrams": 20,
+        "cardFormat": "Correos · Tarjeta postal normalizada · 140–235 × 90–120 × ≤5 mm",
+        "cardSource": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Andorra.pdf#page=5"
+      },
+      {
+        "to": "domestic",
+        "name": "Correos · Cartas certificadas · Nacional",
+        "bands": [
+          [
+            20,
+            574
+          ],
+          [
+            50,
+            593
+          ],
+          [
+            100,
+            653
+          ],
+          [
+            500,
+            848
+          ],
+          [
+            1000,
+            1168
+          ],
+          [
+            2000,
+            1223
+          ]
+        ],
+        "service": "registered",
+        "method": "branch",
+        "format": "Correos · Si ≤20 g: solo normalizadas (140–235 × 90–120 × ≤5 mm)"
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE FI FO FR GB GG GI GL GR HR HU IE IS IT JE LI LT LU LV MC ME NL NO PL PT RO SE SI SK SM VA",
+        "name": "Correos · Cartas · Z1",
+        "bands": [
+          [
+            20,
+            200
+          ],
+          [
+            50,
+            230
+          ],
+          [
+            100,
+            310
+          ],
+          [
+            500,
+            740
+          ],
+          [
+            1000,
+            1400
+          ],
+          [
+            2000,
+            2210
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "format": "Correos · Si ≤20 g: solo normalizadas (140–235 × 90–120 × ≤5 mm)",
+        "card": 200,
+        "cardMaxGrams": 20,
+        "cardFormat": "Correos · Tarjeta postal normalizada · 140–235 × 90–120 × ≤5 mm",
+        "cardSource": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Andorra.pdf#page=6"
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE FI FO FR GB GG GI GL GR HR HU IE IS IT JE LI LT LU LV MC ME NL NO PL PT RO SE SI SK SM VA",
+        "name": "Correos · Cartas certificadas · Z1",
+        "bands": [
+          [
+            20,
+            715
+          ],
+          [
+            50,
+            745
+          ],
+          [
+            100,
+            825
+          ],
+          [
+            500,
+            1255
+          ],
+          [
+            1000,
+            1915
+          ],
+          [
+            2000,
+            2725
+          ]
+        ],
+        "service": "registered",
+        "method": "branch",
+        "format": "Correos · Si ≤20 g: solo normalizadas (140–235 × 90–120 × ≤5 mm) · Documentos"
+      },
+      {
+        "to": "AE AF AG AL AM AO AR AW AZ BA BB BD BF BH BI BJ BM BN BO BR BS BT BW BZ CD CF CG CI CL CM CN CO CR CU CV CW CY DJ DM DO DZ EC EG ER ET FJ GA GD GE GH GM GN GQ GT GW GY HK HN HT ID IL IN IQ JM JO KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LK LR LS LY MA MD MG MH ML MM MN MO MR MT MV MW MX MY MZ NC NE NG NI NP NR OM PA PE PG PH PK PS PW PY QA RW SA SB SC SD SG SL SN SO SR SS SV SY SZ TD TG TH TJ TL TM TN TO TT TV TW TZ UG UY UZ VC VE VN VU WS YE ZA ZM ZW",
+        "name": "Correos · Cartas · Z2",
+        "bands": [
+          [
+            20,
+            210
+          ],
+          [
+            50,
+            260
+          ],
+          [
+            100,
+            430
+          ],
+          [
+            500,
+            1108
+          ],
+          [
+            1000,
+            2230
+          ],
+          [
+            2000,
+            3840
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "format": "Correos · Si ≤20 g: solo normalizadas (140–235 × 90–120 × ≤5 mm)",
+        "card": 210,
+        "cardMaxGrams": 20,
+        "cardFormat": "Correos · Tarjeta postal normalizada · 140–235 × 90–120 × ≤5 mm",
+        "cardSource": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Andorra.pdf#page=6"
+      },
+      {
+        "to": "AE AF AG AL AM AO AR AW AZ BA BB BD BF BH BI BJ BM BN BO BR BS BT BW BZ CD CF CG CI CL CM CN CO CR CU CV CW CY DJ DM DO DZ EC EG ER ET FJ GA GD GE GH GM GN GQ GT GW GY HK HN HT ID IL IN IQ JM JO KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LK LR LS LY MA MD MG MH ML MM MN MO MR MT MV MW MX MY MZ NC NE NG NI NP NR OM PA PE PG PH PK PS PW PY QA RW SA SB SC SD SG SL SN SO SR SS SV SY SZ TD TG TH TJ TL TM TN TO TT TV TW TZ UG UY UZ VC VE VN VU WS YE ZA ZM ZW",
+        "name": "Correos · Cartas certificadas · Z2",
+        "bands": [
+          [
+            20,
+            725
+          ],
+          [
+            50,
+            775
+          ],
+          [
+            100,
+            945
+          ],
+          [
+            500,
+            1623
+          ],
+          [
+            1000,
+            2745
+          ],
+          [
+            2000,
+            4355
+          ]
+        ],
+        "service": "registered",
+        "method": "branch",
+        "format": "Correos · Si ≤20 g: solo normalizadas (140–235 × 90–120 × ≤5 mm) · Documentos"
+      },
+      {
+        "to": "AU CA JP NZ RU US",
+        "name": "Correos · Cartas · Z3",
+        "bands": [
+          [
+            20,
+            265
+          ],
+          [
+            50,
+            300
+          ],
+          [
+            100,
+            500
+          ],
+          [
+            500,
+            1108
+          ],
+          [
+            1000,
+            2230
+          ],
+          [
+            2000,
+            3840
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "format": "Correos · Si ≤20 g: solo normalizadas (140–235 × 90–120 × ≤5 mm)",
+        "card": 265,
+        "cardMaxGrams": 20,
+        "cardFormat": "Correos · Tarjeta postal normalizada · 140–235 × 90–120 × ≤5 mm",
+        "cardSource": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Andorra.pdf#page=6"
+      },
+      {
+        "to": "AU CA JP NZ RU US",
+        "name": "Correos · Cartas certificadas · Z3",
+        "bands": [
+          [
+            20,
+            780
+          ],
+          [
+            50,
+            815
+          ],
+          [
+            100,
+            1015
+          ],
+          [
+            500,
+            1623
+          ],
+          [
+            1000,
+            2745
+          ],
+          [
+            2000,
+            4355
+          ]
+        ],
+        "service": "registered",
+        "method": "branch",
+        "format": "Correos · Si ≤20 g: solo normalizadas (140–235 × 90–120 × ≤5 mm) · Documentos"
+      }
+    ]
   }
 }

@@ -1307,5 +1307,22 @@
       "minor": 800,
       "reference": "https://media.elta.gr/uploads/media/etairia/timokatalogos_2025/timokatalogos-epistolikou-english-2024_compressed_4_new.pdf"
     }
+  },
+  "AD": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "AD",
+      "service": "plain",
+      "grams": 20,
+      "minor": 96,
+      "reference": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Andorra.pdf#page=5"
+    },
+    "international": {
+      "to": "CN",
+      "service": "registered",
+      "grams": 20,
+      "minor": 725,
+      "reference": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Andorra.pdf#page=6"
+    }
   }
 }
