@@ -90,6 +90,15 @@ it('checks local and international address order, no orphan delimiters', () => {
   for (const code of ISO)
     expect(formatAddress(code, { N: 'Test', A: 'Main 1' }, true)).not.toMatch(/%[A-Z]/)
 })
+it('keeps address punctuation only when the relevant fields are filled', () => {
+  expect(formatAddress('TR', { A: 'Street 1', C: 'Ankara' }, false)).toBe('Street 1\nAnkara')
+  expect(formatAddress('TR', { S: 'Ankara' }, false)).toBe('Ankara')
+  expect(formatAddress('TR', { C: 'Çankaya', S: 'Ankara' }, false)).toBe('Çankaya/Ankara')
+  expect(formatAddress('LU', { C: 'Luxembourg' }, true)).not.toContain('L-')
+  expect(formatAddress('LU', { Z: '1234', C: 'Luxembourg' }, false)).toBe('1234 Luxembourg')
+  expect(formatAddress('LU', { Z: '1234', C: 'Luxembourg' }, true)).toContain('L-1234 Luxembourg')
+  expect(formatAddress('TR', { A: '12/5' }, false)).toBe('12/5')
+})
 it('honours CTT document bands and Canada Post destination exceptions', () => {
   const amounts = (a: string, b: string, w: number) =>
     quote(a, b, 'letter', w, snapshot).rows.map((r) => r.price)

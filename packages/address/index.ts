@@ -47,9 +47,12 @@ export function formatAddress(code: string, values: Values, international: boole
     .map((raw) => {
       let s = raw.trim()
       if (!values.Z?.trim() || !international)
-        s = s.replace(/^(?:[A-Z]{2}[ -]?|〒)(?=%Z)/, (prefix) =>
+        s = s.replace(/^(?:[A-Z]{1,2}[ -]?|〒)(?=%Z)/, (prefix) =>
           values.Z?.trim() && prefix === '〒' ? prefix : '',
         )
+      // The Turkish locality separator belongs to the template. A slash in
+      // the actual street or apartment number must survive formatting.
+      if (!values.C?.trim() || !values.S?.trim()) s = s.replace('%C/%S', '%C%S')
       if (!values.C?.trim()) s = s.replace(/%C[, -]+/, '')
       if (!values.S?.trim()) s = s.replace(/[, -]+%S/, ' ')
       return s
