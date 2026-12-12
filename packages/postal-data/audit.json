@@ -223,6 +223,66 @@
       "date": "2026-12-13",
       "recheck": "2027-01-12",
       "digest": "be276e62056d35acc5d72b88670ee9f3e2a396bd30e2942b38dfb37b2af42f2c"
+    },
+    "RS": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "18e85d5261b5b81cb15ac795b0d8f64afcbcf4c3a2f85a97cc9e5fa8404a7a19"
+    },
+    "AL": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "957de6eb714f6901bf7332022d1e631ba0cc3a8bb84500d472e153dc714cfc2f"
+    },
+    "SM": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "a9ba056e343c38f3e4b7f5f7eab2898dfac5eb29dad9c5cc072ece26e3c0b10c"
+    },
+    "FO": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "af9a501be24fa1097317b945d377e522f27317efeff1c4020149952785b28802"
+    },
+    "DK": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "5100650a043ba6e2ab2864b24ab8cd6911cd33083f8dc9e7cef4d6fb234eeb60"
+    },
+    "CY": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "bb53056043333be04f8a79928fb25552b8a0f48d25e1f13e16fc66d15cbbc436"
+    },
+    "LV": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "a903ab3fb36ed849bd99f8a8290bd3f192b83c0864fadc0a810ad9557aed0e6b"
+    },
+    "IM": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "4b998ce409e5a09ff1d573790d44cc2625c54181e96256c90f9ae51acacd068a"
+    },
+    "BA": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "219c2f8964aee4347c9187f8fd5a449b760189787444b9c84570f1d4b82b1e41"
+    },
+    "IN": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "8991dfff9cc2c03723f3d9f1e5594e52f2626a331c8fbdbb7558338a77c6ff80"
+    },
+    "MY": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "0d4febfb2900b2fc37d0ff9f681d8599d106ad0052ee64ecade17e6be5a31e88"
+    },
+    "PH": {
+      "date": "2026-12-13",
+      "recheck": "2027-01-12",
+      "digest": "62bbb3d26ec554847238203bc52fb880504939ee2e95f79ff9fcc0d77ba68e5e"
     }
   }
 }

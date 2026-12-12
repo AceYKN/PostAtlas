@@ -746,5 +746,209 @@
       "minor": 13000,
       "reference": "https://slpost.gov.lk/wp-content/uploads/2015/04/ForeignPostageRatesi.pdf#page=1"
     }
+  },
+  "RS": {
+    "currency": "RSD",
+    "domestic": {
+      "to": "RS",
+      "service": "plain",
+      "grams": 100,
+      "minor": 7400,
+      "reference": "https://www.posta.rs/DocumentViewer.aspx?Dokument=stanovnistvo-pismonosne-srbija-pismo-01-01-2026-lat.pdf&IdDokument=1002735#page=1"
+    },
+    "international": {
+      "to": "CN",
+      "service": "registered",
+      "grams": 100,
+      "minor": 69000,
+      "reference": "https://posta.rs/DocumentViewer.aspx?Dokument=private-customers-letterpost-services-international-traffic-letters-01-01-2026-eng.pdf&IdDokument=2830#page=1"
+    }
+  },
+  "AL": {
+    "currency": "ALL",
+    "domestic": {
+      "to": "AL",
+      "service": "plain",
+      "grams": 20,
+      "minor": 7000,
+      "reference": "https://www.postashqiptare.al/media/69f9a043c9205.pdf#page=1"
+    },
+    "international": {
+      "to": "CN",
+      "service": "air",
+      "grams": 50,
+      "minor": 19000,
+      "reference": "https://www.postashqiptare.al/media/6a3a76428c9f0.pdf#page=1"
+    }
+  },
+  "SM": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "SM",
+      "service": "registered",
+      "grams": 250,
+      "minor": 355,
+      "reference": "https://www.poste.sm/lettere/posta-raccomandata/"
+    },
+    "international": {
+      "to": "IT",
+      "service": "plain",
+      "grams": 50,
+      "minor": 290,
+      "reference": "https://www.poste.sm/lettere/posta-ordinaria/"
+    }
+  },
+  "FO": {
+    "currency": "DKK",
+    "domestic": {
+      "to": "FO",
+      "service": "plain",
+      "grams": 250,
+      "minor": 3700,
+      "reference": "https://www.posta.fo/fo/business/help-information/news/prisbroytingar-fra-1-januar-2026"
+    },
+    "international": {
+      "to": "CN",
+      "service": "plain",
+      "grams": 100,
+      "minor": 3700,
+      "reference": "https://www.posta.fo/fo/business/help-information/news/prisbroytingar-fra-1-januar-2026"
+    }
+  },
+  "DK": {
+    "currency": "DKK",
+    "domestic": {
+      "to": "DK",
+      "service": "plain",
+      "grams": 100,
+      "minor": 2300,
+      "reference": "https://dao.as/brev/"
+    },
+    "international": {
+      "to": "CN",
+      "service": "plain",
+      "grams": 100,
+      "minor": 4600,
+      "reference": "https://dao.as/brev/"
+    }
+  },
+  "CY": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "CY",
+      "service": "first",
+      "grams": 50,
+      "minor": 43,
+      "reference": "https://www.cypruspost.post/uploads/e9aedec77a.pdf#page=5"
+    },
+    "international": {
+      "to": "CN",
+      "service": "second",
+      "grams": 20,
+      "minor": 70,
+      "reference": "https://www.cypruspost.post/uploads/e9aedec77a.pdf#page=14"
+    }
+  },
+  "LV": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "LV",
+      "service": "plain",
+      "grams": 20,
+      "minor": 235,
+      "reference": "https://likumi.lv/ta/id/364692-par-valsts-akciju-sabiedribas-latvijas-pasts-universala-pasta-pakalpojuma-tarifiem"
+    },
+    "international": {
+      "to": "CN",
+      "service": "registered",
+      "grams": 20,
+      "minor": 734,
+      "reference": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=19"
+    }
+  },
+  "IM": {
+    "currency": "GBP",
+    "domestic": {
+      "to": "IM",
+      "service": "plain",
+      "grams": 100,
+      "minor": 93,
+      "reference": "https://www.iompost.com/personal/sending-mail-in-the-isle-of-man"
+    },
+    "international": {
+      "to": "CN",
+      "service": "tracked",
+      "grams": 100,
+      "minor": 966,
+      "reference": "https://www.iompost.com/personal/sending-international-mail-from-the-isle-of-man"
+    }
+  },
+  "BA": {
+    "currency": "BAM",
+    "domestic": {
+      "to": "BA",
+      "service": "registered",
+      "grams": 50,
+      "minor": 380,
+      "reference": "https://www.post.ba/static/cjenik/Zbirni_cjenik_1.2.2026.pdf#page=1"
+    },
+    "international": {
+      "to": "HR",
+      "service": "plain",
+      "grams": 20,
+      "minor": 200,
+      "reference": "https://www.post.ba/static/cjenik/Zbirni_cjenik_1.2.2026.pdf#page=5"
+    }
+  },
+  "IN": {
+    "currency": "INR",
+    "domestic": {
+      "to": "IN",
+      "service": "plain",
+      "grams": 20,
+      "minor": 500,
+      "reference": "https://www.indiapost.gov.in/mailproducts/domesticservices/domestictariff"
+    },
+    "international": {
+      "to": "CN",
+      "service": "air",
+      "grams": 20,
+      "minor": 2900,
+      "reference": "https://www.indiapost.gov.in/documents/documents/actsandpolicies/PORegulationAct2024.pdf#page=184"
+    }
+  },
+  "MY": {
+    "currency": "MYR",
+    "domestic": {
+      "to": "MY",
+      "service": "plain",
+      "grams": 20,
+      "minor": 60,
+      "reference": "https://www.pos.com.my/send/mail/domestic/standard-mail"
+    },
+    "international": {
+      "to": "CN",
+      "service": "air",
+      "grams": 20,
+      "minor": 646,
+      "reference": "https://www.pos.com.my/send/mail/international/air-mail"
+    }
+  },
+  "PH": {
+    "currency": "PHP",
+    "domestic": {
+      "to": "PH",
+      "service": "plain",
+      "grams": 20,
+      "minor": 1600,
+      "reference": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=4"
+    },
+    "international": {
+      "to": "CN",
+      "service": "plain",
+      "grams": 20,
+      "minor": 4900,
+      "reference": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24"
+    }
   }
 }

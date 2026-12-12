@@ -1,0 +1,716 @@
+{
+  "baseline": {
+    "main": "0f2200c92b8b678d20fe2baf17c08f6a9f05ed8b",
+    "tree": "7cdc610bf36da0810e08e63d0b61ef4802766a07",
+    "existingISOOrigins": 32,
+    "existingUNMembers": 27
+  },
+  "checked": "2026-12-13",
+  "pricingScope": "Private single-piece counter retail, documents only. Positive integer minor units; date in posting origin. An air, SAL or surface null means no verified separate quote; neither Priority nor Economy asserts a transport mode. Unverified routes and services omitted; no acceptance confirmation. The safe last date of Dec 31 is a deliberate review ceiling, not a universal operator expiry.",
+  "origins": {
+    "RS": {
+      "sources": {
+        "RSd": {
+          "url": "https://www.posta.rs/DocumentViewer.aspx?Dokument=stanovnistvo-pismonosne-srbija-pismo-01-01-2026-lat.pdf&IdDokument=1002735",
+          "retrieval": "operator-via-search"
+        },
+        "RSdc": {
+          "url": "https://www.posta.rs/DocumentViewer.aspx?Dokument=stanovnistvo-pismonosne-srbija-dopisnica-01-01-2026-lat.pdf&IdDokument=1002761",
+          "retrieval": "operator-via-search"
+        },
+        "RS": {
+          "url": "https://posta.rs/DocumentViewer.aspx?Dokument=private-customers-letterpost-services-international-traffic-letters-01-01-2026-eng.pdf&IdDokument=2830",
+          "retrieval": "operator-via-search"
+        },
+        "RSc": {
+          "url": "https://posta.rs/DocumentViewer.aspx?Dokument=private-customers-letterpost-services-international-traffic-postcard-01-01-2026-eng.pdf&IdDokument=2810",
+          "retrieval": "operator-via-search"
+        }
+      },
+      "scope": "Citizen letter and Dopisnica/postcard schedules dated January 1 2026. International flat table, cards ≤20 g; retail domestic service only, no business or bulk prices.",
+      "tax": "VAT exempt, Article 25 (2) (6), tables of Pošta Srbije",
+      "exceptions": "Separate published postcard and ordinary letter prices. All-in international registered letters; at 100 g the supplement is not RSD 350. No declared value.",
+      "transport": {
+        "air": null,
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GB",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK",
+          "CN",
+          "HK",
+          "IN",
+          "ID",
+          "JP",
+          "KR",
+          "MY",
+          "PH",
+          "SG",
+          "TH",
+          "TW",
+          "VN",
+          "AR",
+          "AU",
+          "BR",
+          "CA",
+          "MX",
+          "NZ",
+          "US",
+          "ZA",
+          "AL",
+          "BA",
+          "ME",
+          "MK",
+          "MD"
+        ]
+      },
+      "serviceCoverage": [
+        "plain",
+        "priority",
+        "registered"
+      ]
+    },
+    "AL": {
+      "sources": {
+        "ALeff": {
+          "url": "https://www.postashqiptare.al/d/539/mbi-rishikimin-e-tarifave-t-shrbimeve-postare",
+          "retrieval": "operator-via-search"
+        },
+        "AL": {
+          "url": "https://www.postashqiptare.al/media/69f9a043c9205.pdf",
+          "retrieval": "operator-via-search"
+        },
+        "ALx": {
+          "url": "https://www.postashqiptare.al/media/6a3a76428c9f0.pdf",
+          "retrieval": "operator-via-search"
+        },
+        "ALcol": {
+          "url": "https://www.postashqiptare.al/media/695d1a0209b75.pdf",
+          "retrieval": "operator-via-search"
+        }
+      },
+      "scope": "Revised rates notice May 4, currently linked tariff sheets. International p.1 air: Europe; Asia/Africa; Americas/Australia; named neighbours GR ME MK (also Kosovo, no ISO field). p.2 +180 ALL registration, not the small-packet tracked rate. Domestic card 40 ALL.",
+      "tax": "Retail prices as published, no separate VAT stated.",
+      "exceptions": "ALcol is earlier edition corroborating column order only. Air registered letters and ordinary surface separately. Surface service is restricted to North Macedonia and Kosovo by p.4; surface registration is not shown next to the air registration.",
+      "transport": {
+        "air": {
+          "source": "https://www.postashqiptare.al/media/6a3a76428c9f0.pdf#page=1",
+          "service": "air"
+        },
+        "SAL": null,
+        "surface": {
+          "source": "https://www.postashqiptare.al/media/6a3a76428c9f0.pdf#page=4",
+          "to": [
+            "MK"
+          ],
+          "service": "sea",
+          "description": "Overland; not an actual sea route. Kosovo also named but not present in ISO directory."
+        }
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GB",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK",
+          "BA",
+          "MD",
+          "RS",
+          "SM"
+        ],
+        "2": [
+          "CN",
+          "HK",
+          "IN",
+          "ID",
+          "JP",
+          "KR",
+          "MY",
+          "PH",
+          "SG",
+          "TH",
+          "TW",
+          "VN",
+          "MA",
+          "KE",
+          "ZA"
+        ],
+        "3": [
+          "AR",
+          "AU",
+          "BR",
+          "CA",
+          "MX",
+          "US"
+        ],
+        "4": [
+          "GR",
+          "ME"
+        ],
+        "5": [
+          "MK"
+        ]
+      },
+      "serviceCoverage": [
+        "air",
+        "plain",
+        "registered",
+        "sea"
+      ]
+    },
+    "SM": {
+      "sources": {
+        "SM": {
+          "url": "https://www.poste.sm/lettere/posta-ordinaria/",
+          "retrieval": "operator-via-search"
+        },
+        "SMr": {
+          "url": "https://www.poste.sm/lettere/posta-raccomandata/",
+          "retrieval": "operator-via-search"
+        }
+      },
+      "scope": "Current operator pages for local mail and the explicitly listed external Italy column. Ordinary mail includes postcards. Local standard rectangular mail only; to Italy ordinary letters use the small normalized format.",
+      "tax": "Published retail prices; VAT status not shown",
+      "exceptions": "No transposition of parcel or Italian zones onto San Marino letters. International registered documents only, no receipt requested. Non-standard items can move up a weight tier. Valid from observation; the law cited for domestic service is March 31 2025 no. 49.",
+      "transport": {
+        "air": null,
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "IT"
+        ]
+      },
+      "serviceCoverage": [
+        "plain",
+        "registered"
+      ]
+    },
+    "FO": {
+      "sources": {
+        "FO": {
+          "url": "https://www.posta.fo/fo/business/help-information/news/prisbroytingar-fra-1-januar-2026",
+          "retrieval": "operator-via-search"
+        }
+      },
+      "scope": "Faroe Islands, separate tariff territory, NOT another sovereign state. January 1 2026 notice: Brøv and Brøv til útheimin columns, letters through 250 g only.",
+      "tax": "Published tariff, no separate VAT specified for letters",
+      "exceptions": "Do not read the adjacent Brævpakkar rates as heavier letter bands or infer separate postcards. DK/GL not extrapolated.",
+      "transport": {
+        "air": null,
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CZ",
+          "DE",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GB",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK",
+          "CN",
+          "HK",
+          "IN",
+          "ID",
+          "JP",
+          "KR",
+          "MY",
+          "PH",
+          "SG",
+          "TH",
+          "TW",
+          "VN",
+          "AR",
+          "AU",
+          "BR",
+          "CA",
+          "MX",
+          "NZ",
+          "US",
+          "ZA"
+        ]
+      },
+      "serviceCoverage": [
+        "plain"
+      ]
+    },
+    "DK": {
+      "sources": {
+        "DK": {
+          "url": "https://dao.as/privat-breve/",
+          "retrieval": "operator-via-search"
+        },
+        "DKlit": {
+          "url": "https://dao.as/brev/",
+          "retrieval": "operator-via-search"
+        },
+        "DKlet": {
+          "url": "https://dao.as/saadan-sender-du-breve/",
+          "retrieval": "operator-via-search"
+        }
+      },
+      "scope": "dao private ordinary and PLUS letter products, first tier 0–100 g. Current live private page explicitly includes postcards in domestic and worldwide letters. Use a dao code or dao brevmærke, post into the red dao box at a daoSHOP, no pickup.",
+      "tax": "Private customer quoted retail price",
+      "exceptions": "Only first band supported: undated private page starting prices agree with 100 g row of table headed 2025. Neither higher tiers nor domestic registration inferred; no international registration claimed. Not PostNord stamps.",
+      "transport": {
+        "air": null,
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CZ",
+          "DE",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GB",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK",
+          "CN",
+          "HK",
+          "IN",
+          "ID",
+          "JP",
+          "KR",
+          "MY",
+          "PH",
+          "SG",
+          "TH",
+          "TW",
+          "VN",
+          "AR",
+          "AU",
+          "BR",
+          "CA",
+          "MX",
+          "NZ",
+          "US",
+          "ZA"
+        ]
+      },
+      "serviceCoverage": [
+        "plain",
+        "priority"
+      ]
+    },
+    "CY": {
+      "sources": {
+        "CYl": {
+          "url": "https://www.cypruspost.post/en/epistoliko-taxidromeio-genika",
+          "retrieval": "operator-download",
+          "sha256": "b441b6723ec4d6e89fd14c5e49eb6036e540a27618e85deac6171fc4f2e06f60",
+          "bytes": 26768
+        },
+        "CY": {
+          "url": "https://www.cypruspost.post/uploads/e9aedec77a.pdf",
+          "retrieval": "operator-download",
+          "sha256": "1d796bbac8e82485a9d9e30c165bd281c21a00fc816a3a1cf4295e057d36cc75",
+          "bytes": 1634946
+        },
+        "CYref": {
+          "url": "https://www.cypruspost.post/en/product/%CF%80%CF%81%CE%BF%CF%83%CF%86%CF%85%CE%B3%CF%8C%CF%83%CE%B7%CE%BC%CE%BF-2026",
+          "retrieval": "operator-via-search"
+        }
+      },
+      "scope": "Current linked letter price book (revision June 19 2018), Tables 1, 3, 6, 7, 8, 11. Small P only. Each total ALREADY includes ONE required separate €0.02 refugee stamp. Cards: 90 × 140 to 120 × 235 mm, long side ≥ √2 times short side, overseas ≤20 g.",
+      "tax": "Posted letter charge plus the separate statutory 2c refugee stamp once",
+      "exceptions": "International zone 1 and 2 explicit destinations from Table 11. GB post-Brexit not assumed. First-priority registration +188c at post office, including eligible open postcards. Valid from observation; neither priority level proves a transport mode.",
+      "transport": {
+        "air": null,
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK",
+          "AD",
+          "MC",
+          "MT",
+          "SM",
+          "VA"
+        ],
+        "2": [
+          "CN",
+          "HK",
+          "IN",
+          "ID",
+          "JP",
+          "KR",
+          "MY",
+          "PH",
+          "SG",
+          "TH",
+          "TW",
+          "VN",
+          "AR",
+          "AU",
+          "BR",
+          "CA",
+          "MX",
+          "NZ",
+          "ZA",
+          "AL",
+          "BA",
+          "CL",
+          "GE",
+          "MD",
+          "ME",
+          "MK",
+          "MO",
+          "RS"
+        ]
+      },
+      "serviceCoverage": [
+        "first",
+        "registered",
+        "second"
+      ]
+    },
+    "LV": {
+      "sources": {
+        "LVd": {
+          "url": "https://pasts.lv/media/2607/download/PASTS_IEK_TARIFI_UPP_EN.pdf?v=1",
+          "retrieval": "operator-via-search"
+        },
+        "LVx": {
+          "url": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10",
+          "retrieval": "operator-via-search"
+        },
+        "LVl": {
+          "url": "https://pasts.lv/en/useful/shipping-costs",
+          "retrieval": "operator-via-search"
+        },
+        "LVlaw": {
+          "url": "https://likumi.lv/ta/id/364692-par-valsts-akciju-sabiedribas-latvijas-pasts-universala-pasta-pakalpojuma-tarifiem",
+          "retrieval": "operator-via-search"
+        },
+        "LVchange": {
+          "url": "https://www.sprk.gov.lv/lv/jaunums/sprk-apstiprinajusi-jaunus-latvijas-pasts-universala-pasta-pakalpojuma-tarifus",
+          "retrieval": "operator-via-search"
+        }
+      },
+      "scope": "First five columns only (letter correspondence with documents). National regulator decision No.117 clause 3.1.1 (atklātnes) defines postcards within ordinary correspondence; 20 g upper bound inclusive. Domestic and country-specific rows for 2026 only.",
+      "tax": "Posted totals include VAT on the tracking fee (domestic +140c, international +254c); ordinary and registered UPP as listed",
+      "exceptions": "No Mans Pasts online discount. Tracking is not registration. Excludes goods, insured letters, online discount and parcel customs charges for US. New rates from January 1 2027.",
+      "transport": {
+        "air": null,
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "CN"
+        ],
+        "2": [
+          "JP"
+        ],
+        "3": [
+          "HK"
+        ],
+        "4": [
+          "CA"
+        ],
+        "5": [
+          "US"
+        ],
+        "6": [
+          "LT"
+        ],
+        "7": [
+          "EE"
+        ],
+        "8": [
+          "PL"
+        ],
+        "9": [
+          "FR"
+        ],
+        "10": [
+          "DE"
+        ]
+      },
+      "serviceCoverage": [
+        "plain",
+        "registered",
+        "tracked"
+      ]
+    },
+    "IM": {
+      "sources": {
+        "IMd": {
+          "url": "https://www.iompost.com/personal/sending-mail-in-the-isle-of-man",
+          "retrieval": "operator-via-search"
+        },
+        "IMi": {
+          "url": "https://www.iompost.com/personal/sending-international-mail-from-the-isle-of-man",
+          "retrieval": "operator-via-search"
+        },
+        "IMl": {
+          "url": "https://www.iompost.com/our-news/press-releases/isle-of-man-post-office-announces-tariff-changes-effective-january-2026/",
+          "retrieval": "operator-download",
+          "sha256": "a37c40746ce692e4dd70c0afbeaf33c5bd0d6c6ed045e96190550ab23d183fa9",
+          "bytes": 303627
+        }
+      },
+      "scope": "Isle of Man is a separate tariff territory, NOT another sovereign state. Current standard documents and correspondence up to 100g; international Sending Documents section, all destinations, not Sending Goods.",
+      "tax": "Current published retail rates",
+      "exceptions": "August 23 edition. No goods-only Tracked service; for documents this is specifically Tracked & Signed. UK, Channel Islands and separate postcard rates omitted.",
+      "transport": {
+        "air": null,
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "destinations": {
+        "1": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IS",
+          "IT",
+          "LI",
+          "LT",
+          "LU",
+          "LV",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK",
+          "CN",
+          "HK",
+          "IN",
+          "ID",
+          "JP",
+          "KR",
+          "MY",
+          "PH",
+          "SG",
+          "TH",
+          "TW",
+          "VN",
+          "AR",
+          "AU",
+          "BR",
+          "CA",
+          "MX",
+          "NZ",
+          "US",
+          "ZA"
+        ]
+      },
+      "serviceCoverage": [
+        "plain",
+        "tracked"
+      ]
+    },
+    "BA": {
+      "sources": {
+        "BA": {
+          "url": "https://www.post.ba/static/cjenik/Zbirni_cjenik_1.2.2026.pdf",
+          "retrieval": "operator-via-search"
+        },
+        "BAi": {
+          "url": "https://www.post.ba/media/files/Pismovne%20usluge_me%C4%91unarodni%20promet%20%286%29.pdf",
+          "retrieval": "operator-via-search"
+        }
+      },
+      "scope": "Operator-specific: HP Mostar only, not BH Pošta or Pošte Srpske. Consolidated tariff February 1 2026, pp.1,5,6. Domestic standard and nonstandard have same first price. International ordinary mail to the two named exceptions Croatia and Montenegro only.",
+      "tax": "Retail prices in KM; VAT status unspecified",
+      "exceptions": "Do not quote international registered base rates as totals: mandatory air surcharge on every registered item. Other SAL assignments omitted. No international route beyond HR/ME.",
+      "transport": {
+        "air": null,
+        "SAL": null,
+        "surface": null
+      },
+      "availability": "tariff-only; no live acceptance claim",
+      "releaseThrough": "2026-12-31",
+      "supplementSchedule": {
+        "source": "https://www.post.ba/static/cjenik/Zbirni_cjenik_1.2.2026.pdf#page=6",
+        "minorPer20g": {
+          "air": [
+            25,
+            45,
+            50
+          ],
+          "SAL": [
+            15,
+            25,
+            30
+          ]
+        },
+        "status": "not priced: zones and applicability for all services unverified"
+      },
+      "destinations": {
+        "1": [
+          "HR",
+          "ME"
+        ]
+      },
+      "serviceCoverage": [
+        "plain",
+        "registered"
+      ]
+    }
+  }
+}

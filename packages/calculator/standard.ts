@@ -97,10 +97,14 @@ export function standardQuote(
       band = [Math.min(band[0], units * 10), band[1] + units * rule.airPer10]
     }
     const extra = rule.extra ?? 0
-    const service = card && rule.service === 'localLetter' ? 'plain' : rule.service
+    const service = card
+      ? (rule.cardService ?? (rule.service === 'localLetter' ? 'plain' : rule.service))
+      : rule.service
+    // The card's limit is a disclosure, not the hidden letter weight.
+    const cardLimit = card && rule.cardMaxGrams ? '≤ ' + rule.cardMaxGrams + ' g' : ''
     rows.push({
       service,
-      original: card ? '' : rule.name,
+      original: card ? cardLimit : rule.name,
       price: (card ? rule.card! : band![1]) + extra,
       extra,
       method: rule.method,
@@ -111,9 +115,12 @@ export function standardQuote(
             ? 'depends'
             : 'none',
       extraSource: rule.extraSource,
-      source: rule.source ?? (book.code === to ? book.domestic : book.international),
+      source:
+        (card ? rule.cardSource : undefined) ??
+        rule.source ??
+        (book.code === to ? book.domestic : book.international),
       limit: card ? null : band![0],
-      format: card ? '' : (rule.format ?? ''),
+      format: card ? [rule.cardFormat, cardLimit].filter(Boolean).join(' · ') : (rule.format ?? ''),
     })
   }
   if (!rows.length) return { rows, error: rules.length ? 'outside' : 'unpriced' }

@@ -360,3 +360,37 @@ it('quotes Asian operator exceptions and excludes unverified surface options', (
   expect(rows('LK', 'CA', 'letter', 20).some((r) => r.service === 'sea')).toBe(false)
   expect(rows('LK', 'MV', 'letter', 20).some((r) => r.service === 'sea')).toBe(false)
 })
+
+it('uses the separate Pos Malaysia postcard tariff, independent of letter weight and mode', () => {
+  for (const [to, scope, price, max] of [
+    ['MY', 'domestic', 30, 20],
+    ['SG', 'international', 90, 50],
+    ['CN', 'international', 90, 50],
+    ['GB', 'international', 90, 50],
+  ] as const) {
+    const rows = quote('MY', to, 'card', 170, snapshot).rows
+    expect(rows).toHaveLength(1)
+    expect(rows[0]).toMatchObject({
+      service: 'plain',
+      price,
+      limit: null,
+      original: '≤ ' + max + ' g',
+      source: 'https://www.pos.com.my/send/mail/' + scope + '/postcards',
+    })
+    expect(rows[0].format).toContain('≤ ' + max + ' g')
+  }
+  const letters = (to: string, grams: number) => quote('MY', to, 'letter', grams, snapshot).rows
+  expect(letters('MY', 20).map((r) => r.price)).toEqual([60, 240])
+  expect(letters('MY', 21).map((r) => r.price)).toEqual([70, 250])
+  expect(letters('CN', 20).map((r) => [r.service, r.price])).toEqual([
+    ['sea', 470],
+    ['air', 646],
+  ])
+  expect(letters('SG', 21).find((r) => r.service === 'air')?.price).toBe(666)
+  expect(letters('CN', 21).find((r) => r.service === 'air')?.price).toBe(884)
+  expect(letters('GB', 21).find((r) => r.service === 'air')?.price).toBe(1088)
+  expect(letters('CN', 151).map((r) => r.service)).toEqual(['sea'])
+  expect(letters('CN', 20).find((r) => r.service === 'air')?.source).toBe(
+    'https://www.pos.com.my/send/mail/international/air-mail',
+  )
+})

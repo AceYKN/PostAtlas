@@ -107,12 +107,22 @@ export const rateBook = base
               ),
             airPer10: money.optional(),
             card: money.optional(),
+            cardSource: website.optional(),
+            cardService: z.enum(['plain', 'air', 'sea']).optional(),
+            cardMaxGrams: z.number().positive().optional(),
+            cardFormat: z.string().min(1).optional(),
             source: website.optional(),
             extraSource: website.optional(),
             extra: money.optional(),
             step: z.tuple([money, money, money]).optional(),
           })
-          .strict(),
+          .strict()
+          .refine(
+            (r) =>
+              r.card !== undefined ||
+              (!r.cardSource && !r.cardService && !r.cardMaxGrams && !r.cardFormat),
+            'Postcard details require a postcard price',
+          ),
       )
       .min(2),
   })

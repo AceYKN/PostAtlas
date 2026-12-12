@@ -82,3 +82,8 @@ The expanded ordinary letter lists include 192 destinations matched against the 
 
 - [European evidence](../../docs/tariff-evidence/europe-2026-12-13.json): PL, HU, RO, ME, HR, LI, MC, LT, MD. No international postcard inference for LI or MC.
 - [Asian evidence](../../docs/tariff-evidence/asia-2026-12-13.json): BT, PK and LK. Sri Lanka surface zones are limited to the separately documented dispatch and omit known suspensions; SAL is not inferred from parcel service.
+
+## Additional operator tariffs · batch 2
+
+- [European source and exception notes](../../docs/tariff-evidence/europe-extra-2026-12-13.json): RS, AL, SM, DK, CY, LV, BA, FO and IM; country coverage does not count FO or IM as states.
+- [Asian source and exception notes](../../docs/tariff-evidence/asia-extra-2026-12-13.json): IN, MY and PH. MY postcard prices use a separately published catalogue without a stated transport. PH national intra-province and inter-air are shown separately.

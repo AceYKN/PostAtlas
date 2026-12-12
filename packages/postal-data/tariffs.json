@@ -8897,5 +8897,7511 @@
       }
     ],
     "validFrom": "2026-02-09"
+  },
+  "RS": {
+    "code": "RS",
+    "operator": "Pošta Srbije",
+    "currency": "RSD",
+    "zone": "Europe/Belgrade",
+    "checked": "2026-12-13",
+    "validFrom": "2026-01-01",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.posta.rs/DocumentViewer.aspx?Dokument=stanovnistvo-pismonosne-srbija-pismo-01-01-2026-lat.pdf&IdDokument=1002735#page=1",
+    "international": "https://posta.rs/DocumentViewer.aspx?Dokument=private-customers-letterpost-services-international-traffic-letters-01-01-2026-eng.pdf&IdDokument=2830#page=1",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Pismo",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            6700
+          ],
+          [
+            50,
+            7200
+          ],
+          [
+            100,
+            7400
+          ],
+          [
+            250,
+            8700
+          ],
+          [
+            500,
+            11900
+          ],
+          [
+            1000,
+            17400
+          ],
+          [
+            2000,
+            23000
+          ]
+        ],
+        "card": 5500
+      },
+      {
+        "to": "domestic",
+        "name": "Prioritetno pismo",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            8000
+          ],
+          [
+            50,
+            10000
+          ],
+          [
+            100,
+            11000
+          ],
+          [
+            250,
+            12500
+          ],
+          [
+            500,
+            16500
+          ],
+          [
+            1000,
+            23000
+          ],
+          [
+            2000,
+            30000
+          ]
+        ]
+      },
+      {
+        "to": "domestic",
+        "name": "Preporučeno pismo",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            20000
+          ],
+          [
+            50,
+            20000
+          ],
+          [
+            100,
+            20000
+          ],
+          [
+            250,
+            20700
+          ],
+          [
+            500,
+            23900
+          ],
+          [
+            1000,
+            29400
+          ],
+          [
+            2000,
+            35000
+          ]
+        ]
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA AL BA ME MK MD",
+        "name": "Pismo",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            16000
+          ],
+          [
+            50,
+            20000
+          ],
+          [
+            100,
+            33600
+          ],
+          [
+            250,
+            65000
+          ],
+          [
+            500,
+            120000
+          ],
+          [
+            1000,
+            240000
+          ],
+          [
+            2000,
+            450000
+          ]
+        ],
+        "card": 14000
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA AL BA ME MK MD",
+        "name": "Preporučeno pismo",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            51000
+          ],
+          [
+            50,
+            55000
+          ],
+          [
+            100,
+            69000
+          ],
+          [
+            250,
+            100000
+          ],
+          [
+            500,
+            155000
+          ],
+          [
+            1000,
+            275000
+          ],
+          [
+            2000,
+            485000
+          ]
+        ]
+      }
+    ]
+  },
+  "AL": {
+    "code": "AL",
+    "operator": "Posta Shqiptare",
+    "currency": "ALL",
+    "zone": "Europe/Tirane",
+    "checked": "2026-12-13",
+    "validFrom": "2026-05-04",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.postashqiptare.al/media/69f9a043c9205.pdf#page=1",
+    "international": "https://www.postashqiptare.al/media/6a3a76428c9f0.pdf#page=1",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Letra të thjeshta",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            7000
+          ],
+          [
+            50,
+            9000
+          ],
+          [
+            100,
+            10000
+          ],
+          [
+            250,
+            11000
+          ],
+          [
+            500,
+            12000
+          ],
+          [
+            1000,
+            13000
+          ],
+          [
+            2000,
+            14000
+          ]
+        ],
+        "card": 4000
+      },
+      {
+        "to": "domestic",
+        "name": "Letra të porositura",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            13000
+          ],
+          [
+            50,
+            15000
+          ],
+          [
+            100,
+            16000
+          ],
+          [
+            250,
+            17000
+          ],
+          [
+            500,
+            18000
+          ],
+          [
+            1000,
+            19000
+          ],
+          [
+            2000,
+            20000
+          ]
+        ]
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK BA MD RS SM",
+        "name": "Letra · rrugë ajrore",
+        "service": "air",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            13000
+          ],
+          [
+            50,
+            14000
+          ],
+          [
+            100,
+            22000
+          ],
+          [
+            250,
+            40000
+          ],
+          [
+            500,
+            70000
+          ],
+          [
+            1000,
+            130000
+          ],
+          [
+            2000,
+            240000
+          ]
+        ],
+        "card": 9000
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GB HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK BA MD RS SM",
+        "name": "Letra të porositura · ajrore",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            13000
+          ],
+          [
+            50,
+            14000
+          ],
+          [
+            100,
+            22000
+          ],
+          [
+            250,
+            40000
+          ],
+          [
+            500,
+            70000
+          ],
+          [
+            1000,
+            130000
+          ],
+          [
+            2000,
+            240000
+          ]
+        ],
+        "extra": 18000,
+        "extraSource": "https://www.postashqiptare.al/media/6a3a76428c9f0.pdf#page=2"
+      },
+      {
+        "to": "CN HK IN ID JP KR MY PH SG TH TW VN MA KE ZA",
+        "name": "Letra · rrugë ajrore",
+        "service": "air",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            14000
+          ],
+          [
+            50,
+            19000
+          ],
+          [
+            100,
+            30000
+          ],
+          [
+            250,
+            58000
+          ],
+          [
+            500,
+            100000
+          ],
+          [
+            1000,
+            200000
+          ],
+          [
+            2000,
+            390000
+          ]
+        ],
+        "card": 10000
+      },
+      {
+        "to": "CN HK IN ID JP KR MY PH SG TH TW VN MA KE ZA",
+        "name": "Letra të porositura · ajrore",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            14000
+          ],
+          [
+            50,
+            19000
+          ],
+          [
+            100,
+            30000
+          ],
+          [
+            250,
+            58000
+          ],
+          [
+            500,
+            100000
+          ],
+          [
+            1000,
+            200000
+          ],
+          [
+            2000,
+            390000
+          ]
+        ],
+        "extra": 18000,
+        "extraSource": "https://www.postashqiptare.al/media/6a3a76428c9f0.pdf#page=2"
+      },
+      {
+        "to": "AR AU BR CA MX US",
+        "name": "Letra · rrugë ajrore",
+        "service": "air",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            15000
+          ],
+          [
+            50,
+            20000
+          ],
+          [
+            100,
+            28000
+          ],
+          [
+            250,
+            52000
+          ],
+          [
+            500,
+            110000
+          ],
+          [
+            1000,
+            230000
+          ],
+          [
+            2000,
+            390000
+          ]
+        ],
+        "card": 10000
+      },
+      {
+        "to": "AR AU BR CA MX US",
+        "name": "Letra të porositura · ajrore",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            15000
+          ],
+          [
+            50,
+            20000
+          ],
+          [
+            100,
+            28000
+          ],
+          [
+            250,
+            52000
+          ],
+          [
+            500,
+            110000
+          ],
+          [
+            1000,
+            230000
+          ],
+          [
+            2000,
+            390000
+          ]
+        ],
+        "extra": 18000,
+        "extraSource": "https://www.postashqiptare.al/media/6a3a76428c9f0.pdf#page=2"
+      },
+      {
+        "to": "GR ME",
+        "name": "Letra · rrugë ajrore",
+        "service": "air",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            9000
+          ],
+          [
+            50,
+            12000
+          ],
+          [
+            100,
+            18000
+          ],
+          [
+            250,
+            30000
+          ],
+          [
+            500,
+            50000
+          ],
+          [
+            1000,
+            100000
+          ],
+          [
+            2000,
+            200000
+          ]
+        ],
+        "card": 7000
+      },
+      {
+        "to": "GR ME",
+        "name": "Letra të porositura · ajrore",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            9000
+          ],
+          [
+            50,
+            12000
+          ],
+          [
+            100,
+            18000
+          ],
+          [
+            250,
+            30000
+          ],
+          [
+            500,
+            50000
+          ],
+          [
+            1000,
+            100000
+          ],
+          [
+            2000,
+            200000
+          ]
+        ],
+        "extra": 18000,
+        "extraSource": "https://www.postashqiptare.al/media/6a3a76428c9f0.pdf#page=2"
+      },
+      {
+        "to": "MK",
+        "name": "Letra · rrugë ajrore",
+        "service": "air",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            9000
+          ],
+          [
+            50,
+            12000
+          ],
+          [
+            100,
+            18000
+          ],
+          [
+            250,
+            30000
+          ],
+          [
+            500,
+            50000
+          ],
+          [
+            1000,
+            100000
+          ],
+          [
+            2000,
+            200000
+          ]
+        ],
+        "card": 7000
+      },
+      {
+        "to": "MK",
+        "name": "Letra të porositura · ajrore",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            9000
+          ],
+          [
+            50,
+            12000
+          ],
+          [
+            100,
+            18000
+          ],
+          [
+            250,
+            30000
+          ],
+          [
+            500,
+            50000
+          ],
+          [
+            1000,
+            100000
+          ],
+          [
+            2000,
+            200000
+          ]
+        ],
+        "extra": 18000,
+        "extraSource": "https://www.postashqiptare.al/media/6a3a76428c9f0.pdf#page=2"
+      },
+      {
+        "to": "MK",
+        "name": "Letra · rrugë tokësore",
+        "service": "sea",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            10000
+          ],
+          [
+            50,
+            14000
+          ],
+          [
+            100,
+            25000
+          ],
+          [
+            250,
+            40000
+          ],
+          [
+            500,
+            60000
+          ],
+          [
+            1000,
+            130000
+          ],
+          [
+            2000,
+            250000
+          ]
+        ],
+        "card": 6000,
+        "source": "https://www.postashqiptare.al/media/6a3a76428c9f0.pdf#page=3"
+      }
+    ]
+  },
+  "SM": {
+    "code": "SM",
+    "operator": "Poste San Marino",
+    "currency": "EUR",
+    "zone": "Europe/San_Marino",
+    "checked": "2026-12-13",
+    "validFrom": "2026-12-12",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.poste.sm/lettere/posta-ordinaria/",
+    "international": "https://www.poste.sm/lettere/posta-ordinaria/",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Posta ordinaria",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            95
+          ],
+          [
+            50,
+            145
+          ],
+          [
+            100,
+            185
+          ],
+          [
+            250,
+            225
+          ],
+          [
+            350,
+            245
+          ],
+          [
+            1000,
+            495
+          ],
+          [
+            2000,
+            795
+          ]
+        ],
+        "card": 95,
+        "format": "Standard · ≤353 × 250 × 50 mm"
+      },
+      {
+        "to": "domestic",
+        "name": "Raccomandata",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            225
+          ],
+          [
+            50,
+            275
+          ],
+          [
+            100,
+            315
+          ],
+          [
+            250,
+            355
+          ],
+          [
+            350,
+            375
+          ],
+          [
+            1000,
+            625
+          ],
+          [
+            2000,
+            925
+          ]
+        ],
+        "format": "Standard · ≤353 × 250 × 50 mm",
+        "source": "https://www.poste.sm/lettere/posta-raccomandata/"
+      },
+      {
+        "to": "IT",
+        "name": "Posta ordinaria",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            130
+          ],
+          [
+            50,
+            290
+          ]
+        ],
+        "card": 130,
+        "format": "Piccolo / normalizzato"
+      },
+      {
+        "to": "IT",
+        "name": "Raccomandata",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            600
+          ],
+          [
+            50,
+            775
+          ],
+          [
+            100,
+            835
+          ],
+          [
+            250,
+            900
+          ],
+          [
+            350,
+            1005
+          ],
+          [
+            1000,
+            1230
+          ],
+          [
+            2000,
+            1645
+          ]
+        ],
+        "source": "https://www.poste.sm/lettere/posta-raccomandata/"
+      }
+    ]
+  },
+  "FO": {
+    "code": "FO",
+    "operator": "Posta",
+    "currency": "DKK",
+    "zone": "Atlantic/Faroe",
+    "checked": "2026-12-13",
+    "validFrom": "2026-01-01",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.posta.fo/fo/business/help-information/news/prisbroytingar-fra-1-januar-2026",
+    "international": "https://www.posta.fo/fo/business/help-information/news/prisbroytingar-fra-1-januar-2026",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Brøv í Føroyum",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            100,
+            2700
+          ],
+          [
+            250,
+            3700
+          ]
+        ]
+      },
+      {
+        "to": "AT BE BG CH CZ DE EE ES FI FR GB GR HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA",
+        "name": "Brøv til útheimin",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            100,
+            3700
+          ],
+          [
+            250,
+            7400
+          ]
+        ]
+      }
+    ]
+  },
+  "DK": {
+    "code": "DK",
+    "operator": "dao",
+    "currency": "DKK",
+    "zone": "Europe/Copenhagen",
+    "checked": "2026-12-13",
+    "validFrom": "2026-12-12",
+    "expiry": "2026-12-31",
+    "domestic": "https://dao.as/privat-breve/",
+    "international": "https://dao.as/privat-breve/",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Almindeligt brev",
+        "service": "plain",
+        "method": "label",
+        "bands": [
+          [
+            100,
+            2300
+          ]
+        ],
+        "card": 2300,
+        "format": "dao · ≤10 mm"
+      },
+      {
+        "to": "domestic",
+        "name": "PLUS brev",
+        "service": "priority",
+        "method": "label",
+        "bands": [
+          [
+            100,
+            3600
+          ]
+        ],
+        "card": 3600,
+        "format": "dao · ≤10 mm"
+      },
+      {
+        "to": "AT BE BG CH CZ DE EE ES FI FR GB GR HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA",
+        "name": "Udlandsbrev",
+        "service": "plain",
+        "method": "label",
+        "bands": [
+          [
+            100,
+            4600
+          ]
+        ],
+        "card": 4600
+      }
+    ]
+  },
+  "CY": {
+    "code": "CY",
+    "operator": "Cyprus Post",
+    "currency": "EUR",
+    "zone": "Asia/Nicosia",
+    "checked": "2026-12-13",
+    "validFrom": "2026-12-12",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.cypruspost.post/uploads/e9aedec77a.pdf#page=5",
+    "international": "https://www.cypruspost.post/uploads/e9aedec77a.pdf#page=11",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "1st priority",
+        "service": "first",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            43
+          ]
+        ],
+        "card": 43,
+        "format": "P · 140 × 90 – 245 × 165 × 5 mm · incl. €0.02 refugee stamp"
+      },
+      {
+        "to": "domestic",
+        "name": "2nd priority",
+        "service": "second",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            36
+          ]
+        ],
+        "card": 36,
+        "format": "P · 140 × 90 – 245 × 165 × 5 mm · incl. €0.02 refugee stamp",
+        "source": "https://www.cypruspost.post/uploads/e9aedec77a.pdf#page=5"
+      },
+      {
+        "to": "domestic",
+        "name": "1st priority · registered",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            50,
+            43
+          ]
+        ],
+        "card": 43,
+        "format": "P · 140 × 90 – 245 × 165 × 5 mm · incl. €0.02 refugee stamp",
+        "extra": 188,
+        "extraSource": "https://www.cypruspost.post/uploads/e9aedec77a.pdf#page=9"
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GR HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK AD MC MT SM VA",
+        "name": "1st priority",
+        "service": "first",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            66
+          ],
+          [
+            50,
+            77
+          ]
+        ],
+        "card": 66,
+        "format": "P · 140 × 90 – 245 × 165 × 5 mm · incl. €0.02 refugee stamp"
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GR HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK AD MC MT SM VA",
+        "name": "2nd priority",
+        "service": "second",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            62
+          ],
+          [
+            50,
+            70
+          ]
+        ],
+        "card": 62,
+        "format": "P · 140 × 90 – 245 × 165 × 5 mm · incl. €0.02 refugee stamp",
+        "source": "https://www.cypruspost.post/uploads/e9aedec77a.pdf#page=14"
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GR HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK AD MC MT SM VA",
+        "name": "1st priority · registered",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            66
+          ],
+          [
+            50,
+            77
+          ]
+        ],
+        "card": 66,
+        "format": "P · 140 × 90 – 245 × 165 × 5 mm · incl. €0.02 refugee stamp",
+        "extra": 188,
+        "extraSource": "https://www.cypruspost.post/uploads/e9aedec77a.pdf#page=17"
+      },
+      {
+        "to": "CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ ZA AL BA CL GE MD ME MK MO RS",
+        "name": "1st priority",
+        "service": "first",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            77
+          ],
+          [
+            50,
+            87
+          ]
+        ],
+        "card": 77,
+        "format": "P · 140 × 90 – 245 × 165 × 5 mm · incl. €0.02 refugee stamp"
+      },
+      {
+        "to": "CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ ZA AL BA CL GE MD ME MK MO RS",
+        "name": "2nd priority",
+        "service": "second",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            70
+          ],
+          [
+            50,
+            84
+          ]
+        ],
+        "card": 70,
+        "format": "P · 140 × 90 – 245 × 165 × 5 mm · incl. €0.02 refugee stamp",
+        "source": "https://www.cypruspost.post/uploads/e9aedec77a.pdf#page=14"
+      },
+      {
+        "to": "CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ ZA AL BA CL GE MD ME MK MO RS",
+        "name": "1st priority · registered",
+        "service": "registered",
+        "method": "desk",
+        "bands": [
+          [
+            20,
+            77
+          ],
+          [
+            50,
+            87
+          ]
+        ],
+        "card": 77,
+        "format": "P · 140 × 90 – 245 × 165 × 5 mm · incl. €0.02 refugee stamp",
+        "extra": 188,
+        "extraSource": "https://www.cypruspost.post/uploads/e9aedec77a.pdf#page=17"
+      }
+    ]
+  },
+  "LV": {
+    "code": "LV",
+    "operator": "Latvijas Pasts",
+    "currency": "EUR",
+    "zone": "Europe/Riga",
+    "checked": "2026-12-13",
+    "validFrom": "2026-01-01",
+    "expiry": "2026-12-31",
+    "domestic": "https://pasts.lv/media/2607/download/PASTS_IEK_TARIFI_UPP_EN.pdf?v=1#page=1",
+    "international": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=19",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Vienkārša vēstule",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            235
+          ],
+          [
+            100,
+            260
+          ],
+          [
+            500,
+            420
+          ],
+          [
+            1000,
+            615
+          ],
+          [
+            2000,
+            765
+          ]
+        ],
+        "card": 235,
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2607/download/PASTS_IEK_TARIFI_UPP_EN.pdf?v=1#page=1"
+      },
+      {
+        "to": "domestic",
+        "name": "Izsekojama vēstule",
+        "service": "tracked",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            375
+          ],
+          [
+            100,
+            400
+          ],
+          [
+            500,
+            560
+          ],
+          [
+            1000,
+            755
+          ],
+          [
+            2000,
+            905
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2607/download/PASTS_IEK_TARIFI_UPP_EN.pdf?v=1#page=1"
+      },
+      {
+        "to": "domestic",
+        "name": "Ierakstīta vēstule",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            379
+          ],
+          [
+            100,
+            404
+          ],
+          [
+            500,
+            564
+          ],
+          [
+            1000,
+            759
+          ],
+          [
+            2000,
+            909
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2607/download/PASTS_IEK_TARIFI_UPP_EN.pdf?v=1#page=1"
+      },
+      {
+        "to": "CN",
+        "name": "Vienkārša vēstule",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            441
+          ],
+          [
+            100,
+            536
+          ],
+          [
+            500,
+            761
+          ],
+          [
+            1000,
+            1063
+          ],
+          [
+            2000,
+            1664
+          ]
+        ],
+        "card": 441,
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=19"
+      },
+      {
+        "to": "CN",
+        "name": "Izsekojama vēstule",
+        "service": "tracked",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            695
+          ],
+          [
+            100,
+            790
+          ],
+          [
+            500,
+            1015
+          ],
+          [
+            1000,
+            1317
+          ],
+          [
+            2000,
+            1918
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=19"
+      },
+      {
+        "to": "CN",
+        "name": "Ierakstīta vēstule",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            734
+          ],
+          [
+            100,
+            812
+          ],
+          [
+            500,
+            1076
+          ],
+          [
+            1000,
+            1256
+          ],
+          [
+            2000,
+            1700
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=19"
+      },
+      {
+        "to": "JP",
+        "name": "Vienkārša vēstule",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            441
+          ],
+          [
+            100,
+            536
+          ],
+          [
+            500,
+            761
+          ],
+          [
+            1000,
+            1063
+          ],
+          [
+            2000,
+            1664
+          ]
+        ],
+        "card": 441,
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=14"
+      },
+      {
+        "to": "JP",
+        "name": "Izsekojama vēstule",
+        "service": "tracked",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            695
+          ],
+          [
+            100,
+            790
+          ],
+          [
+            500,
+            1015
+          ],
+          [
+            1000,
+            1317
+          ],
+          [
+            2000,
+            1918
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=14"
+      },
+      {
+        "to": "JP",
+        "name": "Ierakstīta vēstule",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            734
+          ],
+          [
+            100,
+            812
+          ],
+          [
+            500,
+            1076
+          ],
+          [
+            1000,
+            1256
+          ],
+          [
+            2000,
+            1700
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=14"
+      },
+      {
+        "to": "HK",
+        "name": "Vienkārša vēstule",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            441
+          ],
+          [
+            100,
+            536
+          ],
+          [
+            500,
+            761
+          ],
+          [
+            1000,
+            1063
+          ],
+          [
+            2000,
+            1664
+          ]
+        ],
+        "card": 441,
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=13"
+      },
+      {
+        "to": "HK",
+        "name": "Izsekojama vēstule",
+        "service": "tracked",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            695
+          ],
+          [
+            100,
+            790
+          ],
+          [
+            500,
+            1015
+          ],
+          [
+            1000,
+            1317
+          ],
+          [
+            2000,
+            1918
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=13"
+      },
+      {
+        "to": "HK",
+        "name": "Ierakstīta vēstule",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            734
+          ],
+          [
+            100,
+            812
+          ],
+          [
+            500,
+            1076
+          ],
+          [
+            1000,
+            1256
+          ],
+          [
+            2000,
+            1700
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=13"
+      },
+      {
+        "to": "CA",
+        "name": "Vienkārša vēstule",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            441
+          ],
+          [
+            100,
+            536
+          ],
+          [
+            500,
+            761
+          ],
+          [
+            1000,
+            1063
+          ],
+          [
+            2000,
+            1664
+          ]
+        ],
+        "card": 441,
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=16"
+      },
+      {
+        "to": "CA",
+        "name": "Izsekojama vēstule",
+        "service": "tracked",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            695
+          ],
+          [
+            100,
+            790
+          ],
+          [
+            500,
+            1015
+          ],
+          [
+            1000,
+            1317
+          ],
+          [
+            2000,
+            1918
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=16"
+      },
+      {
+        "to": "CA",
+        "name": "Ierakstīta vēstule",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            734
+          ],
+          [
+            100,
+            812
+          ],
+          [
+            500,
+            1076
+          ],
+          [
+            1000,
+            1256
+          ],
+          [
+            2000,
+            1700
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=16"
+      },
+      {
+        "to": "US",
+        "name": "Vienkārša vēstule",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            441
+          ],
+          [
+            100,
+            536
+          ],
+          [
+            500,
+            761
+          ],
+          [
+            1000,
+            1063
+          ],
+          [
+            2000,
+            1664
+          ]
+        ],
+        "card": 441,
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=1"
+      },
+      {
+        "to": "US",
+        "name": "Izsekojama vēstule",
+        "service": "tracked",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            695
+          ],
+          [
+            100,
+            790
+          ],
+          [
+            500,
+            1015
+          ],
+          [
+            1000,
+            1317
+          ],
+          [
+            2000,
+            1918
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=1"
+      },
+      {
+        "to": "US",
+        "name": "Ierakstīta vēstule",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            734
+          ],
+          [
+            100,
+            812
+          ],
+          [
+            500,
+            1076
+          ],
+          [
+            1000,
+            1256
+          ],
+          [
+            2000,
+            1700
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=1"
+      },
+      {
+        "to": "LT",
+        "name": "Vienkārša vēstule",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            300
+          ],
+          [
+            100,
+            385
+          ],
+          [
+            500,
+            576
+          ],
+          [
+            1000,
+            811
+          ],
+          [
+            2000,
+            1182
+          ]
+        ],
+        "card": 300,
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=20"
+      },
+      {
+        "to": "LT",
+        "name": "Izsekojama vēstule",
+        "service": "tracked",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            554
+          ],
+          [
+            100,
+            639
+          ],
+          [
+            500,
+            830
+          ],
+          [
+            1000,
+            1065
+          ],
+          [
+            2000,
+            1436
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=20"
+      },
+      {
+        "to": "LT",
+        "name": "Ierakstīta vēstule",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            655
+          ],
+          [
+            100,
+            732
+          ],
+          [
+            500,
+            894
+          ],
+          [
+            1000,
+            1050
+          ],
+          [
+            2000,
+            1295
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=20"
+      },
+      {
+        "to": "EE",
+        "name": "Vienkārša vēstule",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            300
+          ],
+          [
+            100,
+            385
+          ],
+          [
+            500,
+            576
+          ],
+          [
+            1000,
+            811
+          ],
+          [
+            2000,
+            1182
+          ]
+        ],
+        "card": 300,
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=13"
+      },
+      {
+        "to": "EE",
+        "name": "Izsekojama vēstule",
+        "service": "tracked",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            554
+          ],
+          [
+            100,
+            639
+          ],
+          [
+            500,
+            830
+          ],
+          [
+            1000,
+            1065
+          ],
+          [
+            2000,
+            1436
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=13"
+      },
+      {
+        "to": "EE",
+        "name": "Ierakstīta vēstule",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            655
+          ],
+          [
+            100,
+            732
+          ],
+          [
+            500,
+            894
+          ],
+          [
+            1000,
+            1050
+          ],
+          [
+            2000,
+            1295
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=13"
+      },
+      {
+        "to": "PL",
+        "name": "Vienkārša vēstule",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            300
+          ],
+          [
+            100,
+            385
+          ],
+          [
+            500,
+            576
+          ],
+          [
+            1000,
+            811
+          ],
+          [
+            2000,
+            1182
+          ]
+        ],
+        "card": 300,
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=27"
+      },
+      {
+        "to": "PL",
+        "name": "Izsekojama vēstule",
+        "service": "tracked",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            554
+          ],
+          [
+            100,
+            639
+          ],
+          [
+            500,
+            830
+          ],
+          [
+            1000,
+            1065
+          ],
+          [
+            2000,
+            1436
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=27"
+      },
+      {
+        "to": "PL",
+        "name": "Ierakstīta vēstule",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            655
+          ],
+          [
+            100,
+            732
+          ],
+          [
+            500,
+            894
+          ],
+          [
+            1000,
+            1050
+          ],
+          [
+            2000,
+            1295
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=27"
+      },
+      {
+        "to": "FR",
+        "name": "Vienkārša vēstule",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            300
+          ],
+          [
+            100,
+            385
+          ],
+          [
+            500,
+            576
+          ],
+          [
+            1000,
+            811
+          ],
+          [
+            2000,
+            1182
+          ]
+        ],
+        "card": 300,
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=9"
+      },
+      {
+        "to": "FR",
+        "name": "Izsekojama vēstule",
+        "service": "tracked",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            554
+          ],
+          [
+            100,
+            639
+          ],
+          [
+            500,
+            830
+          ],
+          [
+            1000,
+            1065
+          ],
+          [
+            2000,
+            1436
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=9"
+      },
+      {
+        "to": "FR",
+        "name": "Ierakstīta vēstule",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            655
+          ],
+          [
+            100,
+            732
+          ],
+          [
+            500,
+            894
+          ],
+          [
+            1000,
+            1050
+          ],
+          [
+            2000,
+            1295
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=9"
+      },
+      {
+        "to": "DE",
+        "name": "Vienkārša vēstule",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            300
+          ],
+          [
+            100,
+            385
+          ],
+          [
+            500,
+            576
+          ],
+          [
+            1000,
+            811
+          ],
+          [
+            2000,
+            1182
+          ]
+        ],
+        "card": 300,
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=35"
+      },
+      {
+        "to": "DE",
+        "name": "Izsekojama vēstule",
+        "service": "tracked",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            554
+          ],
+          [
+            100,
+            639
+          ],
+          [
+            500,
+            830
+          ],
+          [
+            1000,
+            1065
+          ],
+          [
+            2000,
+            1436
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=35"
+      },
+      {
+        "to": "DE",
+        "name": "Ierakstīta vēstule",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            655
+          ],
+          [
+            100,
+            732
+          ],
+          [
+            500,
+            894
+          ],
+          [
+            1000,
+            1050
+          ],
+          [
+            2000,
+            1295
+          ]
+        ],
+        "format": "≥140 × 90 mm · L ≤600 mm · H ≤20 mm · L + W + H ≤900 mm",
+        "source": "https://pasts.lv/media/2606/download/PASTS_PARROB_TARIFI_UPP.pdf?v=10#page=35"
+      }
+    ]
+  },
+  "IM": {
+    "code": "IM",
+    "operator": "Isle of Man Post Office",
+    "currency": "GBP",
+    "zone": "Europe/Isle_of_Man",
+    "checked": "2026-12-13",
+    "validFrom": "2026-08-23",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.iompost.com/personal/sending-mail-in-the-isle-of-man",
+    "international": "https://www.iompost.com/personal/sending-international-mail-from-the-isle-of-man",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Standard Letter",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            100,
+            93
+          ]
+        ],
+        "format": "≤240 × 165 × 5 mm"
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GR HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA",
+        "name": "Standard Letter",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            100,
+            263
+          ]
+        ],
+        "format": "≤240 × 165 × 5 mm"
+      },
+      {
+        "to": "AT BE BG CH CZ DE DK EE ES FI FR GR HR HU IE IS IT LI LT LU LV NL NO PL PT RO SE SI SK CN HK IN ID JP KR MY PH SG TH TW VN AR AU BR CA MX NZ US ZA",
+        "name": "Tracked & Signed",
+        "service": "tracked",
+        "method": "branch",
+        "bands": [
+          [
+            100,
+            966
+          ]
+        ],
+        "format": "≤240 × 165 × 5 mm"
+      }
+    ]
+  },
+  "BA": {
+    "code": "BA",
+    "operator": "Hrvatska pošta Mostar",
+    "currency": "BAM",
+    "zone": "Europe/Sarajevo",
+    "checked": "2026-12-13",
+    "validFrom": "2026-02-01",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.post.ba/static/cjenik/Zbirni_cjenik_1.2.2026.pdf#page=1",
+    "international": "https://www.post.ba/media/files/Pismovne%20usluge_me%C4%91unarodni%20promet%20%286%29.pdf#page=1",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Obično pismo",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            120
+          ],
+          [
+            50,
+            140
+          ],
+          [
+            100,
+            160
+          ],
+          [
+            250,
+            180
+          ],
+          [
+            500,
+            230
+          ],
+          [
+            1000,
+            330
+          ],
+          [
+            2000,
+            430
+          ]
+        ],
+        "card": 120
+      },
+      {
+        "to": "domestic",
+        "name": "Preporuka",
+        "service": "registered",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            360
+          ],
+          [
+            50,
+            380
+          ],
+          [
+            100,
+            400
+          ],
+          [
+            250,
+            420
+          ],
+          [
+            500,
+            470
+          ],
+          [
+            1000,
+            570
+          ],
+          [
+            2000,
+            670
+          ]
+        ]
+      },
+      {
+        "to": "HR ME",
+        "name": "Obično pismo",
+        "service": "plain",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            200
+          ],
+          [
+            50,
+            400
+          ],
+          [
+            100,
+            500
+          ],
+          [
+            250,
+            1000
+          ],
+          [
+            500,
+            1800
+          ],
+          [
+            1000,
+            3400
+          ],
+          [
+            2000,
+            4800
+          ]
+        ],
+        "card": 180
+      }
+    ]
+  },
+  "IN": {
+    "code": "IN",
+    "currency": "INR",
+    "zone": "Asia/Kolkata",
+    "operator": "India Post",
+    "checked": "2026-12-13",
+    "domestic": "https://www.indiapost.gov.in/mailproducts/domesticservices/domestictariff",
+    "international": "https://www.indiapost.gov.in/api/documents/file/po-regulations-2024-20250916-464656#page=182",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Letters",
+        "bands": [
+          [
+            20,
+            500
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "card": 50,
+        "step": [
+          20,
+          500,
+          500
+        ]
+      },
+      {
+        "to": "BD BT NP",
+        "name": "Prepaid surface · Asia",
+        "bands": [
+          [
+            20,
+            2500
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "step": [
+          20,
+          1500,
+          2000
+        ]
+      },
+      {
+        "to": "BD BT NP",
+        "name": "Air mail · Asia",
+        "bands": [
+          [
+            20,
+            2900
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 1000,
+        "step": [
+          20,
+          1900,
+          2000
+        ],
+        "source": "https://www.indiapost.gov.in/documents/documents/actsandpolicies/PORegulationAct2024.pdf#page=184",
+        "format": "incl. ₹4 / 20 g air surcharge"
+      },
+      {
+        "to": "BH BN CN KH HK ID IL JP JO KW KG KR LA MY MV MN MM OM PH QA SA SG LK TW TJ TH TL TM AE UZ VN",
+        "name": "Prepaid surface · Asia",
+        "bands": [
+          [
+            20,
+            2500
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "step": [
+          20,
+          1500,
+          2000
+        ]
+      },
+      {
+        "to": "BH BN CN KH HK ID IL JP JO KW KG KR LA MY MV MN MM OM PH QA SA SG LK TW TJ TH TL TM AE UZ VN",
+        "name": "Air mail · Asia",
+        "bands": [
+          [
+            20,
+            2900
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 1500,
+        "step": [
+          20,
+          1900,
+          2000
+        ],
+        "source": "https://www.indiapost.gov.in/documents/documents/actsandpolicies/PORegulationAct2024.pdf#page=184",
+        "format": "incl. ₹4 / 20 g air surcharge"
+      },
+      {
+        "to": "AL AD AT BE BA BG HR CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT MD MC ME NL MK NO PL PT RO SM RS SK SI ES SE CH GB VA",
+        "name": "Prepaid surface · Europe",
+        "bands": [
+          [
+            20,
+            2500
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "step": [
+          20,
+          1500,
+          2000
+        ]
+      },
+      {
+        "to": "AL AD AT BE BA BG HR CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT MD MC ME NL MK NO PL PT RO SM RS SK SI ES SE CH GB VA",
+        "name": "Air mail · Europe",
+        "bands": [
+          [
+            20,
+            3000
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 1500,
+        "step": [
+          20,
+          2000,
+          2000
+        ],
+        "source": "https://www.indiapost.gov.in/documents/documents/actsandpolicies/PORegulationAct2024.pdf#page=184",
+        "format": "incl. ₹5 / 20 g air surcharge"
+      },
+      {
+        "to": "DZ AO BJ BW BF BI CV CM CF TD KM CG CD CI DJ EG GQ ER SZ ET GA GM GH GN GW KE LS LR LY MG MW ML MR MU MA MZ NA NE NG RW ST SN SC SL ZA TZ TG TN UG ZM ZW",
+        "name": "Prepaid surface · Africa",
+        "bands": [
+          [
+            20,
+            2500
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "step": [
+          20,
+          1500,
+          2000
+        ]
+      },
+      {
+        "to": "DZ AO BJ BW BF BI CV CM CF TD KM CG CD CI DJ EG GQ ER SZ ET GA GM GH GN GW KE LS LR LY MG MW ML MR MU MA MZ NA NE NG RW ST SN SC SL ZA TZ TG TN UG ZM ZW",
+        "name": "Air mail · Africa",
+        "bands": [
+          [
+            20,
+            3000
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 1500,
+        "step": [
+          20,
+          2000,
+          2000
+        ],
+        "source": "https://www.indiapost.gov.in/documents/documents/actsandpolicies/PORegulationAct2024.pdf#page=184",
+        "format": "incl. ₹5 / 20 g air surcharge"
+      },
+      {
+        "to": "CA MX AU",
+        "name": "Prepaid surface · North America & Australia",
+        "bands": [
+          [
+            20,
+            2500
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "step": [
+          20,
+          1500,
+          2000
+        ]
+      },
+      {
+        "to": "CA MX AU",
+        "name": "Air mail · North America & Australia",
+        "bands": [
+          [
+            20,
+            3300
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 1500,
+        "step": [
+          20,
+          2300,
+          2000
+        ],
+        "source": "https://www.indiapost.gov.in/documents/documents/actsandpolicies/PORegulationAct2024.pdf#page=184",
+        "format": "incl. ₹8 / 20 g air surcharge"
+      },
+      {
+        "to": "US",
+        "name": "Prepaid surface · USA",
+        "bands": [
+          [
+            20,
+            3200
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "step": [
+          20,
+          2200,
+          2000
+        ]
+      },
+      {
+        "to": "US",
+        "name": "Air mail · USA",
+        "bands": [
+          [
+            20,
+            4000
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 1500,
+        "step": [
+          20,
+          3000,
+          2000
+        ],
+        "source": "https://www.indiapost.gov.in/documents/documents/actsandpolicies/PORegulationAct2024.pdf#page=184",
+        "format": "incl. ₹8 / 20 g air surcharge"
+      },
+      {
+        "to": "AR BO BR CL CO EC GY PY PE SR UY VE",
+        "name": "Prepaid surface · South America",
+        "bands": [
+          [
+            20,
+            2500
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "step": [
+          20,
+          1500,
+          2000
+        ]
+      },
+      {
+        "to": "AR BO BR CL CO EC GY PY PE SR UY VE",
+        "name": "Air mail · South America",
+        "bands": [
+          [
+            20,
+            3500
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "card": 1500,
+        "step": [
+          20,
+          2500,
+          2000
+        ],
+        "source": "https://www.indiapost.gov.in/documents/documents/actsandpolicies/PORegulationAct2024.pdf#page=184",
+        "format": "incl. ₹10 / 20 g air surcharge"
+      }
+    ]
+  },
+  "MY": {
+    "code": "MY",
+    "currency": "MYR",
+    "zone": "Asia/Kuala_Lumpur",
+    "operator": "Pos Malaysia",
+    "checked": "2026-12-13",
+    "domestic": "https://www.pos.com.my/send/mail/domestic/standard-mail",
+    "international": "https://www.pos.com.my/send/mail/international/air-mail",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Standard Mail",
+        "bands": [
+          [
+            20,
+            60
+          ],
+          [
+            50,
+            70
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "format": "140 × 90 × 0.25 – 250 × 165 × 6 mm · non-commercial",
+        "card": 30,
+        "cardService": "plain",
+        "cardSource": "https://www.pos.com.my/send/mail/domestic/postcards",
+        "cardMaxGrams": 20,
+        "cardFormat": "140 × 90 – 235 × 120 mm · ±2 mm W"
+      },
+      {
+        "to": "domestic",
+        "name": "Standard Mail · Registered",
+        "bands": [
+          [
+            20,
+            60
+          ],
+          [
+            50,
+            70
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 180,
+        "extraSource": "https://www.pos.com.my/send/mail/domestic/registered-mail",
+        "format": "140 × 90 × 0.25 – 250 × 165 × 6 mm · non-commercial"
+      },
+      {
+        "to": "BN SG LA KH MM TH PH ID VN",
+        "name": "Air Mail · Zone 1",
+        "bands": [
+          [
+            20,
+            450
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "step": [
+          10,
+          216,
+          150
+        ],
+        "format": "incl. 80% surcharge",
+        "card": 90,
+        "cardService": "plain",
+        "cardSource": "https://www.pos.com.my/send/mail/international/postcards",
+        "cardMaxGrams": 50,
+        "cardFormat": "140 × 90 – 235 × 120 mm · ±2 mm W"
+      },
+      {
+        "to": "BN SG LA KH MM TH PH ID VN",
+        "name": "Surface Mail · Zone 1",
+        "bands": [
+          [
+            20,
+            450
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "step": [
+          10,
+          420,
+          1990
+        ],
+        "source": "https://www.pos.com.my/send/mail/international/surface-mail"
+      },
+      {
+        "to": "AF AU BD BT CN CX CC FJ HK IN JP KP KR MO MV NP NZ CK NU TK NF PK PG LK TL TW",
+        "name": "Air Mail · Zone 2",
+        "bands": [
+          [
+            20,
+            646
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "step": [
+          10,
+          238,
+          150
+        ],
+        "format": "incl. 70% surcharge",
+        "card": 90,
+        "cardService": "plain",
+        "cardSource": "https://www.pos.com.my/send/mail/international/postcards",
+        "cardMaxGrams": 50,
+        "cardFormat": "140 × 90 – 235 × 120 mm · ±2 mm W"
+      },
+      {
+        "to": "AF AU BD BT CN CX CC FJ HK IN JP KP KR MO MV NP NZ CK NU TK NF PK PG LK TL TW",
+        "name": "Surface Mail · Zone 2",
+        "bands": [
+          [
+            20,
+            470
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "step": [
+          10,
+          430,
+          1990
+        ],
+        "source": "https://www.pos.com.my/send/mail/international/surface-mail"
+      },
+      {
+        "to": "international",
+        "name": "Air Mail · Zone 3",
+        "bands": [
+          [
+            20,
+            816
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "step": [
+          10,
+          272,
+          150
+        ],
+        "format": "incl. 70% surcharge",
+        "card": 90,
+        "cardService": "plain",
+        "cardSource": "https://www.pos.com.my/send/mail/international/postcards",
+        "cardMaxGrams": 50,
+        "cardFormat": "140 × 90 – 235 × 120 mm · ±2 mm W"
+      },
+      {
+        "to": "international",
+        "name": "Surface Mail · Zone 3",
+        "bands": [
+          [
+            20,
+            500
+          ]
+        ],
+        "service": "sea",
+        "method": "branch",
+        "step": [
+          10,
+          450,
+          1990
+        ],
+        "source": "https://www.pos.com.my/send/mail/international/surface-mail"
+      }
+    ]
+  },
+  "PH": {
+    "code": "PH",
+    "currency": "PHP",
+    "zone": "Asia/Manila",
+    "operator": "PHLPost",
+    "checked": "2026-12-13",
+    "domestic": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=4",
+    "international": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Intra-province only · Ordinary Mail",
+        "bands": [
+          [
+            20,
+            1600
+          ],
+          [
+            50,
+            2600
+          ],
+          [
+            100,
+            4700
+          ],
+          [
+            250,
+            8700
+          ],
+          [
+            500,
+            15600
+          ],
+          [
+            1000,
+            26000
+          ],
+          [
+            1500,
+            37100
+          ],
+          [
+            2000,
+            48600
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "format": "Intra-province · incl. surcharge"
+      },
+      {
+        "to": "domestic",
+        "name": "Inter-province · Inter-Air",
+        "bands": [
+          [
+            20,
+            2100
+          ],
+          [
+            50,
+            3800
+          ],
+          [
+            100,
+            6000
+          ],
+          [
+            250,
+            10600
+          ],
+          [
+            500,
+            17900
+          ],
+          [
+            1000,
+            30100
+          ],
+          [
+            1500,
+            41800
+          ],
+          [
+            2000,
+            53900
+          ]
+        ],
+        "service": "air",
+        "method": "branch",
+        "format": "Inter-Air only · incl. surcharge"
+      },
+      {
+        "to": "CN",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            11900
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "CN",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            4900
+          ],
+          [
+            50,
+            9000
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "BT",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12400
+          ],
+          [
+            50,
+            17100
+          ],
+          [
+            100,
+            25200
+          ],
+          [
+            250,
+            49500
+          ],
+          [
+            500,
+            89900
+          ],
+          [
+            1000,
+            170400
+          ],
+          [
+            1500,
+            250800
+          ],
+          [
+            2000,
+            330700
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "BT",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5400
+          ],
+          [
+            50,
+            10100
+          ],
+          [
+            100,
+            18200
+          ],
+          [
+            250,
+            42500
+          ],
+          [
+            500,
+            83000
+          ],
+          [
+            1000,
+            163400
+          ],
+          [
+            1500,
+            243900
+          ],
+          [
+            2000,
+            323900
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "BN",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12400
+          ],
+          [
+            50,
+            17100
+          ],
+          [
+            100,
+            25200
+          ],
+          [
+            250,
+            49500
+          ],
+          [
+            500,
+            90000
+          ],
+          [
+            1000,
+            170600
+          ],
+          [
+            1500,
+            251100
+          ],
+          [
+            2000,
+            331100
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "BN",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5400
+          ],
+          [
+            50,
+            10200
+          ],
+          [
+            100,
+            18300
+          ],
+          [
+            250,
+            42600
+          ],
+          [
+            500,
+            83100
+          ],
+          [
+            1000,
+            163600
+          ],
+          [
+            1500,
+            244200
+          ],
+          [
+            2000,
+            324300
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "KH",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            11700
+          ],
+          [
+            50,
+            15500
+          ],
+          [
+            100,
+            22000
+          ],
+          [
+            250,
+            41400
+          ],
+          [
+            500,
+            73800
+          ],
+          [
+            1000,
+            138200
+          ],
+          [
+            1500,
+            202500
+          ],
+          [
+            2000,
+            266300
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "KH",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            4700
+          ],
+          [
+            50,
+            8500
+          ],
+          [
+            100,
+            15000
+          ],
+          [
+            250,
+            34500
+          ],
+          [
+            500,
+            66900
+          ],
+          [
+            1000,
+            131200
+          ],
+          [
+            1500,
+            195600
+          ],
+          [
+            2000,
+            259500
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "JP",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12000
+          ],
+          [
+            50,
+            16000
+          ],
+          [
+            100,
+            23100
+          ],
+          [
+            250,
+            44200
+          ],
+          [
+            500,
+            79300
+          ],
+          [
+            1000,
+            149100
+          ],
+          [
+            1500,
+            218900
+          ],
+          [
+            2000,
+            288200
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "JP",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5000
+          ],
+          [
+            50,
+            9100
+          ],
+          [
+            100,
+            16100
+          ],
+          [
+            250,
+            37200
+          ],
+          [
+            500,
+            72400
+          ],
+          [
+            1000,
+            142200
+          ],
+          [
+            1500,
+            212100
+          ],
+          [
+            2000,
+            281500
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "LK",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12000
+          ],
+          [
+            50,
+            16000
+          ],
+          [
+            100,
+            23100
+          ],
+          [
+            250,
+            44200
+          ],
+          [
+            500,
+            79300
+          ],
+          [
+            1000,
+            149100
+          ],
+          [
+            1500,
+            218900
+          ],
+          [
+            2000,
+            288200
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "LK",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5000
+          ],
+          [
+            50,
+            9100
+          ],
+          [
+            100,
+            16100
+          ],
+          [
+            250,
+            37200
+          ],
+          [
+            500,
+            72400
+          ],
+          [
+            1000,
+            142200
+          ],
+          [
+            1500,
+            212100
+          ],
+          [
+            2000,
+            281500
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "BD",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12300
+          ],
+          [
+            50,
+            16800
+          ],
+          [
+            100,
+            24700
+          ],
+          [
+            250,
+            48200
+          ],
+          [
+            500,
+            87400
+          ],
+          [
+            1000,
+            165200
+          ],
+          [
+            1500,
+            243100
+          ],
+          [
+            2000,
+            320500
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "BD",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5300
+          ],
+          [
+            50,
+            9900
+          ],
+          [
+            100,
+            17700
+          ],
+          [
+            250,
+            41200
+          ],
+          [
+            500,
+            80400
+          ],
+          [
+            1000,
+            158300
+          ],
+          [
+            1500,
+            236200
+          ],
+          [
+            2000,
+            313600
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "VN",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            11700
+          ],
+          [
+            50,
+            15400
+          ],
+          [
+            100,
+            21900
+          ],
+          [
+            250,
+            41100
+          ],
+          [
+            500,
+            73300
+          ],
+          [
+            1000,
+            137000
+          ],
+          [
+            1500,
+            200800
+          ],
+          [
+            2000,
+            264100
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "VN",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            4700
+          ],
+          [
+            50,
+            8500
+          ],
+          [
+            100,
+            14900
+          ],
+          [
+            250,
+            34200
+          ],
+          [
+            500,
+            66300
+          ],
+          [
+            1000,
+            130100
+          ],
+          [
+            1500,
+            193900
+          ],
+          [
+            2000,
+            257200
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "HK",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            11800
+          ],
+          [
+            50,
+            15600
+          ],
+          [
+            100,
+            22200
+          ],
+          [
+            250,
+            42100
+          ],
+          [
+            500,
+            75100
+          ],
+          [
+            1000,
+            140700
+          ],
+          [
+            1500,
+            206300
+          ],
+          [
+            2000,
+            271400
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "HK",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            4800
+          ],
+          [
+            50,
+            8700
+          ],
+          [
+            100,
+            15300
+          ],
+          [
+            250,
+            35100
+          ],
+          [
+            500,
+            68200
+          ],
+          [
+            1000,
+            133800
+          ],
+          [
+            1500,
+            199500
+          ],
+          [
+            2000,
+            264700
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "ID",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12000
+          ],
+          [
+            50,
+            16400
+          ],
+          [
+            100,
+            23700
+          ],
+          [
+            250,
+            45800
+          ],
+          [
+            500,
+            82500
+          ],
+          [
+            1000,
+            155500
+          ],
+          [
+            1500,
+            228500
+          ],
+          [
+            2000,
+            301000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "ID",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5000
+          ],
+          [
+            50,
+            9400
+          ],
+          [
+            100,
+            16800
+          ],
+          [
+            250,
+            38800
+          ],
+          [
+            500,
+            75600
+          ],
+          [
+            1000,
+            148600
+          ],
+          [
+            1500,
+            221700
+          ],
+          [
+            2000,
+            294300
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "LA",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12300
+          ],
+          [
+            50,
+            16800
+          ],
+          [
+            100,
+            24700
+          ],
+          [
+            250,
+            48200
+          ],
+          [
+            500,
+            87400
+          ],
+          [
+            1000,
+            165200
+          ],
+          [
+            1500,
+            243100
+          ],
+          [
+            2000,
+            320500
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "LA",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5300
+          ],
+          [
+            50,
+            9900
+          ],
+          [
+            100,
+            17700
+          ],
+          [
+            250,
+            41200
+          ],
+          [
+            500,
+            80400
+          ],
+          [
+            1000,
+            158300
+          ],
+          [
+            1500,
+            236200
+          ],
+          [
+            2000,
+            313600
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "MO",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            11700
+          ],
+          [
+            50,
+            15300
+          ],
+          [
+            100,
+            21600
+          ],
+          [
+            250,
+            40600
+          ],
+          [
+            500,
+            72200
+          ],
+          [
+            1000,
+            134900
+          ],
+          [
+            1500,
+            197600
+          ],
+          [
+            2000,
+            259800
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "MO",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            4700
+          ],
+          [
+            50,
+            8400
+          ],
+          [
+            100,
+            14700
+          ],
+          [
+            250,
+            33700
+          ],
+          [
+            500,
+            65300
+          ],
+          [
+            1000,
+            128000
+          ],
+          [
+            1500,
+            190800
+          ],
+          [
+            2000,
+            253100
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "MY",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12000
+          ],
+          [
+            50,
+            16200
+          ],
+          [
+            100,
+            23400
+          ],
+          [
+            250,
+            45000
+          ],
+          [
+            500,
+            80900
+          ],
+          [
+            1000,
+            152300
+          ],
+          [
+            1500,
+            223700
+          ],
+          [
+            2000,
+            294600
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "MY",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5000
+          ],
+          [
+            50,
+            9200
+          ],
+          [
+            100,
+            16400
+          ],
+          [
+            250,
+            38000
+          ],
+          [
+            500,
+            74000
+          ],
+          [
+            1000,
+            145400
+          ],
+          [
+            1500,
+            216900
+          ],
+          [
+            2000,
+            287900
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "MV",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12200
+          ],
+          [
+            50,
+            16700
+          ],
+          [
+            100,
+            24400
+          ],
+          [
+            250,
+            47500
+          ],
+          [
+            500,
+            86100
+          ],
+          [
+            1000,
+            162600
+          ],
+          [
+            1500,
+            239200
+          ],
+          [
+            2000,
+            315300
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "MV",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5200
+          ],
+          [
+            50,
+            9800
+          ],
+          [
+            100,
+            17500
+          ],
+          [
+            250,
+            40600
+          ],
+          [
+            500,
+            79100
+          ],
+          [
+            1000,
+            155700
+          ],
+          [
+            1500,
+            232300
+          ],
+          [
+            2000,
+            308400
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "MM",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12200
+          ],
+          [
+            50,
+            16700
+          ],
+          [
+            100,
+            24300
+          ],
+          [
+            250,
+            47400
+          ],
+          [
+            500,
+            85700
+          ],
+          [
+            1000,
+            162000
+          ],
+          [
+            1500,
+            238200
+          ],
+          [
+            2000,
+            313900
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "MM",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5200
+          ],
+          [
+            50,
+            9700
+          ],
+          [
+            100,
+            17400
+          ],
+          [
+            250,
+            40400
+          ],
+          [
+            500,
+            78800
+          ],
+          [
+            1000,
+            155000
+          ],
+          [
+            1500,
+            231300
+          ],
+          [
+            2000,
+            307100
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "NP",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12200
+          ],
+          [
+            50,
+            16600
+          ],
+          [
+            100,
+            24200
+          ],
+          [
+            250,
+            47100
+          ],
+          [
+            500,
+            85100
+          ],
+          [
+            1000,
+            160700
+          ],
+          [
+            1500,
+            236300
+          ],
+          [
+            2000,
+            311400
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "NP",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5200
+          ],
+          [
+            50,
+            9700
+          ],
+          [
+            100,
+            17300
+          ],
+          [
+            250,
+            40100
+          ],
+          [
+            500,
+            78200
+          ],
+          [
+            1000,
+            153800
+          ],
+          [
+            1500,
+            229500
+          ],
+          [
+            2000,
+            304700
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "IN",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12100
+          ],
+          [
+            50,
+            16300
+          ],
+          [
+            100,
+            23600
+          ],
+          [
+            250,
+            45400
+          ],
+          [
+            500,
+            81900
+          ],
+          [
+            1000,
+            154300
+          ],
+          [
+            1500,
+            226700
+          ],
+          [
+            2000,
+            298600
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "IN",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5100
+          ],
+          [
+            50,
+            9300
+          ],
+          [
+            100,
+            16600
+          ],
+          [
+            250,
+            38500
+          ],
+          [
+            500,
+            74900
+          ],
+          [
+            1000,
+            147300
+          ],
+          [
+            1500,
+            219700
+          ],
+          [
+            2000,
+            291600
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "KR",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12100
+          ],
+          [
+            50,
+            16400
+          ],
+          [
+            100,
+            23700
+          ],
+          [
+            250,
+            45800
+          ],
+          [
+            500,
+            82500
+          ],
+          [
+            1000,
+            155500
+          ],
+          [
+            1500,
+            228500
+          ],
+          [
+            2000,
+            301000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "KR",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5100
+          ],
+          [
+            50,
+            9400
+          ],
+          [
+            100,
+            16800
+          ],
+          [
+            250,
+            38800
+          ],
+          [
+            500,
+            75600
+          ],
+          [
+            1000,
+            148600
+          ],
+          [
+            1500,
+            221700
+          ],
+          [
+            2000,
+            294300
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "SG",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12100
+          ],
+          [
+            50,
+            16500
+          ],
+          [
+            100,
+            24000
+          ],
+          [
+            250,
+            46400
+          ],
+          [
+            500,
+            83800
+          ],
+          [
+            1000,
+            158100
+          ],
+          [
+            1500,
+            232400
+          ],
+          [
+            2000,
+            306200
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "SG",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5100
+          ],
+          [
+            50,
+            9500
+          ],
+          [
+            100,
+            17000
+          ],
+          [
+            250,
+            39500
+          ],
+          [
+            500,
+            76900
+          ],
+          [
+            1000,
+            151200
+          ],
+          [
+            1500,
+            225600
+          ],
+          [
+            2000,
+            299500
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "TW",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            11700
+          ],
+          [
+            50,
+            15500
+          ],
+          [
+            100,
+            21900
+          ],
+          [
+            250,
+            41300
+          ],
+          [
+            500,
+            73500
+          ],
+          [
+            1000,
+            137500
+          ],
+          [
+            1500,
+            201500
+          ],
+          [
+            2000,
+            265000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "TW",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            4700
+          ],
+          [
+            50,
+            8500
+          ],
+          [
+            100,
+            15000
+          ],
+          [
+            250,
+            34300
+          ],
+          [
+            500,
+            66600
+          ],
+          [
+            1000,
+            130600
+          ],
+          [
+            1500,
+            194700
+          ],
+          [
+            2000,
+            258300
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "TH",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12100
+          ],
+          [
+            50,
+            16500
+          ],
+          [
+            100,
+            24000
+          ],
+          [
+            250,
+            46400
+          ],
+          [
+            500,
+            83800
+          ],
+          [
+            1000,
+            158100
+          ],
+          [
+            1500,
+            232400
+          ],
+          [
+            2000,
+            306200
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=17",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "TH",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5100
+          ],
+          [
+            50,
+            9500
+          ],
+          [
+            100,
+            17000
+          ],
+          [
+            250,
+            39500
+          ],
+          [
+            500,
+            76900
+          ],
+          [
+            1000,
+            151200
+          ],
+          [
+            1500,
+            225600
+          ],
+          [
+            2000,
+            299500
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "JO",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12900
+          ],
+          [
+            50,
+            18300
+          ],
+          [
+            100,
+            27500
+          ],
+          [
+            250,
+            54900
+          ],
+          [
+            500,
+            100700
+          ],
+          [
+            1000,
+            194500
+          ],
+          [
+            1500,
+            288600
+          ],
+          [
+            2000,
+            382600
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=19",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "JO",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5900
+          ],
+          [
+            50,
+            11300
+          ],
+          [
+            100,
+            20500
+          ],
+          [
+            250,
+            47900
+          ],
+          [
+            500,
+            93700
+          ],
+          [
+            1000,
+            187500
+          ],
+          [
+            1500,
+            281600
+          ],
+          [
+            2000,
+            375600
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=26",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "NZ",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12600
+          ],
+          [
+            50,
+            17700
+          ],
+          [
+            100,
+            26200
+          ],
+          [
+            250,
+            51800
+          ],
+          [
+            500,
+            94500
+          ],
+          [
+            1000,
+            182200
+          ],
+          [
+            1500,
+            270100
+          ],
+          [
+            2000,
+            357900
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=19",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "NZ",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5600
+          ],
+          [
+            50,
+            10700
+          ],
+          [
+            100,
+            19200
+          ],
+          [
+            250,
+            44800
+          ],
+          [
+            500,
+            87500
+          ],
+          [
+            1000,
+            175200
+          ],
+          [
+            1500,
+            263100
+          ],
+          [
+            2000,
+            350900
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=26",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "BH",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12900
+          ],
+          [
+            50,
+            18300
+          ],
+          [
+            100,
+            27500
+          ],
+          [
+            250,
+            54900
+          ],
+          [
+            500,
+            100700
+          ],
+          [
+            1000,
+            194500
+          ],
+          [
+            1500,
+            288600
+          ],
+          [
+            2000,
+            382600
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=19",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "BH",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5900
+          ],
+          [
+            50,
+            11300
+          ],
+          [
+            100,
+            20500
+          ],
+          [
+            250,
+            47900
+          ],
+          [
+            500,
+            93700
+          ],
+          [
+            1000,
+            187500
+          ],
+          [
+            1500,
+            281600
+          ],
+          [
+            2000,
+            375600
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=26",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "LB",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12400
+          ],
+          [
+            50,
+            17100
+          ],
+          [
+            100,
+            25000
+          ],
+          [
+            250,
+            48600
+          ],
+          [
+            500,
+            88100
+          ],
+          [
+            1000,
+            169400
+          ],
+          [
+            1500,
+            250900
+          ],
+          [
+            2000,
+            332300
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=19",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "LB",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5400
+          ],
+          [
+            50,
+            10100
+          ],
+          [
+            100,
+            18000
+          ],
+          [
+            250,
+            41600
+          ],
+          [
+            500,
+            81100
+          ],
+          [
+            1000,
+            162400
+          ],
+          [
+            1500,
+            243900
+          ],
+          [
+            2000,
+            325300
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=26",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "QA",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12400
+          ],
+          [
+            50,
+            17200
+          ],
+          [
+            100,
+            25300
+          ],
+          [
+            250,
+            49400
+          ],
+          [
+            500,
+            89700
+          ],
+          [
+            1000,
+            172600
+          ],
+          [
+            1500,
+            255700
+          ],
+          [
+            2000,
+            338700
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=19",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "QA",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5400
+          ],
+          [
+            50,
+            10200
+          ],
+          [
+            100,
+            18300
+          ],
+          [
+            250,
+            42400
+          ],
+          [
+            500,
+            82700
+          ],
+          [
+            1000,
+            165600
+          ],
+          [
+            1500,
+            248700
+          ],
+          [
+            2000,
+            331700
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=26",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "AE",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12500
+          ],
+          [
+            50,
+            17500
+          ],
+          [
+            100,
+            25800
+          ],
+          [
+            250,
+            50700
+          ],
+          [
+            500,
+            92300
+          ],
+          [
+            1000,
+            177700
+          ],
+          [
+            1500,
+            263400
+          ],
+          [
+            2000,
+            349000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=19",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "AE",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5500
+          ],
+          [
+            50,
+            10500
+          ],
+          [
+            100,
+            18800
+          ],
+          [
+            250,
+            43700
+          ],
+          [
+            500,
+            85300
+          ],
+          [
+            1000,
+            170700
+          ],
+          [
+            1500,
+            256400
+          ],
+          [
+            2000,
+            342000
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=26",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "IR",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12500
+          ],
+          [
+            50,
+            17400
+          ],
+          [
+            100,
+            25600
+          ],
+          [
+            250,
+            50200
+          ],
+          [
+            500,
+            91400
+          ],
+          [
+            1000,
+            175900
+          ],
+          [
+            1500,
+            260700
+          ],
+          [
+            2000,
+            345400
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=19",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "IR",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5500
+          ],
+          [
+            50,
+            10400
+          ],
+          [
+            100,
+            18600
+          ],
+          [
+            250,
+            43200
+          ],
+          [
+            500,
+            84400
+          ],
+          [
+            1000,
+            168900
+          ],
+          [
+            1500,
+            253700
+          ],
+          [
+            2000,
+            338400
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=26",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "PK",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12500
+          ],
+          [
+            50,
+            17300
+          ],
+          [
+            100,
+            25400
+          ],
+          [
+            250,
+            49700
+          ],
+          [
+            500,
+            90400
+          ],
+          [
+            1000,
+            173900
+          ],
+          [
+            1500,
+            257700
+          ],
+          [
+            2000,
+            341400
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=19",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "PK",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5500
+          ],
+          [
+            50,
+            10300
+          ],
+          [
+            100,
+            18400
+          ],
+          [
+            250,
+            42700
+          ],
+          [
+            500,
+            83400
+          ],
+          [
+            1000,
+            166900
+          ],
+          [
+            1500,
+            250700
+          ],
+          [
+            2000,
+            334400
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=26",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "KW",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12300
+          ],
+          [
+            50,
+            16900
+          ],
+          [
+            100,
+            24600
+          ],
+          [
+            250,
+            47800
+          ],
+          [
+            500,
+            86500
+          ],
+          [
+            1000,
+            166100
+          ],
+          [
+            1500,
+            246000
+          ],
+          [
+            2000,
+            325800
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=19",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "KW",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5300
+          ],
+          [
+            50,
+            9900
+          ],
+          [
+            100,
+            17600
+          ],
+          [
+            250,
+            40800
+          ],
+          [
+            500,
+            79500
+          ],
+          [
+            1000,
+            159100
+          ],
+          [
+            1500,
+            239000
+          ],
+          [
+            2000,
+            318800
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=26",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "CY",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12600
+          ],
+          [
+            50,
+            17600
+          ],
+          [
+            100,
+            26100
+          ],
+          [
+            250,
+            51500
+          ],
+          [
+            500,
+            93900
+          ],
+          [
+            1000,
+            180900
+          ],
+          [
+            1500,
+            268200
+          ],
+          [
+            2000,
+            355400
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=19",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "CY",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5600
+          ],
+          [
+            50,
+            10600
+          ],
+          [
+            100,
+            19100
+          ],
+          [
+            250,
+            44500
+          ],
+          [
+            500,
+            86900
+          ],
+          [
+            1000,
+            173900
+          ],
+          [
+            1500,
+            261200
+          ],
+          [
+            2000,
+            348400
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=26",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "OM",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12700
+          ],
+          [
+            50,
+            18000
+          ],
+          [
+            100,
+            26800
+          ],
+          [
+            250,
+            53100
+          ],
+          [
+            500,
+            97100
+          ],
+          [
+            1000,
+            187400
+          ],
+          [
+            1500,
+            277900
+          ],
+          [
+            2000,
+            368300
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=19",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "OM",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5700
+          ],
+          [
+            50,
+            11000
+          ],
+          [
+            100,
+            19800
+          ],
+          [
+            250,
+            46100
+          ],
+          [
+            500,
+            90100
+          ],
+          [
+            1000,
+            180400
+          ],
+          [
+            1500,
+            270900
+          ],
+          [
+            2000,
+            361300
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=26",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "PG",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12200
+          ],
+          [
+            50,
+            16600
+          ],
+          [
+            100,
+            24100
+          ],
+          [
+            250,
+            46300
+          ],
+          [
+            500,
+            83600
+          ],
+          [
+            1000,
+            160300
+          ],
+          [
+            1500,
+            237300
+          ],
+          [
+            2000,
+            314200
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=19",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "PG",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5200
+          ],
+          [
+            50,
+            9600
+          ],
+          [
+            100,
+            17100
+          ],
+          [
+            250,
+            39300
+          ],
+          [
+            500,
+            76600
+          ],
+          [
+            1000,
+            153300
+          ],
+          [
+            1500,
+            230300
+          ],
+          [
+            2000,
+            307200
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=26",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "NL",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            13000
+          ],
+          [
+            50,
+            18600
+          ],
+          [
+            100,
+            28200
+          ],
+          [
+            250,
+            59300
+          ],
+          [
+            500,
+            111500
+          ],
+          [
+            1000,
+            206200
+          ],
+          [
+            1500,
+            311200
+          ],
+          [
+            2000,
+            416200
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=21",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "NL",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            6000
+          ],
+          [
+            50,
+            11600
+          ],
+          [
+            100,
+            21200
+          ],
+          [
+            250,
+            52300
+          ],
+          [
+            500,
+            104500
+          ],
+          [
+            1000,
+            199200
+          ],
+          [
+            1500,
+            304200
+          ],
+          [
+            2000,
+            409200
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=28",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "GR",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            13100
+          ],
+          [
+            50,
+            18800
+          ],
+          [
+            100,
+            28700
+          ],
+          [
+            250,
+            60600
+          ],
+          [
+            500,
+            114000
+          ],
+          [
+            1000,
+            208700
+          ],
+          [
+            1500,
+            316200
+          ],
+          [
+            2000,
+            423700
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=21",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "GR",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            6100
+          ],
+          [
+            50,
+            11800
+          ],
+          [
+            100,
+            21700
+          ],
+          [
+            250,
+            53600
+          ],
+          [
+            500,
+            107000
+          ],
+          [
+            1000,
+            201700
+          ],
+          [
+            1500,
+            309200
+          ],
+          [
+            2000,
+            416700
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=28",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "BE",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12900
+          ],
+          [
+            50,
+            18500
+          ],
+          [
+            100,
+            28100
+          ],
+          [
+            250,
+            59100
+          ],
+          [
+            500,
+            111100
+          ],
+          [
+            1000,
+            205800
+          ],
+          [
+            1500,
+            310400
+          ],
+          [
+            2000,
+            415000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=21",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "BE",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5900
+          ],
+          [
+            50,
+            11500
+          ],
+          [
+            100,
+            21100
+          ],
+          [
+            250,
+            52100
+          ],
+          [
+            500,
+            104100
+          ],
+          [
+            1000,
+            198800
+          ],
+          [
+            1500,
+            303400
+          ],
+          [
+            2000,
+            408000
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=28",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "CA",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            14100
+          ],
+          [
+            50,
+            21400
+          ],
+          [
+            100,
+            33700
+          ],
+          [
+            250,
+            73100
+          ],
+          [
+            500,
+            139100
+          ],
+          [
+            1000,
+            233800
+          ],
+          [
+            1500,
+            366400
+          ],
+          [
+            2000,
+            499000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=21",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "CA",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            7100
+          ],
+          [
+            50,
+            14400
+          ],
+          [
+            100,
+            26700
+          ],
+          [
+            250,
+            66100
+          ],
+          [
+            500,
+            132100
+          ],
+          [
+            1000,
+            226800
+          ],
+          [
+            1500,
+            359400
+          ],
+          [
+            2000,
+            492000
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=28",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "FR",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            13100
+          ],
+          [
+            50,
+            18800
+          ],
+          [
+            100,
+            28700
+          ],
+          [
+            250,
+            60600
+          ],
+          [
+            500,
+            114000
+          ],
+          [
+            1000,
+            208700
+          ],
+          [
+            1500,
+            316200
+          ],
+          [
+            2000,
+            423700
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=21",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "FR",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            6100
+          ],
+          [
+            50,
+            11800
+          ],
+          [
+            100,
+            21700
+          ],
+          [
+            250,
+            53600
+          ],
+          [
+            500,
+            107000
+          ],
+          [
+            1000,
+            201700
+          ],
+          [
+            1500,
+            309200
+          ],
+          [
+            2000,
+            416700
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=28",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "DK",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            13200
+          ],
+          [
+            50,
+            19300
+          ],
+          [
+            100,
+            29600
+          ],
+          [
+            250,
+            62700
+          ],
+          [
+            500,
+            118200
+          ],
+          [
+            1000,
+            212900
+          ],
+          [
+            1500,
+            324600
+          ],
+          [
+            2000,
+            436300
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=21",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "DK",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            6200
+          ],
+          [
+            50,
+            12300
+          ],
+          [
+            100,
+            22600
+          ],
+          [
+            250,
+            55700
+          ],
+          [
+            500,
+            111200
+          ],
+          [
+            1000,
+            205900
+          ],
+          [
+            1500,
+            317600
+          ],
+          [
+            2000,
+            429300
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=28",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "IE",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12900
+          ],
+          [
+            50,
+            18500
+          ],
+          [
+            100,
+            28000
+          ],
+          [
+            250,
+            58800
+          ],
+          [
+            500,
+            110500
+          ],
+          [
+            1000,
+            205200
+          ],
+          [
+            1500,
+            309200
+          ],
+          [
+            2000,
+            413200
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=21",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "IE",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5900
+          ],
+          [
+            50,
+            11500
+          ],
+          [
+            100,
+            21000
+          ],
+          [
+            250,
+            51800
+          ],
+          [
+            500,
+            103500
+          ],
+          [
+            1000,
+            198200
+          ],
+          [
+            1500,
+            302200
+          ],
+          [
+            2000,
+            406200
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=28",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "DE",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            13100
+          ],
+          [
+            50,
+            18800
+          ],
+          [
+            100,
+            28700
+          ],
+          [
+            250,
+            60400
+          ],
+          [
+            500,
+            113700
+          ],
+          [
+            1000,
+            208400
+          ],
+          [
+            1500,
+            315600
+          ],
+          [
+            2000,
+            422800
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=21",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "DE",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            6100
+          ],
+          [
+            50,
+            11800
+          ],
+          [
+            100,
+            21700
+          ],
+          [
+            250,
+            53400
+          ],
+          [
+            500,
+            106700
+          ],
+          [
+            1000,
+            201400
+          ],
+          [
+            1500,
+            308600
+          ],
+          [
+            2000,
+            415800
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=28",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "FI",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12900
+          ],
+          [
+            50,
+            18500
+          ],
+          [
+            100,
+            28100
+          ],
+          [
+            250,
+            59000
+          ],
+          [
+            500,
+            110800
+          ],
+          [
+            1000,
+            205500
+          ],
+          [
+            1500,
+            309800
+          ],
+          [
+            2000,
+            414100
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=21",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "FI",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5900
+          ],
+          [
+            50,
+            11500
+          ],
+          [
+            100,
+            21100
+          ],
+          [
+            250,
+            52000
+          ],
+          [
+            500,
+            103800
+          ],
+          [
+            1000,
+            198500
+          ],
+          [
+            1500,
+            302800
+          ],
+          [
+            2000,
+            407100
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=28",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "GU",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12900
+          ],
+          [
+            50,
+            18400
+          ],
+          [
+            100,
+            27900
+          ],
+          [
+            250,
+            58500
+          ],
+          [
+            500,
+            109900
+          ],
+          [
+            1000,
+            213400
+          ],
+          [
+            1500,
+            316800
+          ],
+          [
+            2000,
+            420200
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=21",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "GU",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5900
+          ],
+          [
+            50,
+            11400
+          ],
+          [
+            100,
+            20900
+          ],
+          [
+            250,
+            51500
+          ],
+          [
+            500,
+            102900
+          ],
+          [
+            1000,
+            206400
+          ],
+          [
+            1500,
+            309800
+          ],
+          [
+            2000,
+            413200
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=28",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "GB",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            13000
+          ],
+          [
+            50,
+            18600
+          ],
+          [
+            100,
+            28200
+          ],
+          [
+            250,
+            59300
+          ],
+          [
+            500,
+            111500
+          ],
+          [
+            1000,
+            206200
+          ],
+          [
+            1500,
+            311200
+          ],
+          [
+            2000,
+            416200
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=21",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "GB",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            6000
+          ],
+          [
+            50,
+            11600
+          ],
+          [
+            100,
+            21200
+          ],
+          [
+            250,
+            52300
+          ],
+          [
+            500,
+            104500
+          ],
+          [
+            1000,
+            199200
+          ],
+          [
+            1500,
+            304200
+          ],
+          [
+            2000,
+            409200
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=28",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "ES",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            13000
+          ],
+          [
+            50,
+            18600
+          ],
+          [
+            100,
+            28200
+          ],
+          [
+            250,
+            59300
+          ],
+          [
+            500,
+            111500
+          ],
+          [
+            1000,
+            206200
+          ],
+          [
+            1500,
+            311200
+          ],
+          [
+            2000,
+            416200
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=21",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "ES",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            6000
+          ],
+          [
+            50,
+            11600
+          ],
+          [
+            100,
+            21200
+          ],
+          [
+            250,
+            52300
+          ],
+          [
+            500,
+            104500
+          ],
+          [
+            1000,
+            199200
+          ],
+          [
+            1500,
+            304200
+          ],
+          [
+            2000,
+            409200
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=28",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "IT",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            13100
+          ],
+          [
+            50,
+            18800
+          ],
+          [
+            100,
+            28700
+          ],
+          [
+            250,
+            60400
+          ],
+          [
+            500,
+            113700
+          ],
+          [
+            1000,
+            208400
+          ],
+          [
+            1500,
+            315600
+          ],
+          [
+            2000,
+            422800
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=21",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "IT",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            6100
+          ],
+          [
+            50,
+            11800
+          ],
+          [
+            100,
+            21700
+          ],
+          [
+            250,
+            53400
+          ],
+          [
+            500,
+            106700
+          ],
+          [
+            1000,
+            201400
+          ],
+          [
+            1500,
+            308600
+          ],
+          [
+            2000,
+            415800
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=28",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "NO",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            12900
+          ],
+          [
+            50,
+            18500
+          ],
+          [
+            100,
+            28100
+          ],
+          [
+            250,
+            59000
+          ],
+          [
+            500,
+            110800
+          ],
+          [
+            1000,
+            205500
+          ],
+          [
+            1500,
+            309800
+          ],
+          [
+            2000,
+            414100
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=21",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "NO",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            5900
+          ],
+          [
+            50,
+            11500
+          ],
+          [
+            100,
+            21100
+          ],
+          [
+            250,
+            52000
+          ],
+          [
+            500,
+            103800
+          ],
+          [
+            1000,
+            198500
+          ],
+          [
+            1500,
+            302800
+          ],
+          [
+            2000,
+            407100
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=28",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "SE",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            13000
+          ],
+          [
+            50,
+            18700
+          ],
+          [
+            100,
+            28500
+          ],
+          [
+            250,
+            59900
+          ],
+          [
+            500,
+            112700
+          ],
+          [
+            1000,
+            207400
+          ],
+          [
+            1500,
+            313600
+          ],
+          [
+            2000,
+            419800
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=21",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "SE",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            6000
+          ],
+          [
+            50,
+            11700
+          ],
+          [
+            100,
+            21500
+          ],
+          [
+            250,
+            52900
+          ],
+          [
+            500,
+            105700
+          ],
+          [
+            1000,
+            200400
+          ],
+          [
+            1500,
+            306600
+          ],
+          [
+            2000,
+            412800
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=28",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "AT",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            13000
+          ],
+          [
+            50,
+            18600
+          ],
+          [
+            100,
+            28200
+          ],
+          [
+            250,
+            59300
+          ],
+          [
+            500,
+            111500
+          ],
+          [
+            1000,
+            206200
+          ],
+          [
+            1500,
+            311200
+          ],
+          [
+            2000,
+            416200
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=21",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "AT",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            6000
+          ],
+          [
+            50,
+            11600
+          ],
+          [
+            100,
+            21200
+          ],
+          [
+            250,
+            52300
+          ],
+          [
+            500,
+            104500
+          ],
+          [
+            1000,
+            199200
+          ],
+          [
+            1500,
+            304200
+          ],
+          [
+            2000,
+            409200
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=28",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "CH",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            13100
+          ],
+          [
+            50,
+            18900
+          ],
+          [
+            100,
+            28800
+          ],
+          [
+            250,
+            60800
+          ],
+          [
+            500,
+            114400
+          ],
+          [
+            1000,
+            209100
+          ],
+          [
+            1500,
+            317000
+          ],
+          [
+            2000,
+            424900
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=21",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "CH",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            6100
+          ],
+          [
+            50,
+            11900
+          ],
+          [
+            100,
+            21800
+          ],
+          [
+            250,
+            53800
+          ],
+          [
+            500,
+            107400
+          ],
+          [
+            1000,
+            202100
+          ],
+          [
+            1500,
+            310000
+          ],
+          [
+            2000,
+            417900
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=28",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "CO",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            13200
+          ],
+          [
+            50,
+            18500
+          ],
+          [
+            100,
+            27600
+          ],
+          [
+            250,
+            58800
+          ],
+          [
+            500,
+            107200
+          ],
+          [
+            1000,
+            215000
+          ],
+          [
+            1500,
+            315100
+          ],
+          [
+            2000,
+            415800
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=23",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "CO",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            6200
+          ],
+          [
+            50,
+            11500
+          ],
+          [
+            100,
+            20600
+          ],
+          [
+            250,
+            51800
+          ],
+          [
+            500,
+            100200
+          ],
+          [
+            1000,
+            208000
+          ],
+          [
+            1500,
+            308100
+          ],
+          [
+            2000,
+            408800
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=30",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "EG",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            13300
+          ],
+          [
+            50,
+            18700
+          ],
+          [
+            100,
+            27900
+          ],
+          [
+            250,
+            59600
+          ],
+          [
+            500,
+            112700
+          ],
+          [
+            1000,
+            218200
+          ],
+          [
+            1500,
+            323800
+          ],
+          [
+            2000,
+            430000
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=23",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "EG",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            6300
+          ],
+          [
+            50,
+            11700
+          ],
+          [
+            100,
+            20900
+          ],
+          [
+            250,
+            52600
+          ],
+          [
+            500,
+            105700
+          ],
+          [
+            1000,
+            211200
+          ],
+          [
+            1500,
+            316800
+          ],
+          [
+            2000,
+            423000
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=30",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "MA",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            13100
+          ],
+          [
+            50,
+            18200
+          ],
+          [
+            100,
+            27000
+          ],
+          [
+            250,
+            57200
+          ],
+          [
+            500,
+            106600
+          ],
+          [
+            1000,
+            208600
+          ],
+          [
+            1500,
+            308100
+          ],
+          [
+            2000,
+            408200
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=23",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "MA",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            6100
+          ],
+          [
+            50,
+            11200
+          ],
+          [
+            100,
+            20000
+          ],
+          [
+            250,
+            50200
+          ],
+          [
+            500,
+            99600
+          ],
+          [
+            1000,
+            201600
+          ],
+          [
+            1500,
+            301100
+          ],
+          [
+            2000,
+            401200
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=30",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "ZA",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            13400
+          ],
+          [
+            50,
+            18900
+          ],
+          [
+            100,
+            28300
+          ],
+          [
+            250,
+            60400
+          ],
+          [
+            500,
+            107900
+          ],
+          [
+            1000,
+            221500
+          ],
+          [
+            1500,
+            322300
+          ],
+          [
+            2000,
+            423700
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=23",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "ZA",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            6400
+          ],
+          [
+            50,
+            11900
+          ],
+          [
+            100,
+            21300
+          ],
+          [
+            250,
+            53400
+          ],
+          [
+            500,
+            100900
+          ],
+          [
+            1000,
+            214500
+          ],
+          [
+            1500,
+            315300
+          ],
+          [
+            2000,
+            416700
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=30",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "NG",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            13400
+          ],
+          [
+            50,
+            18900
+          ],
+          [
+            100,
+            28300
+          ],
+          [
+            250,
+            60400
+          ],
+          [
+            500,
+            107900
+          ],
+          [
+            1000,
+            221500
+          ],
+          [
+            1500,
+            322300
+          ],
+          [
+            2000,
+            423700
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=23",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "NG",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            6400
+          ],
+          [
+            50,
+            11900
+          ],
+          [
+            100,
+            21300
+          ],
+          [
+            250,
+            53400
+          ],
+          [
+            500,
+            100900
+          ],
+          [
+            1000,
+            214500
+          ],
+          [
+            1500,
+            315300
+          ],
+          [
+            2000,
+            416700
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=30",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "BG",
+        "name": "International Registered Mail",
+        "bands": [
+          [
+            20,
+            13400
+          ],
+          [
+            50,
+            19000
+          ],
+          [
+            100,
+            28600
+          ],
+          [
+            250,
+            61200
+          ],
+          [
+            500,
+            108200
+          ],
+          [
+            1000,
+            224700
+          ],
+          [
+            1500,
+            325800
+          ],
+          [
+            2000,
+            427500
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=23",
+        "format": "incl. surcharge"
+      },
+      {
+        "to": "BG",
+        "name": "International Ordinary Mail",
+        "bands": [
+          [
+            20,
+            6400
+          ],
+          [
+            50,
+            12000
+          ],
+          [
+            100,
+            21600
+          ],
+          [
+            250,
+            54200
+          ],
+          [
+            500,
+            101200
+          ],
+          [
+            1000,
+            217700
+          ],
+          [
+            1500,
+            318800
+          ],
+          [
+            2000,
+            420500
+          ]
+        ],
+        "service": "plain",
+        "method": "branch",
+        "source": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=30",
+        "format": "incl. surcharge"
+      }
+    ]
   }
 }

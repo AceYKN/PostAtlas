@@ -1,0 +1,126 @@
+{
+  "IN": {
+    "notes": "India Post domestic tariff (₹5 per 20g or fraction, postcard 50 paise), domestic weight cap https://www.indiapost.gov.in/mailproducts/domesticservices. 2024 Postal Regulations Schedule III table I p182 international prepaid surface; tables IV/V p184 air surcharge per 20g or part on top of surface and AIR postcards only. Explicit destination subsets with unambiguous sectors; Pakistan excluded, live service not guaranteed, no unconfirmed GST or registration totals.",
+    "documents": []
+  },
+  "MY": {
+    "notes": "Noncommercial, sealed paper only; registered domestic Track-on 1 +1.80 over applicable postage. Air rate includes mandatory 80% (zone 1) or 70% (zones 2/3) on first and each additional 10g as specified. Surface tariff below 2 kg rendered to 1990 g; no surcharge stated on surface. Separate postcard products: MYC domestic 0.30 ≤20 g and MY1 worldwide 0.90 ≤50 g; both 140×90–235×120 mm ±2mm width, no mode stated. Registered overseas not inferred from tracked packet labels.",
+    "documents": [
+      {
+        "k": "MY4",
+        "url": "https://www.pos.com.my/send/mail/domestic/standard-mail",
+        "final": "https://www.pos.com.my/send/mail/domestic/standard-mail",
+        "sha256": "8e27470ab9ee8337fa58cfff38d912c310ba5cc23236a281629c5ad7fc3f711b",
+        "size": 184038,
+        "checked": "2026-12-12 18:34:32.271798+00:00",
+        "date": "Sat, 12 Dec 2026 18:34:32 GMT",
+        "modified": null
+      },
+      {
+        "k": "MYR",
+        "url": "https://www.pos.com.my/send/mail/domestic/registered-mail",
+        "final": "https://www.pos.com.my/send/mail/domestic/registered-mail",
+        "sha256": "f0c06ea4f0bed21cad26d9323916399c8c56919e1e89833d0e648c89f85213aa",
+        "size": 188235,
+        "checked": "2026-12-12 18:36:15.898859+00:00",
+        "date": "Sat, 12 Dec 2026 18:36:15 GMT",
+        "modified": null
+      },
+      {
+        "k": "MY0",
+        "url": "https://www.pos.com.my/send/mail/international/air-mail",
+        "final": "https://www.pos.com.my/send/mail/international/air-mail",
+        "sha256": "b52895940c9cfc4a9db201264b1cabb30f38099f76b3b967ce32d89662edeb39",
+        "size": 199395,
+        "checked": "2026-12-12 18:34:32.260266+00:00",
+        "date": "Sat, 12 Dec 2026 18:34:32 GMT",
+        "modified": null
+      },
+      {
+        "k": "MY2",
+        "url": "https://www.pos.com.my/send/mail/international/surface-mail",
+        "final": "https://www.pos.com.my/send/mail/international/surface-mail",
+        "sha256": "4db7a3362a898100120324af4681024a95bfed3034235a12684f5d0bbebd333f",
+        "size": 198443,
+        "checked": "2026-12-12 18:34:33.700551+00:00",
+        "date": "Sat, 12 Dec 2026 18:34:33 GMT",
+        "modified": null
+      },
+      {
+        "k": "MYC",
+        "url": "https://www.pos.com.my/send/mail/domestic/postcards",
+        "final": "https://www.pos.com.my/send/mail/domestic/postcards",
+        "sha256": "95b58b2bb697f13199d78e40d87769c119b9a08eda430be4126de359d033e155",
+        "size": 182733,
+        "checked": "2026-12-12 18:38:21.595565+00:00",
+        "date": "Sat, 12 Dec 2026 18:38:21 GMT",
+        "modified": null
+      },
+      {
+        "k": "MY1",
+        "url": "https://www.pos.com.my/send/mail/international/postcards",
+        "final": "https://www.pos.com.my/send/mail/international/postcards",
+        "sha256": "e459c7e4bdf04e0a4ac76140e7e2ef6fe4eb8a4e5d284f928f5810f07b8a4350",
+        "size": 180989,
+        "checked": "2026-12-12 18:34:31.724251+00:00",
+        "date": "Sat, 12 Dec 2026 18:34:31 GMT",
+        "modified": null
+      },
+      {
+        "k": "MY3",
+        "url": "https://www.pos.com.my/send/mail/international/add-on-labels",
+        "final": "https://www.pos.com.my/send/mail/international/add-on-labels",
+        "sha256": "661f485f077f30d7ab446a7b8060a3511bc22d1002c753a8f2407f62973a6a25",
+        "size": 194971,
+        "checked": "2026-12-12 18:34:31.922693+00:00",
+        "date": "Sat, 12 Dec 2026 18:34:31 GMT",
+        "modified": null
+      },
+      {
+        "k": "MYM",
+        "url": "https://www.pos.com.my/send/mail",
+        "final": "https://www.pos.com.my/send/mail",
+        "sha256": "641cd560e2978d39c633b8553db32d50650c838dbc1b245ebe3094ff98bce3f2",
+        "size": 166582,
+        "checked": "2026-12-12 18:33:46.763143+00:00",
+        "date": "Sat, 12 Dec 2026 18:33:46 GMT",
+        "modified": null
+      }
+    ]
+  },
+  "PH": {
+    "notes": "2023 consolidated PHLPost tariff PDF (AO 21-01, 20-05, 20-06 and 20-07), domestic ordinary p4 INTRA-PROVINCE only and inter-province AIR only. Inter-land not mapped to sea. International ordinary pp24–30, registered pp17–23. All 8 rates read as totals incl. surcharges, never a flat registration add-on, and each base + surcharge equals printed total. Where a country has multiple gateways include only identical leading tiers across all listed gateways (CN ordinary ≤50 g, registered ≤20 g; US AU SA BR none). No card charge derived. PHLPost AO 2026-025 p1 revises domestic tracked, registered, parcels, express and international parcels/express, not these services. No proof of live acceptance.",
+    "documents": [
+      {
+        "k": "PHX3",
+        "url": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf#page=24",
+        "final": "https://phlpost.gov.ph/wp-content/uploads/2023/03/Final_2023_Postage_Rates.pdf",
+        "sha256": "8dd19ef95a21cbeaba5bfd20cd4864f619c9884ff0944ae974702b5a41a60c71",
+        "size": 1629927,
+        "checked": "2026-12-12 18:39:02.644052+00:00",
+        "date": "Sat, 12 Dec 2026 18:39:01 GMT",
+        "modified": "Thu, 30 Mar 2023 17:15:12 GMT"
+      },
+      {
+        "k": "PHX0",
+        "url": "https://phlpost.gov.ph/wp-content/uploads/2026/11/AO-2026-025-re-Revised-Rates-of-the-Philippine-Postal-Corporation-for-Domestic-and-International-Mail-Tracked-Registered-Parcel-EMS-1.pdf#page=9",
+        "final": "https://phlpost.gov.ph/wp-content/uploads/2026/11/AO-2026-025-re-Revised-Rates-of-the-Philippine-Postal-Corporation-for-Domestic-and-International-Mail-Tracked-Registered-Parcel-EMS-1.pdf",
+        "sha256": "1f1a34f9d7e8312a1f038a3f77afc08f8687c50a1ebf359c1ae3d62cc98c96e0",
+        "size": 8824581,
+        "checked": "2026-12-12 18:39:03.131444+00:00",
+        "date": "Sat, 12 Dec 2026 18:39:01 GMT",
+        "modified": "Tue, 17 Nov 2026 23:16:32 GMT"
+      },
+      {
+        "k": "PHI5",
+        "url": "https://phlpost.gov.ph/wp-content/uploads/2026/04/APPROVED-PHLPost-Citizens-Charter-Series-of-2026.pdf#page=82",
+        "final": "https://phlpost.gov.ph/wp-content/uploads/2026/04/APPROVED-PHLPost-Citizens-Charter-Series-of-2026.pdf",
+        "sha256": "b2c5746bbd88198827241c579c7555802c58ce7a35657a5c87f304c2db1e8bf6",
+        "size": 3201310,
+        "checked": "2026-12-12 18:36:18.595105+00:00",
+        "date": "Sat, 12 Dec 2026 18:36:16 GMT",
+        "modified": "Wed, 15 Apr 2026 09:54:45 GMT"
+      }
+    ]
+  }
+}

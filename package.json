@@ -10,7 +10,7 @@
     "dev": "astro dev --root apps/web",
     "build": "astro build --root apps/web && node scripts/static.mjs",
     "preview": "astro preview --root apps/web",
-    "test": "vitest run tests/rates.test.ts tests/coverage.test.ts tests/europe-retail.test.ts",
+    "test": "vitest run tests/rates.test.ts tests/coverage.test.ts tests/europe-retail.test.ts tests/europe-extra.test.ts",
     "check": "tsc --noEmit",
     "e2e": "playwright test",
     "release:check": "node scripts/release.mjs",
