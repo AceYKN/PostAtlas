@@ -39444,5 +39444,84 @@
         "extraSource": "https://www.laposte.sn/simulateur-prix-envoi-colis-lettres/"
       }
     ]
+  },
+  "CV": {
+    "code": "CV",
+    "operator": "Correios de Cabo Verde, SA",
+    "currency": "CVE",
+    "zone": "Atlantic/Cape_Verde",
+    "checked": "2026-12-13",
+    "validFrom": "2024-11-01",
+    "expiry": "2026-12-31",
+    "domestic": "https://correios.cv/static/managed/2025/02/26/TARIFA_PRODUTOS_E_SERVI%C3%87OS_CORREIOS_DE_CABO_VERDE_V_01112024_Hr629Ob.pdf#page=1",
+    "international": "https://correios.cv/static/managed/2025/02/26/TARIFA_PRODUTOS_E_SERVI%C3%87OS_CORREIOS_DE_CABO_VERDE_V_01112024_Hr629Ob.pdf#page=1",
+    "rules": [
+      {
+        "to": "domestic",
+        "service": "plain",
+        "method": "branch",
+        "name": "Correio Normal · Correspondência",
+        "bands": [
+          [
+            20,
+            4000
+          ],
+          [
+            100,
+            9000
+          ],
+          [
+            250,
+            27000
+          ],
+          [
+            500,
+            32000
+          ],
+          [
+            1000,
+            55000
+          ],
+          [
+            2000,
+            88000
+          ]
+        ],
+        "source": "https://correios.cv/static/managed/2025/02/26/TARIFA_PRODUTOS_E_SERVI%C3%87OS_CORREIOS_DE_CABO_VERDE_V_01112024_Hr629Ob.pdf#page=1"
+      },
+      {
+        "to": "AD AE AF AG AL AM AO AR AT AU AZ BA BB BD BE BF BG BH BI BJ BM BN BO BR BS BT BW BY BZ CA CD CF CG CH CI CL CM CN CO CR CU CY CZ DE DJ DK DM DO DZ EC EE EG ER ES ET FI FJ FM FO FR GA GB GD GE GH GI GL GM GN GQ GR GT GU GY HK HN HR HT HU ID IE IL IN IQ IR IS IT JM JO JP KE KG KH KI KM KN KP KR KW KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MG MK ML MM MN MO MR MT MU MV MW MX MY MZ NA NE NG NI NL NO NP NR NZ OM PA PE PG PH PK PR PS PT PW PY QA RO RS RU RW SA SB SC SD SE SG SI SK SL SM SN SO SR SS ST SV SY SZ TD TG TH TJ TL TM TN TO TR TT TV TW TZ UA UG US UY UZ VA VC VE VN VU WS YE ZA ZM ZW",
+        "service": "plain",
+        "method": "branch",
+        "name": "Correio Normal · Correspondência",
+        "bands": [
+          [
+            20,
+            6000
+          ],
+          [
+            100,
+            18000
+          ],
+          [
+            250,
+            56000
+          ],
+          [
+            500,
+            65000
+          ],
+          [
+            1000,
+            110000
+          ],
+          [
+            2000,
+            194000
+          ]
+        ],
+        "source": "https://correios.cv/static/managed/2025/02/26/TARIFA_PRODUTOS_E_SERVI%C3%87OS_CORREIOS_DE_CABO_VERDE_V_01112024_Hr629Ob.pdf#page=1"
+      }
+    ]
   }
 }

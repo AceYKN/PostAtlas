@@ -428,8 +428,8 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                 {reviewDue && op && (
                   <Link url={from === to ? op.domestic : op.international} title={t('source')} />
                 )}
-                {result.error === 'suspended' && from === 'GB' && (
-                  <Link url={availability.GB.source} title={t('source')} />
+                {result.error === 'suspended' && (from === 'GB' || from === 'CZ') && (
+                  <Link url={availability[from].source} title={t('source')} />
                 )}
                 <button className="aslink" onClick={() => go('guide')}>
                   {title} <ChevronRight size={15} />

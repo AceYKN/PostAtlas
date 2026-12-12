@@ -40,6 +40,12 @@ When the day is unknown, the onset month returns no price (`unpriced`); later mo
 
 This is a manual snapshot, not a live availability feed. It does not model regional restrictions, temporary delays or all destination-specific conditions; absence from the list is not proof of service.
 
+## Czech Post: Cuba
+
+[Česká pošta international service bulletin](https://www.ceskaposta.cz/en/sluzby/zasilky-zahranici/dulezite-informace), Cuba row, outbound only. All mail acceptance was suspended from **1 July 2026**. The bulletin does not give a reopening date. The **31 December 2026** review cutoff is not a resumption date: without a new review, withhold the price and current status.
+
+Checked 13 December 2026 (Taipei) against two public index captures of the same operator page, dated relatively as “yesterday” and “3 weeks ago”. Both retain the Cuba row without a resumption. Exact crawl times were not supplied; direct retrieval returned a human-verification challenge. The [Czech Embassy’s 16 July notice](https://mzv.gov.cz/havana/cz/viza_a_konzularni_informace/nefunkcni_postovni_spojeni_mezi_ceskem_a.html) distinguishes a direct dispatch disruption on 17 June and **Cuba’s outbound** stop to Europe on 10 July. Neither date sets the Czech acceptance cutoff.
+
 ## Currency
 
 A dated [Frankfurter](https://frankfurter.dev/methodology/) reference table ships with the app. Run `npm run fx` to rebuild the offline snapshot. When conversion is selected, the browser requests the same EUR table for all routes without credentials or a referrer. It keeps a local copy and retries on reconnection. Amounts in the postal currency remain authoritative.
@@ -140,3 +146,7 @@ The expanded ordinary letter lists include 192 destinations matched against the 
 ## Additional operator tariffs · batch 16
 
 - [La Poste Sénégal letter tables and observed calculator results](../../docs/tariff-evidence/senegal-2026-12-13.json): domestic and 186 named international standard and registered letter tariff directions, for whole gram inputs up to 500 g. Uncertain destinations, card rates and unverified weights are unpriced, not treated as refused.
+
+## Additional operator tariffs · batch 17
+
+- [Correios de Cabo Verde current tariff table and destination inventory](../../docs/tariff-evidence/cabo-verde-2026-12-13.json): standard domestic and international letter service only, with 200 named overseas tariff directions and a stated 2 kg limit. The tariff table is not a confirmation of present acceptance.

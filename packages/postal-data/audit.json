@@ -1,6 +1,6 @@
 {
   "method": "Initial official-source transcription, separate numeric evidence comparison and route replay by Codex. No human sign-off implied.",
-  "availabilityDigest": "6e14875471a5a64539d35d2ffd0728b0899137b60e3af14ef7d9be6e6fcadbe7",
+  "availabilityDigest": "1366ad536b7bcc461ca42e5f2ec04e149eefe73cb95b08683b3dae8ea3a5ed7d",
   "directoryDigest": "6e485a06411a53b244c05d41398789147e68e7de3ec0d561364b5c6ee8a9b5ee",
   "chinaReferenceDigest": "f091378973f66e3129c183882a3166234871f57117057dd37b3ad4a341d725d1",
   "origins": {
@@ -509,6 +509,17 @@
         "locator": "La Poste Sénégal → Simulateur de Tarifs → Courrier → Pays de destination + Poids (en grammes); ordinary with no option or Envoi Recommandé only. Current retail calculator observation, not an asserted effective date."
       },
       "digest": "4beff8e3697be5d4a76da9d093c5c4919c21a27e24ddfb4f65a55d1e490605b5"
+    },
+    "CV": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "period": {
+        "observedAt": "2026-12-12T21:39:14.695Z",
+        "source": "https://correios.cv/static/managed/2025/02/26/TARIFA_PRODUTOS_E_SERVI%C3%87OS_CORREIOS_DE_CABO_VERDE_V_01112024_Hr629Ob.pdf#page=1",
+        "locator": "Correios de Cabo Verde, p.1, TARIFA: CORREIO NORMAL → Correspondência → Nacional / Internacional. Footer: Data entrada em vigor: 01/11/2024.",
+        "effectiveFrom": "2024-11-01"
+      },
+      "digest": "8bded8ccabc4ed2a85ab23cbdfebcbdc5ad2bd38cf6aa5017ed34e89e1c87532"
     }
   }
 }

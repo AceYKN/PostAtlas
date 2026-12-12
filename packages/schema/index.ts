@@ -49,7 +49,7 @@ export const germany = base.extend({
   foreignFee: money,
   expiry: z.iso.date(),
 })
-export const royalMailSuspensions = z.array(
+export const postalSuspensions = z.array(
   z
     .object({
       to: region,
@@ -58,6 +58,7 @@ export const royalMailSuspensions = z.array(
     })
     .refine(({ since, resumed }) => !resumed || resumed > since, 'Invalid suspension interval'),
 )
+export const royalMailSuspensions = postalSuspensions
 export const britain = base.extend({
   code: z.literal('GB'),
   foreignTracked: website,

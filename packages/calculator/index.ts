@@ -4,7 +4,7 @@ import { chinaTariff } from './chinaReference'
 import { books, limits, standardQuote } from './standard'
 import availability from '../postal-data/availability.json'
 import directory from '../postal-data/directory.json'
-import { japan, germany, britain, royalMailSuspensions } from '../schema'
+import { japan, germany, britain, postalSuspensions } from '../schema'
 import japanData from '../postal-data/JP.json'
 import germanData from '../postal-data/DE.json'
 import britishData from '../postal-data/GB.json'
@@ -89,7 +89,8 @@ export function referenceTariffs(
   if (from !== 'CN' || !regularDestination(to) || (kind !== 'card' && kind !== 'letter')) return
   return chinaTariff(to, kind, grams, date, now)
 }
-const gbSuspensions = royalMailSuspensions.parse(availability.GB.suspended)
+const gbSuspensions = postalSuspensions.parse(availability.GB.suspended)
+const czSuspensions = postalSuspensions.parse(availability.CZ.suspended)
 export function serviceInterruption(periods: typeof gbSuspensions, destination: string, day: string) {
   const stop = periods.find(
     ({ to, since, resumed }) => to === destination && day >= since && (!resumed || day < resumed),
@@ -116,17 +117,24 @@ export function quote(
     card = kind === 'card'
   if (!card && (!Number.isFinite(grams) || grams <= 0)) return reject('invalid')
   const timing = tariffWindow(book, audit.origins[from], now, date)
-  // Royal Mail publishes historical incident dates. They can establish a stop
+  // Dated operator bulletins can establish a nationwide stop
   // even before the tariff was observed, never a price for that earlier day.
-  if (from === 'GB') {
+  if (from === 'GB' || from === 'CZ') {
     const day =
       timing.kind !== 'unavailable'
         ? timing.postingDay
         : timing.reason === 'before-observation'
           ? date
           : undefined
-    const interruption = day && serviceInterruption(gbSuspensions, to, day)
-    if (interruption) return reject(interruption)
+    const stops = from === 'GB' ? gbSuspensions : czSuspensions
+    if (day) {
+      const interruption = serviceInterruption(stops, to, day)
+      if (interruption) {
+        // A tariff renewal is not evidence of either a continuing stop or a reopening.
+        if (from === 'CZ' && day > availability.CZ.recheck) return reject('unpriced')
+        return reject(interruption)
+      }
+    }
   }
   if (timing.kind === 'unavailable') return { rows, error: 'unpriced', timing }
   // A present-day destination list cannot establish historical suspensions

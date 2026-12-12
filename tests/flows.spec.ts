@@ -233,3 +233,16 @@ test('shared weights require a recognized unit before pricing', async ({ page })
   await page.waitForURL(/w=26&unit=g/)
   await expect(page.locator('.amount').last()).toContainText('680')
 })
+
+test('Czech Post distinguishes a Cuba suspension from an unknown rate', async ({ page }) => {
+  await page.goto('/en/?from=CZ&to=CU&kind=letter&w=20&unit=g')
+  for (const kind of ['letter', 'card']) {
+    await page.locator('.type select').selectOption(kind)
+    await expect(page.locator('.missing')).toContainText('Service suspended')
+    await expect(page.locator('.amount')).toHaveCount(0)
+    await expect(page.locator('.missing a[href*=dulezite-informace]')).toHaveAttribute(
+      'href',
+      'https://www.ceskaposta.cz/en/sluzby/zasilky-zahranici/dulezite-informace',
+    )
+  }
+})

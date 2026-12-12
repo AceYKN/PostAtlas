@@ -223,3 +223,30 @@ it('expires at local midnight on both 23- and 25-hour posting days', () => {
     expect(at(Date.parse(cutoff))).toMatchObject({ kind: 'unavailable', reason: 'recheck-required' })
   }
 })
+
+it('applies Czech Post’s Cuba acceptance stop by posting date and direction', () => {
+  const cz = (date?: string, now = snapshotClock, kind: Kind = 'letter') =>
+    quote('CZ', 'CU', kind, kind === 'card' ? 0 : 20, date, now)
+  const stopped = { rows: [], error: 'suspended' }
+  // The direct dispatch disruption on 17 June was not yet the acceptance stop.
+  for (const day of ['2026-06-17', '2026-06-30', '2026-06-31', '2026-12-14'])
+    expect(cz(day).error).toBe('unpriced')
+  expect(cz('2026-07-01')).toEqual(stopped)
+  expect(cz('2026-07-09')).toEqual(stopped)
+  expect(cz()).toEqual(stopped)
+  expect(cz(undefined, snapshotClock, 'card')).toEqual(stopped)
+  expect(cz(undefined, new Date('2026-12-31T22:59:59.999Z'))).toEqual(stopped)
+  // Prague’s local midnight: the review horizon is not a reopening.
+  const after = new Date('2026-12-31T23:00:00Z')
+  expect(cz(undefined, after)).toMatchObject({ rows: [], error: 'unpriced' })
+  expect(cz('2026-12-31', after)).toEqual(stopped)
+  expect(cz('2027-01-01', after)).toMatchObject({ rows: [], error: 'unpriced' })
+  expect(quote('CZ', 'CU', 'letter', 0, undefined, snapshotClock).error).toBe('invalid')
+  expect(quote('CU', 'CZ', 'letter', 20, undefined, snapshotClock).error).toBe('unpriced')
+  expect(quote('CZ', 'CA', 'letter', 20, undefined, snapshotClock).rows.map((r) => r.price)).toEqual([
+    5400,
+  ])
+  expect(quote('CZ', 'CZ', 'letter', 20, undefined, snapshotClock).rows.map((r) => r.price)).toEqual([
+    3100, 3600,
+  ])
+})

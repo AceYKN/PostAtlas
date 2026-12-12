@@ -16,6 +16,12 @@
       "TM"
     ]
   },
+  "CZ": {
+    "source": "https://www.ceskaposta.cz/en/sluzby/zasilky-zahranici/dulezite-informace",
+    "asOf": "2026-12-13",
+    "recheck": "2026-12-31",
+    "suspended": [{ "to": "CU", "since": "2026-07-01" }]
+  },
   "GB": {
     "source": "https://www.royalmail.com/international-incident-bulletin",
     "asOf": "2026-12-13",
