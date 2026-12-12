@@ -103,3 +103,7 @@ The expanded ordinary letter lists include 192 destinations matched against the 
 
 - [HayPost tariff matrices and ARLIS statute](../../docs/tariff-evidence/armenia-2026-12-13.json): AM. Zones and exceptions are individually mapped; dashed service cells are unpriced.
 - [Qatar Post, Oman Post and Saudi SPL](../../docs/tariff-evidence/gcc-2026-12-13.json): QA, OM and SA. International estimates cover checked corridors and letter sizes only; unresolved services and destinations remain unpriced.
+
+## Additional operator tariffs · batch 6
+
+- [Official MaltaPost rates and routing evidence](../../docs/tariff-evidence/malta-2026-12-13.json): MT. Registered letter up to 1 kg internationally, standard letter up to 2 kg; postcard is the separately priced foreign product, not a domestic or registered letter proxy.

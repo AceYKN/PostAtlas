@@ -386,6 +386,11 @@
       "date": "2026-12-13",
       "recheck": "2027-01-12",
       "digest": "760b80474e3c4aebca38371775cf66e86f73984b40b6f56abc9b4f576fe2c5d5"
+    },
+    "MT": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "cc6113aadb4fa50ef9b0481528b2d265df0e731cbc102b0c489a766736798e11"
     }
   }
 }

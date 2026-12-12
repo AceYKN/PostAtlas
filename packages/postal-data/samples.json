@@ -1256,5 +1256,22 @@
       "minor": 3900,
       "reference": "https://splonline.com.sa/en/price-calculator/"
     }
+  },
+  "MT": {
+    "currency": "EUR",
+    "domestic": {
+      "to": "MT",
+      "service": "registered",
+      "grams": 150,
+      "minor": 425,
+      "reference": "https://www.maltapost.com/file.aspx?f=74190"
+    },
+    "international": {
+      "to": "CN",
+      "service": "registered",
+      "grams": 30,
+      "minor": 988,
+      "reference": "https://www.maltapost.com/file.aspx?f=74147"
+    }
   }
 }
