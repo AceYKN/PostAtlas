@@ -2,7 +2,7 @@
   "method": "Initial official-source transcription, separate numeric evidence comparison and route replay by Codex. No human sign-off implied.",
   "availabilityDigest": "6e14875471a5a64539d35d2ffd0728b0899137b60e3af14ef7d9be6e6fcadbe7",
   "directoryDigest": "6e485a06411a53b244c05d41398789147e68e7de3ec0d561364b5c6ee8a9b5ee",
-  "chinaReferenceDigest": "e7c7f82f4f696332bedd07fb4935bfdc5018fd132378848a103cb6f3370a5a7a",
+  "chinaReferenceDigest": "f091378973f66e3129c183882a3166234871f57117057dd37b3ad4a341d725d1",
   "origins": {
     "US": {
       "date": "2026-12-13",
@@ -42,7 +42,7 @@
     "NO": {
       "date": "2026-12-13",
       "recheck": "2027-01-12",
-      "digest": "a33c8bc7d32b672c1a6447ee7876bf7895a019119c7a96c0b80170545d93d4bc"
+      "digest": "a07cf8a145a42fc75ee8f257059e7cc799e2faa47eaca5d4c107fc0e5eb4dedc"
     },
     "NL": {
       "date": "2026-12-13",
@@ -52,7 +52,7 @@
     "CH": {
       "date": "2026-12-13",
       "recheck": "2027-01-12",
-      "digest": "7bd52bebe20946f30a6ec6717bb78e738a6e9e2ac94bc40a3f838f572c82cc6c"
+      "digest": "64dc3b6b587dd47b82934d298f78062e1febb12eaa39f8c4c35579a8b878c38d"
     },
     "IE": {
       "date": "2026-12-13",
@@ -62,7 +62,7 @@
     "SE": {
       "date": "2026-12-13",
       "recheck": "2026-12-31",
-      "digest": "44a8c87379eb2e85e40e66ea13eedaedb3e391336149aaaae03e461622edb8ca"
+      "digest": "35e655625f6cc6f12634b44ee2501e772c519b67971f8e6ae995667a2772103b"
     },
     "SG": {
       "date": "2026-12-13",
@@ -102,7 +102,7 @@
     "CN": {
       "date": "2026-12-13",
       "recheck": "2027-01-12",
-      "digest": "65c37075a600ef4f9c486e504b5680d9c2d594e01358a638873ad2d4ae1c3423"
+      "digest": "c8b8b79fb3ffd20f30bf844d0ecae2c73707efd0ab2b3909e2bb1163dda9d7b3"
     },
     "CZ": {
       "date": "2026-12-13",
@@ -112,7 +112,7 @@
     "SK": {
       "date": "2026-12-13",
       "recheck": "2027-01-12",
-      "digest": "0a133408394dc7c050e4e80598368656d860e858b7a99c1ac5a9db1a84b94735"
+      "digest": "b5e89444f7796c48645e5535032711a54a8c9a30e5d8aac3f33f07bc18938604"
     },
     "PT": {
       "date": "2026-12-13",
@@ -127,7 +127,7 @@
     "SI": {
       "date": "2026-12-13",
       "recheck": "2026-12-31",
-      "digest": "89dc55146210566812381d748fd3304f93d6bc589a35aa2f303ec05992d93bf0"
+      "digest": "f9f2abb6f0e7e5acd97ab6541f781622302bb8d26613575ada1b346829d21413"
     },
     "IT": {
       "date": "2026-12-13",
@@ -167,7 +167,7 @@
     "PL": {
       "date": "2026-12-13",
       "recheck": "2026-12-31",
-      "digest": "143e31ad9eae66a65e6bc0f253aa19b6c6f9b5618618531e1bee9162091aa73e"
+      "digest": "46b6dd3e21c892b22352ca020a83f8d31baf85c3eee58178a4f497732e3b0b7f"
     },
     "HU": {
       "date": "2026-12-13",

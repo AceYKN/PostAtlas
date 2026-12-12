@@ -12,6 +12,31 @@
     "calculationCeiling": 2000,
     "ceilingSource": "https://www.upu.int/UPU/media/upu/files/aboutUpu/acts/06-manualsInThreeVolumes/actInThreeVolumesConventionManual202606_En.pdf#page=100"
   },
+  "air": {
+    "letters": [
+      {
+        "to": "KP",
+        "first": 500,
+        "step": 100
+      },
+      {
+        "to": "AE AF AM AZ BH GE IL IQ IR JO KW LB MM OM PS QA SA SY TL TR YE",
+        "first": 550,
+        "step": 150
+      },
+      {
+        "to": "AX BY FO GG GI IM JE RU SJ UA",
+        "first": 600,
+        "step": 180
+      },
+      {
+        "to": "AG AI AO AS AW BI BL BM BQ BS CD CF CG CK CU CW DJ DM ER FJ FK FM GD GF GL GM GN GP GQ GU GW GY HT KI KM KN KY LC LR LS LY MF MH ML MP MQ MR MS MZ NC NE NF NI NR NU PF PG PM PN PR PW RE SB SC SD SH SL SO SS ST SV SX SZ TC TD TG TK TO TV VC VE VG VI VU WF WS YT ZW",
+        "first": 700,
+        "step": 230
+      }
+    ],
+    "card": 500
+  },
   "sal": {
     "letters": [
       { "to": "KR JP", "first": 450, "step": 50 },

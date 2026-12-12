@@ -61,6 +61,9 @@ export function limits(book: Book, to: string) {
   const grams = new Set<number>()
   for (const rule of match(book, to)) {
     for (const [g] of rule.bands) grams.add(g)
+    if (rule.airPer10) {
+      for (let g = 10; g <= rule.bands.at(-1)![0]; g += 10) grams.add(g)
+    }
     if (rule.step) {
       const [inc, , max] = rule.step
       for (let g = rule.bands.at(-1)![0] + inc; g <= max; g += inc) grams.add(g)
@@ -88,6 +91,11 @@ export function standardQuote(
       band = [last[0] + inc * count, last[1] + fee * count]
     }
     if (!card && !band) continue
+    // Regional air surcharge starts at gram one, on top of the full basic band.
+    if (!card && band && rule.airPer10) {
+      const units = Math.ceil(g / 10)
+      band = [Math.min(band[0], units * 10), band[1] + units * rule.airPer10]
+    }
     const extra = rule.extra ?? 0
     const service = card && rule.service === 'localLetter' ? 'plain' : rule.service
     rows.push({

@@ -643,7 +643,8 @@
         ],
         "service": "plain",
         "method": "branch",
-        "format": "140–250 × 90–176 × ≤5 mm"
+        "format": "140–250 × 90–176 × ≤5 mm",
+        "card": 2800
       },
       {
         "to": "europe",
@@ -656,7 +657,8 @@
         ],
         "service": "plain",
         "method": "branch",
-        "format": "140–250 × 90–176 × ≤5 mm"
+        "format": "140–250 × 90–176 × ≤5 mm",
+        "card": 3700
       },
       {
         "to": "overseas",
@@ -669,7 +671,8 @@
         ],
         "service": "plain",
         "method": "branch",
-        "format": "140–250 × 90–176 × ≤5 mm"
+        "format": "140–250 × 90–176 × ≤5 mm",
+        "card": 4400
       }
     ],
     "validFrom": "2026-02-01"
@@ -757,7 +760,8 @@
         ],
         "service": "plain",
         "method": "box",
-        "format": "≤250 × 176 × 20 mm"
+        "format": "≤250 × 176 × 20 mm",
+        "card": 120
       },
       {
         "to": "europe",
@@ -778,7 +782,8 @@
         ],
         "service": "plain",
         "method": "branch",
-        "format": "≤250 × 176 × 5 mm"
+        "format": "≤250 × 176 × 5 mm",
+        "card": 190
       },
       {
         "to": "overseas",
@@ -799,7 +804,8 @@
         ],
         "service": "plain",
         "method": "branch",
-        "format": "≤250 × 176 × 5 mm"
+        "format": "≤250 × 176 × 5 mm",
+        "card": 250
       }
     ]
   },
@@ -889,7 +895,8 @@
           ]
         ],
         "service": "plain",
-        "method": "branch"
+        "method": "branch",
+        "card": 2200
       },
       {
         "to": "international",
@@ -901,7 +908,8 @@
           ]
         ],
         "service": "plain",
-        "method": "branch"
+        "method": "branch",
+        "card": 4400
       }
     ],
     "validFrom": "2026-01-01",
@@ -1831,6 +1839,22 @@
           [
             100,
             400
+          ],
+          [
+            250,
+            850
+          ],
+          [
+            500,
+            1670
+          ],
+          [
+            1000,
+            3170
+          ],
+          [
+            2000,
+            5580
           ]
         ],
         "service": "sea",
@@ -1843,30 +1867,39 @@
         "name": "港澳台航空",
         "bands": [
           [
-            10,
-            200
-          ],
-          [
             20,
-            250
-          ],
-          [
-            30,
-            430
-          ],
-          [
-            40,
-            480
+            150
           ],
           [
             50,
-            530
+            280
+          ],
+          [
+            100,
+            400
+          ],
+          [
+            250,
+            850
+          ],
+          [
+            500,
+            1670
+          ],
+          [
+            1000,
+            3170
+          ],
+          [
+            2000,
+            5580
           ]
         ],
         "service": "air",
         "method": "branch",
         "card": 400,
-        "source": "https://www.chinapost.com.cn/cn/report/1910/11784-1.html"
+        "source": "https://www.chinapost.com.cn/cn/report/1910/11784-1.html",
+        "airPer10": 50
       },
       {
         "to": "MN VN JP KR KZ KG TJ UZ TM",
@@ -1963,30 +1996,39 @@
         "name": "航空挂号信函",
         "bands": [
           [
-            10,
-            200
-          ],
-          [
             20,
-            250
-          ],
-          [
-            30,
-            430
-          ],
-          [
-            40,
-            480
+            150
           ],
           [
             50,
-            530
+            280
+          ],
+          [
+            100,
+            400
+          ],
+          [
+            250,
+            850
+          ],
+          [
+            500,
+            1670
+          ],
+          [
+            1000,
+            3170
+          ],
+          [
+            2000,
+            5580
           ]
         ],
         "service": "registered",
         "method": "desk",
         "source": "https://www.chinapost.com.cn/cn/report/1910/11784-1.html",
-        "extra": 1600
+        "extra": 1600,
+        "airPer10": 50
       },
       {
         "to": "MN VN JP KR KZ KG TJ UZ TM",
@@ -2163,7 +2205,8 @@
           ]
         ],
         "service": "second",
-        "method": "branch"
+        "method": "branch",
+        "card": 140
       },
       {
         "to": "domestic",
@@ -2179,7 +2222,8 @@
           ]
         ],
         "service": "first",
-        "method": "branch"
+        "method": "branch",
+        "card": 190
       },
       {
         "to": "CZ",
@@ -2195,7 +2239,8 @@
           ]
         ],
         "service": "plain",
-        "method": "branch"
+        "method": "branch",
+        "card": 250
       },
       {
         "to": "europe",
@@ -2211,7 +2256,8 @@
           ]
         ],
         "service": "plain",
-        "method": "branch"
+        "method": "branch",
+        "card": 320
       },
       {
         "to": "overseas",
@@ -2223,7 +2269,8 @@
           ]
         ],
         "service": "plain",
-        "method": "branch"
+        "method": "branch",
+        "card": 360
       }
     ],
     "validFrom": "2026-01-01"
@@ -2512,7 +2559,8 @@
           ]
         ],
         "service": "plain",
-        "method": "branch"
+        "method": "branch",
+        "card": 130
       },
       {
         "to": "international",
@@ -2532,7 +2580,8 @@
           ]
         ],
         "service": "plain",
-        "method": "branch"
+        "method": "branch",
+        "card": 221
       }
     ],
     "expiry": "2026-12-31"
@@ -3265,7 +3314,7 @@
             1350
           ],
           [
-            250,
+            350,
             1500
           ],
           [
@@ -3299,7 +3348,7 @@
             2400
           ],
           [
-            250,
+            350,
             2600
           ],
           [
@@ -3333,7 +3382,7 @@
             1450
           ],
           [
-            250,
+            350,
             1600
           ],
           [
@@ -3367,7 +3416,7 @@
             2500
           ],
           [
-            250,
+            350,
             2700
           ],
           [
@@ -3401,7 +3450,7 @@
             1550
           ],
           [
-            250,
+            350,
             1700
           ],
           [
@@ -3435,7 +3484,7 @@
             2500
           ],
           [
-            250,
+            350,
             2700
           ],
           [
@@ -3469,7 +3518,7 @@
             1650
           ],
           [
-            250,
+            350,
             1800
           ],
           [
@@ -3503,7 +3552,7 @@
             2500
           ],
           [
-            250,
+            350,
             2700
           ],
           [
@@ -3521,6 +3570,146 @@
         ],
         "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm",
         "source": "https://www.poczta-polska.pl/wp-content/uploads/2024/05/cennik_uslug_powszechnych_w_obrocie_krajowym_i_zagranicznym_022025.pdf#page=8"
+      },
+      {
+        "to": "AD AL BA BG BY GI IL LU MD MK MT UA VA",
+        "name": "List priorytetowy · A",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            1000
+          ],
+          [
+            100,
+            1350
+          ],
+          [
+            350,
+            1500
+          ],
+          [
+            500,
+            1850
+          ],
+          [
+            1000,
+            3300
+          ],
+          [
+            2000,
+            6000
+          ]
+        ],
+        "card": 1000,
+        "extraSource": "https://www.poczta-polska.pl/wp-content/uploads/2026/08/lista-krajow-do-ktorych-swiadczone-sa-uslugi-poczty-polskiej_2026-11-19_argentyna_wznowienie.pdf",
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "AO BF BI BJ BM BW CD CF CG CI CM CV DJ DZ ER ET GA GH GM GN GQ GW KE KM LR LS LY MG ML MR MU MW MZ NA NE NG RE RW SC SH SL SN ST SZ TD TG TN TZ UG YT ZM ZW",
+        "name": "List priorytetowy · B",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            1100
+          ],
+          [
+            100,
+            1450
+          ],
+          [
+            350,
+            1600
+          ],
+          [
+            500,
+            2250
+          ],
+          [
+            1000,
+            4100
+          ],
+          [
+            2000,
+            8000
+          ]
+        ],
+        "card": 1100,
+        "extraSource": "https://www.poczta-polska.pl/wp-content/uploads/2026/08/lista-krajow-do-ktorych-swiadczone-sa-uslugi-poczty-polskiej_2026-11-19_argentyna_wznowienie.pdf",
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "AF AG AI AM AW AZ BB BD BH BN BO BQ BS BT BZ CO CW DM DO EC FK GD GE GF GP GT GY HN IQ JM JO KG KH KN KW KY KZ LA LB LC MM MN MQ NI NP OM PA PE PK PY QA SA SR SV TJ TM TT UY UZ VC VE VG",
+        "name": "List priorytetowy · C",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            1200
+          ],
+          [
+            100,
+            1550
+          ],
+          [
+            350,
+            1700
+          ],
+          [
+            500,
+            2700
+          ],
+          [
+            1000,
+            4800
+          ],
+          [
+            2000,
+            9800
+          ]
+        ],
+        "card": 1200,
+        "extraSource": "https://www.poczta-polska.pl/wp-content/uploads/2026/08/lista-krajow-do-ktorych-swiadczone-sa-uslugi-poczty-polskiej_2026-11-19_argentyna_wznowienie.pdf",
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
+      },
+      {
+        "to": "FJ KI NC NR PF PG VU",
+        "name": "List priorytetowy · D",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            50,
+            1300
+          ],
+          [
+            100,
+            1650
+          ],
+          [
+            350,
+            1800
+          ],
+          [
+            500,
+            3750
+          ],
+          [
+            1000,
+            7100
+          ],
+          [
+            2000,
+            15000
+          ]
+        ],
+        "card": 1300,
+        "extraSource": "https://www.poczta-polska.pl/wp-content/uploads/2026/08/lista-krajow-do-ktorych-swiadczone-sa-uslugi-poczty-polskiej_2026-11-19_argentyna_wznowienie.pdf",
+        "format": "≥140 × 90 mm · L ≤ 600 mm · L + W + H ≤ 900 mm"
       }
     ]
   },

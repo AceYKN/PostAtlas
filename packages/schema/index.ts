@@ -105,6 +105,7 @@ export const rateBook = base
                 (b) => b.every(([g], i) => i === 0 || g > b[i - 1][0]),
                 'Weight limits must increase',
               ),
+            airPer10: money.optional(),
             card: money.optional(),
             source: website.optional(),
             extraSource: website.optional(),
@@ -137,6 +138,7 @@ export const chinaReference = z.strictObject({
     calculationCeiling: money,
     ceilingSource: website,
   }),
+  air: z.strictObject({ letters: zoneStep.array().length(4), card: money }),
   sal: z.strictObject({
     letters: zoneStep.array().length(4),
     card: z.strictObject({ to: destinations, price: money }),

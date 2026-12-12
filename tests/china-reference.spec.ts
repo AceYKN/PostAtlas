@@ -62,3 +62,12 @@ test('reference-only route at 320px in all locales does not imply service or sus
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
   }
 })
+
+test('unconfirmed air prices are shown only as references for Ukraine', async ({ page }) => {
+  await page.goto('/zh-cn/?from=CN&to=UA&kind=card&tab=rates')
+  await expect(page.locator('.tariff-reference bdi')).toHaveText([/3\.50/, /4\.50/, /5\.00/])
+  await expect(page.locator('.row, .filters, .missing')).toHaveCount(0)
+  await page.goto('/zh-cn/?from=CN&to=PH&kind=card&tab=rates')
+  await expect(page.locator('.tariff-reference bdi')).toHaveText([/3\.50/])
+  await expect(page.locator('.amount')).toHaveText(/5\.00/)
+})

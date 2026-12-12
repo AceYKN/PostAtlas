@@ -195,7 +195,7 @@ it('replays every priced corridor at each weight limit and just beyond it', () =
   )
 }, 60000)
 
-describe('China Post §2 SAL and §3 surface, reference tariffs only', () => {
+describe('China Post air, SAL and surface reference tariffs', () => {
   const letter = (to: string, grams: number | null) =>
     referenceTariffs('CN', to, 'letter', grams, snapshot)?.items.map((item) => item.minor)
   const card = (to: string) =>
@@ -210,6 +210,15 @@ describe('China Post §2 SAL and §3 surface, reference tariffs only', () => {
       source: 'https://www.chinapost.com.cn/cn/report/1910/11959-1.html',
       acceptance: 'unverified',
     })
+    const air = cn.air.letters.flatMap((r) => r.to.split(' '))
+    expect(new Set(air).size).toBe(120)
+    expect(air).toHaveLength(120)
+    for (const to of air) {
+      expect(quote('CN', to, 'letter', 20, snapshot).rows).toEqual([])
+      expect(quote('CN', to, 'card', 0, snapshot).rows).toEqual([])
+      expect(letter(to, 20)?.at(-1)).toBeGreaterThanOrEqual(500)
+      expect(card(to)?.at(-1)).toBe(500)
+    }
     const letters = cn.sal.letters.flatMap((r) => r.to.split(' '))
     const cards = cn.sal.card.to.split(' ')
     const reduced = cn.surface.reduced.to.split(' ')
@@ -223,13 +232,21 @@ describe('China Post §2 SAL and §3 surface, reference tariffs only', () => {
       expect(list.every((code) => ISO.includes(code))).toBe(true)
     }
     expect(ISO.filter((to) => letter(to, 20))).toHaveLength(237)
-    expect(ISO.filter((to) => letter(to, 20)?.length === 2).sort()).toEqual(letters.sort())
-    expect(ISO.filter((to) => card(to)?.length === 2).sort()).toEqual(cards.sort())
+    expect(
+      ISO.filter((to) =>
+        referenceTariffs('CN', to, 'letter', 20, snapshot)?.items.some((r) => r.service === 'sal'),
+      ).sort(),
+    ).toEqual(letters.sort())
+    expect(
+      ISO.filter((to) =>
+        referenceTariffs('CN', to, 'card', 0, snapshot)?.items.some((r) => r.service === 'salCard'),
+      ).sort(),
+    ).toEqual(cards.sort())
     expect(ISO.filter((to) => letter(to, 20)?.[0] === 350).sort()).toEqual(reduced.sort())
     expect(quote('CN', 'JP', 'letter', 20, snapshot).rows.map((r) => r.price)).toEqual([500, 2100])
     expect(quote('CN', 'US', 'card', 0, snapshot).rows.map((r) => r.price)).toEqual([500])
     expect(quote('CN', 'RU', 'letter', 20, snapshot)).toEqual({ rows: [], error: 'unpriced' })
-    expect(letter('RU', 20)).toEqual([400, 550])
+    expect(letter('RU', 20)).toEqual([400, 550, 600])
   })
 
   it.each([
@@ -241,7 +258,10 @@ describe('China Post §2 SAL and §3 surface, reference tariffs only', () => {
     ['CY', [400, 500], [450, 560], [500, 620], [350, 450]],
     ['BR', [400, 650], [450, 730], [500, 810], [350, 450]],
     ['PT', [400], [450], [500], [350, 450]],
-    ['SH', [400], [450], [500], [350]],
+    ['SH', [400, 700], [450, 930], [500, 1160], [350, 500]],
+    ['UA', [400, 550, 600], [450, 620, 780], [500, 690, 960], [350, 450, 500]],
+    ['KP', [400, 500], [450, 600], [500, 700], [350, 500]],
+    ['AE', [400, 550], [450, 700], [500, 850], [350, 500]],
   ] as const)(
     '%s: first 20 g, each started 10 g and independent flat postcard',
     (to, first, second, third, flat) => {
@@ -268,6 +288,65 @@ describe('China Post §2 SAL and §3 surface, reference tariffs only', () => {
     after.setUTCDate(after.getUTCDate() + 1)
     expect(referenceTariffs('CN', 'JP', 'card', 0, after.toISOString().slice(0, 10))).toBeUndefined()
   })
+})
+
+describe('China Post regional charges', () => {
+  const prices = (to: string, grams: number, kind: 'letter' | 'card' = 'letter') =>
+    Object.fromEntries(quote('CN', to, kind, grams, snapshot).rows.map((r) => [r.service, r.price]))
+
+  it('adds regional air charges from the first gram through 2 kg', () => {
+    for (const to of ['HK', 'MO', 'TW']) {
+      expect(prices(to, 0, 'card')).toEqual({ sea: 350, air: 400 })
+      expect(prices(to, 50)).toEqual({ sea: 280, air: 530, registered: 2130 })
+      expect(prices(to, 50.01)).toEqual({ sea: 400, air: 700, registered: 2300 })
+      expect(prices(to, 100.01)).toEqual({ sea: 850, air: 1400, registered: 3000 })
+      expect(prices(to, 2000)).toEqual({ sea: 5580, air: 15580, registered: 17180 })
+      expect(prices(to, 2000.01)).toEqual({})
+      expect(bands('CN', to)).toEqual(Array.from({ length: 200 }, (_, i) => 10 * (i + 1)))
+    }
+  })
+})
+
+it('applies postal operators’ standard postcard schedules across regions', () => {
+  const cards = (from: string, to: string) =>
+    quote(from, to, 'card', 0, snapshot).rows.map((row) => row.price)
+  expect(cards('CH', 'DE')).toEqual([190])
+  expect(cards('CH', 'CN')).toEqual([250])
+  expect(cards('NO', 'NO')).toEqual([2800])
+  expect(cards('NO', 'US')).toEqual([4400])
+  expect(cards('SE', 'SE')).toEqual([2200])
+  expect(cards('SE', 'JP')).toEqual([4400])
+  expect(cards('SI', 'SI')).toEqual([130])
+  expect(cards('SI', 'DE')).toEqual([221])
+  expect(cards('SK', 'SK')).toEqual([140, 190])
+  expect(cards('SK', 'CZ')).toEqual([250])
+  expect(cards('SK', 'DE')).toEqual([320])
+  expect(cards('SK', 'AU')).toEqual([360])
+  expect(cards('PL', 'PL')).toEqual([490, 580])
+  expect(cards('PL', 'IL')).toEqual([1000])
+  expect(cards('PL', 'MX')).toEqual([1100])
+  expect(cards('PL', 'CN')).toEqual([1200])
+  expect(cards('PL', 'NZ')).toEqual([1300])
+  expect(cards('PL', 'RU')).toEqual([])
+})
+
+it('checks Polish letter boundaries, service exclusions and effective date', () => {
+  const pl = (to: string, grams: number) =>
+    quote('PL', to, 'letter', grams, snapshot)
+      .rows.filter((row) => row.service !== 'registered')
+      .map((row) => row.price)
+  expect(pl('PL', 500)).toEqual([490, 580])
+  expect(pl('PL', 501)).toEqual([])
+  expect(pl('DE', 50)).toEqual([1000])
+  expect(quote('PL', 'CN', 'letter', 250.01, snapshot).rows.map((r) => r.price)).toEqual([1700, 2700])
+  expect(quote('PL', 'CN', 'letter', 350, snapshot).rows.map((r) => r.price)).toEqual([1700, 2700])
+  expect(quote('PL', 'CN', 'letter', 350.01, snapshot).rows.map((r) => r.price)).toEqual([2700, 3300])
+  expect(pl('US', 50.1)).toEqual([1450])
+  expect(pl('CN', 350.01)).toEqual([2700])
+  expect(pl('AU', 2000)).toEqual([15000])
+  expect(pl('AU', 2001)).toEqual([])
+  for (const to of ['RU', 'HT', 'IR', 'CU']) expect(pl(to, 20)).toEqual([])
+  expect(quote('PL', 'CN', 'letter', 20, '2025-02-28').rows).toEqual([])
 })
 
 it('quotes Asian operator exceptions and excludes unverified surface options', () => {
