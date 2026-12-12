@@ -1,0 +1,981 @@
+{
+  "PY": {
+    "notes": "Guaraníes, integer PYG at counter; repository stores PYG x100. Nationwide conventional mail: 29 June 2026 DINACOPA rates, also expanded in Agencia IP (12 Dec 2025); Annex I p.3 of Resolution 976/2021 linked from the current service page explicitly includes cards and letters. Domestic band ≤1000 g in annex not confirmed by 2026 table, therefore stop at 500 g; domestic cards disclose only the ≤20 g bracket. No additional registration or receipt fee quoted. International: live DINACOPA calculator linked as an iframe on servicios; Documentos, Correspondencia LC, only zones naming destinations explicitly. Checked 1, 10 and 20 g plus a change at 21 g in each. No extrapolation from old Correo Irú promotion, no implicit air or card product. Calculator is not a statement of live delivery or guaranteed counter acceptance. No combined effective date claimed. Each 21 g calculator result costs 3,000 more than 20 g but is not a verified complete next interval; classify as unpriced, not as a service ban. All 6 zones re-fetched at 20 and 21 g and byte-matched after transient blank results. Venezuela withheld pending better service evidence. LC description does not separately confirm an equal international postcard fare. International US applies only to the LC document lookup, not goods. 1982/2022 promotion ended in 2023, not used.",
+    "documents": [
+      {
+        "k": "PYRECAL",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php",
+        "sha256": "92afe188abfe0ae3c77f3ab2bd1744f77cbd0a6943ea4e2a442ed67deb8f0a74",
+        "size": 5598,
+        "checked": "2026-12-12 21:00:14.600032+00:00",
+        "date": "Sat, 12 Dec 2026 21:00:14 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYDTE3",
+        "url": "https://correoparaguayo.gov.py/sitio/2026/06/",
+        "final": "https://correoparaguayo.gov.py/sitio/2026/06/",
+        "sha256": "2443f0656fc3360a44f0dbe094a9d00795e03603583bc0a331bc4a8f0da296f3",
+        "size": 143147,
+        "checked": "2026-12-12 20:33:44.358710+00:00",
+        "date": "Sat, 12 Dec 2026 20:33:43 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYJUNE",
+        "url": "https://correoparaguayo.gov.py/sitio/por-solo-g-2200-el-correo-paraguayo-lleva-tu-correspondencia-19/",
+        "final": "https://correoparaguayo.gov.py/sitio/por-solo-g-2200-el-correo-paraguayo-lleva-tu-correspondencia-19/",
+        "sha256": "aa0e3e0aecb9ad6a1c1c01be6fc505e5e8af64c10d69b903c50ab2d70a0dc956",
+        "size": 111413,
+        "checked": "2026-12-12 20:34:29.789090+00:00",
+        "date": "Sat, 12 Dec 2026 20:34:27 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYNEW2",
+        "url": "https://www.ip.gov.py/ip/2025/12/12/correo-paraguayo-ofrece-envios-desde-g-2-200-en-todo-el-pais/",
+        "final": "https://www.ip.gov.py/ip/2025/12/12/correo-paraguayo-ofrece-envios-desde-g-2-200-en-todo-el-pais/",
+        "sha256": "355c26bb5f068703289895210bcc654e5ca2b799399f6fea8fe3032de4d5738a",
+        "size": 136397,
+        "checked": "2026-12-12 20:32:10.694992+00:00",
+        "date": "Sat, 12 Dec 2026 20:32:07 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYB6",
+        "url": "https://correoparaguayo.gov.py/sitio/servicios/",
+        "final": "https://correoparaguayo.gov.py/sitio/servicios/",
+        "sha256": "89c15991a9e2b81fbdfe35129eb153e4893f65268781ade71ce7cbd6980773a8",
+        "size": 128762,
+        "checked": "2026-12-12 20:25:59.426597+00:00",
+        "date": "Sat, 12 Dec 2026 20:25:58 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYOLDDOM",
+        "url": "https://correoparaguayo.gov.py/sitio/wp-content/uploads/2023/09/Tarfifas-convencional-nacional_11zon.pdf",
+        "final": "https://correoparaguayo.gov.py/sitio/wp-content/uploads/2023/09/Tarfifas-convencional-nacional_11zon.pdf",
+        "sha256": "4a81cc75e6ce94f0bd61b436e3a557d168e3bd62c5d2a0b0126ced01e9e50673",
+        "size": 726228,
+        "checked": "2026-12-12 20:26:38.995233+00:00",
+        "date": "Sat, 12 Dec 2026 20:26:26 GMT",
+        "modified": "Tue, 26 Sep 2023 12:02:07 GMT"
+      },
+      {
+        "k": "PYCAL",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php",
+        "sha256": "92afe188abfe0ae3c77f3ab2bd1744f77cbd0a6943ea4e2a442ed67deb8f0a74",
+        "size": 5598,
+        "checked": "2026-12-12 20:27:55.978937+00:00",
+        "date": "Sat, 12 Dec 2026 20:27:55 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYT1G1",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=1&pais=1&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=1&pais=1&tarifar=TARIFAR",
+        "sha256": "568c23d96df33c72c08f0877e907f815ffe48c8ad8519316bfc8cb0485af65a1",
+        "size": 6623,
+        "checked": "2026-12-12 20:30:02.685672+00:00",
+        "date": "Sat, 12 Dec 2026 20:30:02 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYRET1G10",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=1&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=1&tarifar=TARIFAR",
+        "sha256": "74b2cd4dc0fcb2dd14ca4f38eced23532d85f59db867d2f3decc458f16a9b932",
+        "size": 6625,
+        "checked": "2026-12-12 21:00:21.407350+00:00",
+        "date": "Sat, 12 Dec 2026 21:00:21 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYRET1G20",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=1&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=1&tarifar=TARIFAR",
+        "sha256": "1ff37117f7d0bb90bdcf5362e2b11c149b2b0f7ef1d580b2d1941f354d7fdb82",
+        "size": 6625,
+        "checked": "2026-12-12 21:02:15.761462+00:00",
+        "date": "Sat, 12 Dec 2026 21:02:15 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYT1G20",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=1&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=1&tarifar=TARIFAR",
+        "sha256": "1ff37117f7d0bb90bdcf5362e2b11c149b2b0f7ef1d580b2d1941f354d7fdb82",
+        "size": 6625,
+        "checked": "2026-12-12 20:29:31.701939+00:00",
+        "date": "Sat, 12 Dec 2026 20:29:31 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYRET1G21",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=1&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=1&tarifar=TARIFAR",
+        "sha256": "a2f2277b8b5aab761fd33c42ac2ec3b27209e3974bbefaac60a6183495527a5e",
+        "size": 6625,
+        "checked": "2026-12-12 21:04:52.094207+00:00",
+        "date": "Sat, 12 Dec 2026 21:04:51 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYT1G21",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=1&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=1&tarifar=TARIFAR",
+        "sha256": "a2f2277b8b5aab761fd33c42ac2ec3b27209e3974bbefaac60a6183495527a5e",
+        "size": 6625,
+        "checked": "2026-12-12 20:30:02.621855+00:00",
+        "date": "Sat, 12 Dec 2026 20:30:02 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYT2G1",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=1&pais=2&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=1&pais=2&tarifar=TARIFAR",
+        "sha256": "b03a41771e37b35fe6d2a3024e1ed23aeab780398b0e34989fb53428674b7b97",
+        "size": 6616,
+        "checked": "2026-12-12 20:30:02.840844+00:00",
+        "date": "Sat, 12 Dec 2026 20:30:02 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYRET2G10",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=2&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=2&tarifar=TARIFAR",
+        "sha256": "6e236d9810f1f94b74ad3e4679092d952d779aa976c4b2c36fef5c37a3a8df33",
+        "size": 6618,
+        "checked": "2026-12-12 21:00:49.669268+00:00",
+        "date": "Sat, 12 Dec 2026 21:00:49 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYRET2G20",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=2&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=2&tarifar=TARIFAR",
+        "sha256": "eb30e6b8650ea8702310e5ebd13742ce86f72ce96a63c08d7fb2b3a77d776360",
+        "size": 6618,
+        "checked": "2026-12-12 21:03:59.818539+00:00",
+        "date": "Sat, 12 Dec 2026 21:03:59 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYT2G20",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=2&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=2&tarifar=TARIFAR",
+        "sha256": "eb30e6b8650ea8702310e5ebd13742ce86f72ce96a63c08d7fb2b3a77d776360",
+        "size": 6618,
+        "checked": "2026-12-12 20:30:02.422804+00:00",
+        "date": "Sat, 12 Dec 2026 20:30:02 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYRET2G21",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=2&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=2&tarifar=TARIFAR",
+        "sha256": "bf5705b06ff2967fe2fd8afffde501d3c295ea62a4a94b840c579b479c3b9e2f",
+        "size": 6618,
+        "checked": "2026-12-12 21:05:10.118646+00:00",
+        "date": "Sat, 12 Dec 2026 21:05:09 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYT2G21",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=2&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=2&tarifar=TARIFAR",
+        "sha256": "bf5705b06ff2967fe2fd8afffde501d3c295ea62a4a94b840c579b479c3b9e2f",
+        "size": 6618,
+        "checked": "2026-12-12 20:30:02.167171+00:00",
+        "date": "Sat, 12 Dec 2026 20:30:01 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYT3G1",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=1&pais=3&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=1&pais=3&tarifar=TARIFAR",
+        "sha256": "a24e01d8a2af275cfca71fcade92e4f481386175f1a7afcd55520722b4b9151f",
+        "size": 6585,
+        "checked": "2026-12-12 20:30:02.433543+00:00",
+        "date": "Sat, 12 Dec 2026 20:30:02 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYRET3G10",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=3&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=3&tarifar=TARIFAR",
+        "sha256": "36556ec0aed65a49dbadad8fdc37ba679e5fe2832f5b2ee9c3b4e7fd29a1101e",
+        "size": 6587,
+        "checked": "2026-12-12 21:01:09.458929+00:00",
+        "date": "Sat, 12 Dec 2026 21:01:09 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYRET3G20",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=3&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=3&tarifar=TARIFAR",
+        "sha256": "9a36ec10e1cd627e03683bf731ca82689e4d10493e9465091b152abbdef413dd",
+        "size": 6587,
+        "checked": "2026-12-12 21:04:07.813798+00:00",
+        "date": "Sat, 12 Dec 2026 21:04:07 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYT3G20",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=3&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=3&tarifar=TARIFAR",
+        "sha256": "9a36ec10e1cd627e03683bf731ca82689e4d10493e9465091b152abbdef413dd",
+        "size": 6587,
+        "checked": "2026-12-12 20:30:02.932652+00:00",
+        "date": "Sat, 12 Dec 2026 20:30:02 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYRET3G21",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=3&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=3&tarifar=TARIFAR",
+        "sha256": "7594266ae7934adee8dd767228d987250194ed4ca7030f4101e1fa99bbf6e5e1",
+        "size": 6587,
+        "checked": "2026-12-12 21:05:17.112140+00:00",
+        "date": "Sat, 12 Dec 2026 21:05:16 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYT3G21",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=3&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=3&tarifar=TARIFAR",
+        "sha256": "7594266ae7934adee8dd767228d987250194ed4ca7030f4101e1fa99bbf6e5e1",
+        "size": 6587,
+        "checked": "2026-12-12 20:30:16.134671+00:00",
+        "date": "Sat, 12 Dec 2026 20:30:15 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYT4G1",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=1&pais=4&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=1&pais=4&tarifar=TARIFAR",
+        "sha256": "d080512f80b9a33533f280d8eced5100c56708873e4187dfafbff41454899146",
+        "size": 6587,
+        "checked": "2026-12-12 20:30:16.076969+00:00",
+        "date": "Sat, 12 Dec 2026 20:30:15 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYRET4G10",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=4&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=4&tarifar=TARIFAR",
+        "sha256": "69ada36c37103f9916524a1f3910103f1bb55db136ae40a3b0559c73162cf608",
+        "size": 6589,
+        "checked": "2026-12-12 21:01:28.532218+00:00",
+        "date": "Sat, 12 Dec 2026 21:01:28 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYRET4G20",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=4&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=4&tarifar=TARIFAR",
+        "sha256": "9ad6217b8cc9019a69d357d24390da3f5ebd6ceccf70ac687d382aa53f657a9f",
+        "size": 6589,
+        "checked": "2026-12-12 21:00:41.778574+00:00",
+        "date": "Sat, 12 Dec 2026 21:00:41 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYT4G20",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=4&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=4&tarifar=TARIFAR",
+        "sha256": "9ad6217b8cc9019a69d357d24390da3f5ebd6ceccf70ac687d382aa53f657a9f",
+        "size": 6589,
+        "checked": "2026-12-12 20:30:15.828285+00:00",
+        "date": "Sat, 12 Dec 2026 20:30:15 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYRET4G21",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=4&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=4&tarifar=TARIFAR",
+        "sha256": "dfa1416e85b8a4230abccdcc18cc2e7c85ecfe7b3f566e853690b5d45a882fc4",
+        "size": 6589,
+        "checked": "2026-12-12 21:05:34.743110+00:00",
+        "date": "Sat, 12 Dec 2026 21:05:34 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYT4G21",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=4&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=4&tarifar=TARIFAR",
+        "sha256": "dfa1416e85b8a4230abccdcc18cc2e7c85ecfe7b3f566e853690b5d45a882fc4",
+        "size": 6589,
+        "checked": "2026-12-12 20:30:16.646650+00:00",
+        "date": "Sat, 12 Dec 2026 20:30:16 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYT6G1",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=1&pais=6&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=1&pais=6&tarifar=TARIFAR",
+        "sha256": "a3aeb0f1043230b1deaff72e6bbc6be7340691c06c2e97510b7243abf6511e81",
+        "size": 6587,
+        "checked": "2026-12-12 20:30:16.349846+00:00",
+        "date": "Sat, 12 Dec 2026 20:30:16 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYRET6G10",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=6&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=6&tarifar=TARIFAR",
+        "sha256": "0f7db614db541a31e2fc94eaefcd15dd91637bb2d804a059a02da8e4b1fff84d",
+        "size": 6589,
+        "checked": "2026-12-12 21:01:55.944339+00:00",
+        "date": "Sat, 12 Dec 2026 21:01:55 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYRET6G20",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=6&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=6&tarifar=TARIFAR",
+        "sha256": "0a2d3b9d937990cdb6c822e106ba525d424566f50d73b2dc50baeaf19e60e2d9",
+        "size": 6589,
+        "checked": "2026-12-12 21:04:32.915949+00:00",
+        "date": "Sat, 12 Dec 2026 21:04:32 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYT6G20",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=6&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=6&tarifar=TARIFAR",
+        "sha256": "0a2d3b9d937990cdb6c822e106ba525d424566f50d73b2dc50baeaf19e60e2d9",
+        "size": 6589,
+        "checked": "2026-12-12 20:30:16.643025+00:00",
+        "date": "Sat, 12 Dec 2026 20:30:16 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYRET6G21",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=6&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=6&tarifar=TARIFAR",
+        "sha256": "9bba65ff5a48b94aa6013c81f66fcc9f1e976859a33c6e3f9e06045bfce52f7c",
+        "size": 6589,
+        "checked": "2026-12-12 21:05:42.318824+00:00",
+        "date": "Sat, 12 Dec 2026 21:05:42 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYT6G21",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=6&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=6&tarifar=TARIFAR",
+        "sha256": "9bba65ff5a48b94aa6013c81f66fcc9f1e976859a33c6e3f9e06045bfce52f7c",
+        "size": 6589,
+        "checked": "2026-12-12 20:30:15.582620+00:00",
+        "date": "Sat, 12 Dec 2026 20:30:15 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYT7G1",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=1&pais=7&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=1&pais=7&tarifar=TARIFAR",
+        "sha256": "01a46f16edf2c6868bbb89e0ea0765089edac62a9e1c6bc1ba02931c84f33e67",
+        "size": 6589,
+        "checked": "2026-12-12 20:30:19.780675+00:00",
+        "date": "Sat, 12 Dec 2026 20:30:19 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYRET7G10",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=7&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=7&tarifar=TARIFAR",
+        "sha256": "52c87220304b4f9cfaf5e2039cb14718a7332b6aa76a94b507215533a48ec29a",
+        "size": 6591,
+        "checked": "2026-12-12 21:02:06.634841+00:00",
+        "date": "Sat, 12 Dec 2026 21:02:06 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYRET7G20",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=7&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=7&tarifar=TARIFAR",
+        "sha256": "56f0bf3f106818c39967119eb2f85b58ff00aa55feca236e6a9eedc7421e907d",
+        "size": 6591,
+        "checked": "2026-12-12 21:02:29.567506+00:00",
+        "date": "Sat, 12 Dec 2026 21:02:29 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYT7G20",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=7&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=7&tarifar=TARIFAR",
+        "sha256": "56f0bf3f106818c39967119eb2f85b58ff00aa55feca236e6a9eedc7421e907d",
+        "size": 6591,
+        "checked": "2026-12-12 20:29:31.969035+00:00",
+        "date": "Sat, 12 Dec 2026 20:29:31 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYRET7G21",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=7&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=7&tarifar=TARIFAR",
+        "sha256": "7d797d645a2a2fc6e104d395c671f40bd5b61bfc55aae87b70c9cfcde821092c",
+        "size": 6591,
+        "checked": "2026-12-12 21:05:58.914110+00:00",
+        "date": "Sat, 12 Dec 2026 21:05:58 GMT",
+        "modified": null
+      },
+      {
+        "k": "PYT7G21",
+        "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=7&tarifar=TARIFAR",
+        "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=21&pais=7&tarifar=TARIFAR",
+        "sha256": "7d797d645a2a2fc6e104d395c671f40bd5b61bfc55aae87b70c9cfcde821092c",
+        "size": 6591,
+        "checked": "2026-12-12 20:30:19.781036+00:00",
+        "date": "Sat, 12 Dec 2026 20:30:19 GMT",
+        "modified": null
+      }
+    ],
+    "observations": [
+      {
+        "zone": 1,
+        "grams": 1,
+        "countries": [
+          "AR",
+          "BO",
+          "BR",
+          "CL",
+          "UY"
+        ],
+        "label": "Argentina, Bolivia, Brasil,Chile y Uruguay",
+        "price": 12000,
+        "record": "PYT1G1"
+      },
+      {
+        "zone": 1,
+        "grams": 10,
+        "countries": [
+          "AR",
+          "BO",
+          "BR",
+          "CL",
+          "UY"
+        ],
+        "label": "Argentina, Bolivia, Brasil,Chile y Uruguay",
+        "price": 12000,
+        "record": "PYRET1G10"
+      },
+      {
+        "zone": 1,
+        "grams": 20,
+        "countries": [
+          "AR",
+          "BO",
+          "BR",
+          "CL",
+          "UY"
+        ],
+        "label": "Argentina, Bolivia, Brasil,Chile y Uruguay",
+        "price": 12000,
+        "record": "PYT1G20"
+      },
+      {
+        "zone": 1,
+        "grams": 21,
+        "countries": [
+          "AR",
+          "BO",
+          "BR",
+          "CL",
+          "UY"
+        ],
+        "label": "Argentina, Bolivia, Brasil,Chile y Uruguay",
+        "price": 15000,
+        "record": "PYT1G21"
+      },
+      {
+        "zone": 2,
+        "grams": 1,
+        "countries": [
+          "CO",
+          "EC",
+          "PE"
+        ],
+        "label": "Colombia, Ecuador, Peru y Venezuela",
+        "price": 13000,
+        "record": "PYT2G1"
+      },
+      {
+        "zone": 2,
+        "grams": 10,
+        "countries": [
+          "CO",
+          "EC",
+          "PE"
+        ],
+        "label": "Colombia, Ecuador, Peru y Venezuela",
+        "price": 13000,
+        "record": "PYRET2G10"
+      },
+      {
+        "zone": 2,
+        "grams": 20,
+        "countries": [
+          "CO",
+          "EC",
+          "PE"
+        ],
+        "label": "Colombia, Ecuador, Peru y Venezuela",
+        "price": 13000,
+        "record": "PYT2G20"
+      },
+      {
+        "zone": 2,
+        "grams": 21,
+        "countries": [
+          "CO",
+          "EC",
+          "PE"
+        ],
+        "label": "Colombia, Ecuador, Peru y Venezuela",
+        "price": 16000,
+        "record": "PYT2G21"
+      },
+      {
+        "zone": 3,
+        "grams": 1,
+        "countries": [
+          "US"
+        ],
+        "label": "EEUU",
+        "price": 15000,
+        "record": "PYT3G1"
+      },
+      {
+        "zone": 3,
+        "grams": 10,
+        "countries": [
+          "US"
+        ],
+        "label": "EEUU",
+        "price": 15000,
+        "record": "PYRET3G10"
+      },
+      {
+        "zone": 3,
+        "grams": 20,
+        "countries": [
+          "US"
+        ],
+        "label": "EEUU",
+        "price": 15000,
+        "record": "PYT3G20"
+      },
+      {
+        "zone": 3,
+        "grams": 21,
+        "countries": [
+          "US"
+        ],
+        "label": "EEUU",
+        "price": 18000,
+        "record": "PYT3G21"
+      },
+      {
+        "zone": 4,
+        "grams": 1,
+        "countries": [
+          "CA"
+        ],
+        "label": "CANADA",
+        "price": 16000,
+        "record": "PYT4G1"
+      },
+      {
+        "zone": 4,
+        "grams": 10,
+        "countries": [
+          "CA"
+        ],
+        "label": "CANADA",
+        "price": 16000,
+        "record": "PYRET4G10"
+      },
+      {
+        "zone": 4,
+        "grams": 20,
+        "countries": [
+          "CA"
+        ],
+        "label": "CANADA",
+        "price": 16000,
+        "record": "PYT4G20"
+      },
+      {
+        "zone": 4,
+        "grams": 21,
+        "countries": [
+          "CA"
+        ],
+        "label": "CANADA",
+        "price": 19000,
+        "record": "PYT4G21"
+      },
+      {
+        "zone": 6,
+        "grams": 1,
+        "countries": [
+          "ES"
+        ],
+        "label": "ESPAÑA",
+        "price": 17000,
+        "record": "PYT6G1"
+      },
+      {
+        "zone": 6,
+        "grams": 10,
+        "countries": [
+          "ES"
+        ],
+        "label": "ESPAÑA",
+        "price": 17000,
+        "record": "PYRET6G10"
+      },
+      {
+        "zone": 6,
+        "grams": 20,
+        "countries": [
+          "ES"
+        ],
+        "label": "ESPAÑA",
+        "price": 17000,
+        "record": "PYT6G20"
+      },
+      {
+        "zone": 6,
+        "grams": 21,
+        "countries": [
+          "ES"
+        ],
+        "label": "ESPAÑA",
+        "price": 20000,
+        "record": "PYT6G21"
+      },
+      {
+        "zone": 7,
+        "grams": 1,
+        "countries": [
+          "DE"
+        ],
+        "label": "ALEMANIA",
+        "price": 18000,
+        "record": "PYT7G1"
+      },
+      {
+        "zone": 7,
+        "grams": 10,
+        "countries": [
+          "DE"
+        ],
+        "label": "ALEMANIA",
+        "price": 18000,
+        "record": "PYRET7G10"
+      },
+      {
+        "zone": 7,
+        "grams": 20,
+        "countries": [
+          "DE"
+        ],
+        "label": "ALEMANIA",
+        "price": 18000,
+        "record": "PYT7G20"
+      },
+      {
+        "zone": 7,
+        "grams": 21,
+        "countries": [
+          "DE"
+        ],
+        "label": "ALEMANIA",
+        "price": 21000,
+        "record": "PYT7G21"
+      }
+    ],
+    "incident": {
+      "reason": "Empty zone select and no letter data; not an operational suspension. 20 g Canadian query and calculator landing page both recovered with previous SHA.",
+      "failed": [
+        {
+          "k": "PYT1G10",
+          "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=1&tarifar=TARIFAR",
+          "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=1&tarifar=TARIFAR",
+          "sha256": "8c53998019c5bb387fb1cf520a81abab097c675330e0a4d9d121e7342310ba73",
+          "size": 4871,
+          "checked": "2026-12-12 20:35:19.238036+00:00",
+          "date": "Sat, 12 Dec 2026 20:35:13 GMT",
+          "modified": null
+        },
+        {
+          "k": "PYT2G10",
+          "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=2&tarifar=TARIFAR",
+          "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=2&tarifar=TARIFAR",
+          "sha256": "8c53998019c5bb387fb1cf520a81abab097c675330e0a4d9d121e7342310ba73",
+          "size": 4871,
+          "checked": "2026-12-12 20:35:19.239772+00:00",
+          "date": "Sat, 12 Dec 2026 20:35:14 GMT",
+          "modified": null
+        },
+        {
+          "k": "PYT3G10",
+          "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=3&tarifar=TARIFAR",
+          "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=3&tarifar=TARIFAR",
+          "sha256": "8c53998019c5bb387fb1cf520a81abab097c675330e0a4d9d121e7342310ba73",
+          "size": 4871,
+          "checked": "2026-12-12 20:35:19.234192+00:00",
+          "date": "Sat, 12 Dec 2026 20:35:13 GMT",
+          "modified": null
+        },
+        {
+          "k": "PYT4G10",
+          "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=4&tarifar=TARIFAR",
+          "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=4&tarifar=TARIFAR",
+          "sha256": "8c53998019c5bb387fb1cf520a81abab097c675330e0a4d9d121e7342310ba73",
+          "size": 4871,
+          "checked": "2026-12-12 20:35:19.249821+00:00",
+          "date": "Sat, 12 Dec 2026 20:35:15 GMT",
+          "modified": null
+        },
+        {
+          "k": "PYT6G10",
+          "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=6&tarifar=TARIFAR",
+          "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=6&tarifar=TARIFAR",
+          "sha256": "8c53998019c5bb387fb1cf520a81abab097c675330e0a4d9d121e7342310ba73",
+          "size": 4871,
+          "checked": "2026-12-12 20:35:19.243811+00:00",
+          "date": "Sat, 12 Dec 2026 20:35:14 GMT",
+          "modified": null
+        },
+        {
+          "k": "PYT7G10",
+          "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=7&tarifar=TARIFAR",
+          "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=7&tarifar=TARIFAR",
+          "sha256": "8c53998019c5bb387fb1cf520a81abab097c675330e0a4d9d121e7342310ba73",
+          "size": 4871,
+          "checked": "2026-12-12 20:35:19.298124+00:00",
+          "date": "Sat, 12 Dec 2026 20:35:14 GMT",
+          "modified": null
+        },
+        {
+          "k": "PYCHK4",
+          "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=4&tarifar=TARIFAR",
+          "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=4&tarifar=TARIFAR",
+          "sha256": "917f87d8ab5ff3896a5587deb928faa72570b988b2a4a9f7309646018a38c423",
+          "size": 4871,
+          "checked": "2026-12-12 20:36:34.203251+00:00",
+          "date": "Sat, 12 Dec 2026 20:36:30 GMT",
+          "modified": null
+        },
+        {
+          "k": "PYNOWCAL",
+          "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php",
+          "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php",
+          "sha256": "f933988a5ce097a216953c84e09b84bc883554d8bfc84e83ddaf083232adc126",
+          "size": 4727,
+          "checked": "2026-12-12 20:40:13.323678+00:00",
+          "date": "Sat, 12 Dec 2026 20:40:10 GMT",
+          "modified": null
+        },
+        {
+          "k": "PYNOWZONE",
+          "url": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=1&tarifar=TARIFAR",
+          "final": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=10&pais=1&tarifar=TARIFAR",
+          "sha256": "8c53998019c5bb387fb1cf520a81abab097c675330e0a4d9d121e7342310ba73",
+          "size": 4871,
+          "checked": "2026-12-12 20:40:13.322046+00:00",
+          "date": "Sat, 12 Dec 2026 20:40:10 GMT",
+          "modified": null
+        }
+      ],
+      "firstRecoveryObservedAt": "2026-12-12 21:00:14.600032+00:00",
+      "excluded": [
+        "VE in zone 2 held: prior destination restrictions require confirmation.",
+        "No generic macrozones."
+      ]
+    }
+  },
+  "code": "MU",
+  "operator": "Mauritius Post Ltd",
+  "currency": "MUR",
+  "amounts": "Whole rupees in this evidence; tariff/sample JSON uses 100 minor units per rupee.",
+  "checked": "2026-12-13",
+  "period": {
+    "observedAt": "2026-12-12T21:05:13.588Z",
+    "source": "https://www.mauritiuspost.mu/app/uploads/2026/11/Tariff_2026_Nov.pdf",
+    "locator": "Mauritius Post, p.1 header: Postal Charges effective as from 10th November 2026; Inland Mail, Airmail (1st Class / Post Cards), Other Related Tariffs (Registration Fee).",
+    "effectiveFrom": "2026-11-10"
+  },
+  "sha256": "0580d0608f925cb1b613410339ae9de8d061655e2afbb169c46f09457e156a70",
+  "index": "https://www.mauritiuspost.mu/mail-and-courrier/",
+  "indexLocator": "Postal charges → Download here. Adjacent Parcel tariff 2024 is unrelated.",
+  "recheck": "2026-12-31",
+  "recheckBasis": "Project review cutoff, not an official end date.",
+  "coverage": "Limited: Inland Mail and Airmail for documents plus separately listed ordinary postcards. Eleven named foreign destinations, not worldwide. No current corridor acceptance or country-wide tax claim.",
+  "acceptance": "unverified",
+  "inland": {
+    "letter20g": 20,
+    "perStartedExtra10g": 2,
+    "postcard": 10,
+    "registration": 35
+  },
+  "airmail": {
+    "letter": "First class letter only. Columns: named destinations, first 5 g, each additional 10 g or fraction; generic geographic categories not mapped.",
+    "zones": [
+      [
+        "KM MG RE SC",
+        27,
+        20
+      ],
+      [
+        "BD IN LK PK",
+        28,
+        21
+      ],
+      [
+        "AU CA NZ",
+        32,
+        22
+      ]
+    ],
+    "calculatorNames": {
+      "KM": "Comoros",
+      "MG": "Madagascar",
+      "RE": "Reunion",
+      "SC": "Seychelles",
+      "BD": "Bangladesh",
+      "IN": "India",
+      "LK": "Sri Lanka",
+      "PK": "Pakistan",
+      "AU": "Australia",
+      "CA": "Canada",
+      "NZ": "New Zealand"
+    },
+    "registration": 100,
+    "postcard": 32,
+    "postcardMaxMM": [
+      105,
+      148
+    ],
+    "postcardBasis": "Independent Post Cards column repeats Rs 32 in all three zones; not inferred from letter rates."
+  },
+  "calculator": {
+    "url": "https://www.mauritiuspost.mu/rate-calculator/",
+    "date": "2026-12-13",
+    "service": "Letters or Documents → Registered Letter (inland) / Registered Letter By Air (international), no optional AR or express",
+    "columns": [
+      "to",
+      "grams",
+      "postage",
+      "registration",
+      "VAT displayed",
+      "total"
+    ],
+    "observations": [
+      [
+        "MU",
+        20,
+        20,
+        35,
+        0,
+        55
+      ],
+      [
+        "MU",
+        21,
+        22,
+        35,
+        0,
+        57
+      ],
+      [
+        "MG",
+        20,
+        67,
+        100,
+        0,
+        167
+      ],
+      [
+        "IN",
+        6,
+        49,
+        100,
+        0,
+        149
+      ],
+      [
+        "CA",
+        5,
+        32,
+        100,
+        0,
+        132
+      ],
+      [
+        "MG",
+        2000,
+        4027,
+        100,
+        0,
+        4127
+      ]
+    ],
+    "rejected2001g": [
+      "MU",
+      "MG"
+    ],
+    "scope": "VAT 0 only observed for these calculations. No claim for other routes/products. 2,000 g max shown for tested registered options. Ordinary-letter evidence stops at 2,000 g; no physical limit inferred for untested services."
+  },
+  "airBoundaries": "The last partial unit is 1995 < g ≤ 2000, billed once. The explicit final ceiling prevents a 2005 g label. No upper-weight quote above 2000 g.",
+  "surfaceEvidenceOnly": {
+    "source": "https://www.mauritiuspost.mu/app/uploads/2026/11/Tariff_2026_Nov.pdf",
+    "locator": "Overseas Mail – Surface, Letters column and Postcards row",
+    "letterGramsPrice": [
+      [
+        20,
+        12
+      ],
+      [
+        50,
+        27
+      ],
+      [
+        100,
+        32
+      ],
+      [
+        250,
+        65
+      ],
+      [
+        500,
+        134
+      ],
+      [
+        1000,
+        241
+      ],
+      [
+        2000,
+        430
+      ]
+    ],
+    "postcard": 10,
+    "mappedDestinations": [],
+    "reason": "Flat surface price table is reproducible but identifies no named service destinations. Neither the air zones nor the registered-air calculator establishes any surface route."
+  },
+  "notQuoted": [
+    "Rodrigues separate table",
+    "Second class / aerogrammes / printed matter / goods",
+    "Registered postcards",
+    "Advice of delivery / express / other add-ons",
+    "SAL: the operator describes parcel service; not letter evidence.",
+    "Unnamed regional groups, including destinations only in the calculator picker."
+  ]
+}

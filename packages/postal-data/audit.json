@@ -458,6 +458,27 @@
         "source": "https://www.correoargentino.com.ar/servicios/postales/carta-simple-2",
         "locator": "Persona: Carta Simple and Carta Certificada, first international column Limítrofes only; Carta Simple and Carta Certificada Plus domestic. Current listed consumer prices; no published common effective date."
       }
+    },
+    "PY": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "digest": "98f77af4d0a083289e5d7c497dd0781f84d16ed9a737c0beee7b0f8879126812",
+      "period": {
+        "observedAt": "2026-12-12T21:05:58.914Z",
+        "source": "https://correoparaguayo.gov.py/sitio/servicios/",
+        "locator": "DINACOPA Servicios y Tarifas, Servicio Convencional Nacional Annex I p.3; 29 Jun 2026 domestic notice; embedded calculator Documentos, Correspondencia LC at 1/10/20/21 g for zones 1,2,3,4,6,7 (excluding VE). No common effective date."
+      }
+    },
+    "MU": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "period": {
+        "observedAt": "2026-12-12T21:05:13.588Z",
+        "source": "https://www.mauritiuspost.mu/app/uploads/2026/11/Tariff_2026_Nov.pdf",
+        "locator": "Mauritius Post, p.1 header: Postal Charges effective as from 10th November 2026; Inland Mail, Airmail (1st Class / Post Cards), Other Related Tariffs (Registration Fee).",
+        "effectiveFrom": "2026-11-10"
+      },
+      "digest": "325b6a81f938a078e83a3c67f5fc22ee7cfdbd55d41eecf2c34f03f074150548"
     }
   }
 }

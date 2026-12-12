@@ -128,3 +128,7 @@ The expanded ordinary letter lists include 192 destinations matched against the 
 ## Additional operator tariffs · batch 13
 
 - [Official postal tariffs and scope checks](../../docs/tariff-evidence/americas-limited-2026-12-13.json): GT, BB and AR. Guatemala shows registered international totals for 40 verified tariff directions; conflicting or unresolved bands are unpriced. Barbados shows indicative ordinary airmail for 139 named destinations and the verified domestic products. Argentina shows published consumer rates for domestic letters and five explicitly identified neighboring countries. A published price does not confirm current acceptance.
+
+## Additional operator tariffs · batch 14
+
+- [DINACOPA and Mauritius Post tariff evidence](../../docs/tariff-evidence/paraguay-mauritius-2026-12-13.json): Paraguay domestic ordinary letters and posted cards, plus document-letter prices at up to 20 g in 12 named directions. Mauritius domestic letters and cards, plus air products in 11 named directions. Unverified destination services and Paraguay heavier international bands are not quoted.

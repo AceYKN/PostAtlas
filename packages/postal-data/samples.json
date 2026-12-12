@@ -1392,5 +1392,39 @@
       "minor": 2400000,
       "reference": "https://www.correoargentino.com.ar/servicios/postales/carta-certificada-0"
     }
+  },
+  "PY": {
+    "currency": "PYG",
+    "domestic": {
+      "to": "PY",
+      "service": "plain",
+      "grams": 20,
+      "minor": 220000,
+      "reference": "https://correoparaguayo.gov.py/sitio/por-solo-g-2200-el-correo-paraguayo-lleva-tu-correspondencia-19/"
+    },
+    "international": {
+      "to": "AR",
+      "service": "plain",
+      "grams": 20,
+      "minor": 1200000,
+      "reference": "https://apps.correoparaguayo.gov.py:444/tarifario/tarifas.php?tipo=1&peso=20&pais=1&tarifar=TARIFAR"
+    }
+  },
+  "MU": {
+    "currency": "MUR",
+    "domestic": {
+      "to": "MU",
+      "service": "registered",
+      "grams": 20,
+      "minor": 5500,
+      "reference": "https://www.mauritiuspost.mu/app/uploads/2026/11/Tariff_2026_Nov.pdf"
+    },
+    "international": {
+      "to": "MG",
+      "service": "registered",
+      "grams": 20,
+      "minor": 16700,
+      "reference": "https://www.mauritiuspost.mu/app/uploads/2026/11/Tariff_2026_Nov.pdf"
+    }
   }
 }

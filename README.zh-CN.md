@@ -4,9 +4,11 @@
 
 PostAtlas 是一个纯前端邮政查询工具。选择寄出地、目的地、类型和重量，即可比较邮资与交寄方式。展开服务可查看尺寸、附加费和官方依据。
 
-[打开网站](https://aceykn.github.io/PostAtlas/zh-cn/) · [日本寄中国明信片](https://aceykn.github.io/PostAtlas/zh-tw/?from=JP&to=CN&kind=card&w=20&unit=g&tab=rates)
+[打开网站](https://postatlas.pages.dev/zh-cn/) · [日本寄中国明信片](https://postatlas.pages.dev/zh-cn/?from=JP&to=CN&kind=card)
 
-邮政目录覆盖 249 个国家和地区，单独记录特殊邮区。44 个寄出地有国内与跨境信件[计价样例](packages/postal-data/samples.json)，可查产品、目的地和重量范围各异。详见[核对记录](packages/postal-data/audit.json)。
+[GitHub Pages 备用站](https://aceykn.github.io/PostAtlas/zh-cn/)单独发布，版本可能落后于主站。
+
+邮政目录覆盖 249 个国家和地区，单独记录特殊邮区。各寄出地可查的产品、目的地和重量范围不同。仓库中的资费见[国内与跨境计价样例](packages/postal-data/samples.json)和[核对记录](packages/postal-data/audit.json)。
 
 支持简体中文、繁体中文、英语、德语和日语。地址按目的地在本机排版，可直接复制、打印。完成离线缓存后可断网计价。选择参考币种后按日刷新汇率，断网时沿用带日期的快照。路线、资费和信封动效跟随系统的减少动态效果设置。暂未启用统计和定位。
 
