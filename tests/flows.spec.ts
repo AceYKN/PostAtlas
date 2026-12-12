@@ -202,3 +202,10 @@ test('suspended Royal Mail routes point to the incident bulletin instead of a pr
   await expect(page.locator('.missing')).toContainText('Service suspended')
   await expect(page.locator('.amount')).toHaveCount(0)
 })
+test('missing bands keep the remaining price in its own service column', async ({ page }) => {
+  await page.goto('/en/?from=PT&to=US&kind=letter&w=')
+  const last = page.locator('tbody tr').last()
+  await expect(last.locator('td')).toHaveText(['—', /9\.00/])
+  await page.locator('.filters button').nth(2).click()
+  await expect(last.locator('td')).toHaveText([/9\.00/])
+})

@@ -235,7 +235,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
           </div>
         </div>
       </header>
-      <main className="frame">
+      <main className="frame" aria-busy={!ready}>
         <div className="line heading">
           <h1 key={tab}>{t(tab)}</h1>
           {tab === 'rates' && (
@@ -386,31 +386,31 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                     </tr>
                   </thead>
                   <tbody>
-                    {bands(from, to).map((g) => (
-                      <tr key={g}>
-                        <th>
-                          <button
-                            onClick={() => {
-                              weigh(String(g))
-                              change('g')
-                            }}
-                          >
-                            {g.toLocaleString(lang, { maximumFractionDigits: 3 })} g{' '}
-                            <ChevronRight size={13} />
-                          </button>
-                        </th>
-                        {quote(from, to, kind, g)
-                          .rows.filter((r) => matches(r, filter))
-                          .sort(
-                            (a, b) =>
-                              rows.findIndex((x) => x.service === a.service) -
-                              rows.findIndex((x) => x.service === b.service),
-                          )
-                          .map((r) => (
-                            <td key={r.service}>{amount(r.price)}</td>
-                          ))}
-                      </tr>
-                    ))}
+                    {bands(from, to).map((g) => {
+                      const prices = new Map(
+                        quote(from, to, kind, g).rows.map((row) => [row.service, row.price]),
+                      )
+                      if (!rows.some((row) => prices.has(row.service))) return null
+                      return (
+                        <tr key={g}>
+                          <th>
+                            <button
+                              onClick={() => {
+                                weigh(String(g))
+                                change('g')
+                              }}
+                            >
+                              {g.toLocaleString(lang, { maximumFractionDigits: 3 })} g{' '}
+                              <ChevronRight size={13} />
+                            </button>
+                          </th>
+                          {rows.map(({ service }) => {
+                            const price = prices.get(service)
+                            return <td key={service}>{price === undefined ? '—' : amount(price)}</td>
+                          })}
+                        </tr>
+                      )
+                    })}
                   </tbody>
                 </table>
               </div>

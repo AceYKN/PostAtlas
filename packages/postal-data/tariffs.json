@@ -117,12 +117,12 @@
     "zone": "America/Toronto",
     "operator": "Canada Post",
     "checked": "2026-12-13",
-    "domestic": "https://www.canadapost-postescanada.ca/cpc/en/personal/stamp-prices.page",
-    "international": "https://www.canadapost-postescanada.ca/cpc/en/personal/stamp-prices.page",
+    "domestic": "https://www.canadapost-postescanada.ca/cpc/doc/en/support/prices/consumer-prices.pdf#page=27",
+    "international": "https://www.canadapost-postescanada.ca/cpc/doc/en/support/prices/consumer-prices.pdf#page=49",
     "rules": [
       {
         "to": "domestic",
-        "name": "Standard Lettermail",
+        "name": "Standard Lettermail · Single stamp",
         "bands": [
           [
             30,
@@ -153,7 +153,8 @@
         "service": "plain",
         "method": "box",
         "card": 175,
-        "source": "https://www.canadapost-postescanada.ca/cpc/doc/en/support/prices/consumer-prices.pdf#page=36"
+        "source": "https://www.canadapost-postescanada.ca/cpc/doc/en/support/prices/consumer-prices.pdf#page=36",
+        "format": "140–245 × 90–156 × 0.18–5 mm"
       },
       {
         "to": "international",
@@ -170,7 +171,43 @@
         ],
         "service": "plain",
         "method": "box",
-        "card": 365
+        "card": 365,
+        "format": "140–245 × 90–156 × 0.18–5 mm"
+      },
+      {
+        "to": "domestic",
+        "name": "Registered Mail · Single stamp",
+        "bands": [
+          [
+            30,
+            144
+          ],
+          [
+            50,
+            175
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 1315
+      },
+      {
+        "to": "international",
+        "name": "Registered Mail · International",
+        "bands": [
+          [
+            30,
+            365
+          ],
+          [
+            50,
+            521
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "extra": 2625,
+        "format": "140–245 × 90–156 × 0.18–5 mm"
       }
     ]
   },
@@ -2196,12 +2233,12 @@
     "zone": "Europe/Lisbon",
     "operator": "CTT",
     "checked": "2026-12-13",
-    "domestic": "https://www.ctt.pt/contentAsset/raw-data/7e40d86e-5bf6-46b2-8d7e-b7a1e40d6294/file/92eaf147-8f99-40ab-a655-1b9cbdffa2c0/export/tarifario_2025_revisto.pdf#page=3",
-    "international": "https://www.ctt.pt/contentAsset/raw-data/67a2c94d-1224-450d-8c9a-c62269cb1717/file/67fdc0bf-48ec-4ee2-affa-d610150215e9/export/tarifario_2026_MSV4_16_01.pdf#page=12",
+    "domestic": "https://www.ctt.pt/application/themes/pdfs/tarifario_2026_MSV4_16_01.pdf#page=3",
+    "international": "https://www.ctt.pt/application/themes/pdfs/tarifario_2026_MSV4_16_01.pdf#page=12",
     "rules": [
       {
         "to": "domestic",
-        "name": "Correio Normal",
+        "name": "Correio Normal · Normalizado",
         "bands": [
           [
             20,
@@ -2216,12 +2253,127 @@
         "method": "branch"
       },
       {
+        "to": "domestic",
+        "name": "Correio Azul · Normalizado",
+        "bands": [
+          [
+            20,
+            100
+          ],
+          [
+            50,
+            155
+          ]
+        ],
+        "service": "priority",
+        "method": "branch"
+      },
+      {
+        "to": "domestic",
+        "name": "Correio Registado · Documentos",
+        "bands": [
+          [
+            20,
+            375
+          ],
+          [
+            50,
+            393
+          ],
+          [
+            100,
+            423
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://www.ctt.pt/application/themes/pdfs/tarifario_2026_MSV4_16_01.pdf#page=3"
+      },
+      {
         "to": "europe",
-        "name": "Correio Normal · Europa",
+        "name": "Correio Normal · Normalizado",
         "bands": [
           [
             20,
             130
+          ],
+          [
+            50,
+            220
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "europe",
+        "name": "Correio Registado · Documentos",
+        "bands": [
+          [
+            20,
+            615
+          ],
+          [
+            50,
+            670
+          ],
+          [
+            100,
+            720
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://www.ctt.pt/application/themes/pdfs/tarifario_2026_MSV4_16_01.pdf#page=13"
+      },
+      {
+        "to": "US",
+        "name": "Correio Normal · Normalizado",
+        "bands": [
+          [
+            20,
+            145
+          ],
+          [
+            50,
+            320
+          ]
+        ],
+        "service": "plain",
+        "method": "branch"
+      },
+      {
+        "to": "US",
+        "name": "Correio Registado · Documentos",
+        "bands": [
+          [
+            20,
+            710
+          ],
+          [
+            50,
+            825
+          ],
+          [
+            100,
+            900
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://www.ctt.pt/application/themes/pdfs/tarifario_2026_MSV4_16_01.pdf#page=13"
+      },
+      {
+        "to": "GW ST TL",
+        "name": "Correio Normal · Normalizado",
+        "bands": [
+          [
+            20,
+            140
+          ],
+          [
+            50,
+            245
           ]
         ],
         "service": "plain",
@@ -2229,18 +2381,43 @@
       },
       {
         "to": "overseas",
-        "name": "Correio Normal · Mundo",
+        "name": "Correio Normal · Normalizado",
         "bands": [
           [
             20,
             145
+          ],
+          [
+            50,
+            285
           ]
         ],
         "service": "plain",
         "method": "branch"
+      },
+      {
+        "to": "overseas",
+        "name": "Correio Registado · Documentos",
+        "bands": [
+          [
+            20,
+            615
+          ],
+          [
+            50,
+            680
+          ],
+          [
+            100,
+            725
+          ]
+        ],
+        "service": "registered",
+        "method": "desk",
+        "source": "https://www.ctt.pt/application/themes/pdfs/tarifario_2026_MSV4_16_01.pdf#page=13"
       }
     ],
-    "validFrom": "2026-01-01",
+    "validFrom": "2026-02-03",
     "expiry": "2026-12-31"
   },
   "IS": {

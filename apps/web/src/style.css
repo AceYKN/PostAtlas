@@ -1053,3 +1053,7 @@ thead {
     transform: translateX(3px);
   }
 }
+/* Avoid briefly displaying a static sample price when following a shared route. */
+main[aria-busy='true'] :is(.results, .scroll, .form, .sub, .endlinks, .filters, .missing) {
+  visibility: hidden;
+}

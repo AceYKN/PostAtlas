@@ -90,3 +90,15 @@ it('checks local and international address order, no orphan delimiters', () => {
   for (const code of ISO)
     expect(formatAddress(code, { N: 'Test', A: 'Main 1' }, true)).not.toMatch(/%[A-Z]/)
 })
+it('honours CTT document bands and Canada Post destination exceptions', () => {
+  const amounts = (a: string, b: string, w: number) =>
+    quote(a, b, 'letter', w, snapshot).rows.map((r) => r.price)
+  expect(amounts('PT', 'PT', 21)).toEqual([115, 155, 393])
+  expect(amounts('PT', 'US', 50)).toEqual([320, 825])
+  expect(amounts('PT', 'ES', 51)).toEqual([720])
+  expect(amounts('PT', 'BR', 50)).toEqual([285, 680])
+  expect(amounts('PT', 'TL', 20)).toEqual([140])
+  expect(amounts('CA', 'US', 30)).toEqual([175])
+  expect(amounts('CA', 'CA', 30)).toEqual([144, 1459])
+  expect(amounts('CA', 'DE', 50)).toEqual([521, 3146])
+})

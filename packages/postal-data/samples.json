@@ -74,14 +74,14 @@
       "service": "plain",
       "grams": 30,
       "minor": 144,
-      "reference": "https://www.canadapost-postescanada.ca/cpc/en/personal/stamp-prices.page"
+      "reference": "https://www.canadapost-postescanada.ca/cpc/doc/en/support/prices/consumer-prices.pdf#page=27"
     },
     "international": {
       "to": "JP",
       "service": "plain",
       "grams": 30,
       "minor": 365,
-      "reference": "https://www.canadapost-postescanada.ca/cpc/en/personal/stamp-prices.page"
+      "reference": "https://www.canadapost-postescanada.ca/cpc/doc/en/support/prices/consumer-prices.pdf#page=49"
     }
   },
   "AU": {
@@ -431,14 +431,14 @@
       "service": "plain",
       "grams": 20,
       "minor": 73,
-      "reference": "https://www.ctt.pt/contentAsset/raw-data/7e40d86e-5bf6-46b2-8d7e-b7a1e40d6294/file/92eaf147-8f99-40ab-a655-1b9cbdffa2c0/export/tarifario_2025_revisto.pdf#page=3"
+      "reference": "https://www.ctt.pt/application/themes/pdfs/tarifario_2026_MSV4_16_01.pdf#page=3"
     },
     "international": {
       "to": "ES",
       "service": "plain",
       "grams": 20,
       "minor": 130,
-      "reference": "https://www.ctt.pt/contentAsset/raw-data/67a2c94d-1224-450d-8c9a-c62269cb1717/file/67fdc0bf-48ec-4ee2-affa-d610150215e9/export/tarifario_2026_MSV4_16_01.pdf#page=12"
+      "reference": "https://www.ctt.pt/application/themes/pdfs/tarifario_2026_MSV4_16_01.pdf#page=12"
     }
   },
   "IS": {
