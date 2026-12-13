@@ -197,6 +197,30 @@ it('replays every priced corridor at each weight limit and just beyond it', () =
   let corridors = 0,
     cards = 0,
     boundaries = 0
+  const coverage = {
+    domestic: new Map<string, Set<string>>(),
+    international: new Map<string, Set<string>>(),
+  }
+  const record = (
+    from: string,
+    to: string,
+    kind: 'letter' | 'postcard',
+    rows: ReturnType<typeof liveQuote>['rows'],
+  ) => {
+    if (!rows.length) return
+    const scope = from === to ? coverage.domestic : coverage.international
+    const flags = scope.get(from) ?? new Set<string>()
+    scope.set(from, flags)
+    flags.add(kind)
+    for (const { service, proof } of rows) {
+      if (['registered', 'simple', 'drop', 'localLetterReg', 'otherLetterReg'].includes(service))
+        flags.add('registered')
+      if (proof === 'tracked') flags.add('tracked-as-labeled')
+      if (service === 'air') flags.add('explicit-air')
+      if (service === 'sea') flags.add('explicit-surface')
+      if (String(service) === 'sal') flags.add('explicit-sal')
+    }
+  }
   const current = Object.keys(operators).map((from) => ({ from, day: date, at: clock }))
   for (const { from, day: date, at: instant } of [...current, ...replays]) {
     const main = instant === clock
@@ -221,7 +245,10 @@ it('replays every priced corridor at each weight limit and just beyond it', () =
       }
       const postcards = quote(from, to, 'card', 0, date).rows
       validate(postcards)
-      if (main && postcards.length) cards++
+      if (main && postcards.length) {
+        cards++
+        record(from, to, 'postcard', postcards)
+      }
       const limits = bands(from, to, date, instant)
       if (!limits.length) continue
       let previous = 0,
@@ -271,7 +298,10 @@ it('replays every priced corridor at each weight limit and just beyond it', () =
           throw new Error(label + ' has an unlisted price boundary between ' + previous + ' and ' + g)
         if (at.length) {
           active = true
-          if (main) boundaries++
+          if (main) {
+            boundaries++
+            record(from, to, 'letter', at)
+          }
         }
         previous = g
       }
@@ -289,6 +319,25 @@ it('replays every priced corridor at each weight limit and just beyond it', () =
       boundaries +
       ' weight boundaries',
   )
+  // Counts only quotes actually returned by the current calculator. In
+  // particular, China Post's separate SAL reference and withdrawn routes are
+  // not included, and this is not evidence of live counter acceptance.
+  const official = Object.keys(operators)
+  for (const [scope, records] of Object.entries(coverage)) {
+    expect([...records.keys()].every((code) => official.includes(code))).toBe(true)
+    for (const category of [
+      'letter',
+      'postcard',
+      'registered',
+      'tracked-as-labeled',
+      'explicit-air',
+      'explicit-surface',
+      'explicit-sal',
+    ]) {
+      const codes = [...records].filter(([, flags]) => flags.has(category)).map(([iso]) => iso)
+      console.log('Product coverage: ' + scope + '/' + category + ' · ' + codes.sort().join(','))
+    }
+  }
 }, 60000)
 
 describe('China Post air, SAL and surface reference tariffs', () => {

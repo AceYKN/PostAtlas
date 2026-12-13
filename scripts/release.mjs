@@ -123,6 +123,24 @@ console.log(
 )
 const matrix = tests.stdout?.match(/Route matrix: [^\r\n]+/)
 if (matrix) console.log(matrix[0])
+if (success) {
+  for (const entry of tests.stdout?.matchAll(/^Product coverage: (\S+) · ([A-Z,]*)$/gm) ?? []) {
+    const codes = entry[2] ? entry[2].split(',') : []
+    const valid = [...new Set(codes)].filter((code) => active.has(code))
+    console.log(
+      'Product coverage: ' +
+        entry[1] +
+        ' · ' +
+        valid.filter((code) => members.has(code)).length +
+        ' UN origins / ' +
+        valid.length +
+        ' postal areas',
+    )
+  }
+  console.log(
+    'Product coverage counts returned quotes, not live acceptance; reference tariffs are excluded.',
+  )
+}
 console.log('Current domestic & international samples: ' + (tests.status === 0 ? 'passed' : 'failed'))
 if (!success) {
   console.log('Publication blocked. Inspect the directory, current rates and review records.')
