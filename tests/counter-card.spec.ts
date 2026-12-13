@@ -99,7 +99,7 @@ test('copy includes only the local phrase and route, never address details', asy
 test('unsupported origin, unknown price, suspended route and inspection are distinct', async ({
   page,
 }) => {
-  await page.goto('/en/?from=DE&to=JP&tab=guide')
+  await page.goto('/en/?from=AQ&to=JP&tab=guide')
   const card = page.getByRole('region', { name: 'At the counter' })
   await expect(page.locator('.country-guide')).toBeVisible()
   await expect(card).toHaveCount(0)

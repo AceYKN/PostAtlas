@@ -25,6 +25,20 @@ for (const file of [
   'CN-guide',
 ])
   collect(read(dir + file + '.json'))
+// Rotate a bounded slice of official procedural sources per scheduled run.
+// Never promote anecdotes into the official change monitor or fetch personal data.
+const guidePages = new Set()
+for (const guide of read('packages/ui/guide-data.json'))
+  for (const { url } of guide.sources) {
+    const page = new URL(url)
+    page.hash = ''
+    guidePages.add(page.href)
+  }
+const batch = Math.max(1, Math.ceil(guidePages.size / 35))
+const week = Math.floor(Date.now() / (7 * 86400000))
+const slot = (week * 2 + Number(new Date().getUTCDay() === 2)) % batch
+const selected = [...guidePages].sort().filter((_, i) => i % batch === slot)
+collect(selected)
 const revisions = read(dir + 'revisions.json')
 collect(revisions)
 const audit = read(dir + 'audit.json')
@@ -35,6 +49,10 @@ for (const [code, versions] of Object.entries(revisions))
     if (review.recheck <= soon) due.push(code + '@' + review.period.effectiveFrom)
 if (read(dir + 'CN-reference.json').recheck <= soon) due.push('CN-reference')
 const report = {}
+// Keep the previous hash for pages not in this run's slice.
+for (const url of guidePages) {
+  if (!links.has(url) && prior[url]) report[url] = { ...prior[url], status: 'deferred' }
+}
 const pending = Array.from(links)
 async function scan() {
   while (pending.length) {
@@ -64,6 +82,7 @@ async function scan() {
 await Promise.all(Array.from({ length: 4 }, scan))
 const summary = [
   '## Postal sources',
+  'Official guide documents: ' + selected.length + '/' + guidePages.size + ' selected this run.',
   'Review within seven days: ' + (due.join(', ') || 'none'),
   'Checked ' + links.size + ' documents. Changes require review.',
 ]

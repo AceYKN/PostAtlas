@@ -2,6 +2,7 @@ import { revealTheme, swapMotion, useMarker } from '../../../packages/ui/motion'
 import { useRates } from '../../../packages/ui/useRates'
 import { currencies, exchange } from '../../../packages/calculator/fx'
 import Envelope from '../../../packages/ui/Envelope'
+import { GuideDirectory, StarterGuide } from '../../../packages/ui/StarterGuide'
 import CounterCard from '../../../packages/ui/CounterCard'
 import ChinaGuide from '../../../packages/ui/ChinaGuide'
 import JapanGuide from '../../../packages/ui/JapanGuide'
@@ -303,7 +304,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
       <main className="frame" aria-busy={!ready}>
         <div className="line heading">
           <h1 key={tab}>{t(tab)}</h1>
-          {tab === 'rates' && (
+          {(tab === 'rates' || tab === 'guide') && (
             <button className="share" onClick={share}>
               {copied ? <Check size={16} /> : <Link2 size={16} />}
               {copied ? t('copied') : t('share')}
@@ -706,6 +707,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
               {pickFrom}
               {pickTo}
             </section>
+            <GuideDirectory lang={lang} from={from} search={search} choose={setFrom} />
             <div className="guide country-guide">
               <h2>{title}</h2>
               {pay && <p>{pay}</p>}
@@ -748,6 +750,19 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                   )}
                 </div>
               )}
+              <StarterGuide
+                lang={lang}
+                from={from}
+                to={to}
+                kind={kind}
+                status={
+                  result.error === 'suspended' ? 'suspended' : reviewDue ? 'ratesDue' : result.error
+                }
+                onRates={() => {
+                  select('all')
+                  go('rates')
+                }}
+              />
               {from === 'JP' && to !== 'JP' && (
                 <JapanGuide
                   key={to}

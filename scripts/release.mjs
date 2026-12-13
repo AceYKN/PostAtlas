@@ -1,5 +1,6 @@
 // The catalogue and the priced services have different inclusion rules. Read the
 // same files shipped to browsers and replay independently recorded price cases.
+import './check-guides.mjs'
 import { spawnSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import isoCountries from 'i18n-iso-countries'

@@ -1,0 +1,114 @@
+.directory {
+  margin-top: 0.5rem;
+  overflow-wrap: anywhere;
+}
+.open,
+.guide button,
+.guide select,
+.guide summary {
+  min-height: 44px;
+  text-align: start;
+}
+.open {
+  font-weight: 500;
+  color: var(--link);
+}
+.directory a {
+  padding: 0.75rem 0.25rem;
+  border-bottom: 1px solid var(--line);
+  width: 100%;
+  gap: 0.9rem;
+}
+.directory small {
+  width: 2em;
+  flex-shrink: 0;
+  color: var(--dim);
+}
+.directory bdi {
+  display: block;
+  color: var(--dim);
+  font-weight: 400;
+  font-size: 0.875rem;
+}
+.directory span {
+  min-width: 0;
+}
+.directory a svg {
+  margin-inline-start: auto;
+}
+.guide {
+  overflow-wrap: anywhere;
+  width: 100%;
+  max-width: 46rem;
+  min-width: 0;
+  margin-block: 1rem;
+}
+.guide h3,
+.guide summary {
+  font-size: 1rem;
+  font-weight: 600;
+}
+.guide select {
+  min-width: 0;
+  max-width: 100%;
+  border: 1px solid var(--edge);
+  border-radius: 5px;
+  background: var(--paper);
+  padding-inline: 0.5rem;
+}
+.guide p {
+  line-height: 1.7;
+}
+.guide > p,
+.guide li p,
+.guide aside p {
+  margin-block: 0.55rem;
+}
+.line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.route,
+.guide small {
+  color: var(--dim);
+}
+.guide ol {
+  padding-inline-start: 1.6rem;
+  margin: 1rem 0;
+}
+.guide li {
+  margin-top: 1rem;
+}
+.guide li::marker {
+  color: var(--link);
+  font-weight: 600;
+}
+.guide .sources a,
+.guide aside a {
+  display: flex;
+  min-height: 44px;
+  padding-block: 0.65rem;
+  gap: 0.75rem;
+}
+.sources {
+  margin-top: 1.5rem;
+}
+.guide aside {
+  margin-top: 1.2rem;
+  border-inline-start: 3px solid var(--edge);
+  padding-inline-start: 1rem;
+}
+.guide aside a {
+  border: 0;
+}
+.guide summary {
+  padding-block: 0.65rem;
+}
+@media print {
+  .directory {
+    display: none;
+  }
+}

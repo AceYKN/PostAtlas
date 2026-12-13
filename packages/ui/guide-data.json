@@ -1,0 +1,2843 @@
+[
+  {
+    "code": "AE",
+    "operator": "Emirates Post",
+    "language": "阿拉伯语",
+    "lang": "ar",
+    "phrase": "أريد إرسال هذه البطاقة البريدية إلى الخارج. هل يمكنني شراء طوابع عادية هنا؟ وما تكلفة الإرسال؟",
+    "meaning": "我想把这张明信片寄往国外。这里能买普通邮票吗？寄出要多少钱？",
+    "stamp": "想挑图案可在官方 Post Stamps Shop 看供信件和明信片使用的邮票。当天要寄就带卡到 Emirates Post 分局，问普通邮票是否有货以及能否当场付邮资。",
+    "mail": "到分局说明寄的是纸质明信片或文件。先请柜员确认目的地、个人可办理的服务和总价，再交件；若要跟踪，付款前问会不会发编号。",
+    "tips": "不要拿官网 International Standard 文件和包裹产品的报价直接贴在裸寄卡上。首日封上的邮票已经销戳，也不要揭下来再用。",
+    "en": {
+      "language": "Arabic",
+      "meaning": "I would like to send this postcard abroad. Can I buy regular stamps here? How much is postage?",
+      "stamp": "Browse the official Post Stamps Shop for stamp designs for letters and postcards. To post today, bring the item to an Emirates Post branch and check regular stamp stock and alternatives for paying postage.",
+      "mail": "Specify a paper postcard or document. Confirm destination, services available to an individual and total cost before handing it over. Ask about a tracking number before paying.",
+      "tips": "Do not assume an International Standard document or parcel quote applies to a bare postcard. First-day cover stamps have already been cancelled and must not be reused."
+    },
+    "sources": [
+      {
+        "label": "Post Stamps Shop",
+        "url": "https://www.emiratespost.ae/all-services/post-stamps-shop"
+      },
+      {
+        "label": "International services & branch enquiries",
+        "url": "https://www.emiratespost.ae/all-services/send-shipment-international"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "AL",
+    "operator": "Posta Shqiptare",
+    "language": "阿尔巴尼亚语柜台卡。",
+    "lang": "sq",
+    "phrase": "Dua ta dërgoj këtë kartolinë jashtë vendit. Çfarë pulle postare më duhet?",
+    "meaning": "我想把这张明信片寄到国外。需要哪种邮票？",
+    "stamp": "从 e-Posta 查 Posta Shqiptare 邮局，带成品和目的国到柜台买该运营商发行的邮票。若带了旧票，先查有没有退出流通或已被使用。",
+    "mail": "普通信函既可按规定投邮筒，也可交柜台；想要挂号就到柜台办理，不和普通件一起投筒。第一次寄国际卡可以先让柜员确认邮资与投递方式。",
+    "tips": "Posta Shqiptare 的服务标准页列各支局最后收集时间，可在出门前核对。",
+    "en": {
+      "language": "Albanian counter card.",
+      "meaning": "I'd like to send this postcard abroad. Which postage stamp do I need?",
+      "stamp": "Use e-Posta to locate a Posta Shqiptare branch. Take the finished item and destination to the counter and buy its stamps. If using older stamps, confirm they have not been withdrawn or used.",
+      "mail": "Eligible ordinary letters may go in a collection box or be handed over at a counter. Registered mail goes to a counter. On a first international postcard, ask the clerk to confirm the postage and where to deposit it.",
+      "tips": "Posta Shqiptare’s service standards page lists last collection times by branch."
+    },
+    "sources": [
+      {
+        "label": "Office finder",
+        "url": "https://eposta.postashqiptare.al/"
+      },
+      {
+        "label": "Stamp validity and collection rules (sections 13 and 38)",
+        "url": "https://www.postashqiptare.al/media/62d00ea869816.pdf"
+      },
+      {
+        "label": "Last collection times by branch",
+        "url": "https://www.postashqiptare.al/c/82/informacion-per-klientin-per-standardet-e-sherbimit-universal-postar"
+      },
+      {
+        "label": "Universal mail services",
+        "url": "https://postashqiptare.al/c/37/shrbim-postar-universal"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "AM",
+    "operator": "HayPost",
+    "language": "亚美尼亚语柜台卡。",
+    "lang": "hy",
+    "phrase": "Ուզում եմ այս բացիկն ուղարկել արտասահման։ Ի՞նչ նամականիշ է պետք։",
+    "meaning": "我想把这张明信片寄到国外。需要什么邮票？",
+    "stamp": "找 HayPost 营业网点，带写好地址的卡片问邮资。想选图案，可到埃里温共和国广场附近 Nalbandyan 28 的 0010 邮局集邮柜台；官方 FAQ 也链接在线集邮商店。",
+    "mail": "首次寄国际纸信或明信片，交 HayPost 柜台核对目的国、规格和邮资后交寄。要寄纪念品等小物品，先说明内容，让柜员判断是否改用小包；不要当纸信交寄。",
+    "tips": "网点查询页面可查地址、营业时间和午休。",
+    "en": {
+      "language": "Armenian counter card.",
+      "stamp": "Find a staffed HayPost office and show the addressed card for postage. For designs, the official FAQ lists the philately counter at post office 0010, 28 Nalbandyan Street near Republic Square in Yerevan, and links to the online shop.",
+      "mail": "For your first international paper letter or postcard, use a HayPost counter to confirm the destination, format and postage. Declare any keepsake or small goods there and ask about small-packet service instead of treating them as a paper letter.",
+      "meaning": "I'd like to send this postcard abroad. What stamp do I need?",
+      "tips": "HayPost’s branch directory lists street addresses, hours and break times."
+    },
+    "sources": [
+      {
+        "label": "Stamp sales and letter categories · HayPost",
+        "url": "https://www.haypost.am/am/faq"
+      },
+      {
+        "label": "Branch directory and hours · HayPost",
+        "url": "https://www.haypost.am/en/find-index"
+      },
+      {
+        "label": "International services · HayPost",
+        "url": "https://www.haypost.am/en/postal-services/international-delivery"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "AR",
+    "operator": "Correo Argentino",
+    "lang": "es",
+    "language": "西班牙语",
+    "phrase": "¿Me vendés estampillas para mandar esto como correo simple?",
+    "meaning": "能给我配好按普通件寄出的邮票吗？",
+    "stamp": "从 Sucursales Filatélicas 查所在省的售票点。标星号的网点也卖邮票，只是不提供首日纪念戳。向柜员说明要寄件，不是只买收藏品。",
+    "mail": "寄信或明信片时，向柜员说明目的地并问 Carta Simple 或 Tarjeta Postal。普通件不带追踪。需要寄件证明就先询问 Carta Certificada，别贴完邮票直接离开。",
+    "sources": [
+      {
+        "label": "Correo Argentino · Sucursales Filatélicas",
+        "url": "https://www.correoargentino.com.ar/filatelia/sucursales-filatelicas"
+      },
+      {
+        "label": "Correo Argentino · Carta Simple y Tarjeta Postal",
+        "url": "https://www.correoargentino.com.ar/servicios/postales/carta-simple-y-tarjeta-postal-3"
+      }
+    ],
+    "en": {
+      "language": "Spanish",
+      "meaning": "Could I buy the stamps to send this as ordinary mail?",
+      "stamp": "Use Sucursales Filatélicas to find stamp offices by province. Starred outlets sell stamps but do not give first-day cancellations. Say the stamps are for mailing, not just collecting.",
+      "mail": "State the destination and ask the clerk about Carta Simple or Tarjeta Postal. Ordinary items are untracked. Ask about Carta Certificada before posting if you need evidence of mailing."
+    },
+    "anecdote": {
+      "text": "有旅客在乌斯怀亚买到配 Pro Mail 邮票的明信片，换城市后不知交给谁。买前先看票上印的是哪家公司，并问清投递点。",
+      "enText": "A traveller bought postcards with Pro Mail stamps in Ushuaia and was unsure where to post them in another city. Check the operator on the stamp and ask where to drop it off before buying.",
+      "url": "https://www.reddit.com/r/BuenosAires/comments/1p3b6tg/postcards_with_promail_stamp/"
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "AT",
+    "operator": "Österreichische Post",
+    "language": "德语",
+    "lang": "de-AT",
+    "phrase": "Kann ich diesen Brief als Economy ins Ausland schicken? Was würde Priority kosten?",
+    "meaning": "这封信能寄国际经济档吗？如果寄优先档要多少钱？",
+    "stamp": "去 Postfiliale 买邮票，给柜员看已经装好的信，比较 Brief International 的 ECO（经济）和 PRIO（优先）两档，再买相应面值。",
+    "mail": "选 PRIO 时，向柜台免费索取 Priority-Aufkleber 贴在写地址的那一面；选 ECO 就不要贴优先标签。贴足邮票后在网点交寄。",
+    "tips": "S 和 M 两档厚度上限都是 5 毫米。塞了多层贺卡，别只称重；带到柜台量厚度、确认能否机器分拣。",
+    "en": {
+      "language": "German",
+      "meaning": "Can I send this abroad by Economy? How much would Priority cost?",
+      "stamp": "At a Postfiliale show the packed letter and compare the ECO (Economy) and PRIO (Priority) options for Brief International before buying the stamps.",
+      "mail": "For PRIO, request a free Priority-Aufkleber at the counter and put it on the address side. Do not use it for ECO. Apply full postage and hand the letter in at the branch.",
+      "tips": "Both S and M letters are limited to 5 mm thickness. For layered cards, have staff check thickness and suitability for machine processing as well as weight."
+    },
+    "sources": [
+      {
+        "label": "Brief International · PRIO und ECO",
+        "url": "https://www.post.at/p/c/brief-ausland"
+      },
+      {
+        "label": "Postfilialen und Philatelie-Shops",
+        "url": "https://www.post.at/p/c/philatelie-shops"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "AU",
+    "operator": "Australia Post",
+    "language": "英语",
+    "lang": "en",
+    "phrase": "Is postage already included on this card? If not, could I buy the right international stamp?",
+    "meaning": "这张卡已含邮资吗？如果没有，能买张合适的国际邮票吗？",
+    "stamp": "看卡上是否标有 International prepaid postcard。澳邮网点或官网卖的这种卡已含国际邮资。用自己买的风景片，就带到柜台询价，或在官网选 International postage stamps。",
+    "mail": "寄海外普通经济航空信（Economy Air），贴足邮资可交柜台或投街边邮筒。裸寄明信片不必加信封；寄贺卡则装入信封、封好，在外面写 Card only。",
+    "tips": "这条信函路线只适合没有商业价值的纸质内容。想夹小礼物或超尺寸，先改问包裹和报关。",
+    "en": {
+      "language": "English",
+      "meaning": "Is postage already included on this card? If not, could I buy the right international stamp?",
+      "stamp": "Check for “International prepaid postcard”. Cards sold under that name online or at the Post Office already include postage. For your own souvenir card, ask at a branch or buy international postage stamps online.",
+      "mail": "A correctly stamped International Economy Air letter can go over the counter or in a street posting box. A postcard can go bare; seal a greeting card in an envelope marked “Card only”.",
+      "tips": "Letters are for printed matter of no commercial value. Ask about a parcel and customs if adding a gift or exceeding the size limits."
+    },
+    "sources": [
+      {
+        "label": "Send letters overseas",
+        "url": "https://auspost.com.au/personal/sending/letters/sending-internationally"
+      },
+      {
+        "label": "International postage stamps",
+        "url": "https://auspost.com.au/shop/sending/stamps/international-postage-stamps"
+      },
+      {
+        "label": "International Post Registered",
+        "url": "https://auspost.com.au/personal/sending/letters/sending-internationally/registered-post"
+      }
+    ],
+    "anecdote": {
+      "text": "有澳洲邮友建议：想要风景邮戳，先问 “Do you have a pictorial postmark?” 再把卡递过去，否则柜员可能已经盖好了普通日戳。并非每个网点都有风景戳。",
+      "enText": "Australian senders suggest asking “Do you have a pictorial postmark?” before handing over a card. Otherwise the clerk may already have used the date stamp. Designs vary by branch.",
+      "url": "https://community.postcrossing.com/t/posting-cards-at-the-counter-inside-the-po/807387"
+    },
+    "phrases": [
+      {
+        "phrase": "Do you have a pictorial postmark? If so, could you use it on this card, please?",
+        "meaning": "有风景邮戳吗？有的话，能帮我盖在这张卡上吗？",
+        "lang": "en",
+        "enMeaning": "Do you have a pictorial postmark? If so, could you use it on this card, please?"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "AZ",
+    "operator": "Azərpoçt",
+    "language": "阿塞拜疆语柜台卡。",
+    "lang": "az",
+    "phrase": "Bu açıqcanı xaricə göndərmək istəyirəm. Hansı poçt markası lazımdır?",
+    "meaning": "我想把这张明信片寄到国外。该买哪种邮票？",
+    "stamp": "带卡片和目的国去 Azərpoçt 邮局柜台核价并配邮票；若想挑纪念票，可先在运营商邮票目录查看图案和面值。",
+    "mail": "Azərpoçt 收寄指南允许合规、贴足邮资的明信片（最多 120×235 毫米）及不超过 165×245 毫米的标准非挂号信投邮筒。挂号件及放不进邮筒的普通件去柜台。",
+    "tips": "国际件用拉丁字母和阿拉伯数字写清收件地址。如果用目的地语言书写，收寄指南要求另在下方用阿塞拜疆语大写补写目的地城镇和国名。",
+    "en": {
+      "language": "Azerbaijani counter card.",
+      "stamp": "Take the card and destination to an Azərpoçt counter to confirm and buy postage. Its stamp catalog shows commemorative designs and denominations.",
+      "mail": "Azərpoçt allows eligible fully prepaid postcards up to 120×235 mm and standard unregistered letters up to 165×245 mm in letterboxes. Take registered mail and ordinary pieces that will not fit to a counter.",
+      "meaning": "I'd like to send this postcard abroad. Which stamp do I need?",
+      "tips": "Use Latin letters and Arabic numerals for the recipient address. If writing the address in the destination’s language, the guide asks for the destination city and country to be repeated underneath in uppercase Azerbaijani."
+    },
+    "sources": [
+      {
+        "label": "Mail acceptance and addressing · Azərpoçt",
+        "url": "https://www.azerpost.az/storage/pages/3/procedure-for-receiving-mailings-1.pdf"
+      },
+      {
+        "label": "Azerbaijani postage stamp catalogue · Azərpoçt",
+        "url": "https://stamps.azerpost.az/en/"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "BA",
+    "operator": "JP BH Pošta",
+    "language": "此指南适用于 JP BH Pošta；柜台卡用波斯尼亚语，认准该运营商的标识。",
+    "lang": "bs",
+    "phrase": "Želim poslati ovu razglednicu u inostranstvo. Koja mi poštanska marka treba?",
+    "meaning": "我想把这张明信片寄到国外。需要哪种邮票？",
+    "stamp": "从 JP BH Pošta 的网点名单找营业柜台；官方邮票销售名单列有萨拉热窝和莫斯塔尔的指定柜台，可买普通票和纪念票。拿着要寄的卡现场问需要的面值。",
+    "mail": "该运营商的明信片可裸寄，规格 90×140 至 120×235 毫米；不确定尺寸、邮资或是否属 JP BH Pošta 邮筒时，去其柜台交件。要挂号就去柜台，保留凭证。",
+    "tips": "不同邮政运营商的规则与票券分别核对，不把这份柜台说明套用到另一家。",
+    "en": {
+      "language": "This guide covers JP BH Pošta. Show the Bosnian card at a counter carrying that operator’s sign.",
+      "meaning": "I'd like to send this postcard abroad. Which postage stamp do I need?",
+      "stamp": "Find a staffed JP BH Pošta office in its branch directory. Its stamp sales page lists designated Sarajevo and Mostar counters for regular and commemorative stamps. Show your card to get the required denomination.",
+      "mail": "This operator sends eligible postcards without an envelope, at 90×140 to 120×235 mm. If unsure about the dimensions, postage or mailbox operator, take it to a JP BH Pošta counter. Use the counter for registration and keep the receipt.",
+      "tips": "Check each postal operator’s instructions and stamps separately."
+    },
+    "sources": [
+      {
+        "label": "Stamp sales outlets",
+        "url": "https://www.posta.ba/en/postage-stamps-sale/"
+      },
+      {
+        "label": "Branch locations and hours",
+        "url": "https://www.posta.ba/postanska-mreza/"
+      },
+      {
+        "label": "Letter mail, postcards and acceptance",
+        "url": "https://www.posta.ba/pismonosne-usluge/"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "BD",
+    "operator": "Bangladesh Post Office · বাংলাদেশ ডাক বিভাগ",
+    "language": "孟加拉语",
+    "lang": "bn",
+    "phrase": "এই চিঠি বিদেশে পাঠাতে কত টাকার ডাকটিকিট লাগবে?",
+    "meaning": "这封信寄到国外要贴多少塔卡的邮票？",
+    "stamp": "到邮局找 আন্তর্জাতিক ডাক সেবা（国际邮政服务），出示整封信和目的国，问哪里能买 ডাকটিকিট（邮票）。如果手上已有邮票，先给柜员看，再按差额购票。",
+    "mail": "国际试算器看 Letter 一栏，不要把 EMS 或 Parcel 当普通信。到国际邮件窗口，说 সাধারণ চিঠি（普通信）或 রেজিস্ট্রি（挂号）；请柜员核对目的国和重量，确认完整邮资再交件。",
+    "sources": [
+      {
+        "label": "International calculator · 国际试算",
+        "url": "https://ipsbd.bdpost.gov.bd/app_mail_rate/"
+      },
+      {
+        "label": "BPO Tracking · 国际和国内查件",
+        "url": "https://ipsbd.bdpost.gov.bd/mail-tracking.html"
+      },
+      {
+        "label": "Bangladesh Gazette · 国际附加服务",
+        "url": "https://www.dpp.gov.bd/upload_file/gazettes/62618_83695.pdf#page=11"
+      }
+    ],
+    "en": {
+      "language": "Bengali",
+      "meaning": "How many taka in stamps do I need to send this letter abroad?",
+      "stamp": "At a post office, ask for আন্তর্জাতিক ডাক সেবা (international mail). Show the finished letter and destination and ask where to buy ডাকটিকিট (stamps). Show any stamps you already have before buying the balance.",
+      "mail": "Use the Letter line in the international calculator, not EMS or Parcel. At the international desk ask for সাধারণ চিঠি (ordinary) or রেজিস্ট্রি (registered). Have the country, weight and total postage checked before mailing.",
+      "tips": "If the clerk issues a trackable item number, choose আন্তর্জাতিক (international) in BPO Tracking and enter the number."
+    },
+    "tips": "如果柜台给了可查询的邮件号，打开 BPO Tracking 选 আন্তর্জাতিক（国际），再输入号码。",
+    "phrases": [
+      {
+        "phrase": "রেজিস্ট্রি করে পাঠালে কি রসিদ আর ট্র্যাকিং নম্বর পাব?",
+        "meaning": "如果寄挂号，能拿到收据和查询号码吗？",
+        "enMeaning": "If I send it registered, will I get a receipt and tracking number?"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "BE",
+    "operator": "bpost",
+    "language": "按当地语言选法语、荷兰语或德语。",
+    "lang": "fr-BE",
+    "phrase": "Pour cette destination, faut-il un timbre Europe ou World ? Où est la boîte aux lettres rouge la plus proche ?",
+    "meaning": "寄到这里要用 Europe 还是 World 邮票？最近的红色邮筒在哪儿？",
+    "stamp": "在 Bureau de Poste（邮局）、Point Poste（代办点）或 bpost 网店买国际邮票。指给柜员看目的地，让对方在 EUROPE 和 WORLD 两类中选，再核对张数。",
+    "mail": "普通卡片或信件贴足邮资后，在官网找 Boîte aux lettres rouge，投进 bpost 红色邮筒。要挂号就先到柜台说明需要 recommandé，别先投筒。",
+    "tips": "在比利时境内到出境前按优先处理，不代表到达目的国后也一定优先。",
+    "en": {
+      "language": "Choose French, Dutch or German according to the area.",
+      "meaning": "For this destination, do I need a Europe or World stamp? Where is the nearest red letterbox?",
+      "stamp": "Buy international stamps at a Bureau de Poste, Point Poste or the bpost eShop. Show your destination, ask which zone (EUROPE or WORLD) applies, then check the number of stamps.",
+      "mail": "For an ordinary letter or card with full postage, use the red bpost box finder. For registration, ask at a counter for recommandé before posting.",
+      "tips": "Priority handling to the Belgian border does not guarantee priority treatment in the receiving country."
+    },
+    "sources": [
+      {
+        "label": "Timbres EUROPE et WORLD",
+        "url": "https://www.bpost.be/fr/faq/quels-timbres-utiliser-pour-un-envoi-international"
+      },
+      {
+        "label": "Lettres, cartes et boîtes rouges",
+        "url": "https://www.bpost.be/fr/envoyer-lettre"
+      }
+    ],
+    "phrases": [
+      {
+        "lang": "nl-BE",
+        "phrase": "Heb ik voor deze bestemming een Europe- of een World-postzegel nodig? Waar is de dichtstbijzijnde rode brievenbus?",
+        "meaning": "这个目的地该用哪档邮票？最近的红色邮筒在哪？",
+        "enMeaning": "Which stamp zone do I need, and where is the nearest red letterbox?"
+      },
+      {
+        "lang": "de-BE",
+        "phrase": "Brauche ich für dieses Ziel eine Europa- oder eine Weltbriefmarke? Wo ist der nächste rote Briefkasten?",
+        "meaning": "该用欧洲票还是世界票？最近的红色邮筒在哪？",
+        "enMeaning": "Do I need a Europe or World stamp? Where is the nearest red letterbox?"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "BG",
+    "operator": "Български пощи",
+    "language": "保加利亚语",
+    "lang": "bg",
+    "phrase": "Какви марки са ми нужни? Мога ли да го изпратя оттук?",
+    "meaning": "我需要哪些邮票？能从这里寄出吗？",
+    "stamp": "找 Български пощи 网点，带上实物问 пощенски марки（邮票）。在售有效邮票按面值出售；先确认这项业务能否贴票，不能贴票就请柜员直接计费。",
+    "mail": "先分清 P 档的小型信件和明信片。小型信件上限为 16.5 × 24.5 厘米、厚 5 毫米、重 50 克；明信片标称上限为 12 × 23.5 厘米。临界或异形件交柜台量，不要按信封尺寸给裸片贴票。",
+    "sources": [
+      {
+        "label": "规格 §31 · Size limits",
+        "url": "https://bgpost.bg/cms/static/%D0%9E%D0%A3_%D0%9F%D0%BE%D1%89%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8_EN.pdf#page=7"
+      },
+      {
+        "label": "邮票销售 §72 · Stamp sales",
+        "url": "https://www.bgpost.bg/cms/static/%D0%97%D0%9F%D0%A3%20102023.pdf#page=40"
+      },
+      {
+        "label": "付费 §35 · Payment",
+        "url": "https://bgpost.bg/cms/static/%D0%9E%D0%A3_%D0%9F%D0%BE%D1%89%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8_EN.pdf#page=11"
+      }
+    ],
+    "en": {
+      "language": "Bulgarian",
+      "meaning": "Which stamps do I need? Can I send this from here?",
+      "stamp": "At a Български пощи branch, show the item and ask for пощенски марки. Valid stamps are sold at face value. Check whether the service accepts stamps or requires another payment method.",
+      "mail": "Format P covers both letters and cards but with different limits. A small letter is at most 16.5 × 24.5 cm, 5 mm thick and 50 g. The nominal card maximum is 12 × 23.5 cm. Have borderline or unusual items measured at the counter."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "BJ",
+    "operator": "La Poste du Bénin",
+    "language": "法语",
+    "lang": "fr",
+    "phrase": "Je voudrais envoyer cette lettre en courrier ordinaire. Quels timbres faut-il acheter ?",
+    "meaning": "我想把这封信按平信寄出。该买哪些邮票？",
+    "stamp": "查 Nos Agences 的 commune（市镇）和地址，优先找标 BPE 的全业务邮局。出示信件，说要 timbres pour affranchir（用于付邮资的邮票），不要只说要集邮品。",
+    "mail": "寄普通信说 envoi ordinaire，让柜员称重、按目的地算邮资，配票贴好后交寄。想要带编号的收据，贴票前就问 envoi recommandé（挂号）。",
+    "tips": "普通信与挂号信页面都列出 2 千克上限。挂号费另计；不必因为售票页上列有整套邮票就购买全套。",
+    "en": {
+      "language": "French",
+      "meaning": "I would like to send this as an ordinary letter. Which stamps do I need?",
+      "stamp": "Search Nos Agences by commune and address. Look for BPE, a full-service post office. Show the letter and ask for timbres pour affranchir, stamps for postage rather than collectibles.",
+      "mail": "Ask for envoi ordinaire. Have the clerk check weight and destination, affix the stamps and hand over the letter. For a numbered receipt, ask about envoi recommandé before paying.",
+      "tips": "Both ordinary and registered letters have a 2 kg ceiling. Registration is an extra fee; there is no need to buy a whole stamp collection."
+    },
+    "sources": [
+      {
+        "label": "Nos agences",
+        "url": "https://laposte.bj/nos-agences/"
+      },
+      {
+        "label": "Poste aux lettres",
+        "url": "https://laposte.bj/poste-aux-lettres/"
+      },
+      {
+        "label": "Timbres ordinaires et philatéliques",
+        "url": "https://laposte.bj/jmp-2021-des-innovations-majeures-pour-coller-a-la-modernite/"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "BR",
+    "operator": "Correios",
+    "lang": "pt",
+    "language": "葡萄牙语",
+    "phrase": "Posso enviar esta carta internacional sem registro aqui? Aceitam selos?",
+    "meaning": "这封国际平信能在这里寄吗？能用邮票吗？",
+    "stamp": "在 Filatelia 页找 Agências que comercializam Selos Postais（售票网点），或去官方 Loja Virtual 挑邮票。把要寄的信给柜员看，先确认这种服务能否贴票。",
+    "mail": "国际不挂号信叫 Carta Internacional sem Registro，只在 Correios 网点柜台交寄。网上的 MEXPO 预填系统有挂号等选项，找不到普通信时直接去柜台，不要随意改选快递。",
+    "sources": [
+      {
+        "label": "Correios · Filatelia",
+        "url": "https://www.correios.com.br/educacao-e-cultura/filatelia"
+      },
+      {
+        "label": "Correios · FAQ MEXPO, p. 2",
+        "url": "https://www.correios.com.br/enviar/encomendas/arquivo/internacional/faq_mexpo.pdf#page=2"
+      }
+    ],
+    "en": {
+      "language": "Portuguese",
+      "meaning": "Can I post this unregistered international letter here? Can I use stamps?",
+      "stamp": "Use the Filatelia page to find Agências que comercializam Selos Postais (stamp offices), or browse the official Loja Virtual. Show your letter to the clerk and ask whether the service accepts stamps.",
+      "mail": "Unregistered international letters (Carta Internacional sem Registro) are counter-only at Correios branches. MEXPO online offers registered and other services; do not choose express simply because you cannot find ordinary letters online."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "CA",
+    "operator": "Canada Post / Postes Canada",
+    "lang": "en",
+    "language": "英语 / 法语",
+    "phrase": "How much extra postage do I need with this P stamp?",
+    "meaning": "我有这枚 P 邮票，还要补多少邮资？",
+    "stamp": "邮局和官网都卖邮票。把美国和其他国际目的地分开询价；P 字样的永久邮票按当前加拿大国内基本信函邮资折算，不是一枚寄全球。",
+    "mail": "让柜员核对尺寸、重量和应补面值，再把邮票贴在地址面。已付足邮资的普通信件或明信片可交邮局，或投进普通邮筒、社区信箱的寄信口。",
+    "sources": [
+      {
+        "label": "Canada Post · PERMANENT stamps",
+        "url": "https://www.canadapost-postescanada.ca/cpc/en/support/articles/philatelic-products/postage-supplies.page"
+      },
+      {
+        "label": "Canada Post · Where to buy",
+        "url": "https://www.canadapost-postescanada.ca/cpc/en/support/articles/paying-for-your-mailing/acceptable-proofs-of-payment.page"
+      },
+      {
+        "label": "Canada Post · Mailing steps",
+        "url": "https://www.canadapost-postescanada.ca/cpc/en/personal/marketing/campaign/write-here-write-now.page"
+      }
+    ],
+    "en": {
+      "language": "English / French",
+      "meaning": "How much extra postage do I need with this P stamp?",
+      "stamp": "Buy stamps at a post office or online. Ask for the U.S. or other international rate as appropriate. A P stamp counts at the current basic domestic letter rate, not the worldwide rate.",
+      "mail": "Ask the clerk to check dimensions, weight and any shortfall, then stamp the address side. Drop fully paid ordinary letters or cards at a post office, street mailbox or the outgoing slot of a community mailbox."
+    },
+    "phrases": [
+      {
+        "lang": "fr",
+        "phrase": "Combien dois-je ajouter pour l’affranchissement avec ce timbre P ?",
+        "meaning": "用这枚 P 邮票还需补多少邮资？",
+        "enMeaning": "How much postage should I add to this P stamp?"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "CH",
+    "operator": "Swiss Post · Die Post · La Poste · La Posta",
+    "language": "按所在地区可试德语、法语或意大利语。",
+    "lang": "de-CH",
+    "phrase": "Ich möchte diesen Brief ins Ausland schicken. Wie viel Porto brauche ich? Könnte ich bitte einen blauen Priority-Kleber haben?",
+    "meaning": "我要寄这封国际信。邮资是多少？能给我一张蓝色的优先标签吗？",
+    "stamp": "认准黄色 Swiss Post 标志的邮局，或在合作网点、部分售报亭和 Postshop 买邮票。出示目的国，确认按欧洲还是其他国家档购买。",
+    "mail": "国际文件信先量厚度：标准信上限为 25×17.6 厘米、厚 5 毫米，还要核重量。贴足邮资，按邮局建议写清 PRIORITY 或 PRIORITAIRE，也可贴柜台的蓝色标签，再投邮筒或交柜台。",
+    "tips": "蓝色标签本身不抵邮资，也不等于付费追踪服务 PRIORITY Plus。若夹带物品，先问报关和产品选择。",
+    "en": {
+      "language": "Try German, French or Italian according to the region.",
+      "meaning": "I’d like to send this letter abroad. How much postage do I need? May I have a blue Priority label?",
+      "stamp": "Find a branch with the yellow Swiss Post logo, a partner branch, selected kiosks or the Postshop. Confirm whether Europe or other-country postage applies.",
+      "mail": "For international documents, standard letters measure at most 25 × 17.6 cm and 5 mm thick. Check weight and apply full postage. Swiss Post recommends writing PRIORITY or PRIORITAIRE or adding a blue label from a branch. Use a letterbox or counter.",
+      "tips": "The blue label is neither payment nor the paid PRIORITY Plus tracking service. Ask about customs and mail class for goods."
+    },
+    "sources": [
+      {
+        "label": "Swiss Post · Where to buy stamps",
+        "url": "https://www.post.ch/en/about-us/news/2024/where-can-you-buy-stamps"
+      },
+      {
+        "label": "International documents",
+        "url": "https://www.post.ch/en/sending-letters/documents-to-be-sent-abroad/international-documents"
+      },
+      {
+        "label": "Posting letters · Find locations",
+        "url": "https://www.post.ch/en/sending-letters/sending-letters"
+      }
+    ],
+    "phrases": [
+      {
+        "lang": "fr-CH",
+        "phrase": "Quel est l’affranchissement pour cette lettre à destination de l’étranger ? Puis-je avoir une étiquette bleue Priority ?",
+        "meaning": "这封国际信邮资多少？可以给我一张蓝色优先标签吗？",
+        "enMeaning": "How much postage does this international letter need? May I have a blue Priority label?"
+      },
+      {
+        "lang": "it-CH",
+        "phrase": "Quanto costa spedire questa lettera all’estero? Posso avere un’etichetta blu Priority?",
+        "meaning": "这封国际信邮资多少？可以给我一张蓝色优先标签吗？",
+        "enMeaning": "How much postage does this international letter need? May I have a blue Priority label?"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "CL",
+    "operator": "CorreosChile",
+    "lang": "es",
+    "language": "西班牙语",
+    "phrase": "¿Tienen sellos para esta carta? ¿Cuánto cuesta enviarla con seguimiento?",
+    "meaning": "有适合这封信的邮票吗？带追踪要多少钱？",
+    "stamp": "想挑图案，可找设有 caja filatélica（集邮柜台）的分局，如 Plaza de Armas；官网 Filatelia 也可转去商店。现场先核对可用面值，再决定买哪枚。",
+    "mail": "寄普通国际文件可带着信封去柜台问 Carta Normal Internacional，适用于不超过 2 千克的信件或信封。要在网上查进度，另问 Carta Certificada Internacional 并保存单号。",
+    "sources": [
+      {
+        "label": "CorreosChile · Documentos",
+        "url": "https://www.correos.cl/documentos"
+      },
+      {
+        "label": "CorreosChile · Filatelia",
+        "url": "https://www.correos.cl/filatelia/"
+      },
+      {
+        "label": "CorreosChile · Cajas filatélicas",
+        "url": "https://www.correos.cl/revisa-los-nuevos-sellos-de-correos-chile"
+      }
+    ],
+    "en": {
+      "language": "Spanish",
+      "meaning": "Do you have stamps for this letter? How much is postage with tracking?",
+      "stamp": "For a particular design, look for a branch with a caja filatélica, such as Plaza de Armas, or use the shop linked from Filatelia. Confirm the valid postage value before buying.",
+      "mail": "For ordinary international documents ask the clerk about Carta Normal Internacional for letters or envelopes up to 2 kg. For online tracking ask about Carta Certificada Internacional and keep the number."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "CO",
+    "operator": "4-72",
+    "lang": "es",
+    "language": "西班牙语",
+    "phrase": "¿Este envío tiene número de seguimiento? ¿Puedo pagar el porte con estampillas?",
+    "meaning": "这件有追踪号吗？可以用邮票付邮资吗？",
+    "stamp": "先查 4-72 网点的 Atención al público（对外营业）时间，别看成 Entrega de envíos（取件）。可以问网点是否有邮票；想挑纪念票，先确认图案和面值还有货。",
+    "mail": "把文件带到柜台，先查 Cobertura（覆盖范围）。Prioritaria 是优先，不等于挂号。要能查进度，先问该服务会不会给可查询的单号，再付费交件。",
+    "sources": [
+      {
+        "label": "4-72 · Sedes y horarios",
+        "url": "https://www.4-72.com.co/institucional/publicaciones/54/localizacion-fisica-de-sedes-horarios-y-dias-de-atencion-al-publico/"
+      },
+      {
+        "label": "MinTIC · Venta de estampillas",
+        "url": "https://www.mintic.gov.co/portal/715/w3-article-184188.html"
+      },
+      {
+        "label": "4-72 · Correspondencia Prioritaria Normal Internacional",
+        "url": "https://www.4-72.com.co/publicaciones/357/correspondencia-prioritaria-normal-internacional/"
+      }
+    ],
+    "en": {
+      "language": "Spanish",
+      "meaning": "Does this item get a tracking number? Can I use stamps to pay postage?",
+      "stamp": "Check the office’s Atención al público hours, not Entrega de envíos (collection hours). Ask at a 4-72 office for stamps and check stock and face values if you want a specific commemorative design.",
+      "mail": "Take your documents to the counter and check Cobertura (coverage). Prioritaria means priority, not registered. If you need tracking, confirm a trackable number is included before paying and handing it over."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "CR",
+    "operator": "Correos de Costa Rica",
+    "lang": "es",
+    "language": "西班牙语",
+    "phrase": "¿Puedo usar estas estampillas para correo básico internacional?",
+    "meaning": "这些邮票能用来寄国际普通件吗？",
+    "stamp": "想买图案邮票可到 Correo Central（中央邮局）集邮窗口。先给寄件柜台看实物，确定国际文件的目的地分区和重量档，再询问哪几枚能付足邮资。",
+    "mail": "在信封上清楚写好寄件人和收件人地址，标签要贴牢。Correo Básico Internacional 仅收不超过 2 千克的文件，不能追踪；非优先档不能加挂号。有此需求先问别的服务。",
+    "sources": [
+      {
+        "label": "Correos · Comprá Estampillas",
+        "url": "https://correos.go.cr/compra-estampillas/"
+      },
+      {
+        "label": "Correos · Correo Básico Internacional",
+        "url": "https://correos.go.cr/correo-basico-internacional/"
+      }
+    ],
+    "en": {
+      "language": "Spanish",
+      "meaning": "Can I use these stamps for basic international mail?",
+      "stamp": "Try the philatelic counter at Correo Central for illustrated stamps. Show the actual item to the mailing clerk to confirm the destination zone, weight band and which stamps cover the total.",
+      "mail": "Write both addresses clearly and secure any label. Correo Básico Internacional is for documents up to 2 kg without tracking; the non-priority option cannot be registered. Ask for another service if needed."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "CY",
+    "operator": "Cyprus Post",
+    "language": "柜台卡提供希腊语，可直接给 Cyprus Post 的店员看。",
+    "lang": "el",
+    "phrase": "Θα ήθελα να στείλω αυτή την κάρτα στο εξωτερικό. Τι γραμματόσημο χρειάζομαι;",
+    "meaning": "我想把这张明信片寄到国外。需要什么邮票？",
+    "stamp": "从官方网点名单找 Cyprus Post 邮局。到柜台说明目的国与寄件类别，买实体邮票，并问国际 A′ Priority 与 B′ Priority 哪档适用。 用官网计算器看报价时，留意其注明未计入的 €0.02 难民附捐邮票；在柜台让店员配齐。",
+    "mail": "Cyprus Post 的普通信函业务包括明信片，街边邮筒是普通邮件的投递点。普通件贴足邮资再投；挂号或保价带到邮局或邮政代理点办理。",
+    "tips": "邮局网点页面和官方 App 可查网点与营业时间；不要把 Parcel24 柜机当成明信片投递点。 2026 年起，国际寄出的挂号件不收物品；有物品就先到柜台选其他服务。",
+    "en": {
+      "language": "Show the Greek card at a Cyprus Post counter.",
+      "stamp": "Find a Cyprus Post branch in its official locator. Show the destination and item, buy stamps at the counter, and ask whether A′ Priority or B′ Priority fits. The calculator flags a €0.02 refugee-stamp surcharge excluded from the displayed rates; ask the counter to include it.",
+      "mail": "Cyprus Post letter mail includes postcards, with street mailboxes for qualifying ordinary mail. Attach sufficient postage before dropping it off. Take registered or insured items to a post office or postal agency.",
+      "meaning": "I'd like to send this postcard abroad. Which stamp do I need?",
+      "tips": "Use Cyprus Post’s directory or official app to check branch hours. Parcel24 lockers are not postcard drop-off boxes. From 2026, outbound registered mail does not accept goods; ask the counter about another service if you are sending goods."
+    },
+    "sources": [
+      {
+        "label": "Sale of stamps at permanent post offices · Cyprus Post",
+        "url": "https://www.cypruspost.post/uploads/docs/d5169b919d.pdf#page=3"
+      },
+      {
+        "label": "Branch finder · Cyprus Post",
+        "url": "https://www.cypruspost.post/en/post-office-locations"
+      },
+      {
+        "label": "Letter mail, priority and drop-off · Cyprus Post",
+        "url": "https://www.cypruspost.post/en/epistoliko-taxidromeio-genika"
+      },
+      {
+        "label": "Registered and insured drop-off, table 8 · Cyprus Post",
+        "url": "https://www.cypruspost.post/uploads/e9aedec77a.pdf#page=17"
+      },
+      {
+        "label": "Postal calculator and separate refugee stamp · Cyprus Post",
+        "url": "https://www.cypruspost.post/en/postal-rates-results?s=eyJzZXJ2aWNlIjoiTGV0dGVyUG9zdCIsInBnZV9jYXRlZ29yeSI6IlAiLCJ3ZWlnaHQiOiI1MCIsInByaW9yaXR5IjoiQiJ9"
+      },
+      {
+        "label": "Outbound registered mail restriction · Cyprus Post",
+        "url": "https://www.cypruspost.post/en/shipping-tool"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "CZ",
+    "operator": "Česká pošta",
+    "language": "捷克语",
+    "lang": "cs",
+    "phrase": "Jakou známku potřebuji? Máte nálepku Prioritaire?",
+    "meaning": "该用哪种邮票？有 Prioritaire 优先标签吗？",
+    "stamp": "拿信或卡片到邮局，先请柜员判断是不是不超过 50 克的标准件。符合时，寄欧洲看 E 票，寄欧洲以外看 Z 票；A、B 对应国内档。",
+    "mail": "普通国际件也要写上或贴上 Prioritaire（优先）。核准资费后，普通纸信或不折叠的明信片可交柜台或投邮筒；要交寄证明请先问柜员。",
+    "sources": [
+      {
+        "label": "字母票 · Letter stamps",
+        "url": "https://www.ceskaposta.cz/en/sluzby/filatelie-a-postfila/ostatni/pismenove-znamky"
+      },
+      {
+        "label": "国际普通件 · Ordinary mail",
+        "url": "https://www.ceskaposta.cz/en/sluzby/zasilky-zahranici/psani/obycejna-zasilka-do-zahranici"
+      }
+    ],
+    "en": {
+      "language": "Czech",
+      "meaning": "Which stamp should I use? Do you have a Prioritaire sticker?",
+      "stamp": "Ask at a post office whether your item fits the standard format up to 50 g. For that class ask for E within Europe or Z outside Europe. A and B represent domestic rates.",
+      "mail": "Even ordinary international mail needs the word Prioritaire or a sticker. Once fully paid, hand in your paper letter or unfolded postcard or use a postbox. Ask first if you need proof of posting."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "DE",
+    "operator": "Deutsche Post",
+    "language": "德语",
+    "lang": "de",
+    "phrase": "Ich möchte diese Postkarte ins Ausland schicken. Passt das Format und welche Briefmarke brauche ich?",
+    "meaning": "我想把这张明信片寄到国外。尺寸合适吗？该买什么邮票？",
+    "stamp": "在 Postfiliale 买 Postkarte International 邮票；有打印机可选 Internetmarke。已有面值不足但仍有效的邮票，可问柜台买 Ergänzungsmarken 补差。",
+    "mail": "寄裸片先量长、短边：长 14–23.5 厘米，短 9–12.5 厘米，长至少是短的 1.4 倍，纸张每平方米 150–500 克。写好地址、贴足票后可投 Deutsche Post 的 Briefkasten。",
+    "tips": "例如 14×10 厘米刚好达到比例，15×12 厘米却不够长。超规格先让柜台改按适合的信件档计费；国际信件不走货物。",
+    "en": {
+      "language": "German",
+      "meaning": "I’d like to send this postcard abroad. Does the format qualify, and what stamp do I need?",
+      "stamp": "Ask for Postkarte International at a Postfiliale or print an Internetmarke. Ask for Ergänzungsmarken to top up still-valid stamps of insufficient value.",
+      "mail": "For an unenclosed postcard check 14–23.5 cm by 9–12.5 cm, length at least 1.4 times width, paper 150–500 g/m². Address and stamp it, then use a Deutsche Post Briefkasten.",
+      "tips": "14 × 10 cm just meets the ratio; 15 × 12 cm does not. Ask about a suitable letter format for oversized cards. International letters are for documents, not goods."
+    },
+    "sources": [
+      {
+        "label": "Brief / Postkarte International",
+        "url": "https://www.deutschepost.de/de/b/briefe-ins-ausland/brief-postkarte-international.html"
+      },
+      {
+        "label": "Postkarte International · Kauf und Einwurf",
+        "url": "https://shop.deutschepost.de/postkarte-international-0-95-euro"
+      },
+      {
+        "label": "Filialen und Poststationen",
+        "url": "https://www.deutschepost.de/de/hilfe-kundenservice/versenden/standorte.html"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "DK",
+    "operator": "dao",
+    "language": "丹麦语",
+    "lang": "da",
+    "phrase": "Jeg vil gerne sende et brev til udlandet. Kan jeg købe en brevkode her? Hvor er den røde dao-brevkasse?",
+    "meaning": "我想寄国际信。这里能买寄件码吗？红色的 dao 邮筒在哪？",
+    "stamp": "从 2026 年起，丹麦普通国际信找 dao，不再按旧的 PostNord 寄信流程。去 daoSHOP 说 brev til udlandet，买国际信寄件码（brevkode）；也可在 dao 网站或应用买码或实体票。",
+    "mail": "按 dao 的信封寄法，把纸质信或卡放入信封，正面写清收件人和地址，右上角抄好六位码，或贴对应的 dao 实体票。找店内红色 dao 邮筒投寄。",
+    "tips": "这里说的是普通国际信，最高 250 克，不含追踪。买码时先称整封重量，别把店员打印的码条留在口袋里却忘了抄到信封上。",
+    "en": {
+      "language": "Danish",
+      "meaning": "I’d like to send an international letter. Can I buy a letter code here? Where is the red dao letterbox?",
+      "stamp": "Since 2026 use dao for ordinary international letters from Denmark, not the old PostNord process. At a daoSHOP ask for a brevkode for a brev til udlandet. Codes and physical postage are also sold via dao’s website or app.",
+      "mail": "For dao’s envelope method, enclose the paper letter or postcard, address the front, then write the six-digit code or place the dao stamp at top right. Drop it in the red dao letterbox inside the shop.",
+      "tips": "Ordinary international letters are untracked and limited to 250 g. Weigh the whole envelope before buying. Copy the code from the shop printout onto the envelope."
+    },
+    "sources": [
+      {
+        "label": "Trafikstyrelsen · Breve fra 2026",
+        "url": "https://www.trafikstyrelsen.dk/post-og-koerekort/landsdaekkende-omdeling-af-breve/hvordan-sender-du-et-brev-fra-1-januar-2026"
+      },
+      {
+        "label": "dao · Sådan sender du et brev",
+        "url": "https://kontakt.dao.as/hc/da/articles/39314199789085-Hvordan-sender-jeg-et-brev"
+      },
+      {
+        "label": "dao · International letters",
+        "url": "https://dao.as/en/private-letters/"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "DO",
+    "operator": "INPOSDOM",
+    "lang": "es",
+    "language": "西班牙语",
+    "phrase": "¿Puedo pagar aquí el correo ordinario con sellos? ¿Qué formulario necesito?",
+    "meaning": "普通件可以在这里用邮票付费吗？要填哪张表？",
+    "stamp": "想挑图案可去总局集邮窗口，Zona Colonial 等指定网点也卖收藏邮票。先把信给窗口看，问可用的票种和面值；只想寄出也可直接在邮局办普通件缴费。",
+    "mail": "将封装好的普通信交到 Estafeta（邮局），按柜员指引填表并付款。Correo Ordinario 的限制清单包括个人证件和电子卡，不要把它们夹在信里。",
+    "sources": [
+      {
+        "label": "INPOSDOM · Correo Ordinario",
+        "url": "https://inposdom.gob.do/servicios/correo-ordinario/"
+      },
+      {
+        "label": "INPOSDOM · Mundo filatélico",
+        "url": "https://inposdom.gob.do/filatelia/mundo-filatelico/"
+      }
+    ],
+    "en": {
+      "language": "Spanish",
+      "meaning": "Can I pay for ordinary mail here with stamps? Which form do I need?",
+      "stamp": "For a stamp design try the head office philatelic counter or a listed outlet such as Zona Colonial. Check which stamps count before purchase. You can also pay for ordinary mail directly at the post office.",
+      "mail": "Take the packed letter to an Estafeta (post office), complete the form and pay. The Correo Ordinario restrictions include personal documents and electronic cards; do not enclose them."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "EC",
+    "operator": "Servicios Postales del Ecuador",
+    "lang": "es",
+    "language": "西班牙语",
+    "phrase": "¿Este sello sigue vigente para enviar esta carta al exterior?",
+    "meaning": "这枚邮票还能用来寄这封国际信吗？",
+    "stamp": "在 SPE 的 Agencia（服务网点）问售票。集邮窗口可能出售已退出流通的整套邮票，先让柜员确认仍可付邮资、面值够用，再买来贴信。",
+    "mail": "在 SIPostal 选 Envíos internacionales（寄往国外），别选 Nacionalización（进口手续）。查 Agencias y horarios 选网点，再问柜台是否受理去往该国的纸质信件、需不需要预填资料，确认后交件。",
+    "sources": [
+      {
+        "label": "SIPostal · Envíos internacionales",
+        "url": "https://sipostal.serviciopostal.gob.ec/"
+      },
+      {
+        "label": "SPE · Agencias postales",
+        "url": "https://www.serviciopostal.gob.ec/nosotros/agencias-postales/"
+      },
+      {
+        "label": "SPE · Reglamento de filatelia, arts. 33–34",
+        "url": "https://www.serviciopostal.gob.ec/wp-content/uploads/2024/12/SPE_EP-GG-2024-0013-R.pdf#page=9"
+      }
+    ],
+    "en": {
+      "language": "Spanish",
+      "meaning": "Is this stamp still valid for sending this letter abroad?",
+      "stamp": "Ask about stamps at an SPE agency. Collectors’ sets can remain on sale after withdrawal from circulation. Confirm postal validity and the amount needed before buying stamps to use.",
+      "mail": "In SIPostal choose Envíos internacionales (outbound), not Nacionalización (imports). Use Agencias y horarios to pick a branch. Before handing it over, check that it accepts paper letters for the destination and ask about advance forms."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "EE",
+    "operator": "Omniva · Eesti Post",
+    "language": "爱沙尼亚语",
+    "lang": "et",
+    "phrase": "Palun selle jaoks postmarki. Kas võin selle postkasti panna?",
+    "meaning": "请给我配张邮票。我能把它投入邮筒吗？",
+    "stamp": "在 Omniva 国际信件页选 Standard letter 核对纸信或明信片。Buy stamps and envelopes 通往官方商店；急着寄就带实物去邮局问 postmark（邮票）。",
+    "mail": "地址按官方提示用拉丁字母和阿拉伯数字，别只写收件地的本地文字。普通信贴足邮票可投邮筒；想查进度，在交寄前问挂号，别等投筒后再找单号。",
+    "sources": [
+      {
+        "label": "国际信件 · Sending abroad",
+        "url": "https://www.omniva.ee/en/sending-letters-international/"
+      },
+      {
+        "label": "购票 · Stamp shop",
+        "url": "https://www.omniva.ee/help/where-can-i-buy-collectable-stamps"
+      }
+    ],
+    "en": {
+      "language": "Estonian",
+      "meaning": "Could I have a stamp for this? Can I put it in a postbox?",
+      "stamp": "Check Standard letter for personal correspondence or postcards. Buy stamps and envelopes links to Omniva’s shop. If posting today, take the item to a post office and ask for a postmark (stamp).",
+      "mail": "Use Latin letters and Arabic numerals, not just the destination’s local script. A fully stamped ordinary letter can go in a letterbox. For tracking ask about registration before posting."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "ES",
+    "operator": "Correos",
+    "language": "西班牙语",
+    "lang": "es",
+    "phrase": "Quiero enviar esta postal al extranjero por correo ordinario. ¿Qué tarifa le corresponde? ¿La puedo dejar aquí?",
+    "meaning": "我想用普通邮件寄这张国际明信片。该按哪档买票？能直接交给您吗？",
+    "stamp": "带卡片去 oficina de Correos（邮局），说要 sello para tarjeta postal internacional，给柜员看国家名。先确认是否属于 normalizada（标准规格）及重量，再买票。",
+    "mail": "标准轻型国际普通信或卡，欧洲档看 B，美国、加拿大、日本、澳大利亚和新西兰另看 D，其他海外目的地看 C。让柜员核对当前分区后交寄；较重或异形的不要照套。",
+    "tips": "同是寄往亚洲，日本和中国可能用不同字母的票。A 是国内档，不能只凭外观选。",
+    "en": {
+      "language": "Spanish",
+      "meaning": "I’d like to send this postcard abroad by ordinary mail. Which rate applies? Can I leave it here?",
+      "stamp": "At an oficina de Correos, ask for a sello para tarjeta postal internacional and show the destination. Have the clerk check normalizada (standard format) and weight before buying.",
+      "mail": "For a light standard international card or ordinary letter, check B for Europe, D for the US, Canada, Japan, Australia and New Zealand, or C for other overseas destinations. Confirm the zone and hand it in at the office. Recheck heavy or irregular mail.",
+      "tips": "China and Japan can require different stamp letters despite both being in Asia. A is a domestic category."
+    },
+    "sources": [
+      {
+        "label": "Correos · Tarifas de sellos",
+        "url": "https://www.correos.es/es/es/particulares/enviar/comprar-sellos"
+      },
+      {
+        "label": "Carta ordinaria",
+        "url": "https://www.correos.es/es/es/particulares/enviar/envios-nacionales/burofax-cartas/carta/carta-ordinaria"
+      },
+      {
+        "label": "Servicios de la oficina de Correos",
+        "url": "https://www.correos.es/es/es/actualidad/2026/todo-lo-que-puedes-hacer-en-una-oficina-de-correos--y-probableme"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "FI",
+    "operator": "Posti",
+    "language": "芬兰语；也可按当地情况选瑞典语。",
+    "lang": "fi",
+    "phrase": "Haluaisin lähettää tämän postikortin ulkomaille. Minkä postimerkin tarvitsen, jos lähetän sen Priority-postina?",
+    "meaning": "我想把这张明信片寄到国外。如果选优先邮件，需要哪种邮票？",
+    "stamp": "在 Posti 邮局或部分报亭、杂货店买邮票。以不足 20 克的普通国际卡或信为例：Priority 用国际无面值邮票，Economy 可用芬兰国内普通无面值邮票。",
+    "mail": "把收件国家写清楚，右上贴邮票，再按购买的档次写明或贴上 Priority 或 Economy。普通件可投 Posti 邮筒，或交提供 Letter Services 的全业务网点。",
+    "tips": "不要把国内圣诞优惠票直接当普通无面值票。遇到刚好 20 克、超重或夹带物品的邮件，先查资费或到柜台确认；只办包裹的服务点不等于信件柜台。",
+    "en": {
+      "language": "Use Finnish or, where appropriate, Swedish.",
+      "meaning": "I’d like to send this postcard abroad. Which stamp do I need for Priority?",
+      "stamp": "Buy stamps at Posti outlets or selected kiosks and grocery stores. For an ordinary international letter or card under 20 g, use an international non-denominated stamp for Priority or a regular domestic non-denominated stamp for Economy.",
+      "mail": "Include the destination country, stamp at top right and mark Priority or Economy by hand or label. Use a Posti letterbox or a full-service point offering Letter Services.",
+      "tips": "Do not assume a domestic Christmas discount stamp counts as regular postage. Check the tariff or ask at the counter at 20 g, over that weight or with goods. Parcel-only points are not letter counters."
+    },
+    "sources": [
+      {
+        "label": "International letter or postcard",
+        "url": "https://www.posti.fi/en/sending/letters-and-postcards/international-letter-or-postcard"
+      },
+      {
+        "label": "Stamps and envelopes",
+        "url": "https://www.posti.fi/en/sending/letters-and-postcards/stamps-and-envelopes"
+      }
+    ],
+    "phrases": [
+      {
+        "lang": "sv-FI",
+        "phrase": "Jag vill skicka det här vykortet utomlands. Vilket frimärke behöver jag för Priority?",
+        "meaning": "我要把这张明信片寄到国外。优先档用哪种邮票？",
+        "enMeaning": "I want to send this postcard abroad. Which stamp do I need for Priority?"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "FR",
+    "operator": "La Poste",
+    "language": "法语",
+    "lang": "fr",
+    "phrase": "Bonjour, je voudrais envoyer cette carte à l’étranger. Quel timbre me faut-il et où puis-je la poster ?",
+    "meaning": "您好，我要把这张卡寄到国外。该买哪种邮票？在哪里投寄？",
+    "stamp": "在 bureau de poste（邮局）出示目的国，买 Lettre internationale 邮票。能打印的话，也可以在 La Poste 官网选择国际档、按实际重量购买并打印。",
+    "mail": "明信片写好收件人和地址，右上贴足邮资。普通卡可投 La Poste 街头信箱；要查投递进度，先问这个目的地的 Lettre suivie internationale 能跟到哪一步。",
+    "tips": "Lettre verte 是法国国内常用档，买票时别只说要一枚普通邮票。想寄挂号要另选 Lettre recommandée internationale。",
+    "en": {
+      "language": "French",
+      "meaning": "Hello, I’d like to send this card abroad. Which stamp do I need and where can I post it?",
+      "stamp": "Show the destination at a bureau de poste and ask for Lettre internationale. If you have a printer, select international postage and the correct weight on La Poste’s website and print the stamp.",
+      "mail": "Add the recipient and address, affix the correct postage at top right, then post an ordinary card in a La Poste street box. For tracking, ask how far Lettre suivie internationale covers your destination.",
+      "tips": "Lettre verte is a common domestic option. Specify international postage or ask for Lettre recommandée internationale if you need registration."
+    },
+    "sources": [
+      {
+        "label": "Carte postale à l’étranger",
+        "url": "https://www.laposte.fr/envoyer/combien-timbres-carte-postale-etranger"
+      },
+      {
+        "label": "Lettre internationale",
+        "url": "https://www.laposte.fr/lettre-internationale"
+      },
+      {
+        "label": "Envoyer une carte postale",
+        "url": "https://www.laposte.fr/envoyer/envoyer-carte-postale"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "GB",
+    "operator": "Royal Mail · Post Office",
+    "language": "英语",
+    "lang": "en-GB",
+    "phrase": "Could I send this by International Standard? What postage do I need, and can I leave it here?",
+    "meaning": "这件可以用国际普通邮件寄吗？邮资多少？能直接交给您吗？",
+    "stamp": "去 Post Office 柜台，把写好地址的卡片或信递给柜员，说要 Royal Mail 的 International Standard。需要实体邮票就说 stamps；Royal Mail 商店和授权零售点也有售。",
+    "mail": "只寄文字的明信片或私人信件，先确认符合 Letter 的尺寸和重量，再买足邮资，交 Post Office。若要知道送到了没有，付款前先问带追踪的服务。",
+    "tips": "邮票上写着 1st 或 2nd 是英国国内档名，不表示一枚就够寄国外。装了礼物要另查目的地海关要求。",
+    "en": {
+      "language": "English",
+      "meaning": "Could I send this by International Standard? What postage do I need, and can I leave it here?",
+      "stamp": "Take your addressed card or letter to a Post Office and ask for Royal Mail International Standard. Ask for physical stamps if preferred. Royal Mail shops and authorized retailers also sell them.",
+      "mail": "For a personal letter or written postcard, check the Letter size and weight limits, pay the full postage and hand it in at the Post Office. If you need delivery tracking, ask for a tracked service before paying.",
+      "tips": "1st and 2nd are UK domestic classes, not a promise that one stamp covers overseas mail. Check customs rules separately for gifts."
+    },
+    "sources": [
+      {
+        "label": "International Standard",
+        "url": "https://www.royalmail.com/sending/international/international-standard"
+      },
+      {
+        "label": "Where to buy stamps",
+        "url": "https://www.royalmail.com/sending/stamps/where-to-buy"
+      },
+      {
+        "label": "Post Office · Stamps",
+        "url": "https://www.postoffice.co.uk/mail/stamps"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "GR",
+    "operator": "Ελληνικά Ταχυδρομεία · ΕΛΤΑ",
+    "language": "希腊语",
+    "lang": "el",
+    "phrase": "Θα ήθελα ένα γραμματόσημο για το εξωτερικό. Μπορώ να το στείλω από εδώ;",
+    "meaning": "我想买一枚寄国外的邮票。能在这里寄吗？",
+    "stamp": "寄国外可找 ΕΛΤΑ 邮局或有售票标识的代理点买 γραμματόσημο（邮票）。代理点服务不同，先问能否一起收寄。别误买官网给希腊境内小信件用的 e-Stamp。",
+    "mail": "到柜台出示目的国和实物，让柜员按国际件配票并收寄。官网的 12 位 e-Stamp 码对应境内小型、20 克以内、非挂号优先信；不能照搬该页面的投筒步骤寄国外。",
+    "sources": [
+      {
+        "label": "代理点类别 · Postal agents (p. 36)",
+        "url": "https://media.elta.gr/uploads/media/etairia/politikes_kanonismoi/xyk.updated_041024.pdf#page=36"
+      },
+      {
+        "label": "境内电子邮票 · Domestic e-Stamp",
+        "url": "https://e-stamp.elta.gr/"
+      }
+    ],
+    "en": {
+      "language": "Greek",
+      "meaning": "I’d like a stamp for international mail. Can I post this here?",
+      "stamp": "For international mail ask for a γραμματόσημο at an ELTA post office or stamp agency. An agent may only sell stamps; ask whether it accepts mail. Avoid the domestic e-Stamp for overseas mail.",
+      "mail": "Show the destination and item to arrange international postage and hand it in. The 12-character e-Stamp is for small domestic unregistered priority mail up to 20 g; its postbox instructions are not an international method."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "HR",
+    "operator": "Hrvatska pošta",
+    "language": "克罗地亚语",
+    "lang": "hr",
+    "phrase": "Koja mi marka treba? Je li ovo prioritetna dopisnica?",
+    "meaning": "该用哪张邮票？这算优先明信片吗？",
+    "stamp": "邮局或官方 ePost Shop 可买 poštanske marke（邮票）。寄国外的风景片，拿给柜员看，指资费表中的 prioritetna dopisnica；若装信封，先改问 pismo（信函）。",
+    "mail": "把写好的卡片或封好的纸信交给柜员。prioritetno 表示优先，和挂号不是一回事。若要交寄凭据，付钱前问能否办 preporučeno（挂号）。",
+    "sources": [
+      {
+        "label": "邮票销售 · Stamp sales",
+        "url": "https://www.posta.hr/UserDocsImages/Filatelija/HP_program_izdavanja_2026_.pdf#page=1"
+      },
+      {
+        "label": "国际寄件 · Sending abroad",
+        "url": "https://www.posta.hr/saljem-u-inozemstvo"
+      },
+      {
+        "label": "信件和卡片 · Letter and card classes",
+        "url": "https://www.posta.hr/UserDocsImages/hp/dokumenti/cjenici/2026/Cjenik_postanskih_usluga_u_medjunarodnom_prometu_1-5-26.pdf#page=1"
+      }
+    ],
+    "en": {
+      "language": "Croatian",
+      "meaning": "Which stamp do I need? Is this a priority postcard?",
+      "stamp": "Buy poštanske marke at a post office or the official ePost Shop. For a picture postcard abroad point to prioritetna dopisnica on the tariff. If using an envelope, ask about pismo (letter) instead.",
+      "mail": "Give the clerk your addressed card or sealed paper letter. Prioritetno means priority, not registered. Before paying, ask whether preporučeno (registered) is available if you need proof of posting."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "HU",
+    "operator": "Magyar Posta",
+    "language": "匈牙利语",
+    "lang": "hu",
+    "phrase": "Milyen bélyeg kell erre? Jól írtam az ország nevét?",
+    "meaning": "这件要用哪种邮票？国家名写对了吗？",
+    "stamp": "去邮局出示目的国，先问普通或优先寄法的邮资，再买 bélyeg（邮票）。想挑新发行的图案，可查 Elsőnapi posták 名单。",
+    "mail": "寄国外时，地址最后一行用匈牙利语写目的国，邮政也建议加上英文。付足邮资的普通纸信可投邮筒；需要交寄证明就在柜台问 ajánlott（挂号）是否可用。",
+    "sources": [
+      {
+        "label": "国际信片 · International mail",
+        "url": "https://www.posta.hu/sending_mail/letters_abroad/international_letter_and_postcard"
+      },
+      {
+        "label": "新邮票网点 · Stamp outlets",
+        "url": "https://www.posta.hu/belyeg/elsonapi-postak"
+      }
+    ],
+    "en": {
+      "language": "Hungarian",
+      "meaning": "Which stamp do I need? Did I write the country name correctly?",
+      "stamp": "Show the destination at a post office. Ask for the ordinary or priority rate before buying a bélyeg (stamp). For new designs look up Elsőnapi posták outlets.",
+      "mail": "Write the destination country in Hungarian on the last address line; the post recommends adding it in English too. A prepaid ordinary letter can go in a postbox. For proof, ask if ajánlott (registered) is available."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "ID",
+    "operator": "Pos Indonesia · PosIND",
+    "language": "印度尼西亚语",
+    "lang": "id",
+    "phrase": "Saya mau mengirim kartu pos ini ke luar negeri. Bisa beli prangko di sini?",
+    "meaning": "我想把这张明信片寄往国外，可以在这里买邮票吗？",
+    "stamp": "用 Info Kantor Pos 查附近的邮局。到柜台先说 prangko（邮票），再给对方看完整的收件地址和卡片。若只有代理点，出发前可拨 Halo Pos 1500161，问哪里有票并受理国际平寄。",
+    "mail": "印尼回邮地址的邮编可按省、市县、区和村查 Kodepos。带卡到窗口，问能否按 kartu pos 国际平寄；如柜员报的是快递，请先核对服务名称、总价和交件地点。",
+    "sources": [
+      {
+        "label": "Info Kantor Pos · 邮局定位",
+        "url": "https://postoffice.posindonesia.co.id/"
+      },
+      {
+        "label": "PosIND · 网点与 Halo Pos",
+        "url": "https://www.posindonesia.co.id/id"
+      },
+      {
+        "label": "Kodepos · 印尼邮编",
+        "url": "https://kodepos.posindonesia.co.id/"
+      }
+    ],
+    "anecdote": {
+      "text": "一位寄件人在 Jalan Raya Bogor 的邮局买票时，柜员特地问是不是要税票。要寄信可以说「Prangko, bukan meterai」（邮票，不是税票）。",
+      "enText": "A blogger buying stamps at a Jalan Raya Bogor branch was asked whether she meant a duty stamp. Try “Prangko, bukan meterai” (postage stamps, not duty stamps).",
+      "url": "https://rufindhi.wordpress.com/2018/02/26/pertama-kali-kirim-kartu-pos-lewat-postcrossing/"
+    },
+    "en": {
+      "language": "Indonesian",
+      "meaning": "I’d like to mail this postcard abroad. Can I buy postage stamps here?",
+      "stamp": "Use Info Kantor Pos to find a post office. Ask for prangko (postage stamps) and show the complete address and card. If you only see agents nearby, call Halo Pos at 1500161 to ask which office sells stamps and accepts ordinary international mail.",
+      "mail": "Look up the Indonesian return postcode by province, city or regency, district and village in Kodepos. Ask whether the card can go by ordinary international post. If quoted a courier price, check the service name, total and where to hand it over."
+    },
+    "phrases": [
+      {
+        "phrase": "Saya ingin mengirim ini sebagai kartu pos biasa, bukan dengan layanan ekspres. Di loket mana?",
+        "meaning": "我想按普通明信片寄，不用快递。该去哪个窗口？",
+        "enMeaning": "I’d like to send this as an ordinary postcard, not by express. Which counter should I use?"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "IE",
+    "operator": "An Post",
+    "language": "英语；当地也使用爱尔兰语。",
+    "lang": "en-IE",
+    "phrase": "Is this the Europe or Rest of the World rate? Could I buy the right stamp and post this here?",
+    "meaning": "这是按欧洲档还是世界其他地区档计费？能买好邮票直接在这里寄吗？",
+    "stamp": "在 An Post 邮局出示目的地，或在其国际邮票网店选购。普通国际信或卡先分清 E（欧洲）和 W（世界其他地区），别拿 N（国内）当国际票。",
+    "mail": "不用实体票也可以：不超过 100 克且符合规格的国际信或卡，在 An Post 应用买相应 Digital Stamp，把 12 位字母数字码抄在右上角，再投邮筒或交邮局。",
+    "tips": "同一件不能同时用电子码和普通邮票。国际电子邮票能通知收寄，不能凭这条通知判断对方已收到。",
+    "en": {
+      "language": "English; Irish is also used locally.",
+      "meaning": "Is this the Europe or Rest of the World rate? Could I buy the right stamp and post this here?",
+      "stamp": "Show the destination at an An Post office or use its international stamp shop. For ordinary letters and cards distinguish E (Europe) and W (Rest of the World) from N (domestic).",
+      "mail": "Instead of a physical stamp, for an eligible international letter or card up to 100 g buy a Digital Stamp in the An Post app. Write the 12 characters at top right, then use a postbox or post office.",
+      "tips": "Do not combine a digital stamp and ordinary postage on the same item. International digital postage confirms acceptance, not delivery abroad."
+    },
+    "sources": [
+      {
+        "label": "An Post · Quick price guide",
+        "url": "https://www.anpost.com/getmedia/15a8b2c8-79cb-44a0-9482-06042e9b1388/Guide-Postal-Rates-Feb2026.pdf#page=2"
+      },
+      {
+        "label": "International stamps",
+        "url": "https://www.anpost.com/Shop/Stamps-labels/International-Stamps"
+      },
+      {
+        "label": "Digital Stamp FAQ",
+        "url": "https://www.anpost.com/Help-Support/Digital-Stamp"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "IL",
+    "operator": "Israel Post",
+    "language": "希伯来语",
+    "lang": "he",
+    "phrase": "אפשר לקנות כאן בולים למשלוח לחו״ל? כמה עולה לשלוח בדואר רשום?",
+    "meaning": "能在这里买寄往国外的邮票吗？办挂号一共多少钱？",
+    "stamp": "Israel Post 各邮局可以购买单枚或多枚不同面值的邮票。寄国际信先给柜员看目的地，确认可用邮路，再买所需面值，不必先买整版。",
+    "mail": "国际信的航空和海陆资费分列，先问该目的地今天能用哪种。想给信或明信片办挂号，说 דואר רשום，交给柜员登记并取走交寄凭证。",
+    "tips": "交寄凭证只证明寄出。如果还要收件人签收后寄回的回执，请在柜台另问 אישור מסירה。",
+    "en": {
+      "language": "Hebrew",
+      "meaning": "Can I buy stamps here for international mail? How much would registered mail cost?",
+      "stamp": "Israel Post offices sell individual stamps and multiples in different denominations. Show the destination first and check available routes before buying. You do not have to buy a sheet.",
+      "mail": "International letter tariffs distinguish air and surface. Confirm availability. To register a letter or postcard, ask for דואר רשום, hand it to staff and keep proof of posting.",
+      "tips": "Proof of posting is not a signed return receipt. Ask separately about אישור מסירה if you need one."
+    },
+    "sources": [
+      {
+        "label": "בול דואר",
+        "url": "https://israelpost.co.il/pages/252"
+      },
+      {
+        "label": "משלוח מכתב לחו״ל",
+        "url": "https://israelpost.co.il/pages/230"
+      },
+      {
+        "label": "דואר רשום לחו״ל",
+        "url": "https://israelpost.co.il/pages/234"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "IN",
+    "operator": "India Post",
+    "language": "印地语；不同地区也可按当地情况改用英语。",
+    "lang": "hi",
+    "phrase": "इस चिट्ठी को विदेश भेजने के लिए कितने रुपये के डाक टिकट लगेंगे?",
+    "meaning": "这封信寄到国外要贴多少卢比的邮票？",
+    "stamp": "普通寄件可直接带信去 India Post 邮局，问柜员该买多少邮资。想挑图案，可从 Philately 页面进 Buy Stamps；收藏品售价和邮票抵扣邮资的面值是两回事。",
+    "mail": "在邮资计算器切换到 International，选目的国、Letter 并填装封后的克重。带去柜台说 International Letter Post。裸片要另问 Post Card，不要套用信函尺寸或国内明信片邮资。",
+    "sources": [
+      {
+        "label": "International Letter Post · 国际收寄",
+        "url": "https://www.indiapost.gov.in/mail%26Parcel/mailproducts/internationalservices/intletter"
+      },
+      {
+        "label": "Philately · 购票入口",
+        "url": "https://www.indiapost.gov.in/featuredservices/philately"
+      },
+      {
+        "label": "Calculate postage · 国际试算",
+        "url": "https://www.indiapost.gov.in/calculate-postage?tab=international"
+      }
+    ],
+    "en": {
+      "language": "Hindi; English may be helpful depending on the region.",
+      "meaning": "How many rupees’ worth of stamps does this letter need to go abroad?",
+      "stamp": "Bring your letter to an India Post office and ask what postage to buy. For particular designs, follow Buy Stamps from the Philately page. A collectible’s price is not necessarily its postage value.",
+      "mail": "Choose International in the calculator, select the country and Letter, and use the weight including the envelope. Ask for International Letter Post at the counter. For a bare postcard ask about Post Card separately; domestic rates and letter dimensions are not the same."
+    },
+    "phrases": [
+      {
+        "phrase": "Can I send this as an international postcard without an envelope?",
+        "meaning": "能按国际明信片直接寄，不装信封吗？",
+        "enMeaning": "Can I send this as an international postcard without an envelope?",
+        "lang": "en"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "IS",
+    "operator": "Pósturinn",
+    "language": "冰岛语",
+    "lang": "is",
+    "phrase": "Hvaða frímerki þarf ég? Má ég setja þetta í póstkassa?",
+    "meaning": "需要什么邮票？能投入邮筒吗？",
+    "stamp": "在邮局或 Pósturinn 网店买 frímerki（邮票）。寄国外先看 Bréf til útlanda，区分 Almenn（普通）与 Rekjanleg（可追踪）。想要追踪就先到柜台问付费方式，不要抢先贴票。",
+    "mail": "只寄纸质问候卡，确认普通件邮资后可交邮局或投 póstkassi（邮筒）。普通件不追踪、不含保险。要留寄件记录，交柜台改问可追踪产品。",
+    "sources": [
+      {
+        "label": "国际件类别 · Types of mail",
+        "url": "https://posturinn.is/einstaklingar/senda/"
+      },
+      {
+        "label": "邮资和购票 · Rates and stamps",
+        "url": "https://posturinn.is/en/rates/"
+      },
+      {
+        "label": "邮票商店 · Stamp shop",
+        "url": "https://posturinn.is/einstaklingar/vefverslun/"
+      }
+    ],
+    "en": {
+      "language": "Icelandic",
+      "meaning": "Which stamp do I need? May I put this in a postbox?",
+      "stamp": "Buy frímerki at a post office or the Pósturinn shop. Under Bréf til útlanda, compare Almenn (ordinary) and Rekjanleg (tracked). If you want tracking, ask about payment before sticking on stamps.",
+      "mail": "For a paper greeting card, confirm ordinary postage and hand it in or use a póstkassi (postbox). Ordinary mail is untracked and uninsured. For a posting record ask at the counter about a tracked service."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "IT",
+    "operator": "Poste Italiane",
+    "language": "意大利语",
+    "lang": "it",
+    "phrase": "Vorrei spedire questa cartolina all’estero con Postamail Internazionale. Qual è la zona e quale francobollo serve?",
+    "meaning": "我想用国际普通邮件寄这张明信片。目的地属于哪一区？该买哪种邮票？",
+    "stamp": "到 Ufficio Postale（邮局）或卖邮票的 tabaccheria（烟草店），出示目的国，买 Poste Italiane 的 Postamail Internazionale 邮票。",
+    "mail": "看票面有没有 B Zona 和区号，再核对重量档及外形。普通纸质邮件写清地址、贴足对应邮资，可按官网的 Cerca cassetta postale 找 Poste Italiane 邮筒投寄。",
+    "tips": "B Zona 1 和 B Zona 1_50 g 对应不同重量档。只看到字母 B 还不够，别把其他运营商的票投进这个邮筒。",
+    "en": {
+      "language": "Italian",
+      "meaning": "I’d like to send this postcard abroad by Postamail Internazionale. Which zone and stamp do I need?",
+      "stamp": "Show the destination at an Ufficio Postale or a stamp-selling tabaccheria and ask for Poste Italiane stamps for Postamail Internazionale.",
+      "mail": "Check the B Zona number, weight band and format. For ordinary paper mail, write the address clearly and apply the correct postage. Use Cerca cassetta postale to find a Poste Italiane letterbox.",
+      "tips": "B Zona 1 and B Zona 1_50 g cover different weight steps. Check more than just the B and do not mix operators’ stamps and boxes."
+    },
+    "sources": [
+      {
+        "label": "Postamail Internazionale · Zone e cassette",
+        "url": "https://www.poste.it/lettera/postamail-internazionale"
+      },
+      {
+        "label": "FAQ · Spedizioni e consegne",
+        "url": "https://www.poste.it/assistenza/faq-spedizioni-e-consegne"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "JM",
+    "operator": "Jamaica Post",
+    "lang": "en",
+    "language": "英语",
+    "phrase": "Is SAL available to this destination today, or only airmail?",
+    "meaning": "今天寄往这里能用空运水陆路（SAL）吗，还是只有航空？",
+    "stamp": "查 Post Office Locations 找邮局。把信纸装进准备寄出的信封，整封称重，说明要寄去哪里，请窗口按所选服务配邮票。",
+    "mail": "普通国际邮件页列出航空和空运水陆路（SAL），现场问哪种能走再交柜。信里夹了商品要先说明，国际 letter packet 需海关申报，不能只贴普通信邮票。",
+    "sources": [
+      {
+        "label": "Jamaica Post · Locations",
+        "url": "https://jamaicapost.gov.jm/jamaica-post-locations/"
+      },
+      {
+        "label": "Jamaica Post · Ordinary Mail",
+        "url": "https://jamaicapost.gov.jm/ordinary-mail/"
+      },
+      {
+        "label": "Jamaica Post · Letters vs packets",
+        "url": "https://jamaicapost.gov.jm/registered-mail/"
+      }
+    ],
+    "en": {
+      "language": "English",
+      "meaning": "Is SAL available to this destination today, or only airmail?",
+      "stamp": "Find a branch in Post Office Locations. Put your pages in the actual envelope, weigh the whole letter and ask for postage for your destination and service.",
+      "mail": "The Ordinary Mail page lists airmail and SAL. Confirm the route at the counter before posting. Mention any goods: international letter packets need a customs declaration, not just letter postage."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "KE",
+    "operator": "Posta Kenya",
+    "language": "斯瓦希里语；也可试用英语。",
+    "lang": "sw",
+    "phrase": "Naomba stempu za kutuma barua hii kwa ndege. Niikabidhi hapa?",
+    "meaning": "我想买邮票用航空寄这封信。交在这里吗？",
+    "stamp": "Posta Kenya 的柜台服务列有零售邮票。带信和目的国询价，需要挑票面可去 Head Post Office 的集邮柜台，请对方选能直接寄信用的未用票。",
+    "mail": "交件时说清要航空还是想问便宜的陆运、海运，先确认该目的地实际开通哪种。看到 Private Letter Box 不要把信塞进去，那是收件人租用的信箱。",
+    "tips": "看见 mint stamps 是指未使用的邮票；first day covers 则是首日封，别把两者混买。",
+    "en": {
+      "language": "Swahili; English may also help.",
+      "meaning": "May I have stamps to send this letter by air? Do I hand it in here?",
+      "stamp": "Posta Kenya lists retail stamp sales. Bring the letter and destination. To choose designs, ask the philatelic counter at a Head Post Office for unused stamps valid for postage.",
+      "mail": "Ask which of air, land or sea is actually available for the route and hand the item to staff. A Private Letter Box is rented for receiving mail, not an outgoing posting slot.",
+      "tips": "“Mint stamps” are unused stamps. “First day covers” are commemorative envelopes, not loose stamps for your letter."
+    },
+    "sources": [
+      {
+        "label": "Mail services & philately",
+        "url": "https://posta.co.ke/services/services/"
+      },
+      {
+        "label": "Customer service charter",
+        "url": "https://www.posta.co.ke/wp-content/uploads/2023/08/CUSTOMER-SERVICE-CHARTER-2022sep-6th-2022.pdf"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "KH",
+    "operator": "Cambodia Post · ប្រៃសណីយ៍កម្ពុជា",
+    "language": "高棉语",
+    "lang": "km",
+    "phrase": "ខ្ញុំចង់ផ្ញើកាតប៉ុស្តាល់នេះទៅក្រៅប្រទេស។ តើខ្ញុំអាចទិញតែមនៅទីនេះបានទេ?",
+    "meaning": "我想把这张明信片寄往国外，可以在这里买邮票吗？",
+    "stamp": "用 Location 查邮局。金边可以查 102 街的 Cambodia Post。官网有 Stamp 目录；在售票柜台先出示目的国，问能否买按面值出售、可立即寄件的邮票。",
+    "mail": "国际试算器的重量单位是千克，20 克填 0.02。若没有明信片选项，改拿实物问柜员。检查国际业务页上方的目的地通知，确认当天可寄、邮资贴足，再交给收寄员。",
+    "sources": [
+      {
+        "label": "Location · 查网点",
+        "url": "https://cambodiapost.com.kh/location"
+      },
+      {
+        "label": "Contact · 金边地址",
+        "url": "https://www.cambodiapost.com.kh/contact-us"
+      },
+      {
+        "label": "Stamp · 邮票目录",
+        "url": "https://cambodiapost.com.kh/stamp"
+      },
+      {
+        "label": "International calculator · 国际试算",
+        "url": "https://cambodiapost.com.kh/calculate/international"
+      },
+      {
+        "label": "International · 邮路公告",
+        "url": "https://cambodiapost.com.kh/send-overseas"
+      }
+    ],
+    "anecdote": {
+      "text": "2025 年 11 月，一位旅客在金边总邮局看到部分套票按收藏品定价。想寄一张卡，可以先问散票和实际邮资各是多少。",
+      "enText": "A visitor to Phnom Penh’s General Post Office in November 2025 saw several stamp sets priced as collectibles. For one postcard, ask for single stamps and check the postage separately.",
+      "url": "https://nexttrip123.com/2025/12/18/cambodia-post-limited-stamps-unlimited-flavors/"
+    },
+    "en": {
+      "language": "Khmer",
+      "meaning": "I’d like to send this postcard abroad. Can I buy postage stamps here?",
+      "stamp": "Use Location to find a branch. In Phnom Penh, look for Cambodia Post on Street 102. Browse the Stamp catalogue, then show the destination at the counter and ask for usable stamps sold at face value.",
+      "mail": "The international calculator uses kilograms: enter 0.02 for 20 g. If postcards are not listed, show the card to a clerk. Read the destination notices at the top of the international page and confirm acceptance and full postage before handing it over."
+    },
+    "phrases": [
+      {
+        "phrase": "តើខ្ញុំអាចផ្ញើកាតនេះនៅបញ្ជរនេះបានទេ?",
+        "meaning": "这张卡能在这个柜台交寄吗？",
+        "enMeaning": "Can I post this card at this counter?"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "KR",
+    "operator": "Korea Post · 우체국",
+    "language": "韩语",
+    "lang": "ko",
+    "phrase": "이 엽서를 해외로 보내려고 해요. 우표를 얼마어치 붙이면 될까요?",
+    "meaning": "我想把这张明信片寄到国外。要贴多少邮资的邮票？",
+    "stamp": "在位置查询中选 우체국（邮局）；只买邮票可找 우표판매소（邮票销售点）。拿着成品和目的国，请柜员算还差多少邮资，别把邮筒 우체통 当售票点。",
+    "mail": "寄国际明信片，选平整坚实的长方形卡纸，不加信封。地址面至少右半边留给地址和邮资，留言放左边。带立体装饰或装了信封的卡，先交柜台看是否要按信函寄。",
+    "sources": [
+      {
+        "label": "우체국 위치찾기 · 网点与售票点",
+        "url": "https://kpoti.koreapost.go.kr/extra/user/360/gps/gpsUserView.do"
+      },
+      {
+        "label": "우편엽서 · 国际明信片",
+        "url": "https://jodal.koreapost.go.kr/kpost/subIndex/245.do"
+      },
+      {
+        "label": "서장 · 信函分类",
+        "url": "https://www.koreapost.go.kr/kpost/subIndex/244.do?pSiteIdx=125"
+      }
+    ],
+    "en": {
+      "language": "Korean",
+      "meaning": "I’d like to mail this postcard abroad. How much postage do I need?",
+      "stamp": "In the locator, select 우체국 for a post office, 우표판매소 for a stamp seller, not 우체통 (a postbox). Show the finished item and destination to check the postage still needed.",
+      "mail": "For an international postcard, use flat, sturdy, rectangular card without an envelope. Reserve at least the right half of the address side for the address and postage. Have the clerk classify raised or enclosed cards before buying stamps."
+    },
+    "phrases": [
+      {
+        "phrase": "이걸 우체통에 넣어도 될까요, 아니면 창구에서 접수해야 하나요?",
+        "meaning": "这件能投邮筒，还是要在柜台交寄？",
+        "enMeaning": "Can I put this in a postbox, or must I hand it in at the counter?"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "LK",
+    "operator": "Sri Lanka Post",
+    "language": "僧伽罗语；当地也使用泰米尔语。",
+    "lang": "si",
+    "phrase": "මේ තැපැල්පත පිටරටට යවන්න රුපියල් කීයක මුද්දර ඕනෙද?",
+    "meaning": "这张明信片寄到国外需要多少卢比的邮票？",
+    "stamp": "邮局、分局（Sub-Post Office）和收寄处（Receiving Office）都出售邮票及明信片。请说要 postage stamps，别把清单上另列的 Revenue Stamps（税票）当邮资。",
+    "mail": "寄国际明信片不要包裹或装信封，也不要附商品样品。邮票一定贴在地址面，尽量贴右半边。只贴在图案背面的，可能按未付邮资处理；贴错了请先给柜员看。",
+    "sources": [
+      {
+        "label": "Stamps and stamped stationery · 购票点",
+        "url": "https://slpost.gov.lk/services/stamps-and-stamped-stationery/"
+      },
+      {
+        "label": "International post cards · 裸寄和贴票",
+        "url": "https://slpost.gov.lk/international-mail/post-cards/"
+      }
+    ],
+    "en": {
+      "language": "Sinhala; Tamil is also used locally.",
+      "meaning": "How many rupees’ worth of stamps do I need for this postcard abroad?",
+      "stamp": "Post Offices, Sub-Post Offices and Receiving Offices sell postage stamps and postcards. Ask for postage stamps rather than the separately listed revenue stamps.",
+      "mail": "Send an international postcard unenclosed, with no merchandise samples. Put postage on the address side, preferably on the right. A stamp on the picture side alone can leave it treated as unpaid; show a mistake to the counter first."
+    },
+    "phrases": [
+      {
+        "phrase": "මේක තැපැල් පෙට්ටියට දාන්න පුළුවන්ද?",
+        "meaning": "这件能投邮筒吗？",
+        "enMeaning": "May I put this in a postbox?"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "LT",
+    "operator": "Lietuvos paštas",
+    "language": "立陶宛语",
+    "lang": "lt",
+    "phrase": "Kokio pašto ženklo reikia? Kur čia yra laiškų dėžutė?",
+    "meaning": "需要哪种邮票？这附近的邮筒在哪里？",
+    "stamp": "可在 Lietuvos paštas 邮局或网店买 pašto ženklas（邮票）。先出示地址和卡片，让柜员按实际目的地配票，别只按纪念邮票的图案挑。",
+    "mail": "符合投筒条件的已贴票普通信片，可投传统黄色金属邮筒。部分 LP EXPRESS 柜机另设 laiškų dėžutė 信件投口，不是每台都有；没看到专用口就交邮局。",
+    "sources": [
+      {
+        "label": "买邮票 · Stamp sales",
+        "url": "https://www.post.lt/lt/apie-mus/naujienos/atvirlaiskius-ir-vokus-jau-nuo-siandienos-puos-kalediniai-pasto-zenklai"
+      },
+      {
+        "label": "邮筒与柜机 · Letter slots",
+        "url": "https://www.post.lt/lt/apie-mus/naujienos/po-sekmingos-pradzios-skuode-laisku-dezutes-100-lp-express-pastomatu-visoje"
+      }
+    ],
+    "en": {
+      "language": "Lithuanian",
+      "meaning": "Which stamp do I need? Where is a letterbox nearby?",
+      "stamp": "Buy a pašto ženklas at a Lietuvos paštas post office or online shop. Show the destination and item so the clerk can match the postage, not just the design.",
+      "mail": "For eligible stamped ordinary letters and cards, look for a yellow metal postbox. Some LP EXPRESS lockers have a separate laiškų dėžutė letter slot. If there is no marked slot, use a post office."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "LU",
+    "operator": "POST Luxembourg",
+    "language": "法语",
+    "lang": "fr",
+    "phrase": "Quel timbre faut-il pour cette destination ? Est-ce le bon format ?",
+    "meaning": "这个目的地用哪种邮票？规格合适吗？",
+    "stamp": "Espace POST、邮局和 Point POST 都能买票，Cactus 超市有部分票种。先核对 Luxembourg、Europe 或 International，再让柜员按尺寸和重量算要贴几枚。",
+    "mail": "信封正面右上角贴票。即使只是尺寸或重量有一项略超 S 档，也要按下一档核价。可在 Point POST 交寄并询问挂号；不要把非营利机构的 ATR 优惠票当普通邮票买。",
+    "sources": [
+      {
+        "label": "买邮票 · Buy stamps",
+        "url": "https://www.post.lu/en/particuliers/colis-courrier/acheter-des-timbres"
+      },
+      {
+        "label": "规格 · Postage bands",
+        "url": "https://www.post.lu/en/particuliers/support/courrier/courrier/affranchir/comment-affranchir"
+      },
+      {
+        "label": "网点服务 · Point POST",
+        "url": "https://www.post.lu/en/particuliers/support/points-de-vente-post/points-de-vente-post/point-post/produits-et-services"
+      }
+    ],
+    "en": {
+      "language": "French",
+      "meaning": "Which stamp is right for this destination? Is the size correct?",
+      "stamp": "Espaces POST, post offices and Points POST sell stamps; Cactus supermarkets have a selection. Check the Luxembourg, Europe or International zone and ask how many stamps the size and weight require.",
+      "mail": "Affix stamps at the top right of the envelope front. Exceeding either the S size or weight limit moves it up a band. Use a Point POST for postage or registration. ATR stamps are for eligible organisations, not casual users."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "LV",
+    "operator": "Latvijas Pasts",
+    "language": "拉脱维亚语",
+    "lang": "lv",
+    "phrase": "Vai pietiek ar šīm pastmarkām? Vai drīkstu to iemest vēstuļu kastītē?",
+    "meaning": "这几枚邮票够吗？能投邮筒吗？",
+    "stamp": "可在邮局或 Latvijas Pasts 网店买 pastmarkas（邮票）。把目的地和重量报给柜员，普通件可拼贴多枚，面值合计要足额。",
+    "mail": "邮筒只收用邮票付费的普通信件，明信片可裸寄。若在 Mans Pasts 生成了带条码的标签，别再贴票或投筒，带到服务中心交寄。",
+    "sources": [
+      {
+        "label": "贴票和交寄 · How to post",
+        "url": "https://pasts.lv/en/private-person/send-letter/send-yourself"
+      },
+      {
+        "label": "官方邮票商店 · Stamp shop",
+        "url": "https://veikals.pasts.lv/en/precu-katalogs-en/postage-stamps-1"
+      },
+      {
+        "label": "销售点 · Stamp outlets",
+        "url": "https://pasts.lv/en/news/latvijas-pasts-launches-the-first-parcel-lockers-with-letter-boxes"
+      }
+    ],
+    "en": {
+      "language": "Latvian",
+      "meaning": "Are these stamps enough? Can I put this in a letterbox?",
+      "stamp": "Buy pastmarkas at a post office or the Latvijas Pasts shop. Show the destination and weight. Ordinary mail can carry several stamps adding up to the full postage.",
+      "mail": "Letterboxes are for ordinary stamped mail only. A postcard needs no envelope. If Mans Pasts issued a barcode label, do not add stamps or use a letterbox; take it to a Customer Centre."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "ME",
+    "operator": "Pošta Crne Gore",
+    "language": "黑山语（拉丁字母）",
+    "lang": "cnr",
+    "phrase": "Želim da pošaljem ovu razglednicu u inostranstvo. Koja mi poštanska marka treba?",
+    "meaning": "我想把这张明信片寄到国外。需要哪种邮票？",
+    "stamp": "带上卡片到 Pošta Crne Gore 网点配邮资。要挑纪念票，官方列出波德戈里察 81101 邮局、科托尔老城 85339 邮局和官方网店。",
+    "mail": "普通信函可交到邮局。运营商说明邮筒仅用于非挂号信函；第一次寄国际卡或不确定是不是投递口，就把卡交给柜台。挂号在柜台办，拿好收据。",
+    "tips": "邮政 FAQ 要求国际邮件使用拉丁字母，可酌情补写目的地当地语言。",
+    "en": {
+      "language": "Montenegrin (Latin script).",
+      "meaning": "I'd like to send this postcard abroad. Which postage stamp do I need?",
+      "stamp": "Take the card to a Pošta Crne Gore counter to buy postage. Its official list names the Podgorica 81101 and Kotor Old Town 85339 branches and the online shop for commemorative stamps.",
+      "mail": "You can hand ordinary letters to a post office. The operator describes its mailboxes as being for unregistered letter mail. If you're unsure of the slot or a first-time overseas sender, hand the card to the counter. Buy registered service there and keep the receipt.",
+      "tips": "The operator’s FAQ asks for Latin script on international mail and permits adding the destination’s local language."
+    },
+    "sources": [
+      {
+        "label": "Stamp FAQ and addressing",
+        "url": "https://www.postacg.me/centar-za-korisnike/najcesca-pitanja/"
+      },
+      {
+        "label": "Find a branch and opening hours",
+        "url": "https://www.postacg.me/centar-za-korisnike/lokacije-poslovnica/"
+      },
+      {
+        "label": "Letter services",
+        "url": "https://www.postacg.me/usluge/pismonosne-usluge/"
+      },
+      {
+        "label": "Postal terminology and mailboxes",
+        "url": "https://www.postacg.me/centar-za-korisnike/postanski-rjecnik/"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "MM",
+    "operator": "Myanmar Post · မြန်မာ့စာတိုက်",
+    "language": "缅甸语",
+    "lang": "my",
+    "phrase": "ဒီစာကို နိုင်ငံခြားပို့ချင်ပါတယ်။ တံဆိပ်ခေါင်း ဘယ်လောက်ဖိုး ကပ်ရမလဲ။",
+    "meaning": "我想把这封信寄到国外。需要贴多少邮资的邮票？",
+    "stamp": "在仰光、曼德勒或内比都，可到当地总邮局询问 စာပို့တံဆိပ်ခေါင်း（邮票）。缅甸邮政的发行公告列过这些售票点，先问当日有何面值可供寄信，再买所需张数。",
+    "mail": "用 Search Post Code 按邦或省、镇区和街区或村组核对本地回邮地址。试算寄往国外的费用时，选 ပြည်ပ（国外）。把目的国给柜员看，先问今天是否有普通信邮路，再付邮资交件。",
+    "sources": [
+      {
+        "label": "Myanmar Post · 邮票发售实例",
+        "url": "https://myanmarpost.com.mm/news/wpookp"
+      },
+      {
+        "label": "Search Post Code · 查邮编",
+        "url": "https://myanmarpost.com.mm/postcode/"
+      },
+      {
+        "label": "Calculate Delivery Charge · 国内或国际",
+        "url": "https://myanmarpost.com.mm/pricing"
+      }
+    ],
+    "en": {
+      "language": "Burmese",
+      "meaning": "I’d like to send this letter abroad. How much postage should I affix?",
+      "stamp": "In Yangon, Mandalay or Nay Pyi Taw, ask the main post office for စာပို့တံဆိပ်ခေါင်း (postage stamps). Myanmar Post lists these offices in its stamp announcements. Ask what values are in stock for mailing before buying.",
+      "mail": "Use Search Post Code to check your local return address by state or region, township and ward or village tract. For an overseas estimate, choose ပြည်ပ (international). Show the destination and confirm ordinary letters are accepted today before paying and handing it over."
+    },
+    "phrases": [
+      {
+        "phrase": "တံဆိပ်ခေါင်းကပ်ပြီးရင် ဒီစာကို ဘယ်မှာ အပ်ရမလဲ။",
+        "meaning": "贴完邮票后，这封信该到哪里交寄？",
+        "enMeaning": "Where do I hand in this letter after putting on the stamps?"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "MN",
+    "operator": "Mongol Post · Монгол Шуудан",
+    "language": "蒙古语",
+    "lang": "mn",
+    "phrase": "Энэ ил захидлыг гадаад руу явуулахад хэдэн төгрөгийн марк хэрэгтэй вэ?",
+    "meaning": "这张明信片寄往国外要贴多少图格里克的邮票？",
+    "stamp": "可去附近的 Монгол Шуудан 分局或邮票部门买 марк。人在乌兰巴托，可先查苏赫巴托广场 1 号中央邮局的联系方式；邮政 FAQ 也列出 Mongol Stamps 网购入口。",
+    "mail": "按蒙古邮政国际地址提示，用圆珠笔将 FROM 和 TO 分开写，使用英语或法语的拉丁字母拼写，两国国名大写并核对双方邮编。拿给柜员看，按目的地配足邮资后交寄。",
+    "sources": [
+      {
+        "label": "Түгээмэл асуулт · 买票与国际地址",
+        "url": "https://www.mongolpost.mn/faq"
+      },
+      {
+        "label": "Central Post Office · 总邮局",
+        "url": "https://www.mongolpost.mn/en/contact"
+      },
+      {
+        "label": "Products and services · 国际邮政",
+        "url": "https://www.mongolpost.mn/en/services"
+      }
+    ],
+    "en": {
+      "language": "Mongolian",
+      "meaning": "How many tögrög worth of stamps do I need to mail this postcard abroad?",
+      "stamp": "Buy марк (stamps) at a Mongol Post branch or its stamp department. In Ulaanbaatar, look up the Central Post Office at 1 Sukhbaatar Square. The postal FAQ also links to Mongol Stamps for online orders.",
+      "mail": "Follow Mongol Post’s international addressing notes: use a ballpoint, separate FROM and TO, and write in English or French using Latin letters. Capitalize both country names and check both postal codes. Show the destination for postage before handing it over."
+    },
+    "phrases": [
+      {
+        "phrase": "Маркаа наасны дараа энэ ил захидлыг хаана өгөх вэ?",
+        "meaning": "贴好邮票后，这张明信片交到哪里？",
+        "enMeaning": "Where do I hand in the postcard after affixing the stamps?"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "MT",
+    "operator": "MaltaPost",
+    "language": "可用英语柜台卡；当地也使用马耳他语。",
+    "lang": "en",
+    "phrase": "I'd like to send this postcard abroad. Which stamp do I need, and can I put it in a letterbox?",
+    "meaning": "我想把这张明信片寄到国外。该买哪种邮票？能投邮筒吗？",
+    "stamp": "在马耳他岛或戈佐岛的 MaltaPost 邮局或授权商家买实体邮票。官网有网购链接；要当天寄，可以带卡片和目的国到柜台配面值。",
+    "mail": "普通平信装进合适信封、贴足邮资后，可用 MaltaPost 邮筒；用官方地图找最近的邮筒或邮局。办挂号就去柜台，取走有条码的寄件凭证。",
+    "tips": "如果信封里有商品或有价值的物品，先按 MaltaPost 的国际寄件页面办理电子申报，再带到柜台。",
+    "en": {
+      "language": "The show card is in English; Maltese is also used locally.",
+      "stamp": "Buy stamps at a MaltaPost branch on Malta or Gozo, an authorized vendor, or through the operator’s online store. For same-day posting, take the card and destination to a counter and buy the postage there.",
+      "mail": "Put eligible stamped ordinary letters in a MaltaPost letterbox; its locator lists boxes and branches. Take registered items to a counter and keep your barcode receipt.",
+      "meaning": "I'd like to send this postcard abroad. Which stamp do I need, and can I put it in a letterbox?",
+      "tips": "If the envelope contains goods or something of value, follow MaltaPost’s electronic declaration steps and take it to a counter."
+    },
+    "sources": [
+      {
+        "label": "Postage stamps · MaltaPost",
+        "url": "https://www.maltapost.com/postage-stamps"
+      },
+      {
+        "label": "FAQ: letters abroad and letterboxes · MaltaPost",
+        "url": "https://www.maltapost.com/faqs?name=Postage+Calculator"
+      },
+      {
+        "label": "Branch and letterbox finder · MaltaPost",
+        "url": "https://www.maltapost.com/search-letter-box-outlets?l=1"
+      },
+      {
+        "label": "International mail · MaltaPost",
+        "url": "https://www.maltapost.com/international"
+      },
+      {
+        "label": "Registered mail · MaltaPost",
+        "url": "https://www.maltapost.com/registered-mail?l=1"
+      },
+      {
+        "label": "Branch hours and Postal Museum · MaltaPost",
+        "url": "https://www.maltapost.com/postoffices"
+      }
+    ],
+    "anecdote": {
+      "text": "有邮友分享，曾在瓦莱塔邮政博物馆柜台买邮票，也在圣朱利安的邮筒寄过卡。去博物馆柜台前可查 MaltaPost 的当日营业时间。",
+      "enText": "A visitor reported buying stamps at the Valletta Postal Museum counter and mailing cards from a street box in St Julian’s. Check MaltaPost’s current hours before using the museum counter.",
+      "url": "https://community.postcrossing.com/t/travel-mode-destinations-questions-opinions/4818?page=38"
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "MU",
+    "operator": "Mauritius Post",
+    "language": "英语；也可试用法语。",
+    "lang": "en",
+    "phrase": "Could I buy stamps for this letter and get a certificate of posting? Is tracking separate?",
+    "meaning": "可以买这封信的邮票并开交寄证明吗？追踪要另外办吗？",
+    "stamp": "通过 Locate a Post Office 找邮局。官网 Philately 有整版邮票购买入口；只寄一封就带信到柜台核价，先问所需面值和能否单枚购买。",
+    "mail": "邮票贴在信封右上角，多枚之间留空，不要折过封边。想要寄出证明，在交件时主动申请 Certificate of Posting，并核对寄件日期和姓名。",
+    "tips": "普通交寄证明不能追踪，也不能证明对方已收到。若要查询进度，先问 Registered Letter（挂号信）并保存带编号的收据。",
+    "en": {
+      "language": "English; French may also help.",
+      "meaning": "Could I buy stamps for this letter and get a certificate of posting? Is tracking separate?",
+      "stamp": "Use Locate a Post Office. The Philately shop offers stamp sheets. For just one letter, bring the envelope to the counter and ask about the right denominations and buying individual stamps.",
+      "mail": "Affix stamps in the upper-right corner of the envelope, with space between them and none folded over the edge. Ask for a Certificate of Posting when handing it in and check the date and sender’s name.",
+      "tips": "A certificate has no tracking and does not confirm delivery. For tracking, ask about a Registered Letter and keep the numbered receipt."
+    },
+    "sources": [
+      {
+        "label": "Locate a Post Office",
+        "url": "https://www.mauritiuspost.mu/locate-a-post-office/"
+      },
+      {
+        "label": "Stamps & philately",
+        "url": "https://www.mauritiuspost.mu/philately/"
+      },
+      {
+        "label": "Mail and Courrier",
+        "url": "https://www.mauritiuspost.mu/mail-and-courrier/"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "MX",
+    "operator": "Correos de México",
+    "lang": "es",
+    "language": "西班牙语",
+    "phrase": "¿Venden estampillas para este destino? ¿Puedo usar este buzón?",
+    "meaning": "有寄这个目的地用的邮票吗？我能投这个邮筒吗？",
+    "stamp": "按 Estado（州）、Municipio（市镇）查邮局；在墨西哥城，也可到 Palacio Postal 买邮票并寄件。授权代售点 Expendio de Estampillas 可配售不超过 20 克的国内、国际普通信件或明信片邮票。",
+    "mail": "先报国家，再说明是 carta（信）还是 tarjeta postal（明信片）。符合代售范围、已核准邮资的普通件可投该代售点的邮筒；超过 20 克或要挂号就去邮局柜台。",
+    "sources": [
+      {
+        "label": "Consulta de Oficinas Postales",
+        "url": "https://www.correosdemexico.gob.mx/SSLServicios/consultaCP/bofpostal.aspx"
+      },
+      {
+        "label": "Expendio de estampillas · p. 9",
+        "url": "https://www.correosdemexico.gob.mx/DatosAbiertos/Normateca/SUS/LOG/LO10.pdf#page=9"
+      },
+      {
+        "label": "Tarifas · Depósitos individuales",
+        "url": "https://www.gob.mx/correosdemexico/documentos/tarifas-tarifas-de-correos-depositos-individuales"
+      },
+      {
+        "label": "Gobierno de México · Palacio Postal",
+        "url": "https://www.gob.mx/sict/prensa/cumple-109-anos-el-palacio-postal-sede-de-correos-de-mexico"
+      }
+    ],
+    "en": {
+      "language": "Spanish",
+      "meaning": "Do you sell stamps for this destination? Can I use this mailbox?",
+      "stamp": "Search by Estado (state) and Municipio (municipality), or try Palacio Postal in Mexico City for stamps and mailing. Authorized Expendios de Estampillas sell postage for ordinary domestic or international letters and cards up to 20 g.",
+      "mail": "State the country and say carta (letter) or tarjeta postal (postcard). Use the authorized outlet’s box only for eligible, correctly stamped ordinary items. Take heavier or registered mail to the post office."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "MY",
+    "operator": "Pos Malaysia",
+    "language": "马来语",
+    "lang": "ms",
+    "phrase": "Saya nak hantar poskad ini ke luar negara. Berapa nilai setem yang diperlukan?",
+    "meaning": "我想把这张明信片寄到国外，要贴多少邮资？",
+    "stamp": "在 Outlet Finder 查附近的 Pejabat Pos（邮局）。吉隆坡市区可查 Jalan Tan Cheng Lock 的 Kuala Lumpur 网点。把写好的明信片拿给柜员，说明要寄国外、想买 setem（邮票）。",
+    "mail": "先量卡片。国际明信片长 140–235 毫米、宽 90–120 毫米，宽度容差 2 毫米，重不超过 50 克。装进信封就改问 Air Mail 总价，连附加费一起算。柜台确认收寄后再贴票交件。",
+    "sources": [
+      {
+        "label": "Outlet Finder · 邮局位置",
+        "url": "https://www.pos.com.my/pos-outlet-finder"
+      },
+      {
+        "label": "International Postcards · 裸片尺寸",
+        "url": "https://www.pos.com.my/send/mail/international/postcards"
+      },
+      {
+        "label": "Air Mail · 信封与附加费",
+        "url": "https://www.pos.com.my/send/mail/international/air-mail"
+      },
+      {
+        "label": "Service Updates · 调价和收寄公告",
+        "url": "https://www.pos.com.my/service-update"
+      }
+    ],
+    "tips": "马来西亚邮政已预告 2027 年 1 月 1 日调整部分邮资。若跨年后才寄，先查对应产品，再决定要买的面值。",
+    "en": {
+      "language": "Malay",
+      "meaning": "I’d like to send this postcard abroad. How much postage do I need?",
+      "stamp": "Find a Pejabat Pos (post office) in Outlet Finder. In Kuala Lumpur, look up the Jalan Tan Cheng Lock branch. Show the completed card, indicate the destination abroad and ask for setem (stamps).",
+      "mail": "Measure the card first. International postcards are 140–235 mm long and 90–120 mm wide, with 2 mm width tolerance, up to 50 g. For a card in an envelope, ask for the Air Mail total including any surcharge. Confirm acceptance before affixing stamps.",
+      "tips": "Pos Malaysia has announced a mail rate revision for 1 January 2027. If posting after the change, check your specific product before buying stamps."
+    },
+    "phrases": [
+      {
+        "phrase": "Boleh saya masukkan poskad ini ke dalam peti pos? Pukul berapa kutipan terakhir hari ini?",
+        "meaning": "我能把这张明信片投进邮筒吗？今天最后一次收信是几点？",
+        "enMeaning": "May I put this postcard in a postbox? What time is the last collection today?"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "NG",
+    "operator": "NIPOST",
+    "language": "英语",
+    "lang": "en",
+    "phrase": "Could you weigh this one letter and sell me the right postage stamps? Where do I hand it in?",
+    "meaning": "请给这一封信称重、配好邮票。我应该在哪里交寄？",
+    "stamp": "NIPOST 邮局、分局、Postal Agency 和 Postshop 有不同面值的邮票。开口说 postage stamps（寄信用的邮票），与用于文件认证的 Stamp Authentication 区分开。",
+    "mail": "第一次寄可用 Post Office Finder 找邮局，把信和完整目的地址交给柜员，核对寄达地、实际重量和服务后再付邮资，问清交件窗口。境内地址的数字邮编可对照 Postcode Directory。",
+    "tips": "Bulk Post 面向至少 1,000 封的大宗交寄。寄个人信件时说明是 one letter，不按批量预付规则办理。",
+    "en": {
+      "language": "English",
+      "meaning": "Could you weigh this one letter and sell me the right postage stamps? Where do I hand it in?",
+      "stamp": "NIPOST lists stamps in different denominations at post offices, sub-post offices, postal agencies and Postshops. Ask for postage stamps, not Stamp Authentication for documents.",
+      "mail": "Use Post Office Finder. Show the item and full address, confirm destination, actual weight and service before paying, and ask which counter takes the letter. The Postcode Directory helps with domestic postcodes.",
+      "tips": "Bulk Post prepayment starts at 1,000 letters. Specify that you are posting one personal letter."
+    },
+    "sources": [
+      {
+        "label": "Post Office Finder",
+        "url": "https://nipost.gov.ng/post-address-finder/"
+      },
+      {
+        "label": "Counter services",
+        "url": "https://nipost.gov.ng/counters/"
+      },
+      {
+        "label": "Mail services",
+        "url": "https://nipost.gov.ng/Mails/"
+      },
+      {
+        "label": "FAQ",
+        "url": "https://nipost.gov.ng/faqs/"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "NL",
+    "operator": "PostNL",
+    "language": "荷兰语",
+    "lang": "nl",
+    "phrase": "Ik wil deze kaart naar het buitenland sturen. Hoeveel internationale postzegels heb ik nodig? Kan ik de kaart hier afgeven?",
+    "meaning": "我想寄这张国际明信片。需要几枚国际邮票？可以直接交给您吗？",
+    "stamp": "在 PostNL-punt（服务点）买国际邮票，或在 PostNL 官网买。没把握贴几枚，就带着写好地址的卡片到网点，请工作人员直接办寄件。",
+    "mail": "贴足国际邮资的普通信或卡可投 PostNL 橙色邮筒，也能交 PostNL-punt。需要挂号或保价，先去服务点选对应业务。",
+    "tips": "没有实体邮票时，官网还有 postzegelcode：选国际目的地，按指示在邮件上写九位字母数字码，购买后有效期为五天。",
+    "en": {
+      "language": "Dutch",
+      "meaning": "I want to send this card abroad. How many international stamps do I need? May I leave it here?",
+      "stamp": "Buy international stamps online from PostNL or at a PostNL-punt. Unsure how many to use? Take the addressed card to a service point and have staff arrange postage.",
+      "mail": "Drop ordinary international letters or cards with full postage in an orange PostNL letterbox or at a PostNL-punt. Ask the service point first for registered or insured mail.",
+      "tips": "For paperless postage select an international destination, buy a postzegelcode and write the nine characters on the item as instructed. Use it within five days of purchase."
+    },
+    "sources": [
+      {
+        "label": "Brief of kaart naar het buitenland",
+        "url": "https://www.postnl.nl/versturen/brief-of-kaart-versturen/brief-of-kaart-buitenland/"
+      },
+      {
+        "label": "Postzegels en postzegelcode",
+        "url": "https://www.postnl.nl/klantenservice/postzegels/gebruik-postzegels-binnenland-buitenland/"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "NO",
+    "operator": "Posten",
+    "language": "挪威语（书面语 Bokmål）",
+    "lang": "nb",
+    "phrase": "Jeg vil sende dette postkortet til utlandet. Trenger jeg et frimerke for Europa eller for resten av verden?",
+    "meaning": "我想寄这张国际明信片。需要欧洲票还是世界其他地区的票？",
+    "stamp": "带写好的卡或文件信去 Posten 网点量尺寸，也可以在官方邮票商店买。小号国际票分 Lite Europa 和 Lite verden，先核对目的地和大小。",
+    "mail": "小号不能超过 25×17.6 厘米、厚 5 毫米。无货物的普通明信片或文件信贴足票后，可交 Posten 收寄点或投邮筒。若需要交寄凭证，投之前改问挂号。",
+    "tips": "挪威国内信的数字寄件码不是国际邮资。信里装礼物，即使免费送人，也要先按官网填写电子海关资料和地址标签。",
+    "en": {
+      "language": "Norwegian (Bokmål)",
+      "meaning": "I’d like to send this postcard abroad. Do I need a stamp for Europe or for the rest of the world?",
+      "stamp": "Take the card or document letter to Posten for a size check, or buy stamps through its online shop. Small international stamps distinguish Lite Europa and Lite verden. Check both destination and format.",
+      "mail": "Small is at most 25 × 17.6 cm and 5 mm thick. Ordinary stamped cards and document letters without goods can go to a Posten submission point or letterbox. Ask about registration before posting if you need proof.",
+      "tips": "A Norwegian domestic sending code is not international postage. Even a gift needs the electronic customs form and address label for goods."
+    },
+    "sources": [
+      {
+        "label": "Sending a letter abroad",
+        "url": "https://www.posten.no/en/sending/sending-abroad/letters-abroad"
+      },
+      {
+        "label": "Letter formats and posting",
+        "url": "https://www.posten.no/en/terms-and-conditions/terms-for-letters"
+      },
+      {
+        "label": "Frimerker · Lite Europa og Lite verden",
+        "url": "https://www.posten.no/frimerker-til-samling/1-februar-2026-ny-prismodell-for-brevpost--innforing-av-nye-valorlose-frimerker"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "NP",
+    "operator": "Nepal Post · नेपाल हुलाक",
+    "language": "尼泊尔语",
+    "lang": "ne",
+    "phrase": "यो चिठी विदेश पठाउन कति रुपैयाँको हुलाक टिकट चाहिन्छ?",
+    "meaning": "这封信寄往国外要贴多少卢比的邮票？",
+    "stamp": "在加德满都去 Dillibazar 总邮局，找 टिकट शाखा（邮票部门）。把信和目的国给柜员看，问该买多少 हुलाक टिकट（邮票）；不要排到 पोष्ट बक्स（租用信箱）窗口。",
+    "mail": "先查总邮局公告，分清信函、包裹和 EMS 的暂停或恢复通知。买票后再找收寄窗口，问这条邮路今天是否接收普通信。需要挂号，明确提出 रजिस्ट्री 并留好交寄凭证。",
+    "sources": [
+      {
+        "label": "टिकट शाखा · 加德满都总邮局",
+        "url": "https://gpo.gov.np/pages/services-of-the-ticket-branch/"
+      },
+      {
+        "label": "General Post Office · 服务公告",
+        "url": "https://www.gpo.gov.np/services-list/"
+      },
+      {
+        "label": "General Post Office · 地址与咨询",
+        "url": "https://gpo.gov.np/faq/"
+      }
+    ],
+    "en": {
+      "language": "Nepali",
+      "meaning": "How many rupees’ worth of stamps do I need to send this letter abroad?",
+      "stamp": "In Kathmandu, go to the Dillibazar General Post Office and look for टिकट शाखा (stamp section). Show the letter and destination and ask for हुलाक टिकट (postage stamps). Skip the पोष्ट बक्स (PO box) queue.",
+      "mail": "Check the GPO notices, distinguishing letters from parcels and EMS when reading suspensions or resumptions. After buying stamps, find the acceptance desk and confirm ordinary letters are accepted for this destination today. For registered mail ask for रजिस्ट्री and keep the receipt."
+    },
+    "phrases": [
+      {
+        "phrase": "हुलाक टिकट टाँसेपछि यो चिठी कहाँ बुझाउने हो?",
+        "meaning": "贴好邮票后，这封信交到哪里？",
+        "enMeaning": "Where should I hand in this letter after attaching the postage?"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "NZ",
+    "operator": "NZ Post",
+    "language": "英语",
+    "lang": "en",
+    "phrase": "Could I get the right postage and a Par Avion sticker? Which slot should I use?",
+    "meaning": "能帮我配好邮资，再给我一张航空标签吗？应该投哪个口？",
+    "stamp": "在 NZ Post 门店买邮票时一并索取 Par Avion 航空标签，也可在官网订购。手里有不印金额的 KiwiStamp，就请柜员按当天面值核算，看是否需要补贴其他邮票。",
+    "mail": "普通国际信贴牢足额邮票和航空标签后，可交门店或投 Standard Mail 口。在 Find NZ Post 里用 Post a letter 筛选能寄信的地点。",
+    "tips": "KiwiStamp 的基准是寄出当天新西兰境内中号信的邮资，不代表一枚就等于国际明信片邮资。",
+    "en": {
+      "language": "English",
+      "meaning": "Could I get the right postage and a Par Avion sticker? Which slot should I use?",
+      "stamp": "Buy stamps and ask for a Par Avion label at an NZ Post store, or order online. For a non-denominated KiwiStamp, ask staff to check its value that day and sell any top-up needed.",
+      "mail": "With the correct stamps and Par Avion label attached, hand an ordinary overseas letter to a store or use the Standard Mail slot. Filter Find NZ Post by “Post a letter”.",
+      "tips": "A KiwiStamp follows the domestic medium-letter price on the posting date. It does not represent the exact postage for an overseas postcard."
+    },
+    "sources": [
+      {
+        "label": "Sending letters overseas",
+        "url": "https://www.nzpost.co.nz/personal/sending-internationally/letters"
+      },
+      {
+        "label": "KiwiStamp",
+        "url": "https://www.nzpost.co.nz/personal/sending-within-nz/letters-documents/kiwistamp-postage-stamp"
+      },
+      {
+        "label": "International delivery updates",
+        "url": "https://www.nzpost.co.nz/contact-support/international-delivery-updates"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "PA",
+    "operator": "Correos Panamá",
+    "lang": "es",
+    "language": "西班牙语",
+    "phrase": "¿Aceptan correo ordinario para este país? ¿Cuánto necesito en estampillas?",
+    "meaning": "现在收寄去这个国家的普通件吗？邮票要贴多少钱？",
+    "stamp": "在巴拿马城，Avenida Central 上、San Juan Bosco 教堂对面有邮政集邮部门。若只寄一件，到附近的 estafeta（邮局）先核对目的地和重量，问当日可用的邮票。",
+    "mail": "先请柜员确认目的地当前通邮，尤其是美洲以外。信和明信片均可询问 correo ordinario，普通件不含追踪、签收或投递证明；需要凭证先问挂号再交件。",
+    "sources": [
+      {
+        "label": "Correos Panamá · Preguntas frecuentes",
+        "url": "https://www.correospanama.gob.pa/preguntas-frecuentes/"
+      },
+      {
+        "label": "Correos Panamá · Filatelia",
+        "url": "https://www.correospanama.gob.pa/filatelia/"
+      },
+      {
+        "label": "Correos Panamá · Servicios Postales",
+        "url": "https://www.correospanama.gob.pa/servicios-postales/"
+      }
+    ],
+    "en": {
+      "language": "Spanish",
+      "meaning": "Do you take ordinary mail for this country? How much do I need in stamps?",
+      "stamp": "In Panama City the philately office is on Avenida Central opposite San Juan Bosco Basilica. For a single mailing, take the item to a nearby estafeta, confirm destination and weight and ask which stamps you can use.",
+      "mail": "Ask the clerk to check current destination service first, especially outside the Americas. Ask about correo ordinario for letters or postcards; it does not include tracking, signature or delivery proof. Ask about registration before handing it in if needed."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "PE",
+    "operator": "Serpost",
+    "lang": "es",
+    "language": "西班牙语",
+    "phrase": "¿Puedo comprar estampillas aquí? ¿Qué identificación aceptan para este envío?",
+    "meaning": "这里能买邮票吗？寄这件接受什么身份证明？",
+    "stamp": "在 Red de Oficinas 依次选 Departamento、Provincia、Distrito，查地址和营业时间。Serpost 网点有售邮票，带上写好收寄地址的信封，先问所需面值和库存。",
+    "mail": "国际经济件（Económico Internacional）服务页要求拍照、采指纹，外国访客先问接受哪种证件。普通轻信不含网上追踪；不足 2 千克的文件可问能否加办 Registro，再到柜台交寄。",
+    "sources": [
+      {
+        "label": "Serpost · Red de Oficinas",
+        "url": "https://webservice.serpost.com.pe/prj_red_oficina/Web_Oficina.aspx"
+      },
+      {
+        "label": "Serpost · Venta de estampillas",
+        "url": "https://www.gob.pe/institucion/serpost/noticias/899443-serpost-emite-sello-postal-alusivo-a-los-30-anos-de-osiptel"
+      },
+      {
+        "label": "Serpost · Económico Internacional",
+        "url": "https://clientes.serpost.com.pe/Cliente/ServicioEconomicoInternacional"
+      }
+    ],
+    "en": {
+      "language": "Spanish",
+      "meaning": "Can I buy stamps here? What identification do you accept for this mailing?",
+      "stamp": "Choose Departamento, Provincia and Distrito in Red de Oficinas to see branch addresses and hours. Serpost offices sell stamps. Bring the addressed envelope with return details and check denominations and stock.",
+      "mail": "Serpost lists a photo and fingerprint check for Económico Internacional. Ask which ID is accepted as a visitor. Ordinary light letters have no web tracking. For documents under 2 kg ask about adding Registro before posting at the counter."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "PH",
+    "operator": "PHLPost",
+    "language": "菲律宾语；也可出示英语版。",
+    "lang": "fil",
+    "phrase": "Magkano po ang selyo para maipadala ang liham na ito sa ibang bansa?",
+    "meaning": "这封信要寄到国外，请问邮票多少钱？",
+    "stamp": "在 Post Office Locator 中按省市找标有 Acceptance（收寄）的网点。到 Postal Teller 柜台先递上邮件，请对方称重。想留有图案的邮票，先说 postage stamps，不要等机印邮资后再提。",
+    "mail": "写全姓名、地址和适用的邮编，再说是国内还是国际。Ordinary Mail 是不登记的普通邮件。国际件先问该点是否收寄和目的地能否寄达，照柜员指示交件；需要凭据别直接放进普通邮件箱。",
+    "sources": [
+      {
+        "label": "Post Office Locator · 收寄网点",
+        "url": "https://phlpost.gov.ph/post-office-locator/"
+      },
+      {
+        "label": "Citizen’s Charter 2026 · 国内柜台示例",
+        "url": "https://phlpost.gov.ph/wp-content/uploads/2026/04/APPROVED-PHLPost-Citizens-Charter-Series-of-2026.pdf#page=13"
+      },
+      {
+        "label": "Mail Services · 邮件种类",
+        "url": "https://phlpost.gov.ph/mail-services-2/"
+      }
+    ],
+    "en": {
+      "language": "Filipino; an English version is also provided.",
+      "meaning": "How much postage do I need to send this letter abroad?",
+      "stamp": "In Post Office Locator, find an office marked Acceptance in your city or province. Hand the item to the Postal Teller for weighing. If you want illustrated stamps, request postage stamps before a meter mark is printed.",
+      "mail": "Include the name, full address and applicable ZIP code. Ordinary Mail is unrecorded. For an international item, confirm this office serves your destination and follow the teller’s handoff instructions. Do not use an ordinary mail box if you need proof."
+    },
+    "phrases": [
+      {
+        "phrase": "Could I use ordinary international mail? Where should I hand this in?",
+        "meaning": "能寄普通国际邮件吗？该交到哪里？",
+        "enMeaning": "Could I use ordinary international mail? Where should I hand this in?",
+        "lang": "en"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "PK",
+    "operator": "Pakistan Post",
+    "language": "乌尔都语",
+    "lang": "ur",
+    "phrase": "یہ خط بیرونِ ملک بھیجنے کے لیے کتنے روپے کے ڈاک ٹکٹ چاہئیں؟",
+    "meaning": "这封信寄到国外要贴多少卢比的邮票？",
+    "stamp": "到总邮局（GPO）问普通寄信所需的 ڈاک ٹکٹ（邮票）。想选纪念票，可找 Philatelic Counter 集邮柜台，先问有没有未盖销、可用于这封信的散票。",
+    "mail": "在寄件人地址写清当地邮编，可用官方 Post Codes 表查。把封好的信拿到柜台核对国际邮资再交寄。寄国外的信若欠资且能查明寄件地址，巴基斯坦邮政会退寄件人。",
+    "sources": [
+      {
+        "label": "Pakistan Post FAQ · 集邮柜台和欠资",
+        "url": "https://pakpost.gov.pk/faq.php"
+      },
+      {
+        "label": "Post Codes · 查邮编及所属邮局",
+        "url": "https://www.pakpost.gov.pk/postcodes.php"
+      }
+    ],
+    "en": {
+      "language": "Urdu",
+      "meaning": "How many rupees’ worth of stamps do I need to send this letter abroad?",
+      "stamp": "Ask at a General Post Office (GPO) for ڈاک ٹکٹ (postage stamps). For a commemorative issue, ask the Philatelic Counter for unused singles valid for this letter.",
+      "mail": "Use the official Post Codes list for the postcode in your return address. Take the finished letter to the counter to check international postage. Pakistan Post returns underpaid outgoing foreign letters when it can identify the sender’s address."
+    },
+    "phrases": [
+      {
+        "phrase": "کیا یہ خط ڈاک کے ڈبے میں ڈالا جا سکتا ہے یا اسے کاؤنٹر پر جمع کرانا ہوگا؟",
+        "meaning": "这封信能投邮筒，还是需要到柜台交寄？",
+        "enMeaning": "Can I post this letter in a box or should it go over the counter?"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "PL",
+    "operator": "Poczta Polska",
+    "language": "波兰语",
+    "lang": "pl",
+    "phrase": "Poproszę o znaczek. Czy mogę to wrzucić do skrzynki?",
+    "meaning": "请给我配邮票。这个能投邮筒吗？",
+    "stamp": "用 Znajdź punkt 按邮编或地址找邮局。普通邮票各网点都有售，不必专程找集邮专柜。把目的国指给柜员看，再买对应邮资。",
+    "mail": "只寄纸信，可问 list zwykły zagraniczny（国际平信）。贴足后可投邮筒或交邮局。赶时间要注意：该产品 15:00 后交寄按次日算，投筒还要看取信时间。",
+    "sources": [
+      {
+        "label": "网点 · Find a branch",
+        "url": "https://www.poczta-polska.pl/znajdz-punkt/"
+      },
+      {
+        "label": "买邮票 · Stamp sales",
+        "url": "https://www.poczta-polska.pl/dla-ciebie/filatelistyka/punkty-filatelistyczne/"
+      },
+      {
+        "label": "国际平信 · Ordinary letters",
+        "url": "https://www.poczta-polska.pl/dla-ciebie/oferta/uslugi-listowe/list-zwykly-zagranica/"
+      }
+    ],
+    "en": {
+      "language": "Polish",
+      "meaning": "Could I have the right postage? Can I put this in a postbox?",
+      "stamp": "Enter an address or postcode in Znajdź punkt. All post offices sell stamps; no philatelic counter is needed. Show the country before buying postage.",
+      "mail": "For a paper letter abroad, ask for list zwykły zagraniczny. A fully stamped ordinary letter can go in a postbox or to a branch. After 15:00 it counts as posted the next day; check box collection times too."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "PT",
+    "operator": "CTT",
+    "language": "葡萄牙语",
+    "lang": "pt-PT",
+    "phrase": "Queria enviar este postal para o estrangeiro por correio normal. Que selo preciso de comprar? Posso pôr o postal no marco do correio?",
+    "meaning": "我想用普通邮件寄这张国际明信片。该买哪种邮票？可以投进邮筒吗？",
+    "stamp": "到 Loja CTT 出示目的地，选 Correio Normal（普通邮件）。若网点设有 Espaço 24h 自助区，屏幕上选 Comprar Selos，再选目的地、重量档和 Normal，按提示取票贴好。",
+    "mail": "只寄普通纸质信件或明信片，写好收寄双方资料，按外形、内容、重量和目的地核准邮资后，交 Loja CTT 或投进 marco de correio（邮筒）。",
+    "tips": "彩色、有纹理或亮面的信封可能属于 não normalizado（非标准件），即使很轻也要先问柜台。自助机上 Azul、Registado 不是普通档。",
+    "en": {
+      "language": "Portuguese",
+      "meaning": "I’d like to send this postcard abroad by ordinary mail. Which stamp should I buy? Can I put it in the letterbox?",
+      "stamp": "At a Loja CTT show the destination and ask for Correio Normal. At participating Espaço 24h self-service sites, select Comprar Selos, enter the destination, weight band and Normal, then follow the instructions to apply the postage.",
+      "mail": "For an ordinary paper letter or card, add sender and recipient details. Check postage against shape, contents, weight and destination, then use a Loja CTT or a marco de correio (letterbox).",
+      "tips": "A colored, textured or shiny envelope can be não normalizado even if light. Ask first. Azul and Registado are not Normal."
+    },
+    "sources": [
+      {
+        "label": "CTT · Correio Normal internacional",
+        "url": "https://www.ctt.pt/particulares/enviar/para-o-estrangeiro/correio-normal?language_id=1555597541833"
+      },
+      {
+        "label": "Espaço 24h · Comprar selos",
+        "url": "https://www.ctt.pt/transversais/loja-ctt/espaco-24h/index"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "RO",
+    "operator": "Poșta Română",
+    "language": "罗马尼亚语",
+    "lang": "ro",
+    "phrase": "Aș dori timbre pentru această destinație. Pot să trimit de aici?",
+    "meaning": "想买寄到这里的邮票。能直接在这里交寄吗？",
+    "stamp": "用 Găsește Oficiu Poștal 输入城镇或邮编，查看网点营业时间。到有工作人员的柜台买 timbre（邮票），把卡片或信封和地址一起给柜员看。",
+    "mail": "国际明信片按非挂号件寄，直接交柜员核对。需要交寄记录时，先问能否改寄 scrisoare recomandată（挂号信），不要先贴好明信片邮资再要求加追踪。",
+    "sources": [
+      {
+        "label": "查网点 · Branch finder",
+        "url": "https://www.posta-romana.ro/gaseste-oficiu-postal.html"
+      },
+      {
+        "label": "国际信片 · International mail",
+        "url": "https://www.posta-romana.ro/a275/servicii-expeditori/scrisori-carti-postale/in-afara-romaniei/corespondenta-internationala-standard.html"
+      },
+      {
+        "label": "邮票销售 §14 · Stamp sales",
+        "url": "https://www.posta-romana.ro/cnpr-data/_editor/files/2015-09/DECIZI~1%281%29.PDF#page=6"
+      }
+    ],
+    "en": {
+      "language": "Romanian",
+      "meaning": "I’d like stamps for this destination. Can I post this here?",
+      "stamp": "Search by town or postcode in Găsește Oficiu Poștal to check opening hours. Ask for timbre at a staffed counter and show the item and destination together.",
+      "mail": "International postcards travel unregistered. Hand yours to the clerk for checking. If you need a record, ask about a scrisoare recomandată (registered letter) before buying postcard postage."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "RS",
+    "operator": "Pošta Srbije",
+    "language": "塞尔维亚语",
+    "lang": "sr-Latn",
+    "phrase": "Da li ovo može kao dopisnica i koja mi marka treba?",
+    "meaning": "这能按明信片寄吗？要贴什么邮票？",
+    "stamp": "带卡片到邮局问 poštanska marka（邮票）。想挑图案，在贝尔格莱德可查 Takovska 街 7 号集邮店或 2 号售点，先说明要寄的国家，核对面值。",
+    "mail": "国际明信片裸寄，限 20 克，尺寸从 9 × 14 到 12 × 23.5 厘米。先量长短边，再交柜台；不合规格的卡按信函收费，装入信封也别按裸片贴票。",
+    "sources": [
+      {
+        "label": "明信片规格 · Card limits",
+        "url": "https://posta.rs/eng/stanovnistvo/usluga.aspx?usluga=postal-services%2Fletterpost-services-international%2Fpostal-card"
+      },
+      {
+        "label": "购票地址 · Stamp outlets",
+        "url": "https://posta.rs/eng/filatelija/najcesca-pitanja.aspx"
+      }
+    ],
+    "en": {
+      "language": "Serbian",
+      "meaning": "Can I send this as a postcard, and which stamp do I need?",
+      "stamp": "Ask for a poštanska marka at the post office. For a wider choice in Belgrade see the philately shop at 7 Takovska or the sales outlet at 2 Takovska. Confirm the value for your destination.",
+      "mail": "An international postcard goes without an envelope, up to 20 g, from 9 × 14 to 12 × 23.5 cm. Measure both sides before handing it in. Out-of-format cards are priced as letters; recheck postage if using an envelope."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "SA",
+    "operator": "Saudi Post | SPL",
+    "language": "阿拉伯语",
+    "lang": "ar",
+    "phrase": "هل يمكنني شراء طوابع لإرسال هذه الرسالة؟ كم تكلف بالبريد المسجل؟",
+    "meaning": "我能买邮票寄这封信吗？按挂号寄要多少钱？",
+    "stamp": "用 SPL 的 Branches 页面查分局地址、电话和营业时间。SPL 邮票图录列有订购方式；要今天寄，先问分局有没有可用于这封信的邮票，或能否直接付邮资。",
+    "mail": "SPL 的 Mail 页面介绍的是带条码的挂号服务，可收寄文件、贺卡等，重量上限 2 千克。若收件人给的是 P.O. Box，清楚写好箱号，交给柜员登记并保存条码。",
+    "tips": "国际信邮资取决于重量、区域和国家。想走不挂号的方式，请先询问是否能办，不能把官网列出的国内附加费当国际总价。",
+    "en": {
+      "language": "Arabic",
+      "meaning": "Can I buy stamps to send this letter? What would registered mail cost?",
+      "stamp": "Look up branch hours, address and phone under Branches. The SPL stamp catalogue lists how to order. To post today, ask the branch about postage stamps for this letter or paying postage directly.",
+      "mail": "SPL’s Mail page describes barcode-registered mail for documents, greeting cards and similar items up to 2 kg. If the recipient uses a P.O. Box, write its number clearly, register at the counter and keep the barcode.",
+      "tips": "International cost depends on weight, region and country. Ask if unregistered service is available. The domestic registration supplement is not an international total."
+    },
+    "sources": [
+      {
+        "label": "SPL branches",
+        "url": "https://splonline.com.sa/en/branches/"
+      },
+      {
+        "label": "SPL Mail",
+        "url": "https://splonline.com.sa/en/mail/"
+      },
+      {
+        "label": "SPL stamp catalogue · 2024",
+        "url": "https://splonline.com.sa/media/3701/stamps-2024.pdf"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "SE",
+    "operator": "PostNord Sverige",
+    "language": "瑞典语",
+    "lang": "sv",
+    "phrase": "Jag vill skicka det här brevet utomlands. Kan jag köpa frimärken här och få en Prioritaire-etikett?",
+    "meaning": "我想寄这封国际信。这里能买邮票、拿一张优先标签吗？",
+    "stamp": "在 PostNord 的 postombud（代办点）或网店买邮票。带信去代办点时，一并问柜员要一张 Prioritaire 标签。",
+    "mail": "写明寄件人姓名和地址，也写清收件地址及国家。按国际档贴足票，把标签贴在邮票左边，或直接在那里写 PRIORITAIRE。普通文件信可投 PostNord 邮筒或交代办点。",
+    "tips": "有物品不能照抄这套流程：欧盟内先查安全声明，寄往欧盟外另查报关和条码。邮件上有 försändelse-ID（邮件编号）不一定能追踪。",
+    "en": {
+      "language": "Swedish",
+      "meaning": "I’d like to send this letter abroad. Can I buy stamps here and get a Prioritaire label?",
+      "stamp": "Buy stamps at a PostNord postombud (agent) or online. At the agent, ask for a Prioritaire label as well.",
+      "mail": "Write the sender’s name and address plus the recipient’s address and country. Apply full international postage and put the label to its left, or write PRIORITAIRE there. Post ordinary document letters in a PostNord letterbox or at an agent.",
+      "tips": "For goods check the security declaration within the EU or customs and barcode requirements outside it. A försändelse-ID (item ID) does not necessarily mean tracking."
+    },
+    "sources": [
+      {
+        "label": "Brev utrikes · Märkning och inlämning",
+        "url": "https://www.postnord.se/privat/skicka/brev-och-paket/brev"
+      },
+      {
+        "label": "Sök brevlåda eller serviceställe",
+        "url": "https://www.postnord.se/vara-verktyg/sok-brevlada-eller-servicestalle/"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "SG",
+    "operator": "SingPost",
+    "language": "英语",
+    "lang": "en",
+    "phrase": "I’d like to send this postcard overseas by ordinary airmail. Could I have a physical stamp, please?",
+    "meaning": "我想把这张明信片按普通航空寄到国外。可以给我实体邮票吗？",
+    "stamp": "在 Locate Us 选 Post Office，想要图案邮票就先说 physical stamp，别等打印完邮资签。专找纪念邮票，可去 SingPost Centre 的总邮局或 Tampines 邮局问库存。",
+    "mail": "普通国际明信片和信函可问 Ordinary Mail，说明要航空还是水陆路。核妥邮资后，可在地图找 Posting Box 投普通信件。需要交寄记录就先到柜台问 Registered Service，不要先投筒。",
+    "sources": [
+      {
+        "label": "Stamps and mailing supplies · 购票",
+        "url": "https://www.singpost.com/stamp-and-mailing-supplies"
+      },
+      {
+        "label": "Locate Us · 网点和邮筒",
+        "url": "https://www.singpost.com/locate-us"
+      },
+      {
+        "label": "Sending overseas · 国际寄件",
+        "url": "https://www.singpost.com/support/sending-an-item/sending-overseas"
+      }
+    ],
+    "en": {
+      "language": "English",
+      "meaning": "I’d like to send this postcard overseas by ordinary airmail. Could I have a physical stamp, please?",
+      "stamp": "Select Post Office in Locate Us. Ask for a physical stamp before a postage label is printed. For commemoratives, check stock at the General Post Office in SingPost Centre or Tampines Post Office.",
+      "mail": "Ask about Ordinary Mail for an overseas card or letter, specifying air or surface. Check the postage, then use the locator for a Posting Box for ordinary letters. For proof of posting, ask about Registered Service at the counter before posting."
+    },
+    "phrases": [
+      {
+        "phrase": "Can I put this in a posting box? When is the last collection today?",
+        "meaning": "这件能投邮筒吗？今天末班收信是几点？",
+        "enMeaning": "Can I put this in a posting box? When is the last collection today?"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "SI",
+    "operator": "Pošta Slovenije",
+    "language": "斯洛文尼亚语",
+    "lang": "sl",
+    "phrase": "Katero znamko potrebujem, C ali D?",
+    "meaning": "请问我要用 C 票还是 D 票？",
+    "stamp": "在邮局或官网邮票商店选票时，寄国外不要照着最轻的信函档买：C 对应不超过 20 克的国际标准信，D 对应不超过 50 克的国际普通信或明信片。",
+    "mail": "寄国际明信片先看地址面有没有 Postal card 或 Carte postale 标示，留出贴票位置。拿不准自制卡的规格，就把裸片交给柜员按 dopisnica 核对，确认后再寄。",
+    "sources": [
+      {
+        "label": "邮票类别 · Stamp classes",
+        "url": "https://www.posta.si/zasebno/znamke-in-filatelija"
+      },
+      {
+        "label": "国际明信片 · Postcards abroad",
+        "url": "https://www.posta.si/zasebno/postne-storitve/posiljanje-v-tujino/dopisnica-tujina"
+      }
+    ],
+    "en": {
+      "language": "Slovenian",
+      "meaning": "Which stamp do I need, C or D?",
+      "stamp": "At the post office or stamp shop, choose by format, not just weight. C is for a standard international letter up to 20 g; D is for an ordinary international letter or postcard up to 50 g.",
+      "mail": "For an international postcard check the address side for Postal card or Carte postale and leave space for postage. Show a homemade card without an envelope at the counter to check it qualifies as a dopisnica."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "SK",
+    "operator": "Slovenská pošta",
+    "language": "斯洛伐克语",
+    "lang": "sk",
+    "phrase": "Stačí táto známka, alebo treba doplatiť poštovné?",
+    "meaning": "这枚邮票够吗？还是要补邮资？",
+    "stamp": "向邮局要 poštová známka（邮票）。买 Slovenské motívy 预付明信片时先翻到地址面：S 是斯洛伐克境内二等，E 寄欧洲，寄其他地区先拿给柜员核价。",
+    "mail": "普通明信片不用信封。付足邮资后投黄色邮筒；部分 BalíkoBOX 的显示屏下也有带标识的信件投口，别把明信片塞进包裹格。",
+    "sources": [
+      {
+        "label": "国际信件 · Letters abroad",
+        "url": "https://www.posta.sk/posielanie/list-do-zahranicia"
+      },
+      {
+        "label": "预付明信片 · Prepaid cards",
+        "url": "https://www.posta.sk/clanky/slovenske-motivy-na-pohladnici-so-znamkou"
+      },
+      {
+        "label": "黄色邮筒 · Yellow boxes",
+        "url": "https://www.posta.sk/clanky/zlte-postove-schranky-prakticky-postovy-bod-aj-dnes"
+      }
+    ],
+    "en": {
+      "language": "Slovak",
+      "meaning": "Is this stamp enough or do I need extra postage?",
+      "stamp": "Ask for a poštová známka at the post office. Check the address side of a Slovenské motívy prepaid card: S covers domestic second class, E is for Europe. Ask about postage for any other destination.",
+      "mail": "An ordinary postcard needs no envelope. Once fully paid, use a yellow postbox. Some BalíkoBOX machines have a marked letter slot below the screen; do not use a parcel compartment."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "TH",
+    "operator": "Thailand Post · ไปรษณีย์ไทย",
+    "language": "泰语",
+    "lang": "th",
+    "phrase": "ขอซื้อแสตมป์สำหรับส่งโปสการ์ดใบนี้ไปต่างประเทศ ต้องติดกี่บาทคะ",
+    "meaning": "我想买邮票把这张明信片寄到国外，要贴多少泰铢？",
+    "stamp": "在曼谷邮局或各府的邮局问 แสตมป์ทั่วไป（普通邮票）。ThailandPostMart 也有邮票上架；当天就寄，直接拿卡片到柜台按目的地配票。",
+    "mail": "寄国际裸片时，泰邮要求卡纸克重至少 180 g/m²；这是纸张厚实程度的指标，不是整张要重 180 克。地址面至少右半边留给地址和邮票。薄纸、超大卡或装信封时，请先问按什么类别交寄。",
+    "sources": [
+      {
+        "label": "ไปรษณีย์ไทย · 普通邮票与发售渠道",
+        "url": "https://www.thailandpost.co.th/index.php?addon=article&group_id=11&language=th&page=article_detail&topic_id=33856"
+      },
+      {
+        "label": "จดหมาย / ไปรษณียบัตร · 国际寄件条件",
+        "url": "https://www.thailandpost.co.th/un/article_detail/product/546/9149"
+      }
+    ],
+    "tips": "这句用女性礼貌问句词尾 คะ。男性开口时，可把句尾换成 ครับ。",
+    "en": {
+      "language": "Thai",
+      "meaning": "I’d like stamps for this postcard abroad. How much postage in baht do I need?",
+      "stamp": "Ask for แสตมป์ทั่วไป (definitive stamps) at a Bangkok or provincial post office. ThailandPostMart also carries stamp issues. For posting today, take the card to the counter for the right value.",
+      "mail": "For an international postcard without an envelope, Thailand Post specifies paper of at least 180 g/m², not a card weighing 180 g. Leave at least the right half for address and postage. Ask the clerk to classify thinner, oversized or enclosed cards.",
+      "tips": "The question ends in the feminine polite particle คะ. For masculine polite speech, use ครับ instead."
+    },
+    "phrases": [
+      {
+        "phrase": "ส่งที่เคาน์เตอร์นี้ได้ไหมคะ หรือต้องไปหย่อนที่ตู้ไปรษณีย์คะ",
+        "meaning": "在这个柜台交寄就可以吗？还是要拿去投邮筒？",
+        "enMeaning": "May I hand it in at this counter, or should I put it in a postbox?"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "TR",
+    "operator": "PTT",
+    "language": "土耳其语",
+    "lang": "tr",
+    "phrase": "Bu kartpostalı yurt dışına göndermek istiyorum. Hangi pulu almalıyım? Buraya bırakabilir miyim?",
+    "meaning": "我想把这张明信片寄往国外。该买哪种邮票？可以交在这里吗？",
+    "stamp": "到 PTT 柜台，指着目的国问 yurt dışı（寄国外）邮资。要贴在卡上实际寄出，可询问 sürekli posta pulu（普通邮票）并让柜员配足面值。",
+    "mail": "用结实的长方形卡片，地址面至少右半边留给收件地址、邮票和业务标签。交柜台前检查：普通自制国际卡片在地址面上方写 Carte Postale；私人厂商印的图画明信片不强制写。",
+    "tips": "PTT 要求长边至少是短边的 1.4 倍。方形纪念卡不要直接按明信片贴票，先问是否要装信封。",
+    "en": {
+      "language": "Turkish",
+      "meaning": "I want to send this postcard abroad. Which stamp should I buy? Can I leave it here?",
+      "stamp": "At PTT, point to the destination and ask for yurt dışı (international) postage. Ask about a sürekli posta pulu, a regular postage stamp, in the right value.",
+      "mail": "Use sturdy rectangular card stock. Reserve at least the right half of the address side for the address, stamps and labels. Put “Carte Postale” at the top for a plain homemade international card. Privately printed picture postcards are exempt from that marking.",
+      "tips": "PTT requires the long side to be at least 1.4 times the short side. Ask whether a square card should travel in an envelope before buying postage."
+    },
+    "sources": [
+      {
+        "label": "Posta Kartı",
+        "url": "https://www.ptt.gov.tr/mektup-postasi-gonderileri-posta-karti"
+      },
+      {
+        "label": "Filateli Sözlüğü",
+        "url": "https://www.ptt.gov.tr/pul-ve-filateli-filateli-sozlugu"
+      },
+      {
+        "label": "Tarifeler",
+        "url": "https://www.ptt.gov.tr/tarifeler"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "TT",
+    "operator": "TTPost",
+    "lang": "en",
+    "language": "英语",
+    "phrase": "Could you weigh this for international mail and sell me the right stamps?",
+    "meaning": "能按国际邮件帮我称重，再配好邮票吗？",
+    "stamp": "在 Find an Outlet 里优先找 Corporate Shop（直营店），这里卖邮票；国际信也可拿到加盟点称重。先说目的地并称重，再买相应面值。",
+    "mail": "国际信封正面写收件人，背面写寄件人姓名和回邮地址，邮票贴正面右上角。普通信贴足后可交直营店、加盟点或投邮筒；不要在信内放现金或贵重物品。",
+    "sources": [
+      {
+        "label": "TTPost · Find an Outlet",
+        "url": "https://ttpost.net/tools-and-tips/find-an-outlet/"
+      },
+      {
+        "label": "TTPost · International Mail",
+        "url": "https://ttpost.net/personal-services/international-mail/"
+      }
+    ],
+    "en": {
+      "language": "English",
+      "meaning": "Could you weigh this for international mail and sell me the right stamps?",
+      "stamp": "Look for a Corporate Shop in Find an Outlet to buy stamps. Franchises can also weigh international mail. Give the destination and weigh the letter before buying postage.",
+      "mail": "For international letters put the recipient on the front, return details on the back and stamps at top right on the front. Leave a fully stamped ordinary letter at a shop, franchise or mailbox. No cash or valuables inside."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "TZ",
+    "operator": "Tanzania Posts Corporation",
+    "language": "斯瓦希里语",
+    "lang": "sw",
+    "phrase": "Naomba stempu za barua hii. Kuna tofauti gani kati ya bei ya kawaida na ya kipaumbele?",
+    "meaning": "请给我配这封信的邮票。普通和优先两种价格差多少？",
+    "stamp": "邮局有售邮票（stempu），官网也列有 Kipepeo 网购入口。要马上寄出就去柜台配邮资，不要把收藏者之间的交易价格当成邮资面值。",
+    "mail": "普通信把收件地址写在正面、寄件地址写在背面。到柜台询问这条路线能否选 economy 或 priority，确认价格、贴票后交寄。",
+    "tips": "普通信上限 2 千克，没有跟踪号。选择优先寄送也不等于获得追踪，若需要编号请另问柜员。",
+    "en": {
+      "language": "Swahili",
+      "meaning": "May I have stamps for this letter? What is the price difference between regular and priority service?",
+      "stamp": "Stamps (stempu) are sold at post offices; the operator also lists the Kipepeo online store. For posting today, buy at the counter. A collector’s resale price is not the postage value.",
+      "mail": "Write the recipient on the front and the sender on the back. Check which economy or priority options are open for the route, pay, affix postage and hand in the letter.",
+      "tips": "Ordinary letters weigh up to 2 kg and have no tracking number. Priority alone does not add tracking; ask separately if a number matters."
+    },
+    "sources": [
+      {
+        "label": "Uuzaji wa stempu",
+        "url": "https://www.posta.co.tz/sw/e-business"
+      },
+      {
+        "label": "Ordinary mail",
+        "url": "https://www.posta.co.tz/en/normal-transport"
+      },
+      {
+        "label": "Mawasiliano",
+        "url": "https://www.posta.co.tz/sw/contact"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "UG",
+    "operator": "Posta Uganda",
+    "language": "英语",
+    "lang": "en",
+    "phrase": "Could you check the stamps I already have and sell me just the difference?",
+    "meaning": "能帮我看看已有的邮票，只补差额吗？",
+    "stamp": "Posta Uganda 各网点出售邮票。日常寄信用 definitive stamps（普通邮票），报目的地并把信交给柜员核价，再选面值和数量。",
+    "mail": "把邮票贴在信封上交回柜台。已有未使用的乌干达邮票就先展示；如果柜员核实已经贴足，无须再为同一笔邮资付一次钱。",
+    "tips": "要买来实际寄信，说明是 for postage，免得把整套集邮品当成寄这一封信的费用。",
+    "en": {
+      "language": "English",
+      "meaning": "Could you check the stamps I already have and sell me just the difference?",
+      "stamp": "Posta Uganda sells stamps at its branches. Ask for definitive stamps for everyday postage. Show the destination and letter before choosing denominations and quantities.",
+      "mail": "Affix the stamps and hand the letter back at the counter. Show any unused Ugandan stamps first; once staff confirm full postage, do not pay that postage a second time.",
+      "tips": "Say “for postage” if you want to mail this letter rather than buy a collector’s set."
+    },
+    "sources": [
+      {
+        "label": "Buy Post Office Stamps",
+        "url": "https://ugapost.co.ug/buy-post-office-stamps/"
+      },
+      {
+        "label": "Postage and philately",
+        "url": "https://ugapost.co.ug/our-services/stamps-and-philately/"
+      },
+      {
+        "label": "FAQ · Posta Uganda",
+        "url": "https://ugapost.co.ug/frequently-asked-questions/"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "US",
+    "operator": "USPS",
+    "lang": "en",
+    "language": "英语",
+    "phrase": "Could you check whether one Global Forever stamp covers this?",
+    "meaning": "能帮我看看贴一枚 Global Forever 邮票够吗？",
+    "stamp": "在 USPS 网点查询里选 Post Office。寄国际标准矩形明信片或不超 1 盎司的普通标准信，问柜员买 Global Forever，别拿一枚美国国内 Forever 直接寄。",
+    "mail": "国际平信或明信片在地址面写 AIRMAIL/PAR AVION，信封贴票在右上角。线路开放、邮资已足的合规普通信或明信片可交柜台或投蓝色邮筒。只用邮票付费的邮件，超过 10 盎司或厚于半英寸须交邮局工作人员。",
+    "sources": [
+      {
+        "label": "USPS · International letters & postcards",
+        "url": "https://www.usps.com/international/letters.htm"
+      },
+      {
+        "label": "USPS · Locations",
+        "url": "https://tools.usps.com/locations/home.html"
+      },
+      {
+        "label": "USPS · Collection box limits",
+        "url": "https://faq.usps.com/articles/Knowledge/Outgoing-Mail-Pickup"
+      }
+    ],
+    "en": {
+      "language": "English",
+      "meaning": "Could you check whether one Global Forever stamp covers this?",
+      "stamp": "Choose Post Office in the USPS locator. Ask for Global Forever for a standard rectangular international postcard or standard letter up to 1 oz, not one domestic Forever stamp.",
+      "mail": "Mark First-Class Mail International AIRMAIL/PAR AVION on the address side; stamp envelopes at top right. Use a counter or blue box for eligible fully paid ordinary letters or cards on open routes. Hand stamps-only items over 10 oz or thicker than ½ inch to a post office employee."
+    },
+    "anecdote": {
+      "text": "一位寄件人说，当地邮局在预定发售日还没收到想买的纪念邮票。赶时间可改问其他能寄国际信的票。",
+      "enText": "A sender found that a local office had not received a commemorative issue on release day. If you're leaving soon, ask for another stamp that covers international postage.",
+      "url": "https://www.reddit.com/r/postcrossing/comments/1ty0wdb/usps_international_stamps/"
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "UY",
+    "operator": "Correo Uruguayo",
+    "lang": "es",
+    "language": "西班牙语",
+    "phrase": "¿Está habilitado el correo simple a este país o tiene que ir certificado?",
+    "meaning": "寄往这个国家能用平信吗，还是必须挂号？",
+    "stamp": "官网 Sellos 可进入 Tienda de Filatelia（集邮商店）。现场寄件，先把信交给分局柜员核价，说明想贴实体邮票，问哪些面值能用。",
+    "mail": "寄国际件先在 Países habilitados 查目的地对应的服务栏，别把包裹或 EMS 开通看成平信开通。Carta simple 必须写寄件人信息且不带追踪；要追踪请在交寄前问 Carta Certificada。",
+    "sources": [
+      {
+        "label": "Correo Uruguayo · Sellos",
+        "url": "https://www.correo.com.uy/sellos"
+      },
+      {
+        "label": "Correo Uruguayo · Países habilitados",
+        "url": "https://www.correo.com.uy/paises-habilitados"
+      },
+      {
+        "label": "Correo Uruguayo · Cartas y documentos",
+        "url": "https://www.correo.com.uy/cartas-y-documentos"
+      }
+    ],
+    "en": {
+      "language": "Spanish",
+      "meaning": "Is ordinary mail open to this country, or does it have to be registered?",
+      "stamp": "Follow the Tienda de Filatelia link under Sellos for the postal stamp shop. For an in-person mailing, have a branch clerk quote the actual letter and ask which physical stamps you can use.",
+      "mail": "Check the destination and service column under Países habilitados. Parcel or EMS availability does not mean ordinary letters are accepted. Carta simple requires sender details and has no tracking. Ask about Carta Certificada before posting if you need tracking."
+    },
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "VN",
+    "operator": "Vietnam Post · Bưu điện Việt Nam",
+    "language": "越南语",
+    "lang": "vi",
+    "phrase": "Tôi muốn gửi bưu thiếp này ra nước ngoài. Cho tôi mua đủ tem để gửi được không ạ?",
+    "meaning": "我想把这张明信片寄到国外，可以给我配足邮票吗？",
+    "stamp": "在邮局（bưu cục）出示目的地，问买 tem bưu chính（邮票）。在西贡中央邮局体验 Tem Booth 时，别把带自己照片的纪念贴纸当邮资，还要配真正的邮票。",
+    "mail": "把写好的卡交柜台，问能否裸寄。只寄纸质信件且不需要追踪，可问 Tài liệu thường（国际普通文件），这种服务没有单件编号；需要查询进度要在交寄前提出。",
+    "sources": [
+      {
+        "label": "Tem Booth · 个性化贴纸与真邮票",
+        "url": "https://vnpost.vn/en/hoat-dong-nganh/trai-nghiem-tem-booth-chup-anh-photobooth-va-tao-tem-thu-ca-nhan-tai-buu-dien-trung-tam-sai-gon"
+      },
+      {
+        "label": "Tài liệu thường · 国际普通文件",
+        "url": "https://ipostal.vnpost.vn/bai-viet/dich-vu/dich-vu-chuyen-phat-tiet-kiem/tai-lieu-1/tai-lieu-thuong/tai-lieu-thuong"
+      },
+      {
+        "label": "Công tác phát hành tem · 邮票发售渠道",
+        "url": "https://vnpost.vn/vi/tin-khac/cong-tac-phat-hanh-tem-buu-chinh-moi"
+      }
+    ],
+    "en": {
+      "language": "Vietnamese",
+      "meaning": "I’d like to send this postcard abroad. Could I buy enough stamps to mail it, please?",
+      "stamp": "At a bưu cục (post office), show the destination and ask for tem bưu chính (postage stamps). At Saigon Central Post Office, a personalized Tem Booth souvenir still needs real postage.",
+      "mail": "Show the completed card and ask whether it can go unenclosed. For a paper letter without tracking, ask about Tài liệu thường, the unnumbered international document service. Request tracking before handing it over if needed."
+    },
+    "phrases": [
+      {
+        "phrase": "Tôi có thể gửi bưu thiếp này mà không cần bỏ vào phong bì không ạ?",
+        "meaning": "这张明信片能不装信封直接寄吗？",
+        "enMeaning": "Can I send this postcard without an envelope?"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "ZA",
+    "operator": "South African Post Office",
+    "language": "英语",
+    "lang": "en",
+    "phrase": "Does this fit the small international letter size? Please check the thickness and postage.",
+    "meaning": "这封信符合国际小号信规格吗？请帮我量厚度、核邮资。",
+    "stamp": "南非邮局分局及部分零售点销售邮票。只寄一封可先去邮局问单枚票，带上装好后的信封核定国外邮资，不要按国内邮票小本的张数计算。",
+    "mail": "到柜台先看尺寸再看重量：国际小号信不能超过 120 × 235 × 5 毫米、50 克。超出任一项就请柜员重新判断档位，确认目的地收寄后再交件。",
+    "tips": "要额外的交寄记录，付款前问 Registered Mail，不要把普通邮票当成挂号凭证。",
+    "en": {
+      "language": "English",
+      "meaning": "Does this fit the small international letter size? Please check the thickness and postage.",
+      "stamp": "Branches and selected retailers sell stamps. For one item, ask for individual stamps and show your filled envelope at a branch for international postage rather than counting domestic booklet stamps.",
+      "mail": "Check dimensions as well as weight at the counter. Small international letters are limited to 120 × 235 × 5 mm and 50 g. If any limit is exceeded, ask for the correct category and confirm the route before handing it over.",
+      "tips": "Ask about Registered Mail before paying if you need proof of posting. A regular stamp is not a registration receipt."
+    },
+    "sources": [
+      {
+        "label": "International letters",
+        "url": "https://www.postoffice.co.za/Products/International/letters.html"
+      },
+      {
+        "label": "Stamps and stockists",
+        "url": "https://www.postoffice.co.za/products/domestic/stamps.html"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "ZM",
+    "operator": "ZamPost",
+    "language": "英语",
+    "lang": "en",
+    "phrase": "Do you sell stamps for this letter? What is the extra charge to register it?",
+    "meaning": "这里能买寄这封信的邮票吗？如果挂号，要另加多少钱？",
+    "stamp": "可向邮局询问当日邮资或附近获许可的 Stamp Vendor（邮票代售点）。只买票不代表已交寄，若想挂号，就带着信和未用邮票到邮局。",
+    "mail": "赞比亚邮政把境内明信片和信函列为第一类邮件，小包则是另一类。想给国际信挂号，先确认目的地能办，再交柜台登记，另付挂号费。",
+    "tips": "需要看到对方收到的证据时，交件前另问能否加 Acknowledgment of Receipt（回执），并保留交寄凭证。",
+    "en": {
+      "language": "English",
+      "meaning": "Do you sell stamps for this letter? What is the extra charge to register it?",
+      "stamp": "Check the postage at a post office or ask where to find a licensed Stamp Vendor. Buying stamps does not post your item. For registration, bring the letter and unused stamps to the post office.",
+      "mail": "For domestic mail, letters and postcards are first-class items, distinct from small packets. For an international registered letter, confirm availability for the destination, hand it to staff and pay the registration supplement.",
+      "tips": "If you need evidence of receipt, ask whether Acknowledgment of Receipt is available for the route before posting and keep your lodgement slip."
+    },
+    "sources": [
+      {
+        "label": "International mail & stamp vendors",
+        "url": "https://mail.zampost.com.zm/MobileIntMail.html"
+      },
+      {
+        "label": "Domestic mail & registration",
+        "url": "https://mail.zampost.com.zm/MobileDomesticMail.html"
+      },
+      {
+        "label": "Letter Post",
+        "url": "https://www.zampost.com.zm/letter-post"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "ZW",
+    "operator": "ZimPost",
+    "language": "英语",
+    "lang": "en",
+    "phrase": "What is the postage for one ordinary letter to this address? Do you have stamps I can use today?",
+    "meaning": "往这个地址寄一封平信要多少钱？有今天能用的邮票吗？",
+    "stamp": "用 Post Locator 查附近的邮局，优先选完整邮局而非超市服务点。先把装好的信交给柜员称重，问单封信需要多少邮资、可买哪些面值的邮票和用什么货币付款。",
+    "mail": "只寄一封就说明 ordinary letter（平信）。确认目的地可以寄后，在柜台付费并交寄。需要查询轨迹，改问 registered mail，办好后留好编号。",
+    "tips": "官网说的无需贴票、付费后拿收据的批量服务针对一次至少 100 件的交寄，单封信不要照搬。",
+    "en": {
+      "language": "English",
+      "meaning": "What is the postage for one ordinary letter to this address? Do you have stamps I can use today?",
+      "stamp": "Use Post Locator. Prefer a full post office over a supermarket point. Present the filled envelope, ask staff to weigh it and confirm the price, denominations in stock and payment currency for one letter.",
+      "mail": "Ask for an ordinary letter and check that the destination is served before paying and handing it in. If you need tracking, ask about registered mail and keep the reference number.",
+      "tips": "The stamp-free bulk service that gives you a receipt instead requires at least 100 items in one batch. It is not the procedure for one letter."
+    },
+    "sources": [
+      {
+        "label": "Post Locator",
+        "url": "https://www.zimpost.co.zw/locations"
+      },
+      {
+        "label": "ZimPost FAQ",
+        "url": "https://zimpost.co.zw/faqs"
+      },
+      {
+        "label": "Mail services",
+        "url": "https://www.zimpost.co.zw/services/mail-logistics"
+      }
+    ],
+    "checked": "2026-12-13",
+    "review": "reviewed"
+  }
+]

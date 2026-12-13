@@ -67,8 +67,6 @@ function Card(props: Props & { local: Locale }) {
   const [topic, select] = useState<Phrase>('quote')
   const index = Math.max(0, topics.indexOf(topic))
   const phrase = phrases[topics[index]]
-  const dialog = useRef<HTMLDialogElement>(null)
-  const display = useRef<HTMLButtonElement>(null)
   const route = description(props, local)
   const original = phrase.text[local]
   const count = topics.length
@@ -115,12 +113,64 @@ function Card(props: Props & { local: Locale }) {
           )}
         </div>
       </div>
+      <PhraseDisplay
+        lang={lang}
+        local={local}
+        language={languages[local]}
+        route={route}
+        original={original}
+        translation={lang !== local ? phrase.text[lang] : undefined}
+        translationLang={lang}
+        count={count}
+        index={index}
+        move={move}
+      />
+    </section>
+  )
+}
+
+export function PhraseDisplay({
+  lang,
+  local,
+  language,
+  route,
+  original,
+  translation,
+  translationLang,
+  count,
+  index,
+  move,
+}: {
+  lang: Locale
+  local: string
+  language: string
+  route: string
+  original: string
+  translation?: string
+  translationLang: string
+  count: number
+  index: number
+  move: (by: number) => void
+}) {
+  const t = translate(lang)
+  const dialog = useRef<HTMLDialogElement>(null)
+  const display = useRef<HTMLButtonElement>(null)
+  return (
+    <>
       <div aria-live="polite" aria-atomic="true" className={style.readout}>
-        <div lang={local} dir="ltr">
-          <div className={style.route}>{route}</div>
-          <p>{original}</p>
+        <div lang={local} dir="auto">
+          {route && (
+            <div className={style.route} dir="auto">
+              {route}
+            </div>
+          )}
+          <p dir="auto">{original}</p>
         </div>
-        {lang !== local && <div className={style.translation}>{phrase.text[lang]}</div>}
+        {translation && (
+          <div lang={translationLang} dir="auto" className={style.translation}>
+            {translation}
+          </div>
+        )}
       </div>
       <div className={style.actions}>
         <button
@@ -136,7 +186,11 @@ function Card(props: Props & { local: Locale }) {
           <Maximize2 size={16} />
           {ui.show[lang]}
         </button>
-        <CopyPhrase key={route + original} lang={lang} text={route + '\n' + original} />
+        <CopyPhrase
+          key={route + original}
+          lang={lang}
+          text={route ? route + '\n' + original : original}
+        />
       </div>
       <dialog
         className={style.dialog}
@@ -152,15 +206,19 @@ function Card(props: Props & { local: Locale }) {
         }}
       >
         <div className={style.head}>
-          <span lang={local}>{languages[local]}</span>
+          <span>{language}</span>
           <button type="button" onClick={() => dialog.current?.close()}>
             <X size={20} />
             {t('close')}
           </button>
         </div>
-        <div className={style.readout} aria-live="polite" aria-atomic="true" lang={local} dir="ltr">
-          <div className={style.route}>{route}</div>
-          <p>{original}</p>
+        <div className={style.readout} aria-live="polite" aria-atomic="true" lang={local} dir="auto">
+          {route && (
+            <div className={style.route} dir="auto">
+              {route}
+            </div>
+          )}
+          <p dir="auto">{original}</p>
         </div>
         {count > 1 && (
           <div className={style.pager}>
@@ -176,7 +234,7 @@ function Card(props: Props & { local: Locale }) {
           </div>
         )}
       </dialog>
-    </section>
+    </>
   )
 }
 
@@ -202,7 +260,7 @@ function CopyPhrase({ lang, text }: { lang: Locale; text: string }) {
         <label className={style.manual}>
           {ui.manual[lang]}
           <textarea
-            dir="ltr"
+            dir="auto"
             rows={3}
             readOnly
             value={text}

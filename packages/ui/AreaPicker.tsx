@@ -25,12 +25,17 @@ const alias: Record<string, string> = {
   AU: 'aozhou aodaliya',
   KR: 'hanguo',
 }
-const normalize = (s: string) =>
+export const normalize = (s: string) =>
   s
     .toLowerCase()
     .normalize('NFKD')
     .replace(/\p{Diacritic}/gu, '')
     .trim()
+export function searchTokens(key: string) {
+  return normalize(
+    [key, alias[key], ...['en', 'zh-CN', 'zh-TW', 'de', 'ja'].map((l) => region(key, l))].join(' '),
+  )
+}
 export function AreaPicker({
   lang,
   code,
@@ -53,13 +58,7 @@ export function AreaPicker({
             .map((key) => ({
               key,
               name: region(key, lang),
-              tokens: normalize(
-                [
-                  key,
-                  alias[key],
-                  ...['en', 'zh-CN', 'zh-TW', 'de', 'ja'].map((l) => region(key, l)),
-                ].join(' '),
-              ),
+              tokens: searchTokens(key),
             }))
             .sort(
               (a, b) =>
