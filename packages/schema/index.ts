@@ -117,6 +117,7 @@ export const rateBook = base
             source: website.optional(),
             extraSource: website.optional(),
             extra: money.optional(),
+            vatBps: z.number().int().positive().max(10000).optional(),
             step: z.tuple([money, money, money]).optional(),
           })
           .strict()
@@ -125,6 +126,20 @@ export const rateBook = base
               r.card !== undefined ||
               (!r.cardSource && !r.cardService && !r.cardMaxGrams && !r.cardFormat),
             'Postcard details require a postcard price',
+          )
+          .refine(
+            (r) =>
+              r.vatBps === undefined ||
+              (r.extraSource &&
+                !r.extra &&
+                !r.step &&
+                !r.airPer10 &&
+                !r.card &&
+                r.bands.every(([, minor]) => {
+                  const product = minor * r.vatBps!
+                  return Number.isSafeInteger(product) && product % 10000 === 0
+                })),
+            'VAT requires a source and exact minor-unit letter bands without other surcharges',
           ),
       )
       .min(2),

@@ -1,5 +1,7 @@
 import { expect, it } from 'vitest'
 import { quote } from '../packages/calculator'
+import evidence from '../docs/tariff-evidence/uruguay-2026-12-13.json'
+import areas from '../packages/postal-data/areas.json'
 
 const at = new Date('2026-12-13T16:00:00Z')
 const rows = (to: string, grams: number, card = false, day = '2026-12-13') =>
@@ -58,5 +60,48 @@ it('UY domestic first card bracket discloses the limit, foreign ordinary postcar
     expect(cards).toHaveLength(1)
     expect(cards[0]).toMatchObject({ service: 'plain', price: 10000, extra: 0 })
     expect(cards[0]?.source.endsWith('#page=5')).toBe(true)
+  }
+})
+
+it('UY keeps admission limits through review, without forecasting or inventing an official end', () => {
+  const current = (iso: string, to: string) => quote('UY', to, 'letter', 20, undefined, new Date(iso))
+  expect(quote('UY', 'CN', 'letter', 20, '2027-01-01', at).timing).toMatchObject({
+    reason: 'no-announced-period',
+  })
+  const newYear = '2027-01-01T03:00:00Z'
+  expect(current(newYear, 'CN').rows.map((r) => r.price)).toEqual([10000, 59400])
+  expect(current(newYear, 'US').rows.map((r) => r.service)).toEqual(['registered'])
+  expect(current(newYear, 'VE').rows).toEqual([])
+  expect(current('2027-01-07T02:59:59.999Z', 'CN').timing).toMatchObject({
+    kind: 'current',
+    postingDay: '2027-01-06',
+    effectiveThrough: undefined,
+  })
+  expect(current('2027-01-07T03:00:00Z', 'CN')).toMatchObject({
+    rows: [],
+    timing: { reason: 'recheck-required' },
+  })
+})
+
+it('UY reconciles every priced destination with the named letter-column groups', () => {
+  const destinations = new Map<string, number>()
+  const renewal = evidence.UY.renewal
+  for (const [group, codes] of Object.entries(renewal.postedGroupsAfterAdmission)) {
+    for (const code of codes.split(' ')) {
+      expect(destinations.has(code), code).toBe(false)
+      destinations.set(code, Number(group))
+    }
+  }
+  expect(destinations.size).toBe(153)
+  for (const code of renewal.letterColumnExcluded.split(' ')) expect(destinations.has(code)).toBe(false)
+  for (const to of Object.keys(areas)) {
+    if (to === 'UY') continue
+    const group = destinations.get(to)
+    const registered = [0, 380, 396, 765, 765, 842, 875, 919]
+    const ordinary = [0, 198, 198, 0, 275, 292, 308, 336]
+    const expected = group ? [ordinary[group], registered[group]].filter(Boolean) : []
+    expect(prices(to, 100), to).toEqual(expected)
+    const cards = rows(to, 0, true).map((r) => r.price)
+    expect(cards, to).toEqual(group && to !== 'US' ? [10000] : [])
   }
 })

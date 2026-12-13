@@ -243,17 +243,20 @@ it('replays every priced corridor at each weight limit and just beyond it', () =
               throw new Error(label + ' must leave sub-tenth gaps unpriced after ' + previous)
           }
         }
-        // SN's calculator accepts integer gram inputs. Verify the fractional
-        // gap explicitly, then probe the first valid input of this band.
-        if (from === 'SN') {
+        // SN and NG cover whole grams. Check fractional gaps separately.
+        const wholeGrams = from === 'SN' || from === 'NG'
+        if (wholeGrams) {
           for (const offset of [0.000001, 0.999999]) {
             const gap = quote(from, to, 'letter', previous + offset, date)
             if (gap.rows.length || gap.error !== 'unpriced')
               throw new Error(label + ' must leave fractional grams unpriced')
           }
         }
-        const increment = from === 'SN' ? 1 : bbInland ? 0.1 : 0.000001
-        const start = bdFloor ? 0.01 : previous + increment
+        const ngFloor = previous === 0 && from === 'NG' && to !== 'NG'
+        if (ngFloor && quote(from, to, 'letter', 19, date).error !== 'unpriced')
+          throw new Error(label + ' must leave weights below 20 g unpriced')
+        const increment = wholeGrams ? 1 : bbInland ? 0.1 : 0.000001
+        const start = ngFloor ? 20 : bdFloor ? 0.01 : previous + increment
         const inside = quote(from, to, 'letter', start, date).rows
         if (
           at.length !== inside.length ||

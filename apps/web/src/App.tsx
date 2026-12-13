@@ -116,7 +116,13 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
     Math.ceil((Math.max(0, +sheets) * Math.max(0, +gsm) * 0.21 * 0.297 + Math.max(0, +env)) * 10) / 10
   const now = new Date()
   const op = origin(from) ? tariffFor(from, undefined, now).edition.book : undefined
-  const result = quote(from, to, kind, tiered ? 1 : grams, undefined, now)
+  // Do not use a 1 g placeholder to discover services with a higher quote floor.
+  const ngLetter = from === 'NG' && !card
+  const tableProbe = ngLetter && to !== from ? 20 : 1
+  const result = quote(from, to, kind, tiered ? tableProbe : grams, undefined, now)
+  const ngWindow = ngLetter && bands(from, to, undefined, now).length > 0
+  const ngWeightGap = ngWindow && !result.timing && result.error === 'unpriced'
+  const ngRange = (g: number) => (to === from ? '1–' : g === 40 ? '21–' : '')
   const reviewDue =
     result.timing?.kind === 'unavailable' &&
     ['recheck-required', 'official-end', 'after-supported-range'].includes(result.timing.reason)
@@ -415,6 +421,9 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
               </div>
             )}
             {doDomestic && rows.length > 0 && <p>{t('doDomesticCheck')}</p>}
+            {ready && ngWindow && (rows.length > 0 || ngWeightGap) && (
+              <p>{t(from === to ? 'ngCounter' : 'ngForeign')}</p>
+            )}
             {ready && from === 'ZA' && rows.length > 0 && (
               <p>
                 {t(card ? 'zaBareCard' : 'zaEnvelope')} · {rows[0].format}
@@ -432,7 +441,9 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
               </div>
             ) : reference && !rows.length ? null : result.error || !rows.length ? (
               <div className="missing" role="status">
-                <h2>{t(reviewDue ? 'ratesDue' : result.error || 'empty')}</h2>
+                <h2>
+                  {t(reviewDue ? 'ratesDue' : ngWeightGap ? 'ngWeightGap' : result.error || 'empty')}
+                </h2>
                 {reviewDue && op && (
                   <Link url={from === to ? op.domestic : op.international} title={t('source')} />
                 )}
@@ -449,7 +460,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                 <table>
                   <thead>
                     <tr>
-                      <th>{t('upTo')}</th>
+                      <th>{t(ngLetter ? 'weight' : 'upTo')}</th>
                       {rows.map((r) => (
                         <th key={r.service}>{serviceTitle(r.service)}</th>
                       ))}
@@ -474,6 +485,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                                 change(cap.unit)
                               }}
                             >
+                              {ngLetter && ngRange(g)}
                               {cap.label} <ChevronRight size={13} />
                             </button>
                           </th>
@@ -555,8 +567,11 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                           <div>
                             <h3>{t('format')}</h3>
                             <p>
-                              {r.format || t(card ? 'card' : 'standardSize')}
-                              {r.limit && ' · ≤ ' + displayBand(from, r.limit, lang).label}
+                              {r.format || t(card ? 'card' : ngLetter ? 'letter' : 'standardSize')}
+                              {r.limit &&
+                                ' · ' +
+                                  (ngLetter ? ngRange(r.limit) : '≤ ') +
+                                  displayBand(from, r.limit, lang).label}
                             </p>
                             {r.limit && (
                               <p>
@@ -570,12 +585,18 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                             )}
                             {r.extra > 0 && (
                               <p>
-                                {t('base')} {amount(r.price - r.extra)} + {t('fee')} {amount(r.extra)}
+                                {t('base')} {amount(r.price - r.extra)} + {t(ngLetter ? 'vat' : 'fee')}{' '}
+                                {amount(r.extra)}
                               </p>
                             )}
                             <div className="sources">
                               <Link url={r.source} title={t('source')} />
-                              {r.extraSource && <Link url={r.extraSource} title={t('conditions')} />}
+                              {r.extraSource && (
+                                <Link
+                                  url={r.extraSource}
+                                  title={t(ngLetter ? 'calculator' : 'conditions')}
+                                />
+                              )}
                             </div>
                             {converted && (
                               <small>

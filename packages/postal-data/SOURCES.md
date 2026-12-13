@@ -154,3 +154,7 @@ The expanded ordinary letter lists include 192 destinations matched against the 
 ## Additional operator tariffs · batch 18
 
 - [South African Post Office tariff book and official Government Gazette](../../docs/tariff-evidence/south-africa-2026-12-13.json): standard small letters in a self-supplied DL envelope and standard postcards only. The four checked neighboring surface corridors and 172 named airmail tariff directions are distinct. Larger formats, international registration, uncertain routes and actual acceptance are not inferred.
+
+## Additional operator tariffs · batch 19
+
+- [NIPOST tariff tables and calculator checks](../../docs/tariff-evidence/nigeria-2026-12-13.json): domestic counter delivery at 1–20 whole grams and ordinary and registered document letters at 20–40 whole grams to AL, AU, BR, BS, CA, CN, GH and QA. International prices include 7.5% VAT once. Domestic home delivery and conflicting heavier bands are excluded. The quotation window is not a service limit.

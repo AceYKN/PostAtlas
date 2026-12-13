@@ -1,0 +1,226 @@
+{
+  "code": "NG",
+  "operator": "Nigerian Postal Service",
+  "currency": "NGN",
+  "minorUnit": "kobo (100 to 1 naira)",
+  "observedAt": "2026-12-13T03:59:26Z",
+  "officialIndex": "https://nipost.gov.ng/tariff/",
+  "effectiveFrom": null,
+  "effectiveThrough": null,
+  "recheck": "2026-12-31",
+  "recheckBasis": "Editorial cutoff in Africa/Lagos. Upload paths are not effective dates. Rates do not confirm acceptance.",
+  "domestic": {
+    "tariff": "https://nipost.gov.ng/wp-content/uploads/2026/05/DOMESTIC-POSTAGE-RATES.pdf#page=1",
+    "calculator": "https://nipost.gov.ng/calculator/",
+    "path": "LETTERS > Domestic > COUNTER DELIVERY; weight in grams",
+    "pdfBaseNGN": {
+      "20": 300,
+      "35": 525
+    },
+    "counterDeliveryNGN": {
+      "1": 300,
+      "10": 300,
+      "19": 300,
+      "20": 300,
+      "21": 320,
+      "35": 320
+    },
+    "homeDeliveryNGN": {
+      "19": 350,
+      "20": 350
+    },
+    "decision": "Only the first band, 1–20 whole grams, counter delivery. Report the displayed NGN 300 once. Domestic VAT treatment not stated. Home delivery is a separate product; above 20 g the calculator conflicts with the PDF. The newer domestic calculator has no equivalent letter selector."
+  },
+  "international": {
+    "ordinaryTable": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTL-ORDINARY-LETTERS-RATES.pdf",
+    "registeredTable": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTLL-REGISTERED-LETTERS-RATES.pdf",
+    "calculator": "https://niposttariffcalculator.netlify.app/",
+    "path": "NIPOST Tariff > QuickTools > Calculator > International > select destination ISO > Ordinary Letter Foreign or Registered Letter Foreign > Documents Only. Enter weights as kg, verify gram echo and destination in estimate.",
+    "weightsGrams": [
+      20,
+      21,
+      40,
+      41
+    ],
+    "inputsKg": [
+      "0.020",
+      "0.021",
+      "0.040",
+      "0.041"
+    ],
+    "vatBps": 750,
+    "basis": "Use the selected table’s independent base for 20 g, plus one additional charge per started 20 g, then VAT once on the subtotal. No ordinary base is added to the registered price. All 64 displayed totals and VAT matched. The calculator’s base-rate suffix says 20kg, but the form minimum, increment, gram echo, observed 21/41 g steps and both PDFs specify grams.",
+    "scope": "Quote only whole grams 20–40 in these eight directions. The calculator minimum is 20 g even though the PDF says up to 20 g. 41 g is an out-of-window test, not an operator maximum. The legacy Foreign selector gives broad regions without a registration type, not a like-for-like check.",
+    "observations": [
+      {
+        "to": "AL",
+        "pdfDestination": "Albania",
+        "ordinaryPage": 4,
+        "registeredPage": 4,
+        "ordinaryFirstNGN": 8300,
+        "registeredFirstNGN": 17100,
+        "eachAdditional20gNGN": 400,
+        "ordinaryTotalsNGN": [
+          8922.5,
+          9352.5,
+          9352.5,
+          9782.5
+        ],
+        "registeredTotalsNGN": [
+          18382.5,
+          18812.5,
+          18812.5,
+          19242.5
+        ]
+      },
+      {
+        "to": "AU",
+        "pdfDestination": "Australia",
+        "ordinaryPage": 5,
+        "registeredPage": 5,
+        "ordinaryFirstNGN": 11500,
+        "registeredFirstNGN": 21100,
+        "eachAdditional20gNGN": 700,
+        "ordinaryTotalsNGN": [
+          12362.5,
+          13115,
+          13115,
+          13867.5
+        ],
+        "registeredTotalsNGN": [
+          22682.5,
+          23435,
+          23435,
+          24187.5
+        ]
+      },
+      {
+        "to": "BR",
+        "pdfDestination": "Brazil",
+        "ordinaryPage": 2,
+        "registeredPage": 2,
+        "ordinaryFirstNGN": 8800,
+        "registeredFirstNGN": 17700,
+        "eachAdditional20gNGN": 500,
+        "ordinaryTotalsNGN": [
+          9460,
+          9997.5,
+          9997.5,
+          10535
+        ],
+        "registeredTotalsNGN": [
+          19027.5,
+          19565,
+          19565,
+          20102.5
+        ]
+      },
+      {
+        "to": "BS",
+        "pdfDestination": "Bahamas",
+        "ordinaryPage": 2,
+        "registeredPage": 2,
+        "ordinaryFirstNGN": 9600,
+        "registeredFirstNGN": 18700,
+        "eachAdditional20gNGN": 500,
+        "ordinaryTotalsNGN": [
+          10320,
+          10857.5,
+          10857.5,
+          11395
+        ],
+        "registeredTotalsNGN": [
+          20102.5,
+          20640,
+          20640,
+          21177.5
+        ]
+      },
+      {
+        "to": "CA",
+        "pdfDestination": "Canada",
+        "ordinaryPage": 1,
+        "registeredPage": 1,
+        "ordinaryFirstNGN": 9600,
+        "registeredFirstNGN": 18800,
+        "eachAdditional20gNGN": 500,
+        "ordinaryTotalsNGN": [
+          10320,
+          10857.5,
+          10857.5,
+          11395
+        ],
+        "registeredTotalsNGN": [
+          20210,
+          20747.5,
+          20747.5,
+          21285
+        ]
+      },
+      {
+        "to": "CN",
+        "pdfDestination": "China (People Rep.)",
+        "ordinaryPage": 1,
+        "registeredPage": 1,
+        "ordinaryFirstNGN": 10400,
+        "registeredFirstNGN": 19800,
+        "eachAdditional20gNGN": 600,
+        "ordinaryTotalsNGN": [
+          11180,
+          11825,
+          11825,
+          12470
+        ],
+        "registeredTotalsNGN": [
+          21285,
+          21930,
+          21930,
+          22575
+        ]
+      },
+      {
+        "to": "GH",
+        "pdfDestination": "Ghana",
+        "ordinaryPage": 2,
+        "registeredPage": 3,
+        "ordinaryFirstNGN": 7400,
+        "registeredFirstNGN": 16100,
+        "eachAdditional20gNGN": 300,
+        "ordinaryTotalsNGN": [
+          7955,
+          8277.5,
+          8277.5,
+          8600
+        ],
+        "registeredTotalsNGN": [
+          17307.5,
+          17630,
+          17630,
+          17952.5
+        ]
+      },
+      {
+        "to": "QA",
+        "pdfDestination": "Qatar",
+        "ordinaryPage": 1,
+        "registeredPage": 1,
+        "ordinaryFirstNGN": 8600,
+        "registeredFirstNGN": 17600,
+        "eachAdditional20gNGN": 400,
+        "ordinaryTotalsNGN": [
+          9245,
+          9675,
+          9675,
+          10105
+        ],
+        "registeredTotalsNGN": [
+          18920,
+          19350,
+          19350,
+          19780
+        ]
+      }
+    ]
+  },
+  "unverified": "Other destinations, postcards, non-integral weights, transport mode, tracking, signature, service interruptions, actual counter collection and other services remain unconfirmed."
+}

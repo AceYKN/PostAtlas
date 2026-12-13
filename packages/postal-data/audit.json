@@ -427,10 +427,10 @@
     },
     "UY": {
       "date": "2026-12-13",
-      "recheck": "2026-12-31",
-      "digest": "ef3dae26c45f1164da72c7d4e9889fdda5080ff77ecfa25ed153678297088449",
+      "recheck": "2027-01-06",
+      "digest": "498240b9704da510100f737f8dcb49a5de93f7dc0af06a85d814b3e734d7a7d0",
       "period": {
-        "observedAt": "2026-12-12T20:25:57.955Z",
+        "observedAt": "2026-12-13T04:04:45.429Z",
         "source": "https://www.correo.com.uy/documents/20182/2120000/%C3%9Altima+versi%C3%B3n+del+tarifario+2026.pdf/9e777fef-c9f6-44f5-812e-756c1fe8f4f2",
         "locator": "Correo Uruguayo ventanilla, pp.1,4–5,16, UYU cash. Prices effective 1 Nov; destination evidence limited to 9 Dec onward, as per https://www.correo.com.uy/paises-habilitados. US registered letters only.",
         "effectiveFrom": "2026-11-01"
@@ -539,6 +539,16 @@
         "effectiveThrough": "2027-03-31"
       },
       "digest": "c5ab4ed4c45c7ac129a6bd0c13d270cdebbbc309c8cf8e17a63aa93bb76ada94"
+    },
+    "NG": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "period": {
+        "observedAt": "2026-12-13T03:59:26Z",
+        "source": "https://nipost.gov.ng/tariff/",
+        "locator": "Domestic Postage Rates p.1, International Ordinary / Registered Letters Rates by named row, and QuickTools > Calculator. Cross-check: nipost.gov.ng/calculator/ > LETTERS > Domestic > COUNTER DELIVERY. No official start or end stated."
+      },
+      "digest": "330ab7a76eff78d2f9a4fd6c771def543c5fe1f216f856d9b22839205788b37b"
     }
   }
 }

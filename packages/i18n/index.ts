@@ -26,6 +26,35 @@ const strings = {
     'Inlandsbriefe in den grünen Briefkasten einwerfen.',
   ],
 
+  ngWeightGap: [
+    '这个重量暂无报价',
+    '此重量暫無報價',
+    'No quote for this weight',
+    'この重量の料金は未登録です',
+    'Kein Preis für dieses Gewicht',
+  ],
+  ngCounter: [
+    '柜台领取 · 按整克查询 1–20 g',
+    '臨櫃領取 · 按整克查詢 1–20 g',
+    'Counter delivery · Whole grams from 1 to 20 g',
+    '窓口受け取り · 1～20 g（1 g 単位）',
+    'Schalterabholung · 1–20 g in ganzen Gramm',
+  ],
+  ngForeign: [
+    '文件信函 · 按整克查询 20–40 g · 已含 7.5% 增值税',
+    '文件信函 · 按整克查詢 20–40 g · 已含 7.5% 加值稅',
+    'Documents · Whole grams from 20 to 40 g · Includes 7.5% VAT',
+    '書類 · 20～40 g（1 g 単位）· 付加価値税 7.5% 込み',
+    'Dokumente · 20–40 g in ganzen Gramm · inkl. 7,5 % MwSt.',
+  ],
+  vat: ['增值税', '加值稅', 'VAT', '付加価値税', 'MwSt.'],
+  calculator: [
+    '官方试算',
+    '官方試算',
+    'Official calculator',
+    '公式料金計算',
+    'Offizieller Preisrechner',
+  ],
   zaEnvelope: [
     '自备小信封',
     '自備小信封',

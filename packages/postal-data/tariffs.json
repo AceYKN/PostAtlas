@@ -39651,5 +39651,351 @@
         "cardSource": "https://www.postoffice.co.za/Questions/Postalrates.pdf#page=19"
       }
     ]
+  },
+  "NG": {
+    "code": "NG",
+    "operator": "Nigerian Postal Service",
+    "currency": "NGN",
+    "zone": "Africa/Lagos",
+    "checked": "2026-12-13",
+    "domestic": "https://nipost.gov.ng/wp-content/uploads/2026/05/DOMESTIC-POSTAGE-RATES.pdf#page=1",
+    "international": "https://nipost.gov.ng/tariff/",
+    "rules": [
+      {
+        "to": "domestic",
+        "service": "plain",
+        "method": "branch",
+        "name": "Counter Delivery",
+        "bands": [
+          [
+            20,
+            30000
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "source": "https://nipost.gov.ng/wp-content/uploads/2026/05/DOMESTIC-POSTAGE-RATES.pdf#page=1",
+        "extraSource": "https://nipost.gov.ng/calculator/"
+      },
+      {
+        "to": "AL",
+        "service": "plain",
+        "method": "branch",
+        "name": "Ordinary Letter Foreign",
+        "bands": [
+          [
+            20,
+            830000
+          ],
+          [
+            40,
+            870000
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "vatBps": 750,
+        "source": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTL-ORDINARY-LETTERS-RATES.pdf#page=4",
+        "extraSource": "https://niposttariffcalculator.netlify.app/"
+      },
+      {
+        "to": "AL",
+        "service": "registered",
+        "method": "branch",
+        "name": "Registered Letter Foreign",
+        "bands": [
+          [
+            20,
+            1710000
+          ],
+          [
+            40,
+            1750000
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "vatBps": 750,
+        "source": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTLL-REGISTERED-LETTERS-RATES.pdf#page=4",
+        "extraSource": "https://niposttariffcalculator.netlify.app/"
+      },
+      {
+        "to": "AU",
+        "service": "plain",
+        "method": "branch",
+        "name": "Ordinary Letter Foreign",
+        "bands": [
+          [
+            20,
+            1150000
+          ],
+          [
+            40,
+            1220000
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "vatBps": 750,
+        "source": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTL-ORDINARY-LETTERS-RATES.pdf#page=5",
+        "extraSource": "https://niposttariffcalculator.netlify.app/"
+      },
+      {
+        "to": "AU",
+        "service": "registered",
+        "method": "branch",
+        "name": "Registered Letter Foreign",
+        "bands": [
+          [
+            20,
+            2110000
+          ],
+          [
+            40,
+            2180000
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "vatBps": 750,
+        "source": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTLL-REGISTERED-LETTERS-RATES.pdf#page=5",
+        "extraSource": "https://niposttariffcalculator.netlify.app/"
+      },
+      {
+        "to": "BR",
+        "service": "plain",
+        "method": "branch",
+        "name": "Ordinary Letter Foreign",
+        "bands": [
+          [
+            20,
+            880000
+          ],
+          [
+            40,
+            930000
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "vatBps": 750,
+        "source": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTL-ORDINARY-LETTERS-RATES.pdf#page=2",
+        "extraSource": "https://niposttariffcalculator.netlify.app/"
+      },
+      {
+        "to": "BR",
+        "service": "registered",
+        "method": "branch",
+        "name": "Registered Letter Foreign",
+        "bands": [
+          [
+            20,
+            1770000
+          ],
+          [
+            40,
+            1820000
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "vatBps": 750,
+        "source": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTLL-REGISTERED-LETTERS-RATES.pdf#page=2",
+        "extraSource": "https://niposttariffcalculator.netlify.app/"
+      },
+      {
+        "to": "BS",
+        "service": "plain",
+        "method": "branch",
+        "name": "Ordinary Letter Foreign",
+        "bands": [
+          [
+            20,
+            960000
+          ],
+          [
+            40,
+            1010000
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "vatBps": 750,
+        "source": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTL-ORDINARY-LETTERS-RATES.pdf#page=2",
+        "extraSource": "https://niposttariffcalculator.netlify.app/"
+      },
+      {
+        "to": "BS",
+        "service": "registered",
+        "method": "branch",
+        "name": "Registered Letter Foreign",
+        "bands": [
+          [
+            20,
+            1870000
+          ],
+          [
+            40,
+            1920000
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "vatBps": 750,
+        "source": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTLL-REGISTERED-LETTERS-RATES.pdf#page=2",
+        "extraSource": "https://niposttariffcalculator.netlify.app/"
+      },
+      {
+        "to": "CA",
+        "service": "plain",
+        "method": "branch",
+        "name": "Ordinary Letter Foreign",
+        "bands": [
+          [
+            20,
+            960000
+          ],
+          [
+            40,
+            1010000
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "vatBps": 750,
+        "source": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTL-ORDINARY-LETTERS-RATES.pdf#page=1",
+        "extraSource": "https://niposttariffcalculator.netlify.app/"
+      },
+      {
+        "to": "CA",
+        "service": "registered",
+        "method": "branch",
+        "name": "Registered Letter Foreign",
+        "bands": [
+          [
+            20,
+            1880000
+          ],
+          [
+            40,
+            1930000
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "vatBps": 750,
+        "source": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTLL-REGISTERED-LETTERS-RATES.pdf#page=1",
+        "extraSource": "https://niposttariffcalculator.netlify.app/"
+      },
+      {
+        "to": "CN",
+        "service": "plain",
+        "method": "branch",
+        "name": "Ordinary Letter Foreign",
+        "bands": [
+          [
+            20,
+            1040000
+          ],
+          [
+            40,
+            1100000
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "vatBps": 750,
+        "source": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTL-ORDINARY-LETTERS-RATES.pdf#page=1",
+        "extraSource": "https://niposttariffcalculator.netlify.app/"
+      },
+      {
+        "to": "CN",
+        "service": "registered",
+        "method": "branch",
+        "name": "Registered Letter Foreign",
+        "bands": [
+          [
+            20,
+            1980000
+          ],
+          [
+            40,
+            2040000
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "vatBps": 750,
+        "source": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTLL-REGISTERED-LETTERS-RATES.pdf#page=1",
+        "extraSource": "https://niposttariffcalculator.netlify.app/"
+      },
+      {
+        "to": "GH",
+        "service": "plain",
+        "method": "branch",
+        "name": "Ordinary Letter Foreign",
+        "bands": [
+          [
+            20,
+            740000
+          ],
+          [
+            40,
+            770000
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "vatBps": 750,
+        "source": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTL-ORDINARY-LETTERS-RATES.pdf#page=2",
+        "extraSource": "https://niposttariffcalculator.netlify.app/"
+      },
+      {
+        "to": "GH",
+        "service": "registered",
+        "method": "branch",
+        "name": "Registered Letter Foreign",
+        "bands": [
+          [
+            20,
+            1610000
+          ],
+          [
+            40,
+            1640000
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "vatBps": 750,
+        "source": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTLL-REGISTERED-LETTERS-RATES.pdf#page=3",
+        "extraSource": "https://niposttariffcalculator.netlify.app/"
+      },
+      {
+        "to": "QA",
+        "service": "plain",
+        "method": "branch",
+        "name": "Ordinary Letter Foreign",
+        "bands": [
+          [
+            20,
+            860000
+          ],
+          [
+            40,
+            900000
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "vatBps": 750,
+        "source": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTL-ORDINARY-LETTERS-RATES.pdf#page=1",
+        "extraSource": "https://niposttariffcalculator.netlify.app/"
+      },
+      {
+        "to": "QA",
+        "service": "registered",
+        "method": "branch",
+        "name": "Registered Letter Foreign",
+        "bands": [
+          [
+            20,
+            1760000
+          ],
+          [
+            40,
+            1800000
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "vatBps": 750,
+        "source": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTLL-REGISTERED-LETTERS-RATES.pdf#page=1",
+        "extraSource": "https://niposttariffcalculator.netlify.app/"
+      }
+    ]
   }
 }

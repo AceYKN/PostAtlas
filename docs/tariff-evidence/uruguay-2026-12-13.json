@@ -50,6 +50,47 @@
       "qualified": 153,
       "ordinaryAndCard": 152,
       "documentException": "United States: letter documents accepted as registered or EMS, not ordinary."
+    },
+    "renewal": {
+      "previous": {
+        "observedAt": "2026-12-12T20:25:57.955Z",
+        "recheck": "2026-12-31",
+        "digest": "ef3dae26c45f1164da72c7d4e9889fdda5080ff77ecfa25ed153678297088449"
+      },
+      "observedAt": "2026-12-13T04:04:45.429Z",
+      "recheck": "2027-01-06",
+      "sources": {
+        "UYB3": {
+          "observedAt": "2026-12-13T03:58:02.153Z",
+          "sha256": "7053909f00c7be410efc7af2aa82132c79dd275323b5fdd5f01d7ad731107e39"
+        },
+        "UYCASH": {
+          "observedAt": "2026-12-13T03:58:01.679Z",
+          "sha256": "6ba2d37150bb8db6d50fadac4e8af8aa3dec20afe86282acdac2829965e239c2"
+        },
+        "UYB1": {
+          "observedAt": "2026-12-13T03:58:01.617Z",
+          "sha256": "dfa727c77973e936a7301bb0a568da56625b70253b36f3a851458d8718f55ee0"
+        },
+        "UYAV3": {
+          "observedAt": "2026-12-13T03:58:01.803Z",
+          "sha256": "c2199af6748fd00ebed3d904682ead72892a75e00aabf16369ca94f790c7d893"
+        }
+      },
+      "basis": "Both tariff PDFs and the admission matrix are byte-identical to the original review. The tariff landing page changed hash but still links UYCASH. The Dec 9 notice was independently read on the operator website (web index; direct HTML request returned 403). The notice still links UYAV3 and specifically limits US letter documents to registered or EMS. No claim about live counter acceptance.",
+      "validation": "Reconciled cash tariff pp.1,4,5,16 against both operator copies and the letter column of the seven-page matrix. All 10 domestic and 91 modeled foreign letter prices and the applicable card cells agree. The seven groups contain 1, 4, 1, 11, 1, 43 and 92 distinct named destinations. The 11 negative and all ambiguous entries stay out. US is the one destination without ordinary letters or postcards in this model.",
+      "reviewPolicy": "The tariff is effective from 1 Nov 2026; no official end or 2027 price is asserted. Keep the Dec 9 supported start and require a fresh check within four weeks of the admission bulletin (6 Jan 2027 local inclusive) or immediately on change. The open-ended tariff still cannot support future-day quotes.",
+      "postedGroupsAfterAdmission": {
+        "1": "AR",
+        "2": "BO BR CL PY",
+        "3": "US",
+        "4": "AW BS BZ CA CO CR DM GT MX PA PE",
+        "5": "ES",
+        "6": "AD AL AM AT AZ BA BE BG BY CH CY CZ DE DK EE FI FK FR GB GE GR HR HU IE IS IT KZ LI LT LU LV MC MD MK MT NL NO PL PT SE SI SK UA",
+        "7": "AE AO AU BD BF BH BI BJ BN BT BW CF CI CM CN CV DJ DZ EG ER ET GA GH GM GN GQ GW ID IL IN JO JP KE KG KH KP KR KW LA LB LK LR LS MA MG MN MR MU MV MW MY MZ NA NE NG NP NR NU NZ OM PG PH PK QA RS RU RW SB SG SL SN SO ST SZ TD TG TH TM TN TO TR TW TZ UG UZ VN VU WF WS ZA ZM ZW"
+      },
+      "letterColumnExcluded": "AS CU DO EC HN IR NI PR SA SD VE",
+      "nextReview": "On or before 6 Jan local time, or immediately if any source changes: read the cash tariff index and pp.1/4/5/16 again. Check the notice date and follow its current link; use only the letter column, not LT, CP or EMS. Read the US exception in the accompanying text separately, keeping document-only registered letters and withholding ordinary US letters and cards unless both notice and matrix support a change. Hold any affected routes on uncertainty and require a new review after local midnight starting 7 Jan. Do not infer an official expiry or future price."
     }
   }
 }

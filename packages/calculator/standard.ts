@@ -83,6 +83,10 @@ export function standardQuote(
   // Senegal's public Courrier form validates whole grams only. A fraction
   // has no verified tariff here; do not treat truncation as an operator rule.
   if (!card && book.code === 'SN' && !Number.isInteger(g)) return { rows, error: 'unpriced' }
+  // NIPOST: evidence covers whole grams. The international calculator starts at
+  // 20 g; lighter letters are unverified, not an operator refusal.
+  if (!card && book.code === 'NG' && (!Number.isInteger(g) || (to !== 'NG' && g < 20)))
+    return { rows, error: 'unpriced' }
   // BPS publishes 0.1–20.0 g, 20.1–100.0 g, etc., with no rounding rule
   // for finer readings. This is an unknown rate, not a refusal to carry mail.
   if (!card && book.code === 'BB' && to === 'BB' && rules.length) {
@@ -110,7 +114,10 @@ export function standardQuote(
       const units = Math.ceil(g / 10)
       band = [Math.min(band[0], units * 10), band[1] + units * rule.airPer10]
     }
-    const extra = rule.extra ?? 0
+    // Taxed bands store the document subtotal, including weight increments.
+    // The schema rules out stacked fees and fractional minor-unit VAT.
+    const base = card ? rule.card! : band![1]
+    const extra = rule.vatBps ? (base * rule.vatBps) / 10000 : (rule.extra ?? 0)
     const service = card
       ? (rule.cardService ?? (rule.service === 'localLetter' ? 'plain' : rule.service))
       : rule.service
@@ -119,7 +126,7 @@ export function standardQuote(
     rows.push({
       service,
       original: card ? cardLimit : rule.name,
-      price: (card ? rule.card! : band![1]) + extra,
+      price: base + extra,
       extra,
       method: rule.method,
       proof:

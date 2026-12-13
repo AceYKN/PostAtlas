@@ -1511,5 +1511,22 @@
       "minor": 1680,
       "reference": "https://www.gov.za/sites/default/files/gcis_document/202602/54181gen7161.pdf#page=10"
     }
+  },
+  "NG": {
+    "currency": "NGN",
+    "domestic": {
+      "to": "NG",
+      "service": "plain",
+      "grams": 20,
+      "minor": 30000,
+      "reference": "https://nipost.gov.ng/calculator/"
+    },
+    "international": {
+      "to": "AL",
+      "service": "plain",
+      "grams": 21,
+      "minor": 935250,
+      "reference": "https://niposttariffcalculator.netlify.app/"
+    }
   }
 }
