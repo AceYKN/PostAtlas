@@ -1,0 +1,142 @@
+.card {
+  min-width: 0;
+  padding-block: 1rem;
+  margin-top: 1rem;
+  border-block: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.head,
+.choices,
+.actions,
+.pager {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+}
+.head {
+  justify-content: space-between;
+}
+.head h3 {
+  font-size: 1rem;
+}
+.head span,
+.route,
+.translation,
+.pager {
+  color: var(--dim);
+}
+.choices {
+  min-width: 0;
+  gap: 0.5rem;
+}
+.choices strong {
+  font-size: 0.9rem;
+}
+.choices select {
+  min-width: 0;
+  max-width: 100%;
+  min-height: 44px;
+  padding-inline: 0.5rem;
+  border: 1px solid var(--edge);
+  border-radius: 5px;
+  background: var(--paper);
+}
+.readout {
+  padding-block: 1rem;
+  max-width: 45rem;
+}
+.route {
+  font-size: 0.9rem;
+}
+.readout p {
+  margin: 0.35rem 0 0;
+  font-size: clamp(1.18rem, 2vw, 1.4rem);
+  font-weight: 500;
+  color: var(--ink);
+}
+.translation {
+  margin-top: 0.35rem;
+}
+.actions button,
+.head button,
+.pager button {
+  min-height: 44px;
+}
+.copy {
+  color: var(--link);
+}
+.manual {
+  flex-basis: 100%;
+  min-width: 0;
+}
+.manual textarea {
+  display: block;
+  margin-top: 0.4rem;
+  resize: vertical;
+  width: 100%;
+  font: inherit;
+  color: var(--text);
+  background: var(--paper);
+  border: 1px solid var(--edge);
+  border-radius: 5px;
+}
+.dialog[open] {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100vh;
+  height: 100dvh;
+  max-height: none;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  padding: max(1rem, env(safe-area-inset-top)) max(5vw, env(safe-area-inset-right))
+    max(1rem, env(safe-area-inset-bottom)) max(5vw, env(safe-area-inset-left));
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.dialog .head {
+  flex: none;
+}
+.dialog .readout {
+  width: min(100%, 54rem);
+  margin: auto;
+  padding-block: 2rem;
+}
+.dialog .route {
+  font-size: clamp(1.1rem, 3.8vmin, 1.75rem);
+}
+.dialog p {
+  font-size: clamp(1.6rem, 7.5vmin, 3.5rem);
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.pager {
+  justify-content: center;
+  gap: 1.5rem;
+  flex: none;
+}
+.pager button {
+  border: 1px solid var(--edge);
+  border-radius: 5px;
+  justify-content: center;
+  width: 60px;
+}
+@media (max-height: 480px) {
+  .dialog[open] {
+    padding-block: max(0.4rem, env(safe-area-inset-top)) max(0.4rem, env(safe-area-inset-bottom));
+  }
+  .dialog .readout {
+    padding-block: 0.5rem;
+  }
+}
+@media (max-width: 550px) {
+  .choices {
+    width: 100%;
+  }
+  .choices select:last-child {
+    flex: auto;
+  }
+}

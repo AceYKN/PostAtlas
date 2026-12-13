@@ -120,7 +120,12 @@ export function AreaPicker({
               value={search}
               onChange={(e) => query(e.target.value)}
               onKeyDown={(e) => {
-                if (!e.nativeEvent.isComposing && e.key === 'Enter' && hits.length) choose(hits[0].key)
+                if (!e.nativeEvent.isComposing && e.key === 'Enter' && hits.length) {
+                  // Closing the dialog restores focus to its opener. Suppress the
+                  // same Enter key's default activation or it reopens the picker.
+                  e.preventDefault()
+                  choose(hits[0].key)
+                }
                 if (e.key === 'ArrowDown') {
                   e.preventDefault()
                   dialog.current?.querySelector<HTMLButtonElement>('li button')?.focus()

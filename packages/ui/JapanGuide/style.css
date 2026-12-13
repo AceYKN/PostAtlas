@@ -1,0 +1,100 @@
+.country-guide .jp-postcard {
+  width: 100%;
+  max-width: 44rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.jp-postcard > summary,
+.jp-after-check > summary {
+  font-size: 1rem;
+  font-weight: 600;
+}
+.jp-postcard summary,
+.jp-postcard .aslink {
+  padding-block: 0.55rem;
+  min-height: 44px;
+  text-align: start;
+}
+.jp-postcard a {
+  min-height: 44px;
+}
+.jp-postcard svg {
+  flex: none;
+}
+.jp-postcard p {
+  margin-block: 0.55rem;
+  line-height: 1.7;
+}
+.jp-postcard h3 {
+  font-size: 1rem;
+  margin: 1rem 0 0.45rem;
+}
+.jp-postcard ol {
+  padding-inline-start: 1.4rem;
+}
+.jp-postcard li::marker {
+  color: var(--link);
+  font-weight: 600;
+}
+.jp-postcard bdi {
+  color: var(--ink);
+  font-weight: 600;
+}
+.jp-phrase {
+  border-inline-start: 3px solid var(--link);
+  padding: 0.75rem 1rem;
+  margin-block: 0.6rem;
+  background: var(--pale);
+}
+.jp-phrase strong,
+.jp-phrase span {
+  display: block;
+}
+.jp-phrase strong {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--ink);
+}
+.jp-phrase span {
+  margin-top: 0.35rem;
+  font-size: 0.92rem;
+}
+.jp-sketch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 21rem;
+  border: 1px solid var(--edge);
+  border-radius: 4px;
+  margin-block: 1rem;
+  padding: 0.75rem 0;
+  font-size: 0.875rem;
+  background: var(--paper);
+}
+.jp-sketch > div {
+  display: flex;
+  flex-direction: column;
+  padding-inline: 0.8rem;
+}
+.jp-sketch > div + div {
+  border-inline-start: 1px solid var(--line);
+}
+.jp-sketch i {
+  display: block;
+  margin-block: 0.55rem;
+  border-top: 1px solid var(--edge);
+}
+.jp-sketch strong {
+  color: var(--link);
+  align-self: flex-start;
+  border: 1px solid;
+  padding-inline: 0.25rem;
+  margin-bottom: 0.375rem;
+}
+.jp-stamp {
+  align-self: flex-end;
+  border: 2px dotted var(--edge);
+  padding: 0.4rem 0.2rem;
+  font-size: 0.75rem;
+  color: var(--dim);
+  background: var(--pale);
+}

@@ -2,6 +2,8 @@ import { revealTheme, swapMotion, useMarker } from '../../../packages/ui/motion'
 import { useRates } from '../../../packages/ui/useRates'
 import { currencies, exchange } from '../../../packages/calculator/fx'
 import Envelope from '../../../packages/ui/Envelope'
+import CounterCard from '../../../packages/ui/CounterCard'
+import JapanGuide from '../../../packages/ui/JapanGuide'
 import availability from '../../../packages/postal-data/availability.json'
 import cnGuide from '../../../packages/postal-data/CN-guide.json'
 import postal from '../../../packages/postal-data/directory.json'
@@ -745,6 +747,29 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                   )}
                 </div>
               )}
+              {from === 'JP' && to !== 'JP' && (
+                <JapanGuide
+                  key={to}
+                  lang={lang}
+                  to={to}
+                  expanded={card}
+                  onRates={() => {
+                    setKind('card')
+                    select('all')
+                    expand('')
+                    go('rates')
+                  }}
+                />
+              )}
+              <CounterCard
+                from={from}
+                to={to}
+                kind={kind}
+                setKind={setKind}
+                lang={lang}
+                service={rows.find((row) => row.service === detail)?.service}
+                suspended={result.error === 'suspended'}
+              />
               {from === 'CN' && (
                 <details className="goods-guide">
                   <summary>{t('cnMailGoods')}</summary>

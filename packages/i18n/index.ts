@@ -438,11 +438,11 @@ const strings = {
   foreign: ['国际资费', '國際郵資', 'International rates', '国際料金', 'Ausland'],
   pay: ['邮票与支付', '郵票與付款', 'Stamps & payment', '切手・お支払い', 'Marken & Zahlung'],
   jpPay: [
-    '邮局柜台可买邮票，支持银行卡和移动支付。',
-    '郵局櫃檯可買郵票，支援信用卡及行動支付。',
-    'Buy stamps at a post office. Card and mobile payments are available.',
-    '郵便窓口で切手を購入できます。カード・スマホ決済に対応。',
-    'Briefmarken in der Postfiliale kaufen. Karten- und Mobilzahlung möglich.',
+    '到邮政柜台买邮票。普通邮局接受指定银行卡和手机支付；简易邮局不收银行卡，付款前先问柜员。',
+    '到郵政櫃檯買郵票。一般郵局接受指定信用卡及手機付款；簡易郵局不收信用卡，付款前先詢問。',
+    'Buy stamps at the postal counter. Standard offices accept listed cards and mobile payments; simplified offices do not accept cards. Ask before paying.',
+    '切手は郵便窓口で購入できます。郵便局では指定のカード・スマホ決済に対応していますが、簡易郵便局はカード払いに対応していません。',
+    'Briefmarken am Postschalter kaufen. Normale Filialen akzeptieren bestimmte Karten und mobile Zahlungen, vereinfachte Poststellen keine Karten. Fragen Sie vor dem Bezahlen nach.',
   ],
   dePay: [
     '可在线购买邮票，支持信用卡、直接扣款和 PayPal。',
