@@ -19,7 +19,7 @@ export const words = {
     '国名・郵便事業者・コード',
     'Land, Postanbieter oder Kürzel',
   ),
-  count: line('个国家', '個國家', 'countries', 'か国', 'Länder'),
+  count: line('个国家/地区', '個國家/地區', 'countries & areas', 'か国・地域', 'Länder & Gebiete'),
   none: line(
     '没找到，试试国家名或两位代码。',
     '找不到，試試國名或兩碼代號。',

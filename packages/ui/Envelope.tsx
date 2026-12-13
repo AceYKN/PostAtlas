@@ -4,6 +4,24 @@ import type { Kind } from '../calculator'
 import { fields, formatAddress, layout, postalPatterns, type Values } from '../address'
 import { translate, type Locale } from '../i18n'
 import { region } from './AreaPicker'
+
+const hintCopy = {
+  message: {
+    'zh-CN': '留言区（左侧）',
+    'zh-TW': '留言區（左側）',
+    en: 'Message (left side)',
+    ja: 'メッセージ欄（左側）',
+    de: 'Grußtext (links)',
+  },
+  noPostcode: {
+    'zh-CN': '该地区不使用邮政编码，留空即可。',
+    'zh-TW': '該地區不使用郵遞區號，留空即可。',
+    en: 'No postal code is used for this destination.',
+    ja: 'この宛先地域には郵便番号がありません。',
+    de: 'Für dieses Ziel wird keine Postleitzahl verwendet.',
+  },
+}
+
 type Props = { from: string; to: string; lang: Locale; kind: Kind }
 export default function Envelope({ from, to, lang, kind }: Props) {
   // SingPost Delivery Rates and Mailing Guidelines (2026), p. 6: envelopes only.
@@ -16,19 +34,24 @@ export default function Envelope({ from, to, lang, kind }: Props) {
     [latin, setLatin] = useState(false),
     [copied, setCopied] = useState(false)
   const { order, hasLatin } = layout(to, latin)
-  const text = formatAddress(to, values, to !== from, latin)
+  const international = to !== from
+  const postcard = kind === 'card'
+  const text = formatAddress(to, values, international, latin)
   const empty = !order.some((k) => values[k]?.trim())
   const preview = empty
     ? formatAddress(
         to,
         Object.fromEntries(order.filter((k) => k !== 'O').map((k) => [k, t(fields[k])])),
-        from !== to,
+        international,
         latin,
       )
     : text
   const invalid = !!values.Z && !!postalPatterns[to] && !postalPatterns[to].test(values.Z.trim())
   const sideText = back ? sender : text
   const cannotPrint = back ? !sender.trim() : empty || invalid
+  const noPostcode =
+    !order.includes('Z') &&
+    ['HK', 'MO', 'AE', 'QA', 'BS', 'PA', 'AW', 'AG', 'FJ', 'GY', 'JM', 'MU'].includes(to)
   function turn(side: boolean) {
     flip(side)
     setCopied(false)
@@ -54,6 +77,7 @@ export default function Envelope({ from, to, lang, kind }: Props) {
           </button>
         )}
       </div>
+      {noPostcode && <p className="hint">{hintCopy.noPostcode[lang]}</p>}
       <div className="address-layout">
         <div className="address-fields">
           {order.map((k) => (
@@ -94,14 +118,36 @@ export default function Envelope({ from, to, lang, kind }: Props) {
               <p className="sg-caption">{t('sgSender')}</p>
             </>
           )}
-          <div className={sg ? 'envelope sg-face' : 'envelope'}>
-            {(!sg || back) && (
-              <div className="return" dir="auto">
-                {sender || t('sender')}
+          {sg ? (
+            <div className="envelope sg-face">
+              {back && (
+                <div className="return" dir="auto">
+                  {sender || t('sender')}
+                </div>
+              )}
+              {!back && (
+                <>
+                  <div className="stamp">{t('stamp')}</div>
+                  <div
+                    dir="auto"
+                    className={'recipient' + (empty ? ' draft' : '')}
+                    key={to + String(latin)}
+                  >
+                    {preview}
+                  </div>
+                </>
+              )}
+              <small>{t('sgZone')}</small>
+            </div>
+          ) : postcard ? (
+            <div className="envelope postcard-preview">
+              <div className="postcard-left">
+                <div className="return" dir="auto">
+                  {sender || hintCopy.message[lang]}
+                </div>
+                {international && <span className="air-tag">AIR MAIL / PAR AVION</span>}
               </div>
-            )}
-            {!back && (
-              <>
+              <div className="postcard-right">
                 <div className="stamp">{t('stamp')}</div>
                 <div
                   dir="auto"
@@ -110,10 +156,20 @@ export default function Envelope({ from, to, lang, kind }: Props) {
                 >
                   {preview}
                 </div>
-              </>
-            )}
-            {sg && <small>{t('sgZone')}</small>}
-          </div>
+              </div>
+            </div>
+          ) : (
+            <div className="envelope">
+              <div className="return" dir="auto">
+                {sender || t('sender')}
+                {international && <span className="air-tag">AIR MAIL / PAR AVION</span>}
+              </div>
+              <div className="stamp">{t('stamp')}</div>
+              <div dir="auto" className={'recipient' + (empty ? ' draft' : '')} key={to + String(latin)}>
+                {preview}
+              </div>
+            </div>
+          )}
           <div className="letter-actions">
             <button
               onClick={() => {

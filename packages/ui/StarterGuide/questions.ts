@@ -184,3 +184,188 @@ questions.my = [
   'ဒီလိပ်စာကို ဒီနေ့ ပို့လို့ရပါသလား။ စုစုပေါင်း စာပို့ခ ဘယ်လောက်ကျပါသလဲ။',
   'နိုင်ငံခြားမှာ ထုတ်ပေးထားတဲ့ ဘဏ်ကတ်နဲ့ ငွေပေးချေလို့ရပါသလား။ မရရင် ငွေသားနဲ့ ပေးလို့ရပါသလား။',
 ]
+questions.zh = [phrases.quote.text['zh-TW'], phrases.pay.text['zh-TW']]
+
+// Additional first-time counter survival questions: [address, total, post, receipt].
+// Shown after the country-specific phrase so existing phrase positions remain stable.
+export const extraQuestions: Record<string, readonly [string, string, string, string]> = {
+  en: [phrases.address.text.en, phrases.total.text.en, phrases.post.text.en, phrases.receipt.text.en],
+  de: [phrases.address.text.de, phrases.total.text.de, phrases.post.text.de, phrases.receipt.text.de],
+  zh: [
+    phrases.address.text['zh-TW'],
+    phrases.total.text['zh-TW'],
+    phrases.post.text['zh-TW'],
+    phrases.receipt.text['zh-TW'],
+  ],
+  fr: [
+    'Pouvez-vous vérifier si l’adresse est bien écrite ? Dois-je remplir un formulaire ?',
+    'Pourriez-vous écrire le montant total pour moi, s’il vous plaît ?',
+    'Dois-je vous le remettre au guichet ou puis-je le mettre dans la boîte aux lettres ?',
+    'Puis-je avoir un justificatif de dépôt ? Si un suivi est inclus, où est le numéro ?',
+  ],
+  es: [
+    '¿Puede comprobar si la dirección está bien escrita? ¿Necesito rellenar algún formulario?',
+    '¿Podría escribirme el importe total, por favor?',
+    '¿Debo entregárselo en ventanilla o puedo echarlo en el buzón?',
+    '¿Me puede dar un justificante de envío? Si tiene seguimiento, ¿dónde está el número?',
+  ],
+  pt: [
+    'Pode verificar se o endereço está escrito corretamente? Preciso preencher algum formulário?',
+    'Poderia escrever o valor total para mim, por favor?',
+    'Devo entregar no balcão ou posso colocar na caixa de correio?',
+    'Posso receber um comprovante de envio? Se houver rastreamento, onde está o código?',
+  ],
+  it: [
+    'Può controllare se l’indirizzo è scritto correttamente? Devo compilare un modulo?',
+    'Potrebbe scrivermi l’importo totale, per favore?',
+    'Devo consegnarlo allo sportello o posso imbucarlo nella cassetta postale?',
+    'Posso avere una ricevuta di spedizione? Se è tracciabile, dov’è il codice?',
+  ],
+  nl: [
+    'Kunt u controleren of het adres goed is geschreven? Moet ik nog een formulier invullen?',
+    'Kunt u het totaalbedrag voor mij opschrijven, alstublieft?',
+    'Moet ik dit bij u afgeven of mag het in de brievenbus?',
+    'Mag ik een verzendbewijs? Als het te volgen is, waar staat de code?',
+  ],
+  sv: [
+    'Kan du kontrollera om adressen är rätt skriven? Behöver jag fylla i någon blankett?',
+    'Skulle du kunna skriva ner totalbeloppet åt mig, tack?',
+    'Ska jag lämna det här hos dig eller kan jag lägga det i brevlådan?',
+    'Kan jag få ett inlämningskvitto? Om det går att spåra, var står kollinumret?',
+  ],
+  da: [
+    'Kan du tjekke, om adressen er skrevet rigtigt? Skal jeg udfylde en formular?',
+    'Vil du skrive det samlede beløb ned til mig?',
+    'Skal jeg aflevere den her, eller må jeg lægge den i postkassen?',
+    'Kan jeg få en kvittering? Hvis den kan spores, hvor står sporingsnummeret?',
+  ],
+  fi: [
+    'Voitko tarkistaa, onko osoite kirjoitettu oikein? Pitääkö minun täyttää lomake?',
+    'Voisitko kirjoittaa kokonaissumman minulle näkyviin, kiitos?',
+    'Jätänkö tämän tiskille vai voinko pudottaa sen kirjelaatikkoon?',
+    'Saisinko kuitin lähetyksestä? Jos tässä on seuranta, missä lähetystunnus on?',
+  ],
+  nb: [
+    'Kan du sjekke om adressen er skrevet riktig? Må jeg fylle ut et skjema?',
+    'Kan du skrive ned totalbeløpet for meg, vær så snill?',
+    'Skal jeg levere denne i skranken, eller kan jeg legge den i postkassen?',
+    'Kan jeg få en innleveringskvittering? Hvis den kan spores, hvor står sporingsnummeret?',
+  ],
+  pl: [
+    'Czy może Pan/Pani sprawdzić, czy adres jest poprawnie zapisany? Czy trzeba wypełnić formularz?',
+    'Czy może Pan/Pani zapisać dla mnie łączną kwotę?',
+    'Czy mam to oddać przy okienku, czy wrzucić do skrzynki pocztowej?',
+    'Czy mogę prosić o potwierdzenie nadania? Jeśli jest śledzenie, gdzie jest numer?',
+  ],
+  cs: [
+    'Můžete prosím zkontrolovat, zda je adresa napsaná správně? Musím vyplnit nějaký formulář?',
+    'Mohl(a) byste mi prosím napsat celkovou částku?',
+    'Mám to odevzdat u přepážky, nebo to mohu vhodit do poštovní schránky?',
+    'Mohu dostat podací lístek? Pokud má zásilka sledování, kde je podací číslo?',
+  ],
+  sk: [
+    'Môžete prosím skontrolovať, či je adresa napísaná správne? Musím vyplniť nejaký formulár?',
+    'Mohli by ste mi prosím napísať celkovú sumu?',
+    'Mám to odovzdať pri priehradke, alebo to môžem hodiť do poštovej schránky?',
+    'Môžem dostať podací lístok? Ak má zásielka sledovanie, kde je podacie číslo?',
+  ],
+  el: [
+    'Μπορείτε να ελέγξετε αν η διεύθυνση είναι σωστή; Χρειάζεται να συμπληρώσω κάποιο έντυπο;',
+    'Μπορείτε να μου γράψετε το συνολικό ποσό, παρακαλώ;',
+    'Να το παραδώσω στο ταμείο ή μπορώ να το ρίξω στο ταχυδρομικό κουτί;',
+    'Μπορώ να έχω απόδειξη αποστολής; Αν έχει ιχνηλάτηση, πού είναι ο αριθμός;',
+  ],
+  tr: [
+    'Adres doğru yazılmış mı kontrol edebilir misiniz? Herhangi bir form doldurmam gerekiyor mu?',
+    'Toplam tutarı benim için yazabilir misiniz, lütfen?',
+    'Bunu gişeye mi teslim etmeliyim, yoksa posta kutusuna atabilir miyim?',
+    'Gönderi makbuzu alabilir miyim? Takip ediliyorsa takip numarası nerede?',
+  ],
+  ar: [
+    'هل يمكنك التحقق من أن العنوان مكتوب بشكل صحيح؟ وهل أحتاج إلى تعبئة أي استمارة؟',
+    'هل يمكنك كتابة المبلغ الإجمالي لي من فضلك؟',
+    'هل يجب أن أسلم هذا عند الشباك أم يمكنني وضعه في صندوق البريد؟',
+    'هل يمكنني الحصول على إيصال إرسال؟ وإذا كان قابلًا للتتبع، فأين رقم التتبع؟',
+  ],
+  he: [
+    'אפשר לבדוק אם הכתובת כתובה נכון? האם צריך למלא טופס כלשהו?',
+    'אפשר לכתוב לי את הסכום הכולל בבקשה?',
+    'האם למסור את זה בדלפק או שאפשר לשלשל לתיבת הדואר?',
+    'אפשר לקבל קבלה על המשלוח? ואם יש מעקב, איפה מספר המעקב?',
+  ],
+  ko: [
+    '주소가 맞게 적혀 있는지 확인해 주실 수 있나요? 추가로 작성할 서류가 있나요?',
+    '총 금액을 종이에 적어 주실 수 있을까요?',
+    '창구에 직접 맡겨야 하나요, 아니면 우체통에 넣어도 되나요?',
+    '접수 영수증을 받을 수 있나요? 추적이 가능하면 등기번호가 어디에 있나요?',
+  ],
+  th: [
+    'ช่วยตรวจดูหน่อยได้ไหมว่าเขียนที่อยู่ถูกต้องหรือไม่ ต้องกรอกเอกสารอะไรเพิ่มไหม',
+    'ช่วยเขียนยอดเงินทั้งหมดให้ดูหน่อยได้ไหม ขอบคุณครับ/ค่ะ',
+    'ต้องฝากไว้ที่เคาน์เตอร์ หรือหย่อนลงตู้ไปรษณีย์ได้เลย',
+    'ขอใบเสร็จได้ไหม ถ้าเช็กสถานะได้ หมายเลขพัสดุอยู่ตรงไหน',
+  ],
+  vi: [
+    'Bạn có thể kiểm tra xem địa chỉ đã viết đúng chưa? Tôi có cần điền thêm tờ khai nào không?',
+    'Bạn vui lòng viết tổng số tiền ra giấy giúp tôi được không?',
+    'Tôi nên gửi trực tiếp tại quầy hay có thể bỏ vào thùng thư?',
+    'Tôi có thể lấy biên lai gửi không? Nếu có theo dõi, mã vận đơn ở đâu?',
+  ],
+  id: [
+    'Bisakah Anda memeriksa apakah alamat ini sudah benar? Apakah saya perlu mengisi formulir?',
+    'Bisakah Anda menuliskan total biayanya untuk saya?',
+    'Apakah harus diserahkan di loket atau bisa dimasukkan ke kotak pos?',
+    'Bisakah saya minta resi pengiriman? Jika bisa dilacak, di mana nomor resinya?',
+  ],
+  ms: [
+    'Bolehkah anda semak sama ada alamat ini betul? Perlukah saya isi sebarang borang?',
+    'Bolehkah anda tuliskan jumlah bayaran untuk saya?',
+    'Perlukah saya serahkan di kaunter atau boleh masukkan ke dalam peti pos?',
+    'Bolehkah saya dapatkan resit pengeposan? Jika boleh dijejak, di manakah nombor penjejakan?',
+  ],
+  hi: [
+    'क्या आप जाँच सकते हैं कि पता सही लिखा है? क्या मुझे कोई फॉर्म भरना होगा?',
+    'कृपया क्या आप कुल राशि लिखकर दिखा सकते हैं?',
+    'क्या मुझे इसे काउंटर पर देना होगा या डाकपेटी में डाल सकता हूँ?',
+    'क्या मुझे रसीद मिल सकती है? यदि ट्रैक हो सकता है तो ट्रैकिंग नंबर कहाँ है?',
+  ],
+  ro: [
+    'Puteți verifica dacă adresa este scrisă corect? Trebuie să completez vreun formular?',
+    'Îmi puteți scrie suma totală, vă rog?',
+    'Trebuie să îl predau la ghișeu sau îl pot pune în cutia poștală?',
+    'Pot primi o chitanță de expediere? Dacă are urmărire, unde este numărul?',
+  ],
+  hu: [
+    'Ellenőrizné, hogy jól írtam-e a címet? Kell még valamilyen nyomtatványt kitöltenem?',
+    'Le tudná írni nekem a teljes összeget, kérem?',
+    'Az ablaknál adjam fel, vagy bedobhatom a postaládába?',
+    'Kaphatok feladóvevényt? Ha nyomon követhető, hol találom a ragszámot?',
+  ],
+  hr: [
+    'Možete li provjeriti je li adresa dobro napisana? Trebam li ispuniti neki obrazac?',
+    'Možete li mi molim vas napisati ukupan iznos?',
+    'Trebam li ovo predati na šalteru ili mogu ubaciti u poštanski sandučić?',
+    'Mogu li dobiti potvrdu o slanju? Ako postoji praćenje, gdje je broj pošiljke?',
+  ],
+  sr: [
+    'Можете ли да проверите да ли је адреса добро написана? Да ли треба да попуним неки образац?',
+    'Можете ли да ми напишете укупан износ, молим вас?',
+    'Да ли ово треба да предам на шалтеру или могу да убацим у сандуче?',
+    'Могу ли добити потврду о слању? Ако постоји праћење, где је број пошиљке?',
+  ],
+  bg: [
+    'Можете ли да проверите дали адресът е написан правилно? Трябва ли да попълня формуляр?',
+    'Бихте ли ми написали общата сума, моля?',
+    'Трябва ли да го предам на гишето или мога да го пусна в пощенската кутия?',
+    'Мога ли да получа разписка? Ако може да се проследява, къде е номерът?',
+  ],
+  fil: [
+    'Puwede po bang patingnan kung tama ang pagkakasulat ng address? May kailangan pa po bang form?',
+    'Puwede po bang pakisulat ang kabuuang halaga para sa akin?',
+    'Sa counter po ba ito ibibigay o puwedeng ihulog sa postbox?',
+    'Puwede po bang makahingi ng resibo? Kung may tracking, saan po ang tracking number?',
+  ],
+}
+extraQuestions.no = extraQuestions.nb
+extraQuestions.bs = extraQuestions.hr
+extraQuestions.cnr = extraQuestions.hr

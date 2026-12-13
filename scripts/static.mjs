@@ -4,7 +4,9 @@ const root = 'apps/web/dist/'
 const loc = (process.env.SITE_URL || 'https://aceykn.github.io/PostAtlas').replace(/\/$/, '')
 const pages = (await readdir(root, { recursive: true, withFileTypes: true }))
   .filter((x) => x.isFile())
-  .map((x) => (x.parentPath + '/' + x.name).split('dist/').pop().replace(/^\/+/, ''))
+  .map((x) =>
+    (x.parentPath + '/' + x.name).replaceAll('\\', '/').split('dist/').pop().replace(/^\/+/, ''),
+  )
   .sort()
 const paths = pages.filter((x) => x.endsWith('index.html')).map((x) => x.replace('index.html', ''))
 await writeFile(

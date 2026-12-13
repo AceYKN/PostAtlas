@@ -3,9 +3,11 @@
 // or research runs before entries are included. It cannot infer source authority.
 import { readFileSync } from 'node:fs'
 import { z } from 'zod'
-import { members } from './tariffSnapshot.mjs'
+import { read, members } from './tariffSnapshot.mjs'
 import { verified as cn, actions as ca, references as cr } from '../packages/ui/ChinaGuide/sources.ts'
 import { verified as jp, actions as ja, references as jr } from '../packages/ui/JapanGuide/sources.ts'
+
+const areas = read('areas.json')
 
 const text = z.string().trim().min(1)
 const locale = text.refine((value) => {
@@ -42,7 +44,7 @@ const entry = z.strictObject({
   code: z
     .string()
     .length(2)
-    .refine((code) => members.has(code), 'Use a UN member origin'),
+    .refine((code) => Object.hasOwn(areas, code), 'Use a known ISO postal area'),
   checked: z.iso.date(),
   review: z.literal('reviewed'),
   operator: text,
@@ -66,10 +68,12 @@ const procedures = z
   .array(entry)
   .parse(JSON.parse(readFileSync(new URL('../packages/ui/guide-data.json', import.meta.url), 'utf8')))
 const countries = new Set()
+const unCountries = new Set()
 const documents = new Set()
 function record(code, sources, experience) {
   if (countries.has(code)) throw Error('Duplicate guide: ' + code)
   countries.add(code)
+  if (members.has(code)) unCountries.add(code)
   const urls = new Set(sources.map((source) => documentKey(official.parse(source.url))))
   if (urls.size < 2) throw Error('Two distinct official documents required for ' + code)
   for (const doc of urls) documents.add(doc)
@@ -94,12 +98,14 @@ for (const guide of procedures) {
 }
 const flag = process.argv.indexOf('--minimum')
 const minimum = flag === -1 ? 0 : Number(process.argv[flag + 1])
-if (!Number.isSafeInteger(minimum) || minimum < 0 || countries.size < minimum)
-  throw Error('Guide target unmet or invalid: ' + countries.size + ' / ' + minimum)
+if (!Number.isSafeInteger(minimum) || minimum < 0 || unCountries.size < minimum)
+  throw Error('Guide target unmet or invalid: ' + unCountries.size + ' / ' + minimum)
 console.log(
   'First-mail guides (not tariff coverage): ' +
+    unCountries.size +
+    ' UN countries / ' +
     countries.size +
-    ' UN countries, ' +
+    ' postal areas, ' +
     documents.size +
     ' official URLs, ' +
     procedures.filter((g) => g.anecdote).length +

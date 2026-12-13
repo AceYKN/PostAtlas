@@ -1133,3 +1133,223 @@ thead {
 main[aria-busy='true'] :is(.results, .scroll, .form, .sub, .endlinks, .filters, .missing) {
   visibility: hidden;
 }
+.hint {
+  color: var(--dim);
+  font-size: 14px;
+  margin-top: 8px;
+}
+.air-tag {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 2px 6px;
+  border: 1px solid var(--link);
+  color: var(--link);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  border-radius: 3px;
+}
+.envelope.postcard-preview {
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  padding: 4%;
+}
+.postcard-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-inline-end: 12px;
+  border-inline-end: 1px dashed var(--edge);
+  min-height: 150px;
+}
+.postcard-left .return {
+  max-width: 100%;
+}
+.postcard-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  padding-inline-start: 12px;
+  min-width: 0;
+}
+.postcard-right .stamp {
+  align-self: flex-end;
+  min-width: 64px;
+}
+.postcard-right .recipient {
+  grid-column: auto;
+  padding-inline-start: 0;
+}
+.sender-notes,
+.sender-note {
+  margin-block: 16px;
+}
+.jp-extra {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  margin-bottom: 14px;
+}
+.jp-extra h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+.sender-note {
+  border-inline-start: 3px solid var(--edge);
+  padding-inline-start: 14px;
+  max-width: 46rem;
+}
+.sender-note p {
+  line-height: 1.7;
+  margin-block: 6px;
+}
+.sender-note a {
+  border: 0;
+  padding: 6px 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
+.tools-stack {
+  display: grid;
+  gap: 28px;
+  margin-top: 28px;
+}
+.tool-section {
+  border-top: 1px solid var(--line);
+  padding-top: 22px;
+  min-width: 0;
+}
+.tool-section h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+.tool-section h3 {
+  font-size: 14px;
+  color: var(--dim);
+  margin-bottom: 6px;
+}
+.tool-result {
+  background: var(--pale);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 12px 14px;
+  margin-top: 12px;
+  overflow-wrap: anywhere;
+}
+.tool-result p {
+  margin-block: 4px;
+  line-height: 1.6;
+}
+.tool-details {
+  margin-top: 14px;
+}
+.tool-details summary {
+  color: var(--link);
+  font-weight: 500;
+  cursor: pointer;
+  padding-block: 8px;
+}
+.stock-add {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+.tool-btn {
+  border: 1px solid var(--edge);
+  border-radius: 5px;
+  padding: 10px 14px;
+  min-height: 44px;
+  color: var(--ink);
+}
+.tool-btn:hover {
+  border-color: var(--link);
+  color: var(--link);
+}
+.stock-list,
+.saved-tracks,
+.checklist,
+.warn-list {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.stock-list li,
+.saved-tracks li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid var(--line);
+  padding: 8px 0;
+  flex-wrap: wrap;
+}
+.preset-row {
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+.check-options {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+.check-options label,
+.checklist label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.check-options input,
+.checklist input {
+  margin-top: 4px;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+.ok-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--link);
+}
+.warn-list {
+  padding-inline-start: 18px;
+  list-style: disc;
+}
+.warn-list li {
+  line-height: 1.6;
+}
+.wide-field {
+  flex: 2;
+  min-width: min(100%, 220px);
+}
+.map-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 14px;
+}
+@media (max-width: 790px) {
+  .envelope.postcard-preview {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .postcard-left {
+    border-inline-end: 0;
+    border-bottom: 1px dashed var(--edge);
+    padding-inline-end: 0;
+    padding-bottom: 10px;
+    min-height: 60px;
+  }
+  .postcard-right {
+    padding-inline-start: 0;
+  }
+}

@@ -91,7 +91,7 @@ test('reduced motion, cross-zone calculation and collapsed sources', async ({ pa
       .evaluate((el) => getComputedStyle(el).animationName),
   ).toBe('none')
   await page.locator('nav button').nth(1).click()
-  await expect(page.locator('main a:visible')).toHaveCount(0)
+  await expect(page.locator('.country-guide > details a:visible')).toHaveCount(0)
 })
 test('route, price, navigation and theme effects follow the current selection', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'no-preference' })

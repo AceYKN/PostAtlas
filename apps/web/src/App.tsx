@@ -7,6 +7,9 @@ import DetailedGuide from '../../../packages/ui/DetailedGuide'
 import CounterCard from '../../../packages/ui/CounterCard'
 import ChinaGuide from '../../../packages/ui/ChinaGuide'
 import JapanGuide from '../../../packages/ui/JapanGuide'
+import SenderNotes from '../../../packages/ui/SenderNotes'
+import ToolsPanel from '../../../packages/ui/ToolsPanel'
+import TrackingPanel from '../../../packages/ui/TrackingPanel'
 import availability from '../../../packages/postal-data/availability.json'
 import cnGuide from '../../../packages/postal-data/CN-guide.json'
 import postal from '../../../packages/postal-data/directory.json'
@@ -35,7 +38,6 @@ import {
   quote,
   referenceTariffs,
   origin,
-  operators,
   priceLabel,
   units,
   type Kind,
@@ -793,6 +795,13 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                   onRates={() => go('rates')}
                 />
               )}
+              <SenderNotes
+                lang={lang}
+                from={from}
+                to={to}
+                kind={kind}
+                suspended={result.error === 'suspended'}
+              />
               <CounterCard
                 from={from}
                 to={to}
@@ -834,59 +843,56 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
             <Envelope key={to} from={from} to={to} lang={lang} kind={kind} />
           </>
         )}
-        {tab === 'track' && (
-          <div className="guide">
-            {Object.values(operators).map(
-              (o) =>
-                'tracking' in o && (
-                  <Link
-                    key={o.code}
-                    url={o.tracking}
-                    title={region(o.code, lang) + ' · ' + o.operator}
-                  />
-                ),
-            )}
-          </div>
-        )}
+        {tab === 'track' && <TrackingPanel lang={lang} from={from} to={to} />}
         {tab === 'tools' && (
-          <section>
-            <div className="line">
-              <h2>{t('estimate')}</h2>
-              {directory}
-            </div>
-            <div className="calc">
-              {(
-                [
-                  [t('paper'), sheets, paper],
-                  [t('gsm') + ' (g/m²)', gsm, paperWeight],
-                  [t('envelope') + ' (g)', env, envelope],
-                ] as const
-              ).map(([name, value, set]) => (
-                <label key={name} className="field">
-                  <span className="caption">{name}</span>
-                  <input type="number" min="0" value={value} onChange={(e) => set(e.target.value)} />
-                </label>
-              ))}
-            </div>
-            <div className="line">
-              <strong>
-                {t('total')} · {estimated} g
-              </strong>
-              <button
-                disabled={estimated <= 0 || !isFinite(estimated)}
-                className="apply"
-                onClick={() => {
-                  weigh(String(estimated))
-                  change('g')
-                  if (kind !== 'printed') setKind('letter')
-                  go('rates')
-                }}
-              >
-                {t('apply')}
-                <ChevronRight size={16} />
-              </button>
-            </div>
-          </section>
+          <>
+            <section>
+              <div className="line">
+                <h2>{t('estimate')}</h2>
+                {directory}
+              </div>
+              <div className="calc">
+                {(
+                  [
+                    [t('paper'), sheets, paper],
+                    [t('gsm') + ' (g/m²)', gsm, paperWeight],
+                    [t('envelope') + ' (g)', env, envelope],
+                  ] as const
+                ).map(([name, value, set]) => (
+                  <label key={name} className="field">
+                    <span className="caption">{name}</span>
+                    <input type="number" min="0" value={value} onChange={(e) => set(e.target.value)} />
+                  </label>
+                ))}
+              </div>
+              <div className="line">
+                <strong>
+                  {t('total')} · {estimated} g
+                </strong>
+                <button
+                  disabled={estimated <= 0 || !isFinite(estimated)}
+                  className="apply"
+                  onClick={() => {
+                    weigh(String(estimated))
+                    change('g')
+                    if (kind !== 'printed') setKind('letter')
+                    go('rates')
+                  }}
+                >
+                  {t('apply')}
+                  <ChevronRight size={16} />
+                </button>
+              </div>
+            </section>
+            <ToolsPanel
+              lang={lang}
+              from={from}
+              to={to}
+              kind={kind}
+              currency={op?.currency || 'USD'}
+              quotedMinor={rows.find((r) => r.service === detail)?.price ?? rows[0]?.price}
+            />
+          </>
         )}
       </main>
     </>

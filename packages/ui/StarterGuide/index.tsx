@@ -9,7 +9,7 @@ import { ui, phrases } from '../CounterCard/messages'
 import card from '../CounterCard/style.module.css'
 import data from '../guide-data.json'
 import { words } from './copy'
-import { questions } from './questions'
+import { questions, extraQuestions } from './questions'
 import style from './style.module.css'
 
 type Prose = {
@@ -326,7 +326,9 @@ function LocalCard({
   to: string
 }) {
   const [index, setIndex] = useState(0)
-  const general = questions[entry.lang.split('-')[0]]
+  const baseLang = entry.lang.split('-')[0]
+  const general = questions[baseLang]
+  const more = extraQuestions[baseLang]
   const opts = [
     ...(general
       ? (['quote', 'pay'] as const).map((topic, i) => ({
@@ -351,6 +353,16 @@ function LocalCard({
       translationLang: body === 'en' && p.enMeaning ? 'en' : 'zh-CN',
       example: true,
     })),
+    ...(more
+      ? (['address', 'total', 'post', 'receipt'] as const).map((topic, i) => ({
+          original: more[i],
+          title: phrases[topic].label[lang],
+          local: entry.lang,
+          translation: phrases[topic].text[lang],
+          translationLang: lang,
+          example: false,
+        }))
+      : []),
   ]
   const count = opts.length
   const { original, local, translation, translationLang, example } = opts[index]
