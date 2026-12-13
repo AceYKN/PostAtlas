@@ -16,9 +16,14 @@ function collect(input) {
 }
 for (const file of ['directory', 'availability', 'JP', 'DE', 'GB', 'tariffs', 'CN-reference'])
   collect(read(dir + file + '.json'))
+const revisions = read(dir + 'revisions.json')
+collect(revisions)
 const audit = read(dir + 'audit.json')
 const soon = new Date(Date.now() + 7 * 86400000).toISOString().slice(0, 10)
 const due = Object.keys(audit.origins).filter((code) => audit.origins[code].recheck <= soon)
+for (const [code, versions] of Object.entries(revisions))
+  for (const { review } of versions)
+    if (review.recheck <= soon) due.push(code + '@' + review.period.effectiveFrom)
 if (read(dir + 'CN-reference.json').recheck <= soon) due.push('CN-reference')
 const report = {}
 const pending = Array.from(links)

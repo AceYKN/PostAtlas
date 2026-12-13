@@ -92,7 +92,9 @@ describe('La Poste 2026: stamped Lettre internationale, not domestic Lettre vert
         ])
       }
       expect(card(to, '2025-12-31')).toEqual([])
-      expect(card(to, '2027-01-01')).toEqual([])
+      expect(card(to, '2027-01-01')).toMatchObject([
+        { service: 'plain', price: 245, source: 'https://www.laposte.fr/tarifs-postaux-etranger' },
+      ])
     }
   })
   it('prices each inclusive retail weight and its next fraction without repricing tracked mail', () => {

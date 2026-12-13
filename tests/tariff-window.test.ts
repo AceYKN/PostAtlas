@@ -1,5 +1,6 @@
 import { expect, it } from 'vitest'
-import { quote, referenceTariffs, type Kind } from '../packages/calculator'
+import audit from '../packages/postal-data/audit.json'
+import { operators, quote, referenceTariffs, type Kind } from '../packages/calculator'
 import {
   tariffWindow,
   type TariffBookDates,
@@ -201,7 +202,13 @@ it('only carries published prices within their documented period', () => {
   })
   expect(fr('2026-12-31').timing).toMatchObject({ kind: 'scheduled', basis: 'published' })
   expect(fr('2026-12-31').rows.map((r) => r.price)).toEqual([225, 505])
-  expect(fr('2027-01-01').rows).toEqual([])
+  expect(tariffWindow(operators.FR, audit.origins.FR, snapshotClock, '2027-01-01')).toMatchObject({
+    reason: 'official-end',
+  })
+  const next = fr('2027-01-01')
+  if (next.rows.length)
+    expect(next.timing).toMatchObject({ kind: 'scheduled', effectiveFrom: '2027-01-01' })
+  else expect(next.error).toBe('unpriced')
   const bd = quote('BD', 'CN', 'letter', 100, '2026-09-01', snapshotClock)
   expect(bd.timing).toMatchObject({
     kind: 'historical',

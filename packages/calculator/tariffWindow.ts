@@ -154,3 +154,69 @@ export function tariffWindow(
     period: period && { ...period },
   } as const
 }
+
+type Edition = {
+  book: TariffBookDates & { currency: string }
+  review: TariffReviewDates
+}
+
+// Append whole *standard* books, ordered by the official local start, never by
+// review date or upload order. An internal recheck/expiry is not an official end.
+// A new start supersedes an open-ended snapshot even if its recheck is later.
+export function revisionIssue(base: Edition, editions: readonly Edition[]) {
+  if (!Array.isArray(editions)) return 'invalid-revisions'
+  let previous = base
+  for (const edition of editions) {
+    const book = edition?.book
+    const start = edition?.review?.period?.effectiveFrom
+    if (
+      !book ||
+      !day(start) ||
+      !base.book.zone ||
+      book.code !== base.book.code ||
+      book.zone !== base.book.zone ||
+      book.currency !== base.book.currency ||
+      Object.hasOwn(dedicatedZones, book.code)
+    )
+      return 'invalid-revision'
+    const prior = previous.review?.period
+    if (
+      (prior?.effectiveFrom && start <= prior.effectiveFrom) ||
+      (prior?.effectiveThrough && start <= prior.effectiveThrough) ||
+      (previous.book.validFrom && start <= previous.book.validFrom)
+    )
+      return 'conflicting-revisions'
+    previous = edition
+  }
+}
+
+// Choose the owner of a *day* before checking its eligibility, route or product.
+// A gap, omitted service, stale review or invalid successor never revives older rates.
+// This is also imported directly by the Node release gate and projection tool.
+export function selectRevision<T extends Edition>(
+  base: T,
+  editions: readonly T[] | null,
+  now: Date,
+  requestedDay?: string,
+) {
+  const unavailableSelection = (reason: string) => ({ edition: base, timing: unavailable(reason) })
+  if (!Array.isArray(editions)) return unavailableSelection('invalid-revisions')
+  let edition = base
+  if (editions.length) {
+    const issue = revisionIssue(base, editions)
+    if (issue) return unavailableSelection(issue)
+    if (!Number.isFinite(now.getTime())) return unavailableSelection('invalid-review')
+    let postingDay
+    try {
+      postingDay = requestedDay === undefined ? localDay(now, base.book.zone!) : requestedDay
+    } catch {
+      return unavailableSelection('invalid-zone')
+    }
+    if (!day(postingDay)) return unavailableSelection('invalid-posting-date')
+    for (const next of editions) {
+      if (next.review.period!.effectiveFrom! > postingDay) break
+      edition = next
+    }
+  }
+  return { edition, timing: tariffWindow(edition.book, edition.review, now, requestedDay) }
+}

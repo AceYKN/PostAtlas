@@ -1,4 +1,5 @@
 import { expect, it } from 'vitest'
+import { quote as liveQuote } from '../packages/calculator'
 import { fixtureQuote as quote } from './fixtureClock'
 
 const day = '2026-12-13'
@@ -161,4 +162,22 @@ it('checks each inclusive printed cutoff immediately below, at and above it', ()
       }
     }
   }
+})
+
+it('KZ distinguishes the Qazpost year end from its narrower coverage and review dates', () => {
+  const at = (iso: string) => liveQuote('KZ', 'CN', 'letter', 100, undefined, new Date(iso))
+  expect(quote('KZ', 'CN', 'letter', 100, '2026-12-11').timing).toMatchObject({
+    reason: 'before-supported-range',
+  })
+  expect(quote('KZ', 'CN', 'letter', 100, '2026-12-31').timing).toMatchObject({
+    kind: 'scheduled',
+    basis: 'published',
+    effectiveFrom: '2026-01-01',
+    effectiveThrough: '2026-12-31',
+  })
+  expect(at('2026-12-31T18:59:59.999Z').rows.map((r) => r.price)).toEqual([180000, 220000, 320000])
+  expect(at('2026-12-31T19:00:00Z')).toMatchObject({
+    rows: [],
+    timing: { kind: 'unavailable', reason: 'official-end' },
+  })
 })

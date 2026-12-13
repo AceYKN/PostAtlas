@@ -304,7 +304,14 @@
     "KZ": {
       "date": "2026-12-13",
       "recheck": "2026-12-31",
-      "digest": "2fb3f2a1836e0c493a6fc10c975bd83487b1cd1e2284c29d2a2ba7b2fe6d1615"
+      "digest": "cfbdfa40cd69fb391d8d7761f1a79b1f10d93f6e607c322a90df843796597fef",
+      "period": {
+        "observedAt": "2026-12-13T03:58:35.159Z",
+        "source": "https://qazpost.kz/ru/about/news/2455",
+        "locator": "Qazpost news 2455 (25 Dec 2025), paragraphs 1–2 and linked letter-post schedule, pp.1–2 §§1.2,1.6. Domestic and international; project coverage starts 12 Dec 2026.",
+        "effectiveFrom": "2026-01-01",
+        "effectiveThrough": "2026-12-31"
+      }
     },
     "GY": {
       "date": "2026-12-13",
@@ -523,15 +530,15 @@
     },
     "ZA": {
       "date": "2026-12-13",
-      "recheck": "2026-12-31",
+      "recheck": "2027-01-12",
       "period": {
-        "observedAt": "2026-12-12T21:50:52.021Z",
+        "observedAt": "2026-12-13T04:01:38.631Z",
         "source": "https://www.postoffice.co.za/Questions/Postalrates.pdf#page=2",
         "locator": "SAPO Postal Rates Brochure 2026/27, PDF p.2 (1 APR.26 - 31 MAR.27); confirmed commencement: Government Gazette 54181, Notice 7161, PDF p.1.",
         "effectiveFrom": "2026-04-01",
         "effectiveThrough": "2027-03-31"
       },
-      "digest": "153b2c26c595910e832ada1806142cd10f7201a9a94483d2668fb01dc3580101"
+      "digest": "c5ab4ed4c45c7ac129a6bd0c13d270cdebbbc309c8cf8e17a63aa93bb76ada94"
     }
   }
 }

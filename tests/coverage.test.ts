@@ -2,7 +2,11 @@ import { expect, it, describe } from 'vitest'
 import { createHash } from 'node:crypto'
 import audit from '../packages/postal-data/audit.json'
 import cn from '../packages/postal-data/CN-reference.json'
-import { fixtureQuote as quote } from './fixtureClock'
+import { fixtureQuote as quote, snapshotClock } from './fixtureClock'
+import { tariffFor, quote as liveQuote } from '../packages/calculator'
+import { standardRevisions } from '../packages/schema'
+import { revisionIssue, type TariffReviewDates } from '../packages/calculator/tariffWindow'
+import successors from '../packages/postal-data/revisions.json'
 import { operators, origin, bands, referenceTariffs } from '../packages/calculator'
 import samples from '../packages/postal-data/samples.json'
 import areas from '../packages/postal-data/areas.json'
@@ -17,6 +21,7 @@ const ISO = Object.keys(getAlpha2Codes())
 const snapshot = '2026-12-13'
 const forRelease = process.env.VERIFY_RELEASE === 'yes'
 const date = forRelease ? undefined : snapshot
+const clock = forRelease ? new Date(process.env.VERIFY_AT ?? Date.now()) : snapshotClock
 it('covers each ISO area with a sourced operator or a specific special-territory disposition', () => {
   expect(ISO.length).toBeGreaterThanOrEqual(249)
   for (const dataset of [areas, directory.entries, address])
@@ -39,22 +44,59 @@ it('has at least thirty distinct pricing origins with separate cases', () => {
   expect(Object.keys(samples).sort()).toEqual(Object.keys(operators).sort())
 })
 describe('Independent domestic and cross-border tariff examples', () => {
-  for (const [from, fixture] of Object.entries(samples)) {
+  for (const [from, legacy] of Object.entries(samples)) {
     for (const side of ['domestic', 'international'] as const)
       it(from + ' ' + side, () => {
         if (!origin(from)) throw new Error('Operator not loaded')
+        const fixture = tariffFor(from, date, clock).edition.fixture ?? legacy
         const { to, service, minor, grams, reference } = fixture[side]
         expect(from === to).toBe(side === 'domestic')
         expect(reference).toMatch(/^https:\/\//)
         expect(fixture.currency).toBe(operators[from].currency)
-        const row = quote(from, to, 'letter', grams, date).rows.find((r) => r.service === service)
+        const row = liveQuote(from, to, 'letter', grams, date, clock).rows.find(
+          (r) => r.service === service,
+        )
         expect(row?.price).toBe(minor)
         expect(row?.source).toMatch(/^https:\/\//)
         expect(row?.limit).toBeGreaterThanOrEqual(grams)
-        expect(bands(from, to)).toContain(row?.limit)
+        expect(bands(from, to, date, clock)).toContain(row?.limit)
       })
   }
 })
+// Keep both independent letter controls and replay their real public query
+// path even when a document is archived or has not reached its cutover yet.
+const replays: { from: string; day: string; at: Date }[] = []
+for (const [from, raw] of Object.entries(successors)) {
+  if (!origin(from) || !('rules' in operators[from])) throw new Error('Unknown standard origin ' + from)
+  const chain = standardRevisions.parse(raw)
+  const base = { book: operators[from], review: audit.origins[from], fixture: samples[from] }
+  const issue = revisionIssue(base, chain)
+  if (issue) throw new Error(from + ': ' + issue)
+  for (const edition of [base, ...chain]) {
+    const { book, review, fixture } = edition
+    const { period }: TariffReviewDates = review
+    const first = period?.effectiveFrom
+    const supported = 'validFrom' in book ? book.validFrom : undefined
+    const day = first ? (supported && supported > first ? supported : first) : review.date
+    const at = new Date(
+      Math.max(Date.parse(day + 'T10:00:00Z'), period ? Date.parse(period.observedAt) : 0),
+    )
+    replays.push({ from, day, at })
+    it(from + ' ' + day + ' has independently replayable domestic and international prices', () => {
+      expect(tariffFor(from, day, at).edition.review).toEqual(review)
+      for (const route of ['domestic', 'international'] as const) {
+        const { to, service, grams, minor } = fixture[route]
+        expect(from === to).toBe(route === 'domestic')
+        expect(fixture.currency).toBe(book.currency)
+        const row = liveQuote(from, to, 'letter', grams, day, at).rows.find((r) => r.service === service)
+        expect(row?.price).toBe(minor)
+        expect(row?.source).toMatch(/^https:\/\//)
+        expect(row?.limit).toBeGreaterThanOrEqual(grams)
+        expect(bands(from, to, day, at)).toContain(row?.limit)
+      }
+    })
+  }
+}
 it('verifies repeat weights, destinations, additional fees and exceptions', () => {
   const q = (a: string, b: string, g: number) =>
     quote(a, b, 'letter', g, snapshot).rows.map((r) => r.price)
@@ -78,7 +120,13 @@ it('verifies repeat weights, destinations, additional fees and exceptions', () =
   expect(local[1].method).toBe('desk')
   expect(q('ES', 'JP', 20)).toEqual([265])
   expect(q('JE', 'GB', 20)).toEqual([140])
-  expect(quote('FR', 'US', 'letter', 20, '2027-01-01').rows).toEqual([])
+  const fr = quote('FR', 'US', 'letter', 20, '2027-01-01')
+  const published = tariffFor('FR', '2027-01-01', snapshotClock)
+  if (published.timing.kind === 'scheduled' && published.edition.fixture?.international.to === 'US')
+    expect(
+      fr.rows.find((r) => r.service === published.edition.fixture?.international.service)?.price,
+    ).toBe(published.edition.fixture.international.minor)
+  else expect(fr.rows).toEqual([])
   expect(quote('HK', 'HK', 'letter', 20, '2026-04-12').rows).toEqual([])
   expect(quote('GB', 'US', 'letter', 101, snapshot).rows).toEqual([])
 })
@@ -149,7 +197,11 @@ it('replays every priced corridor at each weight limit and just beyond it', () =
   let corridors = 0,
     cards = 0,
     boundaries = 0
-  for (const from of Object.keys(operators)) {
+  const current = Object.keys(operators).map((from) => ({ from, day: date, at: clock }))
+  for (const { from, day: date, at: instant } of [...current, ...replays]) {
+    const main = instant === clock
+    const quote = (a: string, b: string, kind: 'card' | 'letter', weight: number, day?: string) =>
+      liveQuote(a, b, kind, weight, day, instant)
     for (const to of ISO) {
       const label = from + ' → ' + to
       function validate(rows: ReturnType<typeof quote>['rows']) {
@@ -169,8 +221,8 @@ it('replays every priced corridor at each weight limit and just beyond it', () =
       }
       const postcards = quote(from, to, 'card', 0, date).rows
       validate(postcards)
-      if (postcards.length) cards++
-      const limits = bands(from, to)
+      if (main && postcards.length) cards++
+      const limits = bands(from, to, date, instant)
       if (!limits.length) continue
       let previous = 0,
         active = false
@@ -216,11 +268,11 @@ it('replays every priced corridor at each weight limit and just beyond it', () =
           throw new Error(label + ' has an unlisted price boundary between ' + previous + ' and ' + g)
         if (at.length) {
           active = true
-          boundaries++
+          if (main) boundaries++
         }
         previous = g
       }
-      if (active) corridors++
+      if (main && active) corridors++
       if (quote(from, to, 'letter', previous + 0.000001, date).rows.length)
         throw new Error(label + ' quotes beyond its final band')
     }

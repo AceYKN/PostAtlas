@@ -158,3 +158,37 @@ export const chinaReference = z.strictObject({
   }),
   surface: z.strictObject({ standard: letterStep, reduced: zoneStep, card: money }),
 })
+
+// The legacy ledger can have observation-only books. Successors must cite an
+// announced local start and carry separate domestic and international controls.
+const revisionSample = z.strictObject({
+  to: region,
+  service: z.string().min(1),
+  grams: z.number().positive(),
+  minor: money,
+  reference: website,
+})
+export const standardRevisions = z
+  .array(
+    z.strictObject({
+      book: rateBook,
+      fixture: z.strictObject({
+        currency: z.string().length(3),
+        domestic: revisionSample,
+        international: revisionSample,
+      }),
+      review: z.strictObject({
+        digest: z.string().regex(/^[0-9a-f]{64}$/),
+        date: z.iso.date(),
+        recheck: z.iso.date(),
+        period: z.strictObject({
+          observedAt: z.iso.datetime(),
+          source: website,
+          locator: z.string().trim().min(1),
+          effectiveFrom: z.iso.date(),
+          effectiveThrough: z.iso.date().optional(),
+        }),
+      }),
+    }),
+  )
+  .min(1)

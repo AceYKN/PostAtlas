@@ -1,5 +1,8 @@
 import audit from '../postal-data/audit.json'
-import { tariffWindow } from './tariffWindow'
+import { selectRevision, type TariffReviewDates, type tariffWindow } from './tariffWindow'
+import revisions from '../postal-data/revisions.json'
+import { standardRevisions } from '../schema'
+import type { z } from 'zod'
 import { chinaTariff } from './chinaReference'
 import { books, limits, standardQuote } from './standard'
 import availability from '../postal-data/availability.json'
@@ -64,7 +67,34 @@ export const units = { g: 1, kg: 1000, oz: 28.349523125, lb: 453.59237 }
 export function origin(value: string): value is Origin {
   return Object.hasOwn(operators, value)
 }
-export function bands(from: string, to: string): number[] {
+type Edition = {
+  book: (typeof operators)[Origin]
+  review: TariffReviewDates
+  fixture?: z.infer<typeof standardRevisions>[number]['fixture']
+}
+// Isolate a malformed chain to its own origin. Never silently skip a bad entry.
+const chains = new Map(
+  Object.entries(revisions).map(([code, raw]) => {
+    const parsed = standardRevisions.safeParse(raw)
+    return [code, parsed.success ? parsed.data : null] as const
+  }),
+)
+export function tariffFor(from: Origin, date?: string, now = new Date()) {
+  return selectRevision<Edition>(
+    { book: operators[from], review: audit.origins[from] },
+    chains.has(from) ? chains.get(from)! : [],
+    now,
+    date,
+  )
+}
+export function bands(from: string, to: string, date?: string, now = new Date()): number[] {
+  if (origin(from) && chains.has(from)) {
+    const {
+      edition: { book },
+      timing,
+    } = tariffFor(from, date, now)
+    return timing.kind !== 'unavailable' && 'rules' in book ? limits(book, to) : []
+  }
   if (origin(from)) {
     const book = operators[from]
     if ('rules' in book) return limits(book, to)
@@ -112,11 +142,13 @@ export function quote(
   const reject = (error: Result['error']): Result => ({ rows: [], error })
   if (typeof from !== 'string' || !origin(from) || !regularDestination(to)) return reject('unpriced')
   if (kind !== 'letter' && kind !== 'card') return reject('unpriced')
-  const book = operators[from]
   const local = from === to,
     card = kind === 'card'
   if (!card && (!Number.isFinite(grams) || grams <= 0)) return reject('invalid')
-  const timing = tariffWindow(book, audit.origins[from], now, date)
+  const {
+    edition: { book },
+    timing,
+  } = tariffFor(from, date, now)
   // Dated operator bulletins can establish a nationwide stop
   // even before the tariff was observed, never a price for that earlier day.
   if (from === 'GB' || from === 'CZ') {
@@ -148,7 +180,7 @@ export function quote(
   if (book.review !== 'reviewed' || (from === 'DE' && timing.postingDay < '2026-01-01'))
     return reject('unpriced')
   if (!local && from === 'GB' && ['GG', 'IM', 'JE'].includes(to)) return reject('unpriced')
-  const weights = bands(from, to)
+  const weights = bands(from, to, date, now)
   const i = card ? 0 : weights.findIndex((limit) => grams <= limit)
   if (i < 0) return reject('outside')
   const limit = card ? null : weights[i]

@@ -123,10 +123,10 @@ it('ZA does not assign parcel zones, conflicting entries, withdrawn services or 
   for (const to of ['KE', 'MU', 'BI', 'CD', 'CG', 'NA'])
     expect(letter(to, 20).rows.map((r) => r.price)).toEqual([1295])
   const now = (s: string) => liveQuote('ZA', 'CN', 'letter', 20, undefined, new Date(s))
-  expect(now('2026-12-12T21:50:52.020Z').rows).toEqual([])
-  expect(now('2026-12-12T21:50:52.021Z').timing).toMatchObject({
+  expect(now('2026-12-13T04:01:38.630Z').rows).toEqual([])
+  expect(now('2026-12-13T04:01:38.631Z').timing).toMatchObject({
     kind: 'current',
-    postingDay: '2026-12-12',
+    postingDay: '2026-12-13',
   })
   expect(quote('ZA', 'CN', 'letter', 20, '2026-03-31').rows).toEqual([])
   expect(quote('ZA', 'CN', 'letter', 20, '2026-04-01').timing).toMatchObject({
@@ -136,6 +136,17 @@ it('ZA does not assign parcel zones, conflicting entries, withdrawn services or 
   })
   expect(quote('ZA', 'CN', 'letter', 20, '2026-12-31').timing).toMatchObject({ kind: 'scheduled' })
   expect(now('2026-12-31T21:59:59.999Z').rows).toHaveLength(1)
-  expect(now('2026-12-31T22:00:00Z').timing).toMatchObject({ reason: 'recheck-required' })
+  expect(now('2026-12-31T22:00:00Z').rows.map((r) => r.price)).toEqual([1680])
+  expect(quote('ZA', 'BW', 'letter', 50, '2027-01-12').rows.map((r) => r.price)).toEqual([1090, 1295])
+  expect(quote('ZA', 'IL', 'letter', 50, '2027-01-12').rows).toEqual([])
+  expect(now('2027-01-12T21:59:59.999Z').timing).toMatchObject({
+    kind: 'current',
+    postingDay: '2027-01-12',
+    effectiveThrough: '2027-03-31',
+  })
+  expect(now('2027-01-12T22:00:00Z')).toMatchObject({
+    rows: [],
+    timing: { reason: 'recheck-required' },
+  })
   expect(now('2027-03-31T22:00:00Z').timing).toMatchObject({ reason: 'official-end' })
 })

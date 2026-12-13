@@ -25,6 +25,7 @@ import { languages, translate, type Locale, type Label } from '../../../packages
 import { AreaPicker, region } from '../../../packages/ui/AreaPicker'
 import {
   bands,
+  tariffFor,
   quote,
   referenceTariffs,
   origin,
@@ -113,14 +114,15 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
     tiered = !card && !weight
   const estimated =
     Math.ceil((Math.max(0, +sheets) * Math.max(0, +gsm) * 0.21 * 0.297 + Math.max(0, +env)) * 10) / 10
-  const op = origin(from) ? operators[from] : undefined
-  const result = quote(from, to, kind, tiered ? 1 : grams)
+  const now = new Date()
+  const op = origin(from) ? tariffFor(from, undefined, now).edition.book : undefined
+  const result = quote(from, to, kind, tiered ? 1 : grams, undefined, now)
   const reviewDue =
     result.timing?.kind === 'unavailable' &&
     ['recheck-required', 'official-end', 'after-supported-range'].includes(result.timing.reason)
   const reference =
     filter === 'all' && (!result.error || result.error === 'unpriced')
-      ? referenceTariffs(from, to, kind, tiered ? null : grams)
+      ? referenceTariffs(from, to, kind, tiered ? null : grams, undefined, now)
       : undefined
   const rows = result.rows.filter((r) => matches(r, filter))
   const doDomestic = from === 'DO' && to === 'DO'
@@ -454,9 +456,12 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                     </tr>
                   </thead>
                   <tbody>
-                    {bands(from, to).map((g) => {
+                    {bands(from, to, undefined, now).map((g) => {
                       const prices = new Map(
-                        quote(from, to, kind, g).rows.map((row) => [row.service, row.price]),
+                        quote(from, to, kind, g, undefined, now).rows.map((row) => [
+                          row.service,
+                          row.price,
+                        ]),
                       )
                       if (!rows.some((row) => prices.has(row.service))) return null
                       const cap = displayBand(from, g, lang)

@@ -163,12 +163,25 @@
           "url": "https://website-backend.prod.qazpost.kz/uploads/2026_tarify_na_pismennuyu_korrespondencziyu_3bddfdfefa.pdf",
           "retrieval": "operator-download",
           "sha256": "c038af25095d62fbc85fb1dafb81f19a34126dd623e3f2c96922aaef144ea1b9",
-          "bytes": 318851
+          "bytes": 318851,
+          "observedAt": "2026-12-13T03:57:52.639Z"
+        },
+        "periodNotice": {
+          "url": "https://qazpost.kz/ru/about/news/2455",
+          "sha256": "06f7636b29b82d1658e9b4e2b300e1a291b8cb5f0c92b8911671036717168014",
+          "bytes": 201060,
+          "observedAt": "2026-12-13T03:58:34.834Z"
+        },
+        "datedCopy": {
+          "url": "https://website-backend.prod.qazpost.kz/uploads/Tarify_na_uslugi_po_peresylke_pismennoj_korrespondenczii_v_predelah_i_za_predely_RK_s_01_01_2026_goda_4d63202468.pdf",
+          "sha256": "01ecd2383c37b2c7581d35c1c2ad2e33abc11046624db62448214d113eb40325",
+          "bytes": 263408,
+          "observedAt": "2026-12-13T03:58:35.159Z"
         }
       },
       "scope": "2026 retail schedule, §1.2 standard domestic tariff with state postage marks, ground transport; §1.6 international ordinary ground/combined, ordinary air and registered ground/combined. Postcards ≤10 g only.",
       "tax": "VAT included (с учетом НДС).",
-      "exceptions": "Valid from observation only. No domestic rural universal rate, concessions, e-envelopes, hybrid, insured or corporate discounts. Combined may include aircraft and is neither pure surface nor a SAL claim. The pure-air postcard cells are empty.",
+      "exceptions": "Project coverage from 12 Dec 2026 only. No domestic rural universal rate, concessions, e-envelopes, hybrid, insured or corporate discounts. Combined may include aircraft and is neither pure surface nor a SAL claim. The pure-air postcard cells are empty.",
       "transport": {
         "air": "§1.6 standard tariffs, international letters up to 500g only.",
         "SAL": null,
@@ -257,7 +270,15 @@
         "air",
         "plain",
         "registered"
-      ]
+      ],
+      "period": {
+        "observedAt": "2026-12-13T03:58:35.159Z",
+        "source": "https://qazpost.kz/ru/about/news/2455",
+        "locator": "Qazpost news 2455 (25 Dec 2025), paragraphs 1–2 and linked letter-post schedule, pp.1–2 §§1.2,1.6. Domestic and international; project coverage starts 12 Dec 2026.",
+        "effectiveFrom": "2026-01-01",
+        "effectiveThrough": "2026-12-31"
+      },
+      "periodReview": "Operator notice 2455 names domestic and international letter post, including letters and cards, and links the exact KZ attachment. The dated operator copy agrees on all 18 modeled letter cells and four card cells. The 31 Dec 2026 operator end coincides with the project review day. The narrower supported range is unchanged. No successor or live destination acceptance inferred."
     }
   }
 }

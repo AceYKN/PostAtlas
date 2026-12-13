@@ -3,13 +3,13 @@
   "operator": "South African Post Office",
   "currency": "ZAR",
   "period": {
-    "observedAt": "2026-12-12T21:50:52.021Z",
+    "observedAt": "2026-12-13T04:01:38.631Z",
     "source": "https://www.postoffice.co.za/Questions/Postalrates.pdf#page=2",
     "locator": "SAPO Postal Rates Brochure 2026/27, PDF p.2 (1 APR.26 - 31 MAR.27); confirmed commencement: Government Gazette 54181, Notice 7161, PDF p.1.",
     "effectiveFrom": "2026-04-01",
     "effectiveThrough": "2027-03-31"
   },
-  "recheck": "2026-12-31",
+  "recheck": "2027-01-12",
   "sources": {
     "zaLaw": {
       "url": "https://www.gov.za/sites/default/files/gcis_document/202602/54181gen7161.pdf",
@@ -971,5 +971,57 @@
   "acceptance": "not verified",
   "foreignAirDirections": 172,
   "foreignSurfaceDirections": 4,
-  "domesticDirections": 1
+  "domesticDirections": 1,
+  "renewal": {
+    "previous": {
+      "observedAt": "2026-12-12T21:50:52.021Z",
+      "recheck": "2026-12-31",
+      "digest": "153b2c26c595910e832ada1806142cd10f7201a9a94483d2668fb01dc3580101"
+    },
+    "sources": {
+      "zaHome": {
+        "observedAt": "2026-12-13T03:57:52.784Z",
+        "sha256": "2c100fd87e54421c7ee14a1f022fa9cc7dba7663b5986c2950e3363a8a281da5"
+      },
+      "zaGov": {
+        "observedAt": "2026-12-13T03:57:53.520Z",
+        "sha256": "fa03ccebc236180805e25446a2d9979693007f48d0d26a84c8948fe86ab7442b"
+      },
+      "zaLaw": {
+        "observedAt": "2026-12-13T03:57:54.928Z",
+        "sha256": "95ef314e9a09f468b813f2428cfbbef2df950dfe73c3d47c937d99a59fbc2ec9"
+      },
+      "zaRate": {
+        "observedAt": "2026-12-13T03:57:54.276Z",
+        "sha256": "a8bb94ce0dab6abe50d4c89c3de53697a609c69ded43e279e7322682d74c2459"
+      },
+      "zaNotice": {
+        "observedAt": "2026-12-13T03:58:03.245Z",
+        "sha256": "f50fc77da01f42a02335a81b1030af27ec88965ac98084ff6ad67de017780385"
+      },
+      "zaOther": {
+        "url": "https://www.postoffice.co.za/Tools/Postalrates.pdf",
+        "observedAt": "2026-12-13T04:01:14.657Z",
+        "sha256": "a8bb94ce0dab6abe50d4c89c3de53697a609c69ded43e279e7322682d74c2459"
+      },
+      "zaPress": {
+        "url": "https://www.postoffice.co.za/Newsroom/Pressreleases/index.html",
+        "observedAt": "2026-12-13T04:01:37.478Z",
+        "sha256": "c9a038312da23de40fbd3191a0cde76ae60ba216811b3869fe588fafffa8e1a8"
+      },
+      "zaLatest": {
+        "url": "https://www.postoffice.co.za/Newsroom/news.html",
+        "observedAt": "2026-12-13T04:01:38.124Z",
+        "sha256": "c91e372c3070286e48d430d06da8c6ed550f61492de036f4f8cb903407c747df"
+      },
+      "zaInter": {
+        "url": "https://www.postoffice.co.za/Products/International/index.html",
+        "observedAt": "2026-12-13T04:01:38.631Z",
+        "sha256": "fc9143290410983380790f598354f94a7f1b465c4eb18f2cd3668c386ca09e63"
+      }
+    },
+    "basis": "The Dec 13 independent check covers the existing six rules. Both SAPO schedule links, the Gazette PDF and the dispatch bulletin are byte-identical to the reviewed sources. The government HTML index changed hash but retains the same Gazette PDF link. SAPO home and international index still link the same notice. No replacement was identified in the press and news indexes.",
+    "validation": "Checked both domestic DL prices, separately priced client cards, sizes, weight limits, proof and posting conditions against the cited pages. Compared every mapped destination name and letter zone on SAPO pp.21–22 with the 172 airmail destinations, and the p.19 footnote with the Gazette p.10: 21 Southern Africa plus 151 ROW. Surface remains limited to BW, LS, MZ and SZ. The 18 exclusions from 5 March and UG, SH, SO remain unquoted. US parcel restrictions are not applied to letters. No live acceptance claim.",
+    "reviewPolicy": "Next internal review 30 calendar days after the Dec 13 local cross-check, earlier if rates or dispatch notices change. The published Apr 2026 to Mar 2027 period is unchanged. This does not establish a successor rate."
+  }
 }

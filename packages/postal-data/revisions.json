@@ -1,0 +1,652 @@
+{
+  "FR": [
+    {
+      "book": {
+        "code": "FR",
+        "currency": "EUR",
+        "zone": "Europe/Paris",
+        "operator": "La Poste",
+        "checked": "2026-12-13",
+        "domestic": "https://www.laposte.fr/tarif-lettre-verte",
+        "international": "https://www.laposte.fr/tarifs-postaux-etranger",
+        "rules": [
+          {
+            "to": "domestic",
+            "name": "Lettre verte",
+            "bands": [
+              [
+                20,
+                167
+              ],
+              [
+                100,
+                334
+              ],
+              [
+                250,
+                576
+              ],
+              [
+                500,
+                798
+              ],
+              [
+                1000,
+                1013
+              ],
+              [
+                2000,
+                1226
+              ]
+            ],
+            "service": "plain",
+            "method": "box",
+            "format": "≤ 60 cm · épaisseur ≤ 3 cm",
+            "card": 167,
+            "cardMaxGrams": 20
+          },
+          {
+            "to": "international",
+            "name": "Lettre internationale",
+            "bands": [
+              [
+                20,
+                245
+              ],
+              [
+                100,
+                525
+              ],
+              [
+                250,
+                1255
+              ],
+              [
+                500,
+                1800
+              ],
+              [
+                1000,
+                3170
+              ],
+              [
+                2000,
+                4400
+              ]
+            ],
+            "service": "plain",
+            "method": "branch",
+            "format": "L + l + h ≤ 90 cm · L ≤ 60 cm · h ≤ 3 cm",
+            "card": 245,
+            "cardMaxGrams": 20,
+            "source": "https://www.laposte.fr/tarifs-postaux-etranger"
+          },
+          {
+            "to": "international",
+            "name": "Lettre suivie internationale",
+            "bands": [
+              [
+                20,
+                525
+              ],
+              [
+                100,
+                805
+              ],
+              [
+                250,
+                1535
+              ],
+              [
+                500,
+                2080
+              ],
+              [
+                1000,
+                3450
+              ],
+              [
+                2000,
+                4680
+              ]
+            ],
+            "service": "tracked",
+            "method": "branch",
+            "format": "L + l + h ≤ 90 cm · L ≤ 60 cm · h ≤ 3 cm · suivi selon destination",
+            "source": "https://www.laposte.fr/tarif-lettre-suivie"
+          }
+        ],
+        "validFrom": "2027-01-01"
+      },
+      "fixture": {
+        "currency": "EUR",
+        "domestic": {
+          "to": "FR",
+          "service": "plain",
+          "grams": 20,
+          "minor": 167,
+          "reference": "https://www.laposte.fr/tarifs-postaux-courrier-lettres-timbres-2027"
+        },
+        "international": {
+          "to": "US",
+          "service": "plain",
+          "grams": 20,
+          "minor": 245,
+          "reference": "https://www.laposte.fr/tarifs-postaux-courrier-lettres-timbres-2027"
+        }
+      },
+      "review": {
+        "date": "2026-12-13",
+        "recheck": "2027-01-12",
+        "period": {
+          "observedAt": "2026-12-13T03:57:31.468Z",
+          "source": "https://www.laposte.fr/tarifs-postaux-courrier-lettres-timbres-2027",
+          "locator": "Métropole, 1 janvier 2027: Lettre verte and Lettre internationale. Full retail bands: /tarif-lettre-verte and /tarifs-postaux-etranger; tracked column and start: /tarif-lettre-suivie, note 2. Excludes Mon timbre en ligne; standard cards through 20 g only.",
+          "effectiveFrom": "2027-01-01"
+        },
+        "digest": "4f0872f82842df997015e0e9149b9c8267e2c7d40122134a188524b2c10271a0"
+      }
+    }
+  ],
+  "NL": [
+    {
+      "book": {
+        "code": "NL",
+        "currency": "EUR",
+        "zone": "Europe/Amsterdam",
+        "operator": "PostNL",
+        "checked": "2026-12-13",
+        "domestic": "https://www.postnl.nl/api/assets/blt43aa441bfc1e29f2/bltbbf1c4a1222d298d/tarievenboekje-januari-2027.pdf#page=4",
+        "international": "https://www.postnl.nl/api/assets/blt43aa441bfc1e29f2/bltbbf1c4a1222d298d/tarievenboekje-januari-2027.pdf#page=7",
+        "rules": [
+          {
+            "to": "domestic",
+            "name": "Brief · C4",
+            "bands": [
+              [
+                20,
+                152
+              ],
+              [
+                50,
+                304
+              ],
+              [
+                350,
+                450
+              ],
+              [
+                2000,
+                450
+              ]
+            ],
+            "service": "plain",
+            "method": "box",
+            "format": "140 × 90 mm – C4 · ≤ 32 mm · > 350 g: XL",
+            "card": 152,
+            "cardMaxGrams": 20,
+            "cardFormat": "140 × 90 mm – C4"
+          },
+          {
+            "to": "international",
+            "name": "Brief Internationaal",
+            "bands": [
+              [
+                20,
+                230
+              ],
+              [
+                50,
+                460
+              ],
+              [
+                100,
+                690
+              ],
+              [
+                350,
+                920
+              ],
+              [
+                2000,
+                1150
+              ]
+            ],
+            "service": "plain",
+            "method": "box",
+            "format": "140 × 90 – 380 × 265 × 32 mm · documenten",
+            "card": 230,
+            "cardMaxGrams": 20,
+            "cardFormat": "140 × 90 – 380 × 265 × 32 mm"
+          }
+        ],
+        "validFrom": "2027-01-01"
+      },
+      "fixture": {
+        "currency": "EUR",
+        "domestic": {
+          "to": "NL",
+          "service": "plain",
+          "grams": 20,
+          "minor": 152,
+          "reference": "https://newsroom.postnl.nl/nl-NL/273887-postnl-maakt-nieuwe-postzegelprijs-per-1-januari-2027-bekend/"
+        },
+        "international": {
+          "to": "US",
+          "service": "plain",
+          "grams": 20,
+          "minor": 230,
+          "reference": "https://www.postnl.nl/api/assets/blt43aa441bfc1e29f2/bltbbf1c4a1222d298d/tarievenboekje-januari-2027.pdf#page=7"
+        }
+      },
+      "review": {
+        "date": "2026-12-13",
+        "recheck": "2027-01-12",
+        "period": {
+          "observedAt": "2026-12-13T03:57:31.468Z",
+          "source": "https://www.postnl.nl/api/assets/blt43aa441bfc1e29f2/bltbbf1c4a1222d298d/tarievenboekje-januari-2027.pdf#page=2",
+          "locator": "Tarieven per 1 januari 2027, November 2026 edition. Brieven en kaarten: Brief t/m C4 (p. 4), Internationaal (p. 7); size and contents (p. 25); physical stamps (p. 30). No Postzegelcode rates; that code stops at 50 g.",
+          "effectiveFrom": "2027-01-01"
+        },
+        "digest": "01177beac1b4a5a521c6d8eb3658be9aa37bcf50899f90b2bc0de5b0e55f1c06"
+      }
+    }
+  ],
+  "BE": [
+    {
+      "book": {
+        "code": "BE",
+        "currency": "EUR",
+        "zone": "Europe/Brussels",
+        "operator": "bpost",
+        "checked": "2026-12-13",
+        "domestic": "https://www.bpost.be/fr/tarifs-particuliers-2027",
+        "international": "https://www.bpost.be/fr/tarifs-particuliers-2027",
+        "rules": [
+          {
+            "to": "domestic",
+            "name": "Non Prior · unité",
+            "bands": [
+              [
+                50,
+                177
+              ],
+              [
+                100,
+                354
+              ],
+              [
+                350,
+                531
+              ],
+              [
+                2000,
+                885
+              ]
+            ],
+            "service": "plain",
+            "method": "box",
+            "format": "≤50 g : ▭ normalisé 140–235 × 90–125 × ≤5 mm ; >50 g : ▭ non normalisé 140–350 × 90–230 × ≤30 mm"
+          },
+          {
+            "to": "domestic",
+            "name": "Prior · unité",
+            "bands": [
+              [
+                50,
+                273
+              ],
+              [
+                100,
+                546
+              ],
+              [
+                350,
+                819
+              ],
+              [
+                2000,
+                1365
+              ]
+            ],
+            "service": "priority",
+            "method": "box",
+            "format": "≤50 g : ▭ normalisé 140–235 × 90–125 × ≤5 mm ; >50 g : ▭ non normalisé 140–350 × 90–230 × ≤30 mm"
+          },
+          {
+            "to": "domestic",
+            "name": "Recommandé · Prior · unité",
+            "bands": [
+              [
+                50,
+                273
+              ],
+              [
+                100,
+                546
+              ],
+              [
+                350,
+                819
+              ],
+              [
+                2000,
+                1365
+              ]
+            ],
+            "service": "registered",
+            "method": "branch",
+            "format": "≤50 g : ▭ normalisé 140–235 × 90–125 × ≤5 mm ; >50 g : ▭ non normalisé 140–350 × 90–230 × ≤30 mm",
+            "extra": 808,
+            "extraSource": "https://www.bpost.be/fr/tarifs-particuliers-2027",
+            "afterLastBand": "unpriced"
+          },
+          {
+            "to": "AD AL AT BA BG CH CY CZ DE DK EE ES FI FR GE GR HR HU IE IS IT LI LT LU LV MC MD ME MK MT NL NO PL PT RO RS SE SI SK TR VA",
+            "name": "Europe · Prior · unité",
+            "bands": [
+              [
+                50,
+                336
+              ],
+              [
+                100,
+                1008
+              ],
+              [
+                350,
+                1680
+              ],
+              [
+                1000,
+                2352
+              ]
+            ],
+            "service": "plain",
+            "method": "box",
+            "format": "Documents uniquement · ≤50 g : ▭ normalisé 140–235 × 90–125 × ≤5 mm ; >50 g : ▭ non normalisé 140–350 × 90–230 × ≤30 mm"
+          },
+          {
+            "to": "AD AL AT BA BG CH CY CZ DE DK EE ES FI FR GE GR HR HU IE IS IT LI LT LU LV MC MD ME MK MT NL NO PL PT RO RS SE SI SK TR VA",
+            "name": "Europe · recommandé · unité",
+            "bands": [
+              [
+                50,
+                336
+              ],
+              [
+                100,
+                1008
+              ],
+              [
+                350,
+                1680
+              ],
+              [
+                1000,
+                2352
+              ]
+            ],
+            "service": "registered",
+            "method": "branch",
+            "format": "Documents uniquement · ≤50 g : ▭ normalisé 140–235 × 90–125 × ≤5 mm ; >50 g : ▭ non normalisé 140–350 × 90–230 × ≤30 mm",
+            "extra": 808,
+            "extraSource": "https://www.bpost.be/fr/tarifs-particuliers-2027"
+          },
+          {
+            "to": "GB SM",
+            "name": "Europe · Prior · unité",
+            "bands": [
+              [
+                50,
+                336
+              ],
+              [
+                100,
+                1008
+              ],
+              [
+                350,
+                1680
+              ],
+              [
+                1000,
+                2352
+              ]
+            ],
+            "service": "plain",
+            "method": "box",
+            "format": "Documents uniquement · ≤50 g : ▭ normalisé 140–235 × 90–125 × ≤5 mm ; >50 g : ▭ non normalisé 140–350 × 90–230 × ≤30 mm"
+          },
+          {
+            "to": "AE AR AU BB BD BH BJ BO BR BT BW BZ CA CI CL CM CN CO CR CV DO DZ EC EG ET FJ GA GH GT HK HN ID IL IN JM JO JP KE KG KH KI KR KW KZ LA LK MA MG MO MU MV MW MX MY NA NG NP NR NZ OM PA PE PG PH PK PY QA RW SA SB SG SN SR TH TJ TM TN TO TT TV TW TZ UG US UY UZ VN VU WS ZA ZM",
+            "name": "World · Prior · unité",
+            "bands": [
+              [
+                50,
+                358
+              ],
+              [
+                100,
+                1074
+              ],
+              [
+                350,
+                1790
+              ],
+              [
+                1000,
+                2506
+              ]
+            ],
+            "service": "plain",
+            "method": "box",
+            "format": "Documents uniquement · ≤50 g : ▭ normalisé 140–235 × 90–125 × ≤5 mm ; >50 g : ▭ non normalisé 140–350 × 90–230 × ≤30 mm"
+          },
+          {
+            "to": "AE AR AU BB BD BH BJ BO BR BT BW BZ CA CI CL CM CN CO CR CV DO DZ EC EG ET FJ GA GH GT HK HN ID IL IN JM JO JP KE KG KH KI KR KW KZ LA LK MA MG MO MU MV MW MX MY NA NG NP NR NZ OM PA PE PG PH PK PY QA RW SA SB SG SN SR TH TJ TM TN TO TT TV TW TZ UG US UY UZ VN VU WS ZA ZM",
+            "name": "World · recommandé · unité",
+            "bands": [
+              [
+                50,
+                358
+              ],
+              [
+                100,
+                1074
+              ],
+              [
+                350,
+                1790
+              ],
+              [
+                1000,
+                2506
+              ]
+            ],
+            "service": "registered",
+            "method": "branch",
+            "format": "Documents uniquement · ≤50 g : ▭ normalisé 140–235 × 90–125 × ≤5 mm ; >50 g : ▭ non normalisé 140–350 × 90–230 × ≤30 mm",
+            "extra": 808,
+            "extraSource": "https://www.bpost.be/fr/tarifs-particuliers-2027"
+          }
+        ],
+        "validFrom": "2027-01-01"
+      },
+      "fixture": {
+        "currency": "EUR",
+        "domestic": {
+          "to": "BE",
+          "service": "plain",
+          "grams": 50,
+          "minor": 177,
+          "reference": "https://bipt.be/file/cc73d96153bbd5448a56f19d925d05b1379c7f21/5c004a62664bc43b33e61cfc7a30e70983ba2e21/decision-pricing-2027.pdf#page=9"
+        },
+        "international": {
+          "to": "FR",
+          "service": "plain",
+          "grams": 50,
+          "minor": 336,
+          "reference": "https://bipt.be/file/cc73d96153bbd5448a56f19d925d05b1379c7f21/5c004a62664bc43b33e61cfc7a30e70983ba2e21/decision-pricing-2027.pdf#page=9"
+        }
+      },
+      "review": {
+        "date": "2026-12-13",
+        "recheck": "2027-01-12",
+        "period": {
+          "observedAt": "2026-12-13T03:57:55.328Z",
+          "source": "https://www.bpost.be/fr/tarifs-particuliers-2027",
+          "locator": "Tarifs résidentiels 2027 → Timbres & Lettres / Envoi Recommandé, prix à la pièce. IBPT décision 22.09.2026, tableau 1 p.9: 1 Jan 2027.",
+          "effectiveFrom": "2027-01-01"
+        },
+        "digest": "33d95c3767ebd23dc33af466937ad5439fbf763fcc7d5143d0344ce1d2f88f60"
+      }
+    }
+  ],
+  "SE": [
+    {
+      "book": {
+        "code": "SE",
+        "currency": "SEK",
+        "zone": "Europe/Stockholm",
+        "operator": "PostNord",
+        "checked": "2026-12-13",
+        "domestic": "https://api2.postnord.com/rest/customer/v2/ptm/file/download/0000.30305?disposition=inline#page=1",
+        "international": "https://api2.postnord.com/rest/customer/v2/ptm/file/download/0000.30312?disposition=inline#page=1",
+        "rules": [
+          {
+            "to": "domestic",
+            "name": "Brev inrikes · frimärkt",
+            "bands": [
+              [
+                50,
+                2400
+              ],
+              [
+                100,
+                4800
+              ],
+              [
+                250,
+                7200
+              ],
+              [
+                500,
+                9600
+              ],
+              [
+                1000,
+                12000
+              ],
+              [
+                2000,
+                14400
+              ]
+            ],
+            "service": "plain",
+            "method": "box",
+            "format": "140–600 × ≥90 mm · L+B+T ≤900 mm",
+            "card": 2400,
+            "cardMaxGrams": 50,
+            "cardFormat": "▭ / □ · ≥150 g/m² · 140–600 × ≥90 mm · L+B+T ≤900 mm"
+          },
+          {
+            "to": "AD AE AL AR AT AU BA BB BD BE BG BH BJ BO BR BT BW BZ CA CH CI CL CM CN CO CR CV CY CZ DE DK DO DZ EC EE EG ES ET FI FJ FR GA GB GE GH GR GT HK HN HR HU ID IE IL IN IS IT JM JO JP KE KG KH KI KR KW KZ LA LI LK LT LU LV MA MC MD ME MG MK MO MT MU MV MW MX MY NA NG NL NO NP NR NZ OM PA PE PG PH PK PL PT PY QA RO RS RW SA SB SG SI SK SM SN SR TH TJ TM TN TO TR TT TV TW TZ UG US UY UZ VA VN VU WS ZA ZM",
+            "name": "Brev utrikes · frimärkt · Prioritaire",
+            "bands": [
+              [
+                50,
+                4800
+              ],
+              [
+                100,
+                7200
+              ],
+              [
+                250,
+                12000
+              ],
+              [
+                500,
+                16000
+              ],
+              [
+                1000,
+                23000
+              ],
+              [
+                2000,
+                27500
+              ]
+            ],
+            "service": "plain",
+            "method": "box",
+            "format": "Dokument · Prioritaire · 140–600 × ≥90 mm · L+B+T ≤900 mm",
+            "card": 4800,
+            "cardMaxGrams": 50,
+            "cardFormat": "Prioritaire · ▭ / □ · ≥150 g/m² · 140–600 × ≥90 mm · L+B+T ≤900 mm"
+          },
+          {
+            "to": "AD AE AL AR AT AU BA BB BD BE BG BH BJ BO BR BT BW BZ CA CH CI CL CM CN CO CR CV CY CZ DE DK DO DZ EC EE EG ES ET FI FJ FR GA GB GE GH GR GT HK HN HR HU ID IE IL IN IS IT JM JO JP KE KG KH KI KR KW KZ LA LI LK LT LU LV MA MC MD ME MG MK MO MT MU MV MW MX MY NA NG NL NO NP NR NZ OM PA PE PG PH PK PL PT PY QA RO RS RW SA SB SG SI SK SM SN SR TH TJ TM TN TO TR TT TV TW TZ UG US UY UZ VA VN VU WS ZA ZM",
+            "name": "Rek utrikes · ombud · dokument",
+            "bands": [
+              [
+                50,
+                23300
+              ],
+              [
+                100,
+                25700
+              ],
+              [
+                250,
+                30500
+              ],
+              [
+                500,
+                34500
+              ],
+              [
+                1000,
+                41500
+              ]
+            ],
+            "service": "registered",
+            "method": "desk",
+            "format": "Dokument ≤2 000 SEK · Prioritaire · 140–600 × ≥90 mm · L+B+T ≤900 mm",
+            "source": "https://api2.postnord.com/rest/customer/v2/ptm/file/download/0000.30312?disposition=inline#page=2"
+          }
+        ],
+        "validFrom": "2027-01-01"
+      },
+      "fixture": {
+        "currency": "SEK",
+        "domestic": {
+          "to": "SE",
+          "service": "plain",
+          "grams": 50,
+          "minor": 2400,
+          "reference": "https://www.postnord.se/om-oss/nyheter-press-och-artiklar/2026/nya-portopriser-fran-1-januari-2027/"
+        },
+        "international": {
+          "to": "DE",
+          "service": "plain",
+          "grams": 50,
+          "minor": 4800,
+          "reference": "https://api2.postnord.com/rest/customer/v2/ptm/file/download/0000.30312?disposition=inline#page=1"
+        }
+      },
+      "review": {
+        "date": "2026-12-13",
+        "recheck": "2027-01-12",
+        "period": {
+          "observedAt": "2026-12-13T03:57:55.328Z",
+          "source": "https://www.postnord.se/privat/priser-och-villkor/prislistor-privatkunder",
+          "locator": "Prisändringar januari 2027 → 2027-01-01: 0000.30305 p.1 Brev, 0000.30312 pp.1–2 Brev utrikes frimärkt / Rek utrikes Pris ombud.",
+          "effectiveFrom": "2027-01-01"
+        },
+        "digest": "c8b67201d26b5e7421209fac914565495877d628d69911d02f4768f7b8be8b88"
+      }
+    }
+  ]
+}
