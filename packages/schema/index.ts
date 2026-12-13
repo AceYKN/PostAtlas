@@ -82,6 +82,7 @@ export const rateBook = base
           .object({
             to: z.string().min(2),
             name: z.string().min(1),
+            kind: z.literal('printed').optional(),
             service: z.enum([
               'air',
               'sea',
@@ -96,6 +97,10 @@ export const rateBook = base
               'otherLetter',
               'localLetterReg',
               'otherLetterReg',
+              'localPrinted',
+              'otherPrinted',
+              'localPrintedReg',
+              'otherPrintedReg',
             ]),
             method: z.enum(['box', 'desk', 'branch', 'label']),
             format: z.string().optional(),
@@ -121,6 +126,13 @@ export const rateBook = base
             step: z.tuple([money, money, money]).optional(),
           })
           .strict()
+          .refine(
+            (r) =>
+              r.kind === 'printed'
+                ? r.to === 'domestic' && r.service.includes('Printed') && !r.card && !r.airPer10
+                : !r.service.includes('Printed'),
+            'Printed matter is a separate domestic product',
+          )
           .refine(
             (r) =>
               r.card !== undefined ||

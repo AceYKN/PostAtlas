@@ -3,6 +3,7 @@ import { useRates } from '../../../packages/ui/useRates'
 import { currencies, exchange } from '../../../packages/calculator/fx'
 import Envelope from '../../../packages/ui/Envelope'
 import availability from '../../../packages/postal-data/availability.json'
+import cnGuide from '../../../packages/postal-data/CN-guide.json'
 import postal from '../../../packages/postal-data/directory.json'
 import { useEffect, useState, Fragment } from 'react'
 import {
@@ -72,7 +73,15 @@ function displayBand(from: string, grams: number, lang: Locale) {
 function matches(row: Row, f: Filter) {
   if (f === 'box') return ['label', 'box'].includes(row.method)
   if (f === 'registered')
-    return ['registered', 'simple', 'drop', 'localLetterReg', 'otherLetterReg'].includes(row.service)
+    return [
+      'registered',
+      'simple',
+      'drop',
+      'localLetterReg',
+      'otherLetterReg',
+      'localPrintedReg',
+      'otherPrintedReg',
+    ].includes(row.service)
   if (f === 'tracked')
     return (
       ['tracked', 'receipt'].includes(row.proof) ||
@@ -117,9 +126,11 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
   const now = new Date()
   const op = origin(from) ? tariffFor(from, undefined, now).edition.book : undefined
   // Do not use a 1 g placeholder to discover services with a higher quote floor.
-  const ngLetter = from === 'NG' && !card
+  const ngLetter = from === 'NG' && kind === 'letter'
+  const cnPrinted = from === 'CN' && to === 'CN' && kind === 'printed'
   const tableProbe = ngLetter && to !== from ? 20 : 1
   const result = quote(from, to, kind, tiered ? tableProbe : grams, undefined, now)
+  const printedGap = cnPrinted && !result.timing && result.error === 'unpriced'
   const ngWindow = ngLetter && bands(from, to, undefined, now).length > 0
   const ngWeightGap = ngWindow && !result.timing && result.error === 'unpriced'
   const ngRange = (g: number) => (to === from ? '1–' : g === 40 ? '21–' : '')
@@ -162,7 +173,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
       page = p.get('tab')
     if (Object.hasOwn(areas, a)) setFrom(a)
     if (Object.hasOwn(areas, b)) setTo(b)
-    if (type === 'card') setKind(type)
+    if (type === 'card' || type === 'printed') setKind(type)
     // Missing weights use the default 20 g, never 20 kg/oz/lb. Keep an
     // unsupported explicit unit unresolved until the sender chooses one.
     if (w !== null) {
@@ -328,6 +339,9 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                 >
                   <option value="letter">{t('letter')}</option>
                   <option value="card">{t('card')}</option>
+                  {((from === 'CN' && to === 'CN') || kind === 'printed') && (
+                    <option value="printed">{t('printed')}</option>
+                  )}
                 </select>
               </label>
               <div className="field weight">
@@ -420,6 +434,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                 ))}
               </div>
             )}
+            {cnPrinted && rows.length > 0 && <p>{t('cnPrintedArea')}</p>}
             {doDomestic && rows.length > 0 && <p>{t('doDomesticCheck')}</p>}
             {ready && ngWindow && (rows.length > 0 || ngWeightGap) && (
               <p>{t(from === to ? 'ngCounter' : 'ngForeign')}</p>
@@ -442,10 +457,21 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
             ) : reference && !rows.length ? null : result.error || !rows.length ? (
               <div className="missing" role="status">
                 <h2>
-                  {t(reviewDue ? 'ratesDue' : ngWeightGap ? 'ngWeightGap' : result.error || 'empty')}
+                  {t(
+                    reviewDue
+                      ? 'ratesDue'
+                      : printedGap
+                        ? 'cnPrintedWindow'
+                        : ngWeightGap
+                          ? 'ngWeightGap'
+                          : result.error || 'empty',
+                  )}
                 </h2>
                 {reviewDue && op && (
-                  <Link url={from === to ? op.domestic : op.international} title={t('source')} />
+                  <Link
+                    url={cnPrinted ? cnGuide.domestic : from === to ? op.domestic : op.international}
+                    title={t('source')}
+                  />
                 )}
                 {result.error === 'suspended' && (from === 'GB' || from === 'CZ') && (
                   <Link url={availability[from].source} title={t('serviceNotice')} />
@@ -467,7 +493,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                     </tr>
                   </thead>
                   <tbody>
-                    {bands(from, to, undefined, now).map((g) => {
+                    {bands(from, to, undefined, now, kind).map((g) => {
                       const prices = new Map(
                         quote(from, to, kind, g, undefined, now).rows.map((row) => [
                           row.service,
@@ -548,11 +574,13 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                             <p>
                               {r.service === 'air' || name === 'airReg' ? t('airMark') + ' ' : ''}
                               {t(
-                                r.method === 'box'
-                                  ? 'stepBox'
-                                  : r.method === 'label'
-                                    ? 'stepLabel'
-                                    : 'stepDesk',
+                                cnPrinted
+                                  ? 'cnInspect'
+                                  : r.method === 'box'
+                                    ? 'stepBox'
+                                    : r.method === 'label'
+                                      ? 'stepLabel'
+                                      : 'stepDesk',
                               )}
                             </p>
                             {pay && <p>{pay}</p>}
@@ -567,7 +595,16 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                           <div>
                             <h3>{t('format')}</h3>
                             <p>
-                              {r.format || t(card ? 'card' : ngLetter ? 'letter' : 'standardSize')}
+                              {r.format ||
+                                t(
+                                  cnPrinted
+                                    ? 'printed'
+                                    : card
+                                      ? 'card'
+                                      : ngLetter
+                                        ? 'letter'
+                                        : 'standardSize',
+                                )}
                               {r.limit &&
                                 ' · ' +
                                   (ngLetter ? ngRange(r.limit) : '≤ ') +
@@ -673,9 +710,22 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
               {'mode' in area && area.mode === 'special' && <p>{t('special')}</p>}
               {op && (
                 <div className="letter-actions">
+                  {from === 'CN' && (
+                    <button
+                      onClick={() => {
+                        setTo(from)
+                        setKind('printed')
+                        go('rates')
+                      }}
+                    >
+                      {t('cnPrintedAction')}
+                      <ChevronRight size={15} />
+                    </button>
+                  )}
                   <button
                     onClick={() => {
                       setTo(from)
+                      if (kind === 'printed') setKind('letter')
                       go('rates')
                     }}
                   >
@@ -683,18 +733,40 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                     <ChevronRight size={15} />
                   </button>
                   {to !== from && (
-                    <button onClick={() => go('rates')}>
+                    <button
+                      onClick={() => {
+                        if (kind === 'printed') setKind('letter')
+                        go('rates')
+                      }}
+                    >
                       {t('foreign')}
                       <ChevronRight size={15} />
                     </button>
                   )}
                 </div>
               )}
+              {from === 'CN' && (
+                <details className="goods-guide">
+                  <summary>{t('cnMailGoods')}</summary>
+                  <p>{t('cnGoodsHelp')}</p>
+                  <Link url={cnGuide.quote} title={t('cnQuote')} />
+                  <Link url={cnGuide.packet} title={t('cnPacket')} />
+                  <Link url={cnGuide.parcel} title={t('cnParcel')} />
+                  <Link url={cnGuide.ems} title={t('cnEms')} />
+                  <Link url={cnGuide.courier} title={t('cnCourier')} />
+                  <p>{t('cnGoodsNotice')}</p>
+                  <Link url={cnGuide.notice} title={t('cnRegistrationNotice')} />
+                  <small>
+                    {t('checked')} · {cnGuide.checked}
+                  </small>
+                </details>
+              )}
               <details>
                 <summary>{t('evidence')}</summary>
                 <Link url={refURL} title={title} />
                 {op && (
                   <>
+                    {from === 'CN' && <Link url={cnGuide.domestic} title={t('cnPrintedAction')} />}
                     <Link url={op.domestic} title={t('domestic')} />
                     <Link url={op.international} title={t('foreign')} />
                     {'buy' in op && <Link url={op.buy} title={t('pay')} />}
@@ -749,7 +821,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                 onClick={() => {
                   weigh(String(estimated))
                   change('g')
-                  setKind('letter')
+                  if (kind !== 'printed') setKind('letter')
                   go('rates')
                 }}
               >

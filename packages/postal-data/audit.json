@@ -109,7 +109,7 @@
     "CN": {
       "date": "2026-12-13",
       "recheck": "2027-01-12",
-      "digest": "c8b8b79fb3ffd20f30bf844d0ecae2c73707efd0ab2b3909e2bb1163dda9d7b3"
+      "digest": "132f1a5491da6ff5293b3009de92701721364c3b0d9150c942420dde6ab944fd"
     },
     "CZ": {
       "date": "2026-12-13",
@@ -549,6 +549,27 @@
         "locator": "Domestic Postage Rates p.1, International Ordinary / Registered Letters Rates by named row, and QuickTools > Calculator. Cross-check: nipost.gov.ng/calculator/ > LETTERS > Domestic > COUNTER DELIVERY. No official start or end stated."
       },
       "digest": "330ab7a76eff78d2f9a4fd6c771def543c5fe1f216f856d9b22839205788b37b"
+    },
+    "UG": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "period": {
+        "observedAt": "2026-12-13T05:21:17.389Z",
+        "source": "https://ugapost.co.ug/wp-content/uploads/2023/04/New-Tariff-2022-Updated.pdf#page=1",
+        "locator": "Uganda Post Ltd, p.1, Domestic / International Letter Post Tariff, First 20gms and International Letter Country Zoning (not parcels). Effective date and retail approval: Uganda Communications Commission, September 2022 Market Intelligence Report, §5.3, PDF p.31.",
+        "effectiveFrom": "2022-10-15"
+      },
+      "digest": "fd6cd88d7a1e1419787b7f7aac2883ba3d8ee33652831870ca2ff076ca87253a"
+    },
+    "BJ": {
+      "date": "2026-12-13",
+      "recheck": "2026-12-31",
+      "period": {
+        "observedAt": "2026-12-13T05:25:23Z",
+        "source": "https://laposte.bj/poste-aux-lettres/",
+        "locator": "Envoi ordinaire / Envoi recommandé → Taxe perçue; operator tariff FAQ → Catalogue 2024 §1.1, Documents p.5, 20 g, Intérieur / Pays frontaliers. Product minima and registration additions only; observation, not an official effective date."
+      },
+      "digest": "f8b1afed6f1ba33b8410c4cb2d736ff96b5a5035ee39d7b48183995c72fcfb22"
     }
   }
 }

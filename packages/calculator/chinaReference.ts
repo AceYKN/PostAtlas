@@ -23,7 +23,7 @@ export function chinaTariff(
   now = new Date(),
 ) {
   // Reference-only evidence has a separate review cycle from quoted services.
-  if (['CN', 'HK', 'MO', 'TW'].includes(to)) return
+  if (kind === 'printed' || ['CN', 'HK', 'MO', 'TW'].includes(to)) return
   const timing = tariffWindow(
     { code: 'CN', zone: 'Asia/Shanghai', checked: book.checked },
     { date: book.checked, recheck: book.recheck },

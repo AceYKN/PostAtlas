@@ -1528,5 +1528,39 @@
       "minor": 935250,
       "reference": "https://niposttariffcalculator.netlify.app/"
     }
+  },
+  "UG": {
+    "currency": "UGX",
+    "domestic": {
+      "to": "UG",
+      "service": "plain",
+      "grams": 20,
+      "minor": 212200,
+      "reference": "https://www.ucc.co.ug/wp-content/uploads/2023/10/UCC-September-2022-Market-Intelligence-Report.pdf#page=31"
+    },
+    "international": {
+      "to": "CN",
+      "service": "plain",
+      "grams": 20,
+      "minor": 478800,
+      "reference": "https://www.ucc.co.ug/wp-content/uploads/2023/10/UCC-September-2022-Market-Intelligence-Report.pdf#page=31"
+    }
+  },
+  "BJ": {
+    "currency": "XOF",
+    "domestic": {
+      "to": "BJ",
+      "service": "plain",
+      "grams": 20,
+      "minor": 35000,
+      "reference": "https://laposte.bj/wp-content/uploads/2024/04/CATALOGUE-DES-OFFRES-LPB-2024.pdf#page=5"
+    },
+    "international": {
+      "to": "TG",
+      "service": "registered",
+      "grams": 20,
+      "minor": 195000,
+      "reference": "https://laposte.bj/wp-content/uploads/2024/04/CATALOGUE-DES-OFFRES-LPB-2024.pdf#page=5"
+    }
   }
 }

@@ -54,6 +54,14 @@ A dated [Frankfurter](https://frankfurter.dev/methodology/) reference table ship
 
 Macao uses the [CTT correspondence tariff](https://www.ctt.gov.mo/MacauPost/Contents/CorresPostage.aspx?lang=zh-CN), [format limits](https://www.ctt.gov.mo/MacauPost/Contents/corressizelimit.aspx) and selected destinations in the [18 September service notice](https://www.ctt.gov.mo/News/Details/MPW/11323?culture=zh-tw&pm=11323). The two transport modes have separate zones. The published surface increment for mainland China, Hong Kong and Taiwan changes above 1 kg, so the first version stops that service at 1 kg. For Hong Kong small letters, the [government circular](https://gia.info.gov.hk/general/202603/23/P2026032300246_536830_1_1774236463607.pdf) covers local service on p. 1, airmail on p. 3 and surface on p. 7.
 
+## China Post domestic printed matter and outbound goods
+
+Checked 2026-12-13. [China Post domestic rates, 2026-05-22](https://www.chinapost.com.cn/cn/report/2605/7535-1.html), [table image](https://www.chinapost.com.cn/res/cn/a_report/2069/327965154067192.png), agree with rows 3 and 6 of the [State Post Bureau table](https://www.spb.gov.cn/gjyzj/c200092/201612/da9c512599244df1a273b2174d420f4a.shtml) on the first 100 g (80/120 fen, local/non-local), each started additional 100 g (20/40 fen), and one optional 300 fen registration fee. Use the latter table’s note 1 for the local boundary. Do not reuse older first-band amounts from 2005: [2015 pricing reform](https://fgw.hunan.gov.cn/xxgk_70899/zcfg/gjjfg/201506/t20150602_2070625.html) moved printed matter to operator pricing.
+
+Only CN → CN is priced. The [Postal Law](https://www.spb.gov.cn/gjyzj/c100009/c100012/201504/a19db232da254cfe9f9f79701f278abd.shtml), articles 15 and 25, sets the 5 kg scope for universal-service printed matter and requires inspection for items other than letters. The calculator stops there rather than treating this scope as a ban on heavier mail. Present items for inspection before sealing. No assumption of letter or postcard rates, postbox eligibility, or guaranteed tracking.
+
+`CN-guide.json` also indexes the operator's outbound quote form, ordinary small packets (online channel only), parcels, EMS, commercial express and its notice ending international registration for goods on 2026-01-01. These links do not establish rates or route availability, do not apply to domestic registration, and are not counted as priced services.
+
 ## China Post international reference rates
 
 [China Post international letter-post tariff](https://www.chinapost.com.cn/cn/report/1910/11959-1.html), §§1–3, published 2019-10-29, checked 2026-12-13. This publication does not establish an effective window or which services are accepted today. `CN-reference.json` keeps both validity dates null and acceptance unverified. It contains ordinary letter and postcard tariffs in fen only. The dated reference panel is separate from priced services, filters, rankings and the release route counts. New acceptance evidence would require a separate review.
@@ -158,3 +166,11 @@ The expanded ordinary letter lists include 192 destinations matched against the 
 ## Additional operator tariffs · batch 19
 
 - [NIPOST tariff tables and calculator checks](../../docs/tariff-evidence/nigeria-2026-12-13.json): domestic counter delivery at 1–20 whole grams and ordinary and registered document letters at 20–40 whole grams to AL, AU, BR, BS, CA, CN, GH and QA. International prices include 7.5% VAT once. Domestic home delivery and conflicting heavier bands are excluded. The quotation window is not a service limit.
+
+## Additional operator tariffs · Uganda
+
+- [Posta Uganda tariff and UCC retail approval](../../docs/tariff-evidence/uganda-2026-12-13.json): first 20 g of an ordinary domestic letter and 176 named overseas tariff directions in four letter zones. The schedule took effect on 15 October 2022, not on the review date. Heavier letters, postcards and extra services remain unpriced. The schedule does not establish current acceptance.
+
+## La Poste du Bénin · 2026-12-13
+
+- [Official document grids, current product minima and border list](../../docs/tariff-evidence/benin-2026-12-13.json): ordinary and registered letters through 20 g domestically and to Burkina Faso, Niger, Nigeria and Togo. The operator's 2023 and 2024 itemized tables agree with the live product page on the two starting prices and both surcharges. See the evidence for conflicting summaries and the old zone page. Heavier letters and other destinations remain unpriced, not suspended.

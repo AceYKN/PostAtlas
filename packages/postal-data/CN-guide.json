@@ -1,0 +1,13 @@
+{
+  "checked": "2026-12-13",
+  "domestic": "https://www.chinapost.com.cn/cn/report/2605/7535-1.html",
+  "domesticTable": "https://www.chinapost.com.cn/res/cn/a_report/2069/327965154067192.png",
+  "domesticCheck": "https://www.spb.gov.cn/gjyzj/c200092/201612/da9c512599244df1a273b2174d420f4a.shtml",
+  "terms": "https://www.spb.gov.cn/gjyzj/c100009/c100012/201504/a19db232da254cfe9f9f79701f278abd.shtml",
+  "packet": "https://my.ems.com.cn/pcp-web/intl/shipping/product/product_5.html",
+  "parcel": "https://my.ems.com.cn/pcp-web/intl/shipping/product/product_3.html",
+  "ems": "https://my.ems.com.cn/pcp-web/intl/shipping/product/product_1.html",
+  "courier": "https://my.ems.com.cn/pcp-web/intl/shipping/product/product_10.html",
+  "quote": "https://my.ems.com.cn/pcp-web/f/pcp/indexController/toquoteindex",
+  "notice": "https://my.ems.com.cn/pcp-web/f/pcp/indexController/tonoticeindex?ntificationId=ed1b26214e87131cf95e4230426c7801"
+}

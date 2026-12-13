@@ -1,0 +1,83 @@
+{
+  "code": "BJ",
+  "operator": "La Poste du Bénin",
+  "period": {
+    "observedAt": "2026-12-13T05:25:23Z",
+    "source": "https://laposte.bj/poste-aux-lettres/",
+    "locator": "Envoi ordinaire / Envoi recommandé → Taxe perçue; operator tariff FAQ → Catalogue 2024 §1.1, Documents p.5, 20 g, Intérieur / Pays frontaliers. Product minima and registration additions only; observation, not an official effective date."
+  },
+  "recheck": "2026-12-31",
+  "scope": "Stamped document letters at the ordinary tariff or with basic registration, above 0 g through 20 g inclusive. Domestic and four named land neighbours only. A tariff observation, not confirmation that an item is being accepted today.",
+  "source": {
+    "product": {
+      "url": "https://laposte.bj/poste-aux-lettres/",
+      "http": 200,
+      "sha256": "6f7cb363e84ace53135c3098ce79df0bbc92a9c08c57185bdcbc0ca98a11ee93",
+      "location": "Poste aux lettres → Envoi ordinaire / Envoi recommandé → Poids and Taxe perçue. Ordinary postage minima and both registration surcharges. No weight-by-price grid on this page."
+    },
+    "faq": {
+      "url": "https://laposte.bj/faq/quels-sont-les-tarifs-de-vos-produits/",
+      "http": 200,
+      "sha256": "92fdc2cefd21291f52f3e5d5cc6c2c5278ec919c55833c7007bbf59d5501c9c1",
+      "location": "The live operator tariff FAQ directs users to the 2024 catalogue below."
+    },
+    "documentGrid": {
+      "url": "https://laposte.bj/wp-content/uploads/2024/04/CATALOGUE-DES-OFFRES-LPB-2024.pdf",
+      "http": 200,
+      "sha256": "247db93a1691bf1fd01beef7ae79c759c5db7f726ed4f912d5d40c94f196ef3b",
+      "location": "§1.1, PDF p.5, Grille tarifaire envois (Documents), row 20, columns Intérieur and Pays frontaliers. Registration is additive in row 02 on p.4. Do not use the p.9 merchandise table."
+    },
+    "olderGrid": {
+      "url": "https://laposte.bj/wp-content/uploads/2023/02/Catalogues_Offres_Services_LPB_2023_VFS.pdf",
+      "http": 200,
+      "sha256": "63d0221e75ccea4ef35f6159761c68fef9066ec9fe0349ac92913327fc2d77e1",
+      "location": "2023 scan, §1.1 pp.4–5, same product, additive fees and weight-by-zone grid, compared visually."
+    },
+    "oldZoneHeader": {
+      "url": "https://laposte.bj/produit/poste-aux-lettres/",
+      "http": 200,
+      "sha256": "b073144b6f5a665298471824bddd294a0a5db461784764127fb107cb7ac56d45",
+      "location": "Zone 1 country header only. The 2019 page has a blank first international cell, a different weight sequence and duplicated rows; do not take prices from this table."
+    },
+    "borders": {
+      "url": "https://www.gouv.bj/pages/la-geographie/",
+      "http": 200,
+      "sha256": "adf6e562875b48f23d3ae1295da819135c93946eb25f16d3909d3a97acf51643",
+      "location": "Government of Benin → La géographie → Il est limité. Independently confirms all four land neighbours, not a postal tariff."
+    },
+    "regulator": {
+      "url": "https://arcep.bj/wp-content/uploads/2026/05/Rapport-Annuel-dActivit%C3%A9s-2025-ARCEP-BENIN.pdf",
+      "http": 200,
+      "sha256": "680fb045f61cf4090458c97cd7f1d62b439f04dca69ba3d51c26181640a5e83a",
+      "location": "ARCEP Bénin 2025 annual report, PDF p.28 (printed p.26), Decision 2025-297, 6 October 2025: approval of the 2025 catalogue. This paragraph does not give individual rates or a start date for these quotes."
+    }
+  },
+  "httpCheck": "Two GET passes on the official product page, its FAQ, detail table, both catalogues, government boundary list and regulator report. Status and whole-response SHA-256 above are from the second pass. PDF bytes matched; HTML can vary, so the quoted fields and destinations were rechecked directly.",
+  "currency": "Whole FCFA (XOF). As for SN, the calculator stores 100 times the whole-unit amount; never round up a fractional weight to a priced gram.",
+  "tariff": {
+    "throughGrams": 20,
+    "domestic": {
+      "ordinaryXOF": 350,
+      "registrationXOF": 1000,
+      "registeredTotalXOF": 1350
+    },
+    "frontaliers": {
+      "codes": {
+        "BF": "Burkina Faso",
+        "NE": "Niger",
+        "NG": "Nigeria",
+        "TG": "Togo"
+      },
+      "ordinaryXOF": 450,
+      "registrationXOF": 1500,
+      "registeredTotalXOF": 1950
+    }
+  },
+  "verification": [
+    "The live product page lists ordinary domestic 350–5450 and foreign 450–25000 FCFA for documents up to 2 kg, and separately adds 1000 domestic or 1500 foreign for registration. It does not itself specify the 20 g boundary. That first weight row comes from both official p.5 grids. The 2024 and 2023 p.5 amounts agree for all eight weights in all five columns. Only the two minima are used. No separate express, tracking, receipt-of-delivery or insurance charge is included.",
+    "Conflict resolution: the generic p.4 row 01 ranges in the 2024 PDF (250–4550 / 350–23000) disagree with its own p.5 document table and the public product page. The 2023 p.4 domestic maximum also differs. Use the two explicit 20 g cells, corroborated by the live product minima and the 2023 itemized grid, not summary ranges as prices. Do not mix in the operator’s legacy detail prices (page metadata 2019-07-16). The specific registration additions on p.4 row 02 agree across the product page and both catalogues.",
+    "No published validity window was established. The live product page and the price table it refers users to via the tariff FAQ are observed sources. Neither the year printed on that table nor the later regulator approval is a claim of an effective date or renewal. The review cutoff is internal. A newer itemized schedule or change of either minimum requires re-review.",
+    "The Documents grid uses a land-border column. The historical Zone 1 country names and the separate government boundary list agree with it. No regional price was extended by geography alone. The regulator is not an independent source for the numbers."
+  ],
+  "exclusions": "The next document row is 50 g, but no corroborating current product-page amount was identified for it. Keep 20.001 g, 21 g and all heavier queries unpriced, not outside service. No cards, packets, other countries, aviation, SAL, surface, signed delivery or end-to-end tracking inferred. Registration provides a posting receipt; proof of delivery is a separate service."
+}

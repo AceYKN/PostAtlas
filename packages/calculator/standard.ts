@@ -36,8 +36,10 @@ const groups: Record<string, string[]> = {
   outsidePacific: [...europe, ...asia, ...africa, ...latin, 'US', 'CA'],
   europeAfricaLatin: [...europe, ...latin, ...africa],
 }
-function match(book: Book, to: string) {
-  const { rules, code } = book
+function match(book: Book, to: string, kind: Kind) {
+  const { code } = book
+  // Select the product before searching zones: other products cannot shadow a letter rule.
+  const rules = book.rules.filter((rule) => (rule.kind === 'printed') === (kind === 'printed'))
   if (code === to) return rules.filter((r) => r.to === 'domestic')
   // Specific exceptions override a broader zone.
   if (code === 'US' && ['PR', 'AS', 'GU', 'MP', 'VI', 'FM', 'PW', 'MH'].includes(to)) return []
@@ -57,9 +59,9 @@ function match(book: Book, to: string) {
     rules.find((r) => groups[r.to]?.includes(to))?.to
   return rules.filter((r) => r.to === group)
 }
-export function limits(book: Book, to: string) {
+export function limits(book: Book, to: string, kind: Kind = 'letter') {
   const grams = new Set<number>()
-  for (const rule of match(book, to)) {
+  for (const rule of match(book, to, kind)) {
     for (const [g] of rule.bands) grams.add(g)
     if (rule.airPer10) {
       for (let g = 10; g <= rule.bands.at(-1)![0]; g += 10) grams.add(g)
@@ -79,7 +81,7 @@ export function standardQuote(
 ): { rows: Row[]; error?: 'outside' | 'unpriced' } {
   const rows: Row[] = []
   const card = kind === 'card'
-  const rules = match(book, to).filter((r) => !card || r.card !== undefined)
+  const rules = match(book, to, kind).filter((r) => !card || r.card !== undefined)
   // Senegal's public Courrier form validates whole grams only. A fraction
   // has no verified tariff here; do not treat truncation as an operator rule.
   if (!card && book.code === 'SN' && !Number.isInteger(g)) return { rows, error: 'unpriced' }

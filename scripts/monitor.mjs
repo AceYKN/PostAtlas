@@ -14,7 +14,16 @@ function collect(input) {
       links.add(url.href)
   } else if (input && typeof input === 'object') Object.values(input).forEach(collect)
 }
-for (const file of ['directory', 'availability', 'JP', 'DE', 'GB', 'tariffs', 'CN-reference'])
+for (const file of [
+  'directory',
+  'availability',
+  'JP',
+  'DE',
+  'GB',
+  'tariffs',
+  'CN-reference',
+  'CN-guide',
+])
   collect(read(dir + file + '.json'))
 const revisions = read(dir + 'revisions.json')
 collect(revisions)

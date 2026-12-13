@@ -204,7 +204,7 @@ it('replays every priced corridor at each weight limit and just beyond it', () =
   const record = (
     from: string,
     to: string,
-    kind: 'letter' | 'postcard',
+    kind: 'letter' | 'postcard' | 'printed',
     rows: ReturnType<typeof liveQuote>['rows'],
   ) => {
     if (!rows.length) return
@@ -213,7 +213,17 @@ it('replays every priced corridor at each weight limit and just beyond it', () =
     scope.set(from, flags)
     flags.add(kind)
     for (const { service, proof } of rows) {
-      if (['registered', 'simple', 'drop', 'localLetterReg', 'otherLetterReg'].includes(service))
+      if (
+        [
+          'registered',
+          'simple',
+          'drop',
+          'localLetterReg',
+          'otherLetterReg',
+          'localPrintedReg',
+          'otherPrintedReg',
+        ].includes(service)
+      )
         flags.add('registered')
       if (proof === 'tracked') flags.add('tracked-as-labeled')
       if (service === 'air') flags.add('explicit-air')
@@ -249,6 +259,9 @@ it('replays every priced corridor at each weight limit and just beyond it', () =
         cards++
         record(from, to, 'postcard', postcards)
       }
+      if (main && from === to)
+        for (const grams of bands(from, to, date, instant, 'printed'))
+          record(from, to, 'printed', liveQuote(from, to, 'printed', grams, date, instant).rows)
       const limits = bands(from, to, date, instant)
       if (!limits.length) continue
       let previous = 0,
@@ -328,6 +341,7 @@ it('replays every priced corridor at each weight limit and just beyond it', () =
     for (const category of [
       'letter',
       'postcard',
+      'printed',
       'registered',
       'tracked-as-labeled',
       'explicit-air',

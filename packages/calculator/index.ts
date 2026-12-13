@@ -19,7 +19,7 @@ const jp = japan.parse(japanData),
   gb = britain.parse(britishData)
 export const operators = { JP: jp, DE: de, GB: gb, ...books }
 export type Origin = keyof typeof operators
-export type Kind = 'letter' | 'card'
+export type Kind = 'letter' | 'card' | 'printed'
 type Proof = 'none' | 'partial' | 'tracked' | 'signed' | 'receipt' | 'depends'
 export type Method = 'box' | 'desk' | 'label' | 'branch'
 export type Service =
@@ -29,6 +29,10 @@ export type Service =
   | 'otherLetter'
   | 'localLetterReg'
   | 'otherLetterReg'
+  | 'localPrinted'
+  | 'otherPrinted'
+  | 'localPrintedReg'
+  | 'otherPrintedReg'
   | 'tracked'
   | 'air'
   | 'sea'
@@ -87,7 +91,21 @@ export function tariffFor(from: Origin, date?: string, now = new Date()) {
     date,
   )
 }
-export function bands(from: string, to: string, date?: string, now = new Date()): number[] {
+export function bands(
+  from: string,
+  to: string,
+  date?: string,
+  now = new Date(),
+  kind: Kind = 'letter',
+): number[] {
+  if (kind === 'printed') {
+    if (from !== 'CN' || to !== from) return []
+    const {
+      edition: { book },
+      timing,
+    } = tariffFor(from, date, now)
+    return timing.kind !== 'unavailable' && 'rules' in book ? limits(book, to, kind) : []
+  }
   if (origin(from) && chains.has(from)) {
     const {
       edition: { book },
@@ -141,7 +159,10 @@ export function quote(
   const rows: Row[] = []
   const reject = (error: Result['error']): Result => ({ rows: [], error })
   if (typeof from !== 'string' || !origin(from) || !regularDestination(to)) return reject('unpriced')
-  if (kind !== 'letter' && kind !== 'card') return reject('unpriced')
+  // No letter-rate fallback for other products, even on bespoke or suspended routes.
+  if (kind === 'printed') {
+    if (from !== 'CN' || to !== from) return reject('unpriced')
+  } else if (kind !== 'letter' && kind !== 'card') return reject('unpriced')
   const local = from === to,
     card = kind === 'card'
   if (!card && (!Number.isFinite(grams) || grams <= 0)) return reject('invalid')

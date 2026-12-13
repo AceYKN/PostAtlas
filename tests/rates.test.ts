@@ -1,8 +1,18 @@
 import { majorAmount, tariffAmount } from '../packages/calculator/money'
+import { chinaTariff } from '../packages/calculator/chinaReference'
+import { rateBook } from '../packages/schema'
+import cnGuide from '../packages/postal-data/CN-guide.json'
+import audit from '../packages/postal-data/audit.json'
 import { exchange } from '../packages/calculator/fx'
 import { it, expect, describe } from 'vitest'
-import { fixtureQuote as quote } from './fixtureClock'
-import { operators, serviceInterruption } from '../packages/calculator'
+import { fixtureQuote as quote, snapshotClock } from './fixtureClock'
+import {
+  bands,
+  operators,
+  quote as liveQuote,
+  referenceTariffs,
+  serviceInterruption,
+} from '../packages/calculator'
 const prices = (a: string, b: string, g: number) =>
   quote(a, b, 'letter', g, '2026-12-13').rows.map((row) => row.price)
 describe('tariff currency units', () => {
@@ -125,5 +135,94 @@ describe('La Poste 2026: stamped Lettre internationale, not domestic Lettre vert
       for (const kind of ['card', 'letter'] as const)
         expect(quote('FR', to, kind, 20, '2026-12-31').error).toBe('unpriced')
     }
+  })
+})
+
+describe('China Post · domestic printed matter only', () => {
+  const day = '2026-12-13'
+  const printed = (g: number) => quote('CN', 'CN', 'printed', g, day)
+  const byService = (g: number) =>
+    Object.fromEntries(printed(g).rows.map((row) => [row.service, row.price]))
+  it('charges one registration fee, with every started 100 g counted', () => {
+    for (const [g, local, other] of [
+      [0.001, 80, 120],
+      [100, 80, 120],
+      [100.01, 100, 160],
+      [200, 100, 160],
+      [200.001, 120, 200],
+      [5000, 1060, 2080],
+    ] as const) {
+      expect(byService(g)).toEqual({
+        localPrinted: local,
+        otherPrinted: other,
+        localPrintedReg: local + 300,
+        otherPrintedReg: other + 300,
+      })
+    }
+    for (const r of printed(101).rows) {
+      expect(r).toMatchObject({
+        method: 'branch',
+        source: cnGuide.domestic,
+        extraSource: cnGuide.terms,
+        limit: 200,
+        extra: r.service.endsWith('Reg') ? 300 : 0,
+        proof: r.service.endsWith('Reg') ? 'depends' : 'none',
+      })
+    }
+  })
+  it('checks all 50 steps, rejecting invalid readings without treating the scope as an acceptance limit', () => {
+    const weights = Array.from({ length: 50 }, (_, i) => (i + 1) * 100)
+    expect(bands('CN', 'CN', day, snapshotClock, 'printed')).toEqual(weights)
+    for (const [i, grams] of weights.entries()) {
+      const rates = byService(grams)
+      expect(rates.localPrinted).toBe(80 + i * 20)
+      expect(rates.otherPrinted).toBe(120 + i * 40)
+      expect(byService(grams - 99.99)).toEqual(rates)
+    }
+    for (const g of [0, -1, NaN, Infinity]) expect(printed(g)).toEqual({ rows: [], error: 'invalid' })
+    expect(printed(5000.01)).toEqual({ rows: [], error: 'unpriced' })
+    const expired = new Date(audit.origins.CN.recheck + 'T16:00:00Z')
+    expect(liveQuote('CN', 'CN', 'printed', 100, undefined, expired)).toMatchObject({
+      error: 'unpriced',
+      rows: [],
+      timing: { kind: 'unavailable' },
+    })
+    expect(bands('CN', 'CN', undefined, expired, 'printed')).toEqual([])
+  })
+  it('does not mix products, regions, suspended routes, references or foreign letter engines', () => {
+    expect(prices('CN', 'CN', 101)).toEqual([520, 800, 820, 1100])
+    expect(quote('CN', 'CN', 'card', 101, day).rows.map((r) => r.price)).toEqual([80])
+    expect(bands('CN', 'CN', day, snapshotClock).at(-1)).toBe(2000)
+    for (const [from, to] of [
+      ['CN', 'TW'],
+      ['CN', 'HK'],
+      ['CN', 'MO'],
+      ['CN', 'JP'],
+      ['CN', 'RU'],
+      ['GB', 'GB'],
+      ['GB', 'SO'],
+      ['DE', 'DE'],
+      ['JP', 'CN'],
+      ['NG', 'NG'],
+    ] as const) {
+      expect(quote(from, to, 'printed', 20, day)).toEqual({ rows: [], error: 'unpriced' })
+      expect(bands(from, to, day, snapshotClock, 'printed')).toEqual([])
+      expect(referenceTariffs(from, to, 'printed', 20, day, snapshotClock)).toBeUndefined()
+    }
+    expect(chinaTariff('JP', 'printed', 20, day, snapshotClock)).toBeUndefined()
+  })
+  it('rejects malformed printed matter rules before matching tariffs', () => {
+    const rule = operators.CN.rules.find((r) => r.kind === 'printed')!
+    for (const bad of [
+      { to: 'foreign' },
+      { kind: undefined },
+      { service: 'localLetter' },
+      { card: 80 },
+      { airPer10: 50 },
+    ])
+      expect(
+        rateBook.safeParse({ ...operators.CN, rules: [...operators.CN.rules, { ...rule, ...bad }] })
+          .success,
+      ).toBe(false)
   })
 })

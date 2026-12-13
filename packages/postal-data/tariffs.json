@@ -1843,6 +1843,92 @@
         ]
       },
       {
+        "to": "domestic",
+        "kind": "printed",
+        "name": "本埠平常印刷品",
+        "bands": [
+          [
+            100,
+            80
+          ]
+        ],
+        "service": "localPrinted",
+        "method": "branch",
+        "source": "https://www.chinapost.com.cn/cn/report/2605/7535-1.html",
+        "extraSource": "https://www.spb.gov.cn/gjyzj/c100009/c100012/201504/a19db232da254cfe9f9f79701f278abd.shtml",
+        "step": [
+          100,
+          20,
+          5000
+        ],
+        "afterLastBand": "unpriced"
+      },
+      {
+        "to": "domestic",
+        "kind": "printed",
+        "name": "本埠挂号印刷品",
+        "bands": [
+          [
+            100,
+            80
+          ]
+        ],
+        "service": "localPrintedReg",
+        "method": "branch",
+        "source": "https://www.chinapost.com.cn/cn/report/2605/7535-1.html",
+        "extraSource": "https://www.spb.gov.cn/gjyzj/c100009/c100012/201504/a19db232da254cfe9f9f79701f278abd.shtml",
+        "extra": 300,
+        "step": [
+          100,
+          20,
+          5000
+        ],
+        "afterLastBand": "unpriced"
+      },
+      {
+        "to": "domestic",
+        "kind": "printed",
+        "name": "外埠平常印刷品",
+        "bands": [
+          [
+            100,
+            120
+          ]
+        ],
+        "service": "otherPrinted",
+        "method": "branch",
+        "source": "https://www.chinapost.com.cn/cn/report/2605/7535-1.html",
+        "extraSource": "https://www.spb.gov.cn/gjyzj/c100009/c100012/201504/a19db232da254cfe9f9f79701f278abd.shtml",
+        "step": [
+          100,
+          40,
+          5000
+        ],
+        "afterLastBand": "unpriced"
+      },
+      {
+        "to": "domestic",
+        "kind": "printed",
+        "name": "外埠挂号印刷品",
+        "bands": [
+          [
+            100,
+            120
+          ]
+        ],
+        "service": "otherPrintedReg",
+        "method": "branch",
+        "source": "https://www.chinapost.com.cn/cn/report/2605/7535-1.html",
+        "extraSource": "https://www.spb.gov.cn/gjyzj/c100009/c100012/201504/a19db232da254cfe9f9f79701f278abd.shtml",
+        "extra": 300,
+        "step": [
+          100,
+          40,
+          5000
+        ],
+        "afterLastBand": "unpriced"
+      },
+      {
         "to": "HK MO TW",
         "name": "港澳台基本资费",
         "bands": [
@@ -39995,6 +40081,156 @@
         "vatBps": 750,
         "source": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTLL-REGISTERED-LETTERS-RATES.pdf#page=1",
         "extraSource": "https://niposttariffcalculator.netlify.app/"
+      }
+    ]
+  },
+  "UG": {
+    "code": "UG",
+    "operator": "Uganda Post Ltd (Posta Uganda)",
+    "currency": "UGX",
+    "zone": "Africa/Kampala",
+    "checked": "2026-12-13",
+    "validFrom": "2022-10-15",
+    "domestic": "https://ugapost.co.ug/wp-content/uploads/2023/04/New-Tariff-2022-Updated.pdf#page=1",
+    "international": "https://ugapost.co.ug/wp-content/uploads/2023/04/New-Tariff-2022-Updated.pdf#page=1",
+    "rules": [
+      {
+        "to": "domestic",
+        "service": "plain",
+        "method": "branch",
+        "name": "Domestic Letter Post",
+        "bands": [
+          [
+            20,
+            212200
+          ]
+        ],
+        "afterLastBand": "unpriced"
+      },
+      {
+        "to": "KE RW TZ",
+        "service": "plain",
+        "method": "branch",
+        "name": "International Letter Post · Zone 1",
+        "bands": [
+          [
+            20,
+            424300
+          ]
+        ],
+        "afterLastBand": "unpriced"
+      },
+      {
+        "to": "AE AL AM AO AR AT AZ BE BF BG BH BI BJ BN BR BS BW BY CD CG CH CI CL CM CN CR CY CZ DE DJ DK DZ EE EG ER ES ET FI FR GA GB GE GH GM HR HU ID IE IN IQ IR IT JM JO JP KM KR LB LR LS LT LV LY MD ME ML MT MW MX MY MZ NA NL NO PH PL PS PT QA RO RS RU SD SE SG SI SK SO SS SZ TD TG TM TN TR VA ZA",
+        "service": "plain",
+        "method": "branch",
+        "name": "International Letter Post · Zone 2",
+        "bands": [
+          [
+            20,
+            478800
+          ]
+        ],
+        "afterLastBand": "unpriced"
+      },
+      {
+        "to": "AW BM BZ CA CK CU CW EC FK GD GF GN GP GR GT GW GY HK HT KG KH KW KY KZ LC LK MG MN MO MR MU NC NG NP NR NZ OM PE PK SA SB SL TH TO US VE VN WS YE YT ZM ZW",
+        "service": "plain",
+        "method": "branch",
+        "name": "International Letter Post · Zone 3",
+        "bands": [
+          [
+            20,
+            565700
+          ]
+        ],
+        "afterLastBand": "unpriced"
+      },
+      {
+        "to": "AI AU BB BO BT CV DM FJ HN IS MM MQ MV NE NI PA RE SR SV TC TL TV UY VU",
+        "service": "plain",
+        "method": "branch",
+        "name": "International Letter Post · Zone 4",
+        "bands": [
+          [
+            20,
+            636500
+          ]
+        ],
+        "afterLastBand": "unpriced"
+      }
+    ]
+  },
+  "BJ": {
+    "code": "BJ",
+    "operator": "La Poste du Bénin",
+    "currency": "XOF",
+    "zone": "Africa/Porto-Novo",
+    "checked": "2026-12-13",
+    "validFrom": "2026-12-13",
+    "expiry": "2026-12-31",
+    "domestic": "https://laposte.bj/wp-content/uploads/2024/04/CATALOGUE-DES-OFFRES-LPB-2024.pdf#page=5",
+    "international": "https://laposte.bj/wp-content/uploads/2024/04/CATALOGUE-DES-OFFRES-LPB-2024.pdf#page=5",
+    "rules": [
+      {
+        "to": "domestic",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            35000
+          ]
+        ],
+        "source": "https://laposte.bj/wp-content/uploads/2024/04/CATALOGUE-DES-OFFRES-LPB-2024.pdf#page=5",
+        "afterLastBand": "unpriced",
+        "service": "plain",
+        "name": "Envoi ordinaire"
+      },
+      {
+        "to": "domestic",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            35000
+          ]
+        ],
+        "source": "https://laposte.bj/wp-content/uploads/2024/04/CATALOGUE-DES-OFFRES-LPB-2024.pdf#page=5",
+        "afterLastBand": "unpriced",
+        "service": "registered",
+        "name": "Envoi recommandé",
+        "extra": 100000,
+        "extraSource": "https://laposte.bj/poste-aux-lettres/"
+      },
+      {
+        "to": "BF NE NG TG",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            45000
+          ]
+        ],
+        "source": "https://laposte.bj/wp-content/uploads/2024/04/CATALOGUE-DES-OFFRES-LPB-2024.pdf#page=5",
+        "afterLastBand": "unpriced",
+        "service": "plain",
+        "name": "Envoi ordinaire"
+      },
+      {
+        "to": "BF NE NG TG",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            45000
+          ]
+        ],
+        "source": "https://laposte.bj/wp-content/uploads/2024/04/CATALOGUE-DES-OFFRES-LPB-2024.pdf#page=5",
+        "afterLastBand": "unpriced",
+        "service": "registered",
+        "name": "Envoi recommandé",
+        "extra": 150000,
+        "extraSource": "https://laposte.bj/poste-aux-lettres/"
       }
     ]
   }
