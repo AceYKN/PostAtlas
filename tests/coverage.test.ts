@@ -130,6 +130,43 @@ it('verifies repeat weights, destinations, additional fees and exceptions', () =
   expect(quote('HK', 'HK', 'letter', 20, '2026-04-12').rows).toEqual([])
   expect(quote('GB', 'US', 'letter', 101, snapshot).rows).toEqual([])
 })
+describe('SingPost document airmail: common verified weight range', () => {
+  // 2026-01 p. 3: MY 145 + 4 × 110; CN 95 + 48 × 25; US 155 + 48 × 35.
+  const zones = [
+    ['MY', 585, 945, 75],
+    ['CN', 1295, 1655, 85],
+    ['US', 1835, 2195, 85],
+  ] as const
+  for (const [to, air, registered, postcard] of zones) {
+    it(`SG → ${to} quotes both letters through 500 g; heavier letters await clarification`, () => {
+      expect(bands('SG', to, snapshot, snapshotClock).at(-1)).toBe(500)
+      expect(quote('SG', to, 'letter', 500, snapshot).rows).toMatchObject([
+        { service: 'air', limit: 500, price: air, extra: 0 },
+        { service: 'registered', limit: 500, price: registered, extra: 360 },
+      ])
+      for (const g of [500.01, 501, 2000]) {
+        expect(quote('SG', to, 'letter', g, snapshot)).toMatchObject({ rows: [], error: 'unpriced' })
+      }
+      // A stale hidden letter weight must not suppress or reprice a per-piece postcard.
+      expect(quote('SG', to, 'card', 501, snapshot).rows).toMatchObject([
+        { service: 'air', price: postcard, limit: null },
+      ])
+    })
+  }
+  it('keeps the separate domestic regular-mail limit and registration fee', () => {
+    expect(bands('SG', 'SG', snapshot, snapshotClock)).toEqual([500])
+    expect(quote('SG', 'SG', 'letter', 500, snapshot).rows).toMatchObject([
+      { service: 'plain', limit: 500, price: 62, extra: 0 },
+      { service: 'registered', limit: 500, price: 678, extra: 616 },
+    ])
+    for (const g of [500.01, 501]) {
+      expect(quote('SG', 'SG', 'letter', g, snapshot)).toMatchObject({ rows: [], error: 'outside' })
+    }
+    expect(quote('SG', 'SG', 'card', 0, snapshot).rows).toMatchObject([
+      { service: 'plain', price: 62, limit: null },
+    ])
+  })
+})
 it('checks local and international address order, no orphan delimiters', () => {
   expect(formatAddress('CN', { Z: '100000', N: '张', C: '北京', D: '东城', A: '路' }, false)).toBe(
     '100000\n北京东城\n路\n张',

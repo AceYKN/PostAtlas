@@ -1848,15 +1848,19 @@
       {
         "label": "Service Updates · 调价和收寄公告",
         "url": "https://www.pos.com.my/service-update"
+      },
+      {
+        "label": "2027 年 1 月调整范围 · Revised Mail Service Rates",
+        "url": "https://www.pos.com.my/post-list/detail?postDetailId=Revised%20Mail%20Service%20Rates%20Effective%201%20January%202027&sidemenuName=Service%20Update"
       }
     ],
-    "tips": "马来西亚邮政已预告 2027 年 1 月 1 日调整部分邮资。若跨年后才寄，先查对应产品，再决定要买的面值。",
+    "tips": "2026 年 11 月 4 日发布的公告从 2027 年 1 月 1 日起调整大宗邮件及部分商业服务，未列个人国际明信片。买票前直接看 International Postcards 的当日价格及目的地收寄公告。",
     "en": {
       "language": "Malay",
       "meaning": "I’d like to send this postcard abroad. How much postage do I need?",
       "stamp": "Find a Pejabat Pos (post office) in Outlet Finder. In Kuala Lumpur, look up the Jalan Tan Cheng Lock branch. Show the completed card, indicate the destination abroad and ask for setem (stamps).",
       "mail": "Measure the card first. International postcards are 140–235 mm long and 90–120 mm wide, with 2 mm width tolerance, up to 50 g. For a card in an envelope, ask for the Air Mail total including any surcharge. Confirm acceptance before affixing stamps.",
-      "tips": "Pos Malaysia has announced a mail rate revision for 1 January 2027. If posting after the change, check your specific product before buying stamps."
+      "tips": "The 1 January 2027 notice changes bulk-mail and some commercial services; it does not list personal international postcards. Before buying, check the current International Postcards price and the destination notices."
     },
     "phrases": [
       {
@@ -1866,7 +1870,12 @@
       }
     ],
     "checked": "2026-12-13",
-    "review": "reviewed"
+    "review": "reviewed",
+    "anecdote": {
+      "text": "2025 年 10 月，Postcrossing 有邮友建议在 Pasar Seni（中央市场）挑风景明信片，再去附近 Dayabumi 总邮局的集邮柜台选票。店里的装饰印章不算邮资；具体库存到场再问。",
+      "enText": "In October 2025, a Postcrossing member suggested buying picture cards at Pasar Seni (Central Market), then trying the nearby Dayabumi General Post Office philatelic counter for stamps. Decorative ink stamps do not pay postage; ask about stock on the day.",
+      "url": "https://community.postcrossing.com/t/where-to-buy-postcards-and-stamps-in-malaysia/811544"
+    }
   },
   {
     "code": "NG",

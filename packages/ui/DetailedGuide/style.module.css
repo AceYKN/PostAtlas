@@ -1,0 +1,96 @@
+.article {
+  width: 100%;
+  min-width: 0;
+  max-width: 46rem;
+  margin-block: 1rem;
+  overflow-wrap: anywhere;
+}
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.head h3 {
+  font-size: 1.06rem;
+}
+.head select {
+  min-height: 44px;
+  max-width: 100%;
+  border: 1px solid var(--edge);
+  border-radius: 5px;
+  background: var(--paper);
+  padding-inline: 0.55rem;
+}
+.article small {
+  display: block;
+  margin-block: 0.4rem 0.8rem;
+  color: var(--dim);
+}
+.article details summary {
+  min-height: 44px;
+  font-size: 1rem;
+  padding-block: 0.65rem;
+}
+.row {
+  border-top: 1px solid var(--line);
+}
+.row:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.row button {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 0.8rem;
+  width: 100%;
+  min-height: 48px;
+  text-align: start;
+  padding-block: 0.7rem;
+  font-weight: 500;
+  color: var(--link);
+  scroll-margin-block: 1rem;
+}
+.row button span {
+  color: var(--dim);
+  font-size: 0.8em;
+  font-variant-numeric: tabular-nums;
+}
+.row button[aria-expanded='true'] {
+  color: var(--ink);
+  font-weight: 600;
+}
+.row button[aria-expanded='true'] svg {
+  transform: rotate(180deg);
+}
+.body ol {
+  line-height: 1.75;
+  padding-inline-start: 1.5rem;
+  margin-block: 0 0.8rem;
+}
+.body li {
+  padding-inline-start: 0.25rem;
+  margin-block: 0.6rem;
+}
+.body li::marker {
+  color: var(--dim);
+}
+.body li p {
+  background: var(--pale);
+  padding: 0.6rem 0.8rem;
+  margin-block: 0.3rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+.docs {
+  padding-bottom: 0.7rem;
+}
+.article .docs a {
+  display: flex;
+  gap: 0.7rem;
+  min-height: 44px;
+  font-size: 0.875rem;
+  padding-block: 0.5rem;
+  border-bottom: 0;
+}

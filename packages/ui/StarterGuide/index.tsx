@@ -3,6 +3,7 @@ import { ArrowUpRight, BookOpen, Check, ChevronRight, Search, X } from 'lucide-r
 import type { Kind } from '../../calculator'
 import { translate, type Locale } from '../../i18n'
 import { region, searchTokens, normalize } from '../AreaPicker'
+import { guideTitle } from '../DetailedGuide'
 import { PhraseDisplay } from '../CounterCard'
 import { ui, phrases } from '../CounterCard/messages'
 import card from '../CounterCard/style.module.css'
@@ -158,6 +159,7 @@ export function GuideDirectory({ lang, from, search, choose }: BrowseProps) {
                   <small>{code}</small>
                   <span>
                     {name}
+                    {guideTitle(code, lang) && <small> · {guideTitle(code, lang)}</small>}
                     <bdi dir="auto">{operator}</bdi>
                   </span>
                   {from === code && <Check size={16} aria-hidden />}

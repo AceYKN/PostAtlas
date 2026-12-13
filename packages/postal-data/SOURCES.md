@@ -54,6 +54,17 @@ A dated [Frankfurter](https://frankfurter.dev/methodology/) reference table ship
 
 Macao uses the [CTT correspondence tariff](https://www.ctt.gov.mo/MacauPost/Contents/CorresPostage.aspx?lang=zh-CN), [format limits](https://www.ctt.gov.mo/MacauPost/Contents/corressizelimit.aspx) and selected destinations in the [18 September service notice](https://www.ctt.gov.mo/News/Details/MPW/11323?culture=zh-tw&pm=11323). The two transport modes have separate zones. The published surface increment for mainland China, Hong Kong and Taiwan changes above 1 kg, so the first version stops that service at 1 kg. For Hong Kong small letters, the [government circular](https://gia.info.gov.hk/general/202603/23/P2026032300246_536830_1_1774236463607.pdf) covers local service on p. 1, airmail on p. 3 and surface on p. 7.
 
+## Singapore: hold on heavier outbound paper letters
+
+Checked 2026-12-13. SingPost's [Delivery Rates & Mailing Guidelines V202601, p. 3](https://www.singpost.com/dam/files/documents/2026-01/Delivery_Rates_and_Mailing_Guidelines_V202601_for_website.pdf#page=3), **Basic Mail → Letters/Printed Papers**, lists a 2 kg ceiling and an optional S$3.60 registration fee. Footnote 5 limits registration to non-commercial paper documents from 1 January 2026. It does not date the entire tariff.
+
+- The [Airmail product page, Weight & dimensions](https://www.singpost.com/sending-overseas/airmail) distinguishes Basic Mail (500 g) from Basic Package (2 kg). The [overseas FAQ, International Mail Services](https://www.singpost.com/support/sending-an-item/sending-overseas) instead says 2 kg for ordinary airmail and 500 g for overseas registration.
+- The [Registered Service product page](https://www.singpost.com/sending-overseas/registered-service) says up to 2 kg for paper items of no commercial value where the destination accepts that service. It does not resolve the FAQ discrepancy.
+
+Keep both outbound letter services through **500 g inclusive** on already mapped routes. Above that common range, withhold prices (`unpriced`), not a service suspension or an assertion that the counter refuses mail. Do not use the separate small-packet table for a letter. Recheck both limits before expanding coverage. Per-piece postcards and domestic rates are unchanged.
+
+At 500 g, in Singapore cents: MY 145 + 4 × 110 = 585, CN 95 + 48 × 25 = 1,295, US 155 + 48 × 35 = 1,835. Adding 360 gives 945, 1,655 and 2,195 respectively. The boundary replay in `tests/coverage.test.ts` covers all three zones, including 500.01 g, 501 g and 2 kg.
+
 ## China Post domestic printed matter and outbound goods
 
 Checked 2026-12-13. [China Post domestic rates, 2026-05-22](https://www.chinapost.com.cn/cn/report/2605/7535-1.html), [table image](https://www.chinapost.com.cn/res/cn/a_report/2069/327965154067192.png), agree with rows 3 and 6 of the [State Post Bureau table](https://www.spb.gov.cn/gjyzj/c200092/201612/da9c512599244df1a273b2174d420f4a.shtml) on the first 100 g (80/120 fen, local/non-local), each started additional 100 g (20/40 fen), and one optional 300 fen registration fee. Use the latter table’s note 1 for the local boundary. Do not reuse older first-band amounts from 2005: [2015 pricing reform](https://fgw.hunan.gov.cn/xxgk_70899/zcfg/gjjfg/201506/t20150602_2070625.html) moved printed matter to operator pricing.

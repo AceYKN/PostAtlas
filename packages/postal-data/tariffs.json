@@ -961,8 +961,9 @@
         "step": [
           100,
           110,
-          2000
-        ]
+          500
+        ],
+        "afterLastBand": "unpriced"
       },
       {
         "to": "MY BN",
@@ -987,8 +988,9 @@
         "step": [
           100,
           110,
-          2000
-        ]
+          500
+        ],
+        "afterLastBand": "unpriced"
       },
       {
         "to": "asiaPacific",
@@ -1005,8 +1007,9 @@
         "step": [
           10,
           25,
-          2000
-        ]
+          500
+        ],
+        "afterLastBand": "unpriced"
       },
       {
         "to": "asiaPacific",
@@ -1023,8 +1026,9 @@
         "step": [
           10,
           25,
-          2000
-        ]
+          500
+        ],
+        "afterLastBand": "unpriced"
       },
       {
         "to": "international",
@@ -1041,8 +1045,9 @@
         "step": [
           10,
           35,
-          2000
-        ]
+          500
+        ],
+        "afterLastBand": "unpriced"
       },
       {
         "to": "international",
@@ -1059,8 +1064,9 @@
         "step": [
           10,
           35,
-          2000
-        ]
+          500
+        ],
+        "afterLastBand": "unpriced"
       },
       {
         "to": "domestic",

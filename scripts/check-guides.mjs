@@ -105,3 +105,62 @@ console.log(
     procedures.filter((g) => g.anecdote).length +
     ' separately labeled sender accounts',
 )
+
+// A detailed walkthrough deepens a reviewed origin, never adds a tariff or guide.
+const step = z
+  .strictObject({
+    zh: text,
+    en: text,
+    local: text.optional(),
+    lang: locale.optional(),
+  })
+  .refine((s) => !!s.local === !!s.lang, 'Local speech requires text and language together')
+const section = z.strictObject({
+  id: z.string().regex(/^[a-z][a-z0-9-]*$/),
+  title: text,
+  enTitle: text,
+  steps: z.array(step).min(1),
+  sources: z.array(z.strictObject({ label: text, url: official })).min(1),
+})
+const detailed = z
+  .array(
+    z.strictObject({
+      code: text.refine((code) => countries.has(code), 'Detailed guide requires a reviewed origin'),
+      checked: z.iso.date(),
+      review: z.literal('reviewed'),
+      sections: z.array(section).min(1),
+    }),
+  )
+  .parse(
+    JSON.parse(readFileSync(new URL('../packages/ui/detailed-guides.json', import.meta.url), 'utf8')),
+  )
+const origins = new Set()
+const pages = new Set()
+let parts = 0,
+  steps = 0
+for (const guide of detailed) {
+  if (origins.has(guide.code)) throw Error('Duplicate detailed origin: ' + guide.code)
+  origins.add(guide.code)
+  const ids = new Set()
+  for (const part of guide.sections) {
+    const name = guide.code + '/' + part.id
+    if (ids.has(part.id)) throw Error('Duplicate section: ' + name)
+    ids.add(part.id)
+    const urls = new Set(part.sources.map((s) => s.url))
+    if (urls.size !== part.sources.length) throw Error('Repeated section source: ' + name)
+    for (const doc of urls) pages.add(documentKey(doc))
+    parts++
+    steps += part.steps.length
+  }
+}
+console.log(
+  'International walkthroughs: ' +
+    origins.size +
+    ' origins, ' +
+    parts +
+    ' topics, ' +
+    steps +
+    ' steps, ' +
+    pages.size +
+    ' official URLs',
+)

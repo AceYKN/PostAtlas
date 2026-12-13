@@ -3,6 +3,7 @@ import { useRates } from '../../../packages/ui/useRates'
 import { currencies, exchange } from '../../../packages/calculator/fx'
 import Envelope from '../../../packages/ui/Envelope'
 import { GuideDirectory, StarterGuide } from '../../../packages/ui/StarterGuide'
+import DetailedGuide from '../../../packages/ui/DetailedGuide'
 import CounterCard from '../../../packages/ui/CounterCard'
 import ChinaGuide from '../../../packages/ui/ChinaGuide'
 import JapanGuide from '../../../packages/ui/JapanGuide'
@@ -197,13 +198,19 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
   const search = params.toString()
   useEffect(() => {
     if (!ready) return
-    history.replaceState(null, '', '?' + search)
+    const anchor =
+      tab === 'guide' &&
+      location.hash.startsWith('#mail-' + from + '-') &&
+      document.getElementById(location.hash.slice(1))?.hasAttribute('data-mail-topic')
+        ? location.hash
+        : ''
+    history.replaceState(null, '', '?' + search + anchor)
     try {
       const route = new URLSearchParams(search)
       route.delete('tab')
       localStorage.setItem('lastRoute', route.toString())
     } catch {}
-  }, [ready, search])
+  }, [ready, search, tab, from])
   useEffect(() => {
     expand('')
     select('all')
@@ -247,6 +254,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
   )
   const pay = from === 'JP' ? t('jpPay') : from === 'DE' ? t('dePay') : from === 'GB' ? t('gbPay') : ''
   const refURL = 'source' in area ? area.source : postal.register + '#page=' + area.page
+  const guideStatus = result.error === 'suspended' ? 'suspended' : reviewDue ? 'ratesDue' : result.error
   const title = op?.operator || area.operator || ('mode' in area ? t(area.mode as Label) : '')
   return (
     <>
@@ -750,14 +758,13 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                   )}
                 </div>
               )}
+              <DetailedGuide lang={lang} from={from} to={to} kind={kind} status={guideStatus} />
               <StarterGuide
                 lang={lang}
                 from={from}
                 to={to}
                 kind={kind}
-                status={
-                  result.error === 'suspended' ? 'suspended' : reviewDue ? 'ratesDue' : result.error
-                }
+                status={guideStatus}
                 onRates={() => {
                   select('all')
                   go('rates')
@@ -824,7 +831,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                 )}
               </details>
             </div>
-            <Envelope key={to} from={from} to={to} lang={lang} />
+            <Envelope key={to} from={from} to={to} lang={lang} kind={kind} />
           </>
         )}
         {tab === 'track' && (

@@ -1,9 +1,15 @@
 import { useState } from 'react'
 import { Copy, Printer, RotateCcw } from 'lucide-react'
+import type { Kind } from '../calculator'
 import { fields, formatAddress, layout, postalPatterns, type Values } from '../address'
 import { translate, type Locale } from '../i18n'
 import { region } from './AreaPicker'
-export default function Envelope({ from, to, lang }: { from: string; to: string; lang: Locale }) {
+type Props = { from: string; to: string; lang: Locale; kind: Kind }
+export default function Envelope({ from, to, lang, kind }: Props) {
+  // SingPost Delivery Rates and Mailing Guidelines (2026), p. 6: envelopes only.
+  const sg = from === 'SG' && kind === 'letter'
+  const [reverse, flip] = useState(false)
+  const back = sg && reverse
   const t = translate(lang)
   const [values, update] = useState<Values>({})
   const [sender, setSender] = useState(''),
@@ -21,13 +27,19 @@ export default function Envelope({ from, to, lang }: { from: string; to: string;
       )
     : text
   const invalid = !!values.Z && !!postalPatterns[to] && !postalPatterns[to].test(values.Z.trim())
+  const sideText = back ? sender : text
+  const cannotPrint = back ? !sender.trim() : empty || invalid
+  function turn(side: boolean) {
+    flip(side)
+    setCopied(false)
+  }
   async function copy() {
     try {
-      await navigator.clipboard.writeText(text)
+      await navigator.clipboard.writeText(sideText)
       setCopied(true)
       setTimeout(() => setCopied(false), 1800)
     } catch {
-      window.prompt(t('copyText'), text)
+      window.prompt(t('copyText'), sideText)
     }
   }
   return (
@@ -69,38 +81,71 @@ export default function Envelope({ from, to, lang }: { from: string; to: string;
           </label>
         </div>
         <div className="envelope-side">
-          <div className="envelope">
-            <div className="return" dir="auto">
-              {sender || t('sender')}
-            </div>
-            <div className="stamp">{t('stamp')}</div>
-            <div dir="auto" className={'recipient' + (empty ? ' draft' : '')} key={to + String(latin)}>
-              {preview}
-            </div>
+          {sg && (
+            <>
+              <div className="sg-turn" role="group" aria-label={t('sgEnvelope')}>
+                <button type="button" aria-pressed={!back} onClick={() => turn(false)}>
+                  {t('sgFront')}
+                </button>
+                <button type="button" aria-pressed={back} onClick={() => turn(true)}>
+                  {t('sgBack')}
+                </button>
+              </div>
+              <p className="sg-caption">{t('sgSender')}</p>
+            </>
+          )}
+          <div className={sg ? 'envelope sg-face' : 'envelope'}>
+            {(!sg || back) && (
+              <div className="return" dir="auto">
+                {sender || t('sender')}
+              </div>
+            )}
+            {!back && (
+              <>
+                <div className="stamp">{t('stamp')}</div>
+                <div
+                  dir="auto"
+                  className={'recipient' + (empty ? ' draft' : '')}
+                  key={to + String(latin)}
+                >
+                  {preview}
+                </div>
+              </>
+            )}
+            {sg && <small>{t('sgZone')}</small>}
           </div>
           <div className="letter-actions">
             <button
               onClick={() => {
                 setSender('')
+                turn(false)
                 update({})
               }}
             >
               <RotateCcw size={16} />
               {t('clear')}
             </button>
-            <button disabled={empty || invalid} onClick={copy}>
+            <button disabled={cannotPrint} onClick={copy}>
               <Copy size={16} />
               {t(copied ? 'copiedAddress' : 'copyText')}
             </button>
-            <button disabled={empty || invalid} onClick={() => window.print()}>
+            <button disabled={cannotPrint} onClick={() => window.print()}>
               <Printer size={16} />
-              {t('print')}
+              {sg ? t(back ? 'sgPrintBack' : 'sgPrintFront') : t('print')}
             </button>
           </div>
-          <div className="print-area">
-            <div>{sender}</div>
-            <div dir="auto">{text}</div>
-          </div>
+          {sg ? (
+            <div className="print-area">
+              <div className={back ? 'sg-print-back' : 'sg-print-front'} dir="auto">
+                {sideText}
+              </div>
+            </div>
+          ) : (
+            <div className="print-area">
+              <div>{sender}</div>
+              <div dir="auto">{text}</div>
+            </div>
+          )}
         </div>
       </div>
     </section>

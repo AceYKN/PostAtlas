@@ -1,0 +1,1197 @@
+[
+  {
+    "code": "CN",
+    "checked": "2026-12-13",
+    "review": "reviewed",
+    "sections": [
+      {
+        "id": "prep",
+        "title": "从西安出发，先找能办业务的窗口",
+        "enTitle": "Find a counter that can take your mail",
+        "steps": [
+          {
+            "zh": "打开「邮政网点查询」，依次选省、市、区县。例如在西安长安区就选陕西省 → 西安市 → 长安区。记下当天营业时间、街道门牌和电话。同名网点要按地址区分。",
+            "en": "Open the branch finder and select the province, city and district. For Chang’an in Xi’an, choose 陕西省 → 西安市 → 长安区. Check the street number, phone and hours, especially for branches with similar names."
+          },
+          {
+            "zh": "「是否办理金融业务」只说银行服务。打网点电话或拨中国邮政 11185，报目的地、要寄的东西和是否挂号。节假日另问当天开门时间。",
+            "en": "The financial services column only concerns banking. Call the branch or China Post at 11185 with the destination, contents and whether you need registration. Check holiday hours separately."
+          },
+          {
+            "zh": "赶时间的话，把关门时间和当天最后一班收件时间分开问。",
+            "en": "“Can I post an international postcard here today? What time is the last collection? If you don’t handle it, which nearby branch does?”",
+            "local": "这里今天能寄国际明信片吗？今天最后一次收件是几点？如果这里不能寄，附近哪家能办？",
+            "lang": "zh-CN"
+          }
+        ],
+        "sources": [
+          {
+            "label": "邮政网点查询 · Branch finder",
+            "url": "https://iframe.chinapost.com.cn/jsp/type/institutionalsite/SiteSearchJTApi.jsp?community=ChinaPostJT"
+          },
+          {
+            "label": "中国邮政 · 11185",
+            "url": "https://www.chinapost.com.cn/"
+          },
+          {
+            "label": "邮政普遍服务标准 · §§6–7",
+            "url": "https://www.chinapost.com.cn/cn/report/1813/134227-1.htm"
+          }
+        ]
+      },
+      {
+        "id": "choose",
+        "title": "裸寄、装入信封，还是带了礼物？",
+        "enTitle": "Postcard, letter or goods?",
+        "steps": [
+          {
+            "zh": "只寄一张卡，留言可以公开：挑平整、有挺度的长方形纸卡，直接在卡上写地址，不装信封。中国的国际明信片制作规格有 148 × 100 和 140 × 90 毫米；买卡时可据此挑选。",
+            "en": "If your message can be read in transit, send a firm, flat, rectangular card on its own. When shopping, look for 148 × 100 or 140 × 90 mm, the two international formats in China’s postcard manufacturing standard."
+          },
+          {
+            "zh": "想保密，或卡片有凸起、形状不规则：把纸卡装入长方形信封，按信函询价。国际明信片按件，信函连封称重；例如 20 克仍在首档，21 克就多一个 10 克续重单位。",
+            "en": "For privacy, or for a raised or irregular paper card, use a rectangular envelope and ask for the letter rate. International postcards are priced per item. For letters the envelope counts: 20 g is the first band, but 21 g incurs one extra 10 g unit."
+          },
+          {
+            "zh": "除了纸质通信还有钥匙扣等礼物？把物品单独拿给柜员看，先核对能否寄往目的地，再选小包、包裹或特快。",
+            "en": "Adding a gift such as a key ring? Show it separately and check whether that destination accepts it before choosing a small packet, parcel or express service."
+          }
+        ],
+        "sources": [
+          {
+            "label": "YZ/T 0190 明信片 · 表1、表3",
+            "url": "https://www.spb.gov.cn/gjyzj/c100009/c100012/202411/2d0b117547164fe5ba55d3b1957ea2cc/files/%E6%98%8E%E4%BF%A1%E7%89%87%2BYZT%2B0190%E2%80%942023%EF%BC%88%E5%8D%B0%E5%88%B7%E7%89%88%EF%BC%89.pdf#page=9"
+          },
+          {
+            "label": "UPU · Art. 17-107 §3",
+            "url": "https://www.upu.int/UPU/media/upu/files/aboutUpu/acts/06-manualsInThreeVolumes/actInThreeVolumesConventionManual202606_En.pdf#page=141"
+          },
+          {
+            "label": "中国邮政 · 国际函件资费表",
+            "url": "https://www.chinapost.com.cn/cn/report/1910/11959-1.html"
+          },
+          {
+            "label": "邮政普遍服务监督管理办法 · 第43条",
+            "url": "https://xxgk.mot.gov.cn/jigou/fgs/202401/t20240110_3981558.html"
+          }
+        ]
+      },
+      {
+        "id": "stamps",
+        "title": "今天要寄，在哪里买邮票？",
+        "enTitle": "Buy stamps in person or ahead of time",
+        "steps": [
+          {
+            "zh": "今天就寄，找办理邮政普遍服务的营业网点，问「普通邮票」。把卡或装好的信递给柜员，先确定寄法和每件邮资，再买能凑够这个金额的面值。",
+            "en": "For same-day posting, ask for regular postage stamps (普通邮票) at a universal postal service outlet. Show the actual card or filled envelope. Settle on the service and postage per piece before choosing denominations."
+          },
+          {
+            "zh": "想挑图案，问「纪念邮票」或「特种邮票」。例如中国邮政介绍的北京故宫邮局在神武门内西侧厢房，可买纪念邮票、明信片，也能盖戳。去之前确认入馆安排、营业时间和余票。",
+            "en": "For a particular design, ask for commemorative or special stamps. One example is the Palace Museum post office inside Beijing’s Gate of Divine Prowess, on the west side. It sells souvenir stamps and postcards and offers postmarks. Check museum access, hours and stock before visiting."
+          },
+          {
+            "zh": "想提前备票，在中国邮政 App、集邮网厅或微信「中国邮政商城」小程序选邮票。看清每枚面值、数量和取货方式。寄信用的是到手的有效邮票，邮品套装售价不等于邮资。",
+            "en": "To buy ahead, use the China Post app, its philatelic website or the 中国邮政商城 WeChat mini program. Check each stamp’s face value, quantity and delivery or collection details. The usable postage is on the physical stamps, not the price of a presentation pack."
+          },
+          {
+            "zh": "不需要收藏套装时，可直接出示这句。",
+            "en": "“I just need postage for this card. Could you give me a few stamps that fit in the top right corner?”",
+            "local": "我只买寄这张明信片用的邮票。能不能帮我配几枚，贴得下右上角就好？",
+            "lang": "zh-CN"
+          }
+        ],
+        "sources": [
+          {
+            "label": "邮票发行监督管理办法 · 第5、43条",
+            "url": "https://www.spb.gov.cn/gjyzj/c200024/202207/9944418f82d64fe4b460af23f4691b4e.shtml"
+          },
+          {
+            "label": "中国邮政 · 官方购票渠道",
+            "url": "https://www.chinapost.com.cn/cn/report/2112/319542-1.html"
+          },
+          {
+            "label": "中国邮政 · 故宫邮局（2025）",
+            "url": "https://www.chinapost.com.cn/cn/report/2504/22273-1.htm"
+          }
+        ]
+      },
+      {
+        "id": "credit",
+        "title": "手里已有邮票或邮资片，怎么算差额？",
+        "enTitle": "Use stamps you already have",
+        "steps": [
+          {
+            "zh": "先看卡上有没有印好的邮资图。带面值的邮资片整张交给柜员核对；从另一张邮资片或邮资信封剪下的图案不能拿来贴。手里的邮票要仍有效、没盖销也没划销，票面清楚可辨。",
+            "en": "Check for a printed postage imprint. Show the entire prepaid card. An imprint cut out of another card or envelope cannot be reused. Loose stamps must still be valid, legible and free of cancellation or pen marks."
+          },
+          {
+            "zh": "逐件算：应付邮资减去本件已确认有效的面值合计。比如三枚 1.20 元合计 3.60 元，先把总数报给柜员，问还差多少。没有合适的补票，先问柜台怎样补费。",
+            "en": "Calculate each item separately: postage due minus the valid face value already on that item. For example, three ¥1.20 stamps add up to ¥3.60. Show them to the clerk and ask how to pay any difference if the right denomination is unavailable."
+          },
+          {
+            "zh": "先把邮票摆在地址面右上角试位置，放得下再并排贴牢。别重叠、在票面写字或贴透明胶。国际明信片不要把放不下的票贴到图画面：只在背面贴票会被当作未付邮资。",
+            "en": "Lay the stamps out at the top right of the address side before sticking them down side by side. Keep tape, writing and other stamps off their faces. On international postcards, postage attached only to the picture side is treated as unpaid."
+          },
+          {
+            "zh": "把已有邮票和卡片一起出示。",
+            "en": "“Can I use these stamps and the postage printed here? How much more does this card need?”",
+            "local": "这些邮票和这张片上印的邮资能用吗？这一张还要补多少钱？",
+            "lang": "zh-CN"
+          }
+        ],
+        "sources": [
+          {
+            "label": "邮政法 · 第41、44、49条",
+            "url": "https://www.chinapost.com.cn/cn/report/1813/134208-1.htm"
+          },
+          {
+            "label": "邮政法实施细则 · 第32条",
+            "url": "https://jx.spb.gov.cn/jxsyzglj/c103316/202204/fdf58fd48c484f098a26396c5a1b7d0b.shtml"
+          },
+          {
+            "label": "UPU · Art. 17-107 §3",
+            "url": "https://www.upu.int/UPU/media/upu/files/aboutUpu/acts/06-manualsInThreeVolumes/actInThreeVolumesConventionManual202606_En.pdf#page=141"
+          }
+        ]
+      },
+      {
+        "id": "write",
+        "title": "地址写在哪一面？国内信封和国际信封分开看",
+        "enTitle": "Address a local envelope, international envelope or card",
+        "steps": [
+          {
+            "zh": "国内横式信封：左上六格填收件人邮编，中间写收件人地址、单位（如有）和姓名，右下写寄件人地址和姓名，右下角填寄件人邮编。寄到学校要写校名、校区和具体收件地点。",
+            "en": "For a mainland domestic envelope, put the recipient’s postcode in the six top-left boxes. Centre the street address, organisation if applicable and recipient’s name. Your address, name and postcode go at the lower right. For a university, include the campus and delivery point."
+          },
+          {
+            "zh": "横式国际信封：用不易擦掉的黑笔或蓝笔，左上写寄件人，右上贴邮票。收件人地址写在右下区域，距上边至少 40 毫米，距右边、下边各至少 15 毫米。这些留白尺寸适用于国际信封。",
+            "en": "For a horizontal international envelope, use permanent black or blue ink. Put your address at top left and stamps at top right. Place the recipient block in the lower right, at least 40 mm from the top and 15 mm from both the right and bottom edges. These margins are for envelopes."
+          },
+          {
+            "zh": "国际明信片：翻到地址面，右半边留给收件人、邮票和邮局标签。左上写一小块寄件人名址，余下再写留言。先试排地址和邮票，再决定能写几行。",
+            "en": "For an international postcard, reserve the right half of the address side for the recipient, postage and postal labels. Put your return address at upper left and fit the message in the remaining space. Plan the address and stamps before writing."
+          },
+          {
+            "zh": "寄到国外时，收件人名址可用英语、法语或目的地通用文字。用英法文以外的当地文字，另用中文、英文或法文补上城市和国家。各行左对齐，行间不空行；用拉丁字母写城市和国家时用大写。",
+            "en": "Address an international item in English, French or a language used at the destination. If using another local language, add the city and country in Chinese, English or French. Align lines to the left, leave no blank lines and capitalise the city and country in Latin script."
+          }
+        ],
+        "sources": [
+          {
+            "label": "GB/T 22657.1 §§3.2、4.1–4.3",
+            "url": "https://www.spb.gov.cn/gjyzj/c100009/c100012/202411/2d0b117547164fe5ba55d3b1957ea2cc/files/GBT22657.1-2008%E9%82%AE%E4%BB%B6%E5%B0%81%E9%9D%A2%E4%B9%A6%E5%86%99%E8%A7%84%E8%8C%83%E7%AC%AC1%E9%83%A8%E5%88%86%EF%BC%9A%E5%9B%BD%E5%86%85.pdf#page=4"
+          },
+          {
+            "label": "GB/T 22657.2 §§5.3–5.4",
+            "url": "https://www.spb.gov.cn/gjyzj/c100009/c100012/202411/2d0b117547164fe5ba55d3b1957ea2cc/files/GBT%2022657.2-2011%20%E9%82%AE%E4%BB%B6%E5%B0%81%E9%9D%A2%E4%B9%A6%E5%86%99%E8%A7%84%E8%8C%83%20%20%E7%AC%AC2%E9%83%A8%E5%88%86%EF%BC%9A%E5%9B%BD%E9%99%85.pdf#page=6"
+          },
+          {
+            "label": "GB/T 22657.2 §6.1 国际信函",
+            "url": "https://www.spb.gov.cn/gjyzj/c100009/c100012/202411/2d0b117547164fe5ba55d3b1957ea2cc/files/GBT%2022657.2-2011%20%E9%82%AE%E4%BB%B6%E5%B0%81%E9%9D%A2%E4%B9%A6%E5%86%99%E8%A7%84%E8%8C%83%20%20%E7%AC%AC2%E9%83%A8%E5%88%86%EF%BC%9A%E5%9B%BD%E9%99%85.pdf#page=7"
+          },
+          {
+            "label": "UPU · Art. 17-107 §3",
+            "url": "https://www.upu.int/UPU/media/upu/files/aboutUpu/acts/06-manualsInThreeVolumes/actInThreeVolumesConventionManual202606_En.pdf#page=141"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "title": "国际平信和挂号信，回邮地址写法不同",
+        "enTitle": "Return address: ordinary vs registered",
+        "steps": [
+          {
+            "zh": "寄件人栏填上自己的姓名、可接收退件的完整地址和邮编。住酒店或宿舍，先问前台或收发室能否代收、需要写哪个房号或楼栋。",
+            "en": "Give your name, full return address and postcode. If using a hotel or dormitory, ask whether the desk accepts returned mail and which building or room to include."
+          },
+          {
+            "zh": "普通国际函件可用中文写寄件人名址，再用英文、法文或目的地通用文字加写中国国名、寄出城市和地区。例如从西安寄出，英文可补 XI’AN, SHAANXI 和 CHINA。",
+            "en": "For ordinary international mail you may write the return address in Chinese. Add the city, region and country in English, French or a language used at the destination. For Xi’an, add XI’AN, SHAANXI and CHINA."
+          },
+          {
+            "zh": "改寄国际挂号等非平常函件，寄件人姓名和完整地址都改用英文、法文或目的地通用文字。用英文写西安地址，先写姓名和街道门牌，下一行写 XI’AN [自己的邮编] SHAANXI，末行 CHINA。",
+            "en": "For international registered or other non-ordinary mail, write your entire name and return address in English, French or a language used at the destination. For an English address in Xi’an, give your name and street details, then XI’AN [your postcode] SHAANXI and finally CHINA."
+          }
+        ],
+        "sources": [
+          {
+            "label": "GB/T 22657.2 §§5.3–5.4",
+            "url": "https://www.spb.gov.cn/gjyzj/c100009/c100012/202411/2d0b117547164fe5ba55d3b1957ea2cc/files/GBT%2022657.2-2011%20%E9%82%AE%E4%BB%B6%E5%B0%81%E9%9D%A2%E4%B9%A6%E5%86%99%E8%A7%84%E8%8C%83%20%20%E7%AC%AC2%E9%83%A8%E5%88%86%EF%BC%9A%E5%9B%BD%E9%99%85.pdf#page=6"
+          },
+          {
+            "label": "邮政普遍服务监督管理办法 · 第43条",
+            "url": "https://xxgk.mot.gov.cn/jigou/fgs/202401/t20240110_3981558.html"
+          }
+        ]
+      },
+      {
+        "id": "example",
+        "title": "照着写：西安寄往美国夏威夷州 Keaau",
+        "enTitle": "Worked example: Xi’an to Keaau, Hawaiʻi",
+        "steps": [
+          {
+            "zh": "先向对方确认收信地址是街道门牌还是邮政信箱。用 USPS 的 By Address 核对街道、城市、州和邮编。下面只演示普通国际信件的排版，方括号要替换，每个 ↵ 都要换行。",
+            "en": "Ask if the recipient uses street delivery or a PO Box. Check a street address with USPS ZIP Code Lookup by Address. This example is for ordinary international letter mail. Replace each bracketed field and start a new line at every ↵."
+          },
+          {
+            "zh": "[收件人全名] ↵ [门牌号、街道名和房号，或 PO BOX 加箱号] ↵ KEAAU HI 96749 ↵ UNITED STATES OF AMERICA",
+            "en": "[FULL NAME] ↵ [STREET NUMBER, STREET AND UNIT, OR PO BOX AND NUMBER] ↵ KEAAU HI 96749 ↵ UNITED STATES OF AMERICA"
+          },
+          {
+            "zh": "HI 是夏威夷州的缩写，跟在 KEAAU 后面。最后一行要写国家。若想给国内分拣员补中文，就在英文国名旁写「美国」。收件人提供了更完整的 ZIP+4 时，保留完整邮编。",
+            "en": "HI means Hawaiʻi and belongs after KEAAU. The final line identifies the country. For an extra Chinese cue, add 美国 alongside the English country name. Keep the full ZIP+4 if the recipient gave one."
+          },
+          {
+            "zh": "到窗口再确认当天能寄哪种。若装进信封，出示整封信重新称重询价。",
+            "en": "“I’m sending this postcard to Hawaiʻi in the US. Which services are available today, and how much does each cost?” If you use an envelope, ask the clerk to weigh the whole letter.",
+            "local": "这张明信片寄到美国夏威夷州。今天有哪些寄法？每种多少钱？",
+            "lang": "zh-CN"
+          }
+        ],
+        "sources": [
+          {
+            "label": "GB/T 22657.2 §§5.3–5.4",
+            "url": "https://www.spb.gov.cn/gjyzj/c100009/c100012/202411/2d0b117547164fe5ba55d3b1957ea2cc/files/GBT%2022657.2-2011%20%E9%82%AE%E4%BB%B6%E5%B0%81%E9%9D%A2%E4%B9%A6%E5%86%99%E8%A7%84%E8%8C%83%20%20%E7%AC%AC2%E9%83%A8%E5%88%86%EF%BC%9A%E5%9B%BD%E9%99%85.pdf#page=6"
+          },
+          {
+            "label": "USPS · DMM 602",
+            "url": "https://pe.usps.com/text/dmm300/602.htm"
+          },
+          {
+            "label": "USPS · ZIP Code Lookup",
+            "url": "https://tools.usps.com/zip-code-lookup.htm?byaddress="
+          },
+          {
+            "label": "Hawaiʻi · Keaau, HI 96749",
+            "url": "https://health.hawaii.gov/cab/files/2026/09/2025_AQ_Databook-final.pdf#page=17"
+          },
+          {
+            "label": "中国邮政 · 国际函件资费表",
+            "url": "https://www.chinapost.com.cn/cn/report/1910/11959-1.html"
+          }
+        ]
+      },
+      {
+        "id": "registered",
+        "title": "平寄、挂号、回执，分别能拿到什么？",
+        "enTitle": "Ordinary mail, registration and advice of delivery",
+        "steps": [
+          {
+            "zh": "平寄：寄件时没有这封信的交寄收据，投递时不要求签收。买邮票拿到的付款凭证只能说明买过票。需要证明哪天寄出这封信，付款前问能否挂号。",
+            "en": "Ordinary mail comes without an individual posting receipt or required signature. A stamp purchase receipt only proves you bought postage. If you need evidence of posting, ask about registration before paying."
+          },
+          {
+            "zh": "国际挂号：先说明只寄信件或纸质文件，确认目的地和寄法可办，问清基本邮资加挂号费的总额。姓名别只写首字母。能提供双方手机号时一并填写。",
+            "en": "For international registration, say that the item contains correspondence or documents only. Confirm the route and service, then ask for postage plus the registration fee. Write full names, not initials. Include both mobile numbers where available."
+          },
+          {
+            "zh": "留位置给柜员贴条码：信封通常在左上寄件人下方；卡片在收件人地址上方。交寄时拿好挂号收据，核对日期和邮件号。想拿到投递后的书面确认，另问这条线路能否加办回执和费用。",
+            "en": "Leave room for the postal barcode: usually below the sender at top left on an envelope, or above the address on a card. Check the date and item number on the posting receipt. For confirmation sent back after delivery, ask whether advice of delivery is available and what it costs."
+          },
+          {
+            "zh": "给据邮件是交寄有收据、投递要签收的一类邮件。需要查件，保留收据并尽早向邮政企业查询。按邮政法第49条，国际件自交寄日起 180 日内可持收据查询，国内件为一年。",
+            "en": "Receipted mail has proof of posting and requires a signature at delivery. Keep the receipt and contact the postal operator promptly for an enquiry. Article 49 allows enquiries with the receipt within 180 days of posting for international items, or one year domestically."
+          }
+        ],
+        "sources": [
+          {
+            "label": "邮政法 · 第41、44、49、84条",
+            "url": "https://www.chinapost.com.cn/cn/report/1813/134208-1.htm"
+          },
+          {
+            "label": "UPU · Art. 18",
+            "url": "https://www.upu.int/UPU/media/upu/files/aboutUpu/acts/06-manualsInThreeVolumes/actInThreeVolumesConventionManual202606_En.pdf#page=254"
+          },
+          {
+            "label": "UPU · Art. 18-101",
+            "url": "https://www.upu.int/UPU/media/upu/files/aboutUpu/acts/06-manualsInThreeVolumes/actInThreeVolumesConventionManual202606_En.pdf#page=282"
+          },
+          {
+            "label": "邮政普遍服务监督管理办法 · 第43条",
+            "url": "https://xxgk.mot.gov.cn/jigou/fgs/202401/t20240110_3981558.html"
+          },
+          {
+            "label": "中国邮政 · 国际函件资费表",
+            "url": "https://www.chinapost.com.cn/cn/report/1910/11959-1.html"
+          }
+        ]
+      },
+      {
+        "id": "post",
+        "title": "交窗口还是投邮筒？",
+        "enTitle": "Hand it over or use a postbox?",
+        "steps": [
+          {
+            "zh": "到窗口先说目的地和内装物，再说想平寄还是挂号。问清今天可选的运输方式：航空、空运水陆路（SAL）、水陆路分列在国际资费表里，可选项随寄达地而变。选好后问标志贴在哪儿，留给柜员处理。",
+            "en": "Give the destination and contents first, then choose ordinary or registered mail. Ask which transport options are open today. The tariff lists air, surface air lifted (SAL) and surface separately; options vary by destination. Leave space for the clerk to mark the service."
+          },
+          {
+            "zh": "寄挂号就在窗口交件、拿收据。寄平信或普通明信片，先确认邮资已足、可以投筒，再找标有「邮政信筒」和「开筒时间」的邮筒。",
+            "en": "Hand registered items to the clerk and take your receipt. For ordinary letters or postcards, check that postage is sufficient and box posting is allowed. Look for 邮政信筒 (postal box) and 开筒时间 (collection times)."
+          },
+          {
+            "zh": "看到两个投口，「本埠」指本地邮区，「外埠」指本地邮区以外。寄往国外时先问柜员该用哪个投口，别单凭「外」字选。看清当天最后一次开筒时间，错过就按下一次开取安排。",
+            "en": "On a two-slot box, 本埠 means local mail and 外埠 means mail beyond the local postal area. For international mail ask staff which slot to use. Check the last collection for the day; if it has passed, plan for the next one."
+          },
+          {
+            "zh": "邮票贴好后，指着这封信问。",
+            "en": "“Is the postage sufficient? Can I hand this to you here? If I should use a box, which slot do I use?”",
+            "local": "邮资贴够了吗？能直接交给您吗？如果要投邮筒，该投哪个口？",
+            "lang": "zh-CN"
+          }
+        ],
+        "sources": [
+          {
+            "label": "中国邮政 · 国际函件资费表",
+            "url": "https://www.chinapost.com.cn/cn/report/1910/11959-1.html"
+          },
+          {
+            "label": "邮政普遍服务标准 · §§6–7",
+            "url": "https://www.chinapost.com.cn/cn/report/1813/134227-1.htm"
+          },
+          {
+            "label": "YZ/T 0067 信筒 · 结构与标志",
+            "url": "https://www.spb.gov.cn/gjyzj/c100009/c100012/202411/2d0b117547164fe5ba55d3b1957ea2cc/files/YZT%200067-2002%20%E4%BF%A1%E7%AD%92.pdf#page=4"
+          },
+          {
+            "label": "UPU · Art. 18-101",
+            "url": "https://www.upu.int/UPU/media/upu/files/aboutUpu/acts/06-manualsInThreeVolumes/actInThreeVolumesConventionManual202606_En.pdf#page=282"
+          }
+        ]
+      },
+      {
+        "id": "check",
+        "title": "要带证件吗？什么时候封口？",
+        "enTitle": "What ID to bring and when to seal",
+        "steps": [
+          {
+            "zh": "到窗口带上自己的有效证件。外国游客可带本人有效护照。寄物品时，运单寄件人姓名要与证件一致，准备出示证件供核验。护照号码不用写在明信片上。",
+            "en": "Bring valid ID to the counter. A foreign visitor can present a valid passport. For goods, use the sender’s name as shown on the ID and have it ready for verification. Keep passport numbers off postcards."
+          },
+          {
+            "zh": "信件包括信函和明信片。寄的是密封信，必要时工作人员可以请你打开验视，但不得检查信里写的内容。用普通信封，不确定时带到柜台再封。",
+            "en": "Letters and postcards are correspondence. If necessary, staff may ask you to open a sealed letter for inspection, but may not examine its written message. If unsure, bring the envelope to the counter before sealing."
+          },
+          {
+            "zh": "寄的是物品，先装好保护材料，外盒留着能打开。工作人员须当面验视内件，通过后再按指引封好。拒绝必要的开拆或验视，邮局不会收件。",
+            "en": "For goods, prepare padding but keep the outer box easy to open. Staff must inspect the contents in your presence. Seal as instructed afterwards. If you decline a required inspection, the item will not be accepted."
+          }
+        ],
+        "sources": [
+          {
+            "label": "实名收寄管理办法 · 第3、10、11、15条",
+            "url": "https://xxgk.mot.gov.cn/2020/jigou/fgs/202006/t20200623_3308114.html"
+          },
+          {
+            "label": "邮政普遍服务监督管理办法 · 第43条",
+            "url": "https://xxgk.mot.gov.cn/jigou/fgs/202401/t20240110_3981558.html"
+          },
+          {
+            "label": "邮政法 · 第41、44、49、84条",
+            "url": "https://www.chinapost.com.cn/cn/report/1813/134208-1.htm"
+          }
+        ]
+      },
+      {
+        "id": "goods",
+        "title": "夹了小礼物：先选小包、包裹或 EMS",
+        "enTitle": "Sending a gift: small packet, parcel or EMS",
+        "steps": [
+          {
+            "zh": "说清物品名称、数量和目的地，让柜员查能否收寄及寄达地限制。国际航空和优先函件的文件挂号规则只适用于文件；带物品就按物品业务询价。",
+            "en": "Give the exact item, quantity and destination so the clerk can check acceptance and import restrictions. Registration for international air and priority letter mail under the documents rule covers documents only. Ask for a goods service if sending a gift."
+          },
+          {
+            "zh": "轻小物品可先问「国际平常小包」。中国邮政把它列为 2 千克以下轻小件的经济服务。问这家网点是否给个人办理、能查哪些环节；有「平+」的线路也只列出一两个境外关键节点。",
+            "en": "For a light item under 2 kg, ask about the economy 国际平常小包 service. Check that the branch accepts individual senders and ask what status updates are provided. Even the 平+ option on selected routes lists only one or two overseas events."
+          },
+          {
+            "zh": "再问「国际包裹」的重量、尺寸和可选运输方式。急件或需要跟踪，另问「国际 EMS」：可寄文件或获准的物品。比价时用同一件包好的物品，分别问邮费、包装费和跟踪范围。",
+            "en": "Ask about size, weight and transport options for an international parcel. For express or tracked service, ask separately about international EMS, which carries documents and eligible goods. Compare postage, packing costs and tracking for the same packed item."
+          },
+          {
+            "zh": "个人寄礼物，先问哪种业务能收。",
+            "en": "“There’s a small gift inside. Can I send it to this country as an individual? Which service costs less, and which one shows delivery?”",
+            "local": "里面有一件小礼物，个人可以寄到这个国家吗？哪种寄法便宜些？哪种能查到投递结果？",
+            "lang": "zh-CN"
+          }
+        ],
+        "sources": [
+          {
+            "label": "UPU · Art. 18",
+            "url": "https://www.upu.int/UPU/media/upu/files/aboutUpu/acts/06-manualsInThreeVolumes/actInThreeVolumesConventionManual202606_En.pdf#page=254"
+          },
+          {
+            "label": "中国邮政 · 国际平常小包",
+            "url": "https://my.ems.com.cn/pcp-web/intl/shipping/product/product_5.html"
+          },
+          {
+            "label": "中国邮政 · 国际包裹",
+            "url": "https://my.ems.com.cn/pcp-web/intl/shipping/product/product_3.html"
+          },
+          {
+            "label": "中国邮政 · 国际 EMS",
+            "url": "https://my.ems.com.cn/pcp-web/intl/shipping/product/product_1.html"
+          },
+          {
+            "label": "中国邮政 · EMS 用户须知第2、6条",
+            "url": "https://my.ems.com.cn/pcp-web/static/pcp/html/register_protocol.html"
+          }
+        ]
+      },
+      {
+        "id": "customs",
+        "title": "小包报关：品名别只写「礼物」",
+        "enTitle": "Declare the actual contents of a small packet",
+        "steps": [
+          {
+            "zh": "国际小包须附 CN 22 或 CN 23 报关单。先请柜员确认用哪种单、是否需要先在线录入。把每种物品的具体名称、数量、重量和实际价值记下来，按单据逐项填。",
+            "en": "An international small packet needs a CN 22 or CN 23 customs declaration. Ask which form and whether to enter details online first. Prepare the description, quantity, weight and actual value of each kind of item and follow the form."
+          },
+          {
+            "zh": "例如寄一条棉围巾，品名可写 cotton scarf（棉围巾），数量写 1。「礼物」说明寄送用途，品名仍要写明是什么。中国邮政 EMS 线上用户须知对 CN 23 要求用英文或目的地通用文字并加注中文，数量用阿拉伯数字，价值以美元标注。",
+            "en": "For one cotton scarf, describe it as “cotton scarf (棉围巾)” and enter quantity 1. “Gift” describes the purpose, not the item. For CN 23 under the China Post EMS portal terms, give the description in English or the destination language plus Chinese, use digits for quantity and state value in USD."
+          },
+          {
+            "zh": "按该 EMS 运单寄件，收件地址不能只写邮政信箱。若对方只给了 PO BOX，先向对方要可投递的完整街道地址。普通信件的地址示例不要直接套到这张运单。",
+            "en": "Under those EMS terms a PO Box alone is insufficient. If that is all you have, ask for a full delivery street address before filling out the waybill. The ordinary letter example is a different case."
+          },
+          {
+            "zh": "寄出后要查中国海关通关状态，可在「掌上海关」App 或同名微信小程序，用个人身份实名登录，找进出境邮件「一站式」办理专区。",
+            "en": "To check Chinese customs clearance after posting, sign in with a verified individual account in the 掌上海关 app or its WeChat mini program and look for 进出境邮件“一站式”办理."
+          }
+        ],
+        "sources": [
+          {
+            "label": "UPU · Art. 20-001 §2.9",
+            "url": "https://www.upu.int/UPU/media/upu/files/aboutUpu/acts/06-manualsInThreeVolumes/actInThreeVolumesConventionManual202606_En.pdf#page=380"
+          },
+          {
+            "label": "中国邮政 · EMS 用户须知第2、6条",
+            "url": "https://my.ems.com.cn/pcp-web/static/pcp/html/register_protocol.html"
+          },
+          {
+            "label": "海关总署 · 进出境邮件一站式办理平台",
+            "url": "https://www.chinapost.com.cn/cn/report/2507/1047-1.html"
+          }
+        ]
+      },
+      {
+        "id": "phrases",
+        "title": "给柜员看的普通话：选服务、付款、拿收据",
+        "enTitle": "Show these Mandarin phrases at the counter",
+        "steps": [
+          {
+            "zh": "只寄纸质信件，想比较当天能用的普通寄法。",
+            "en": "“This is just a letter, with no goods. Can I send it by ordinary mail? Which transport options are available today?”",
+            "local": "信封里只有信纸，没有物品。我想平寄，今天能走航空、空运水陆路还是水陆路？",
+            "lang": "zh-CN"
+          },
+          {
+            "zh": "想知道挂号加多少钱，以及回执能否另办。",
+            "en": "“How much does registration add per item? Can I also get advice of delivery for this destination, and what is the total?”",
+            "local": "挂号每件加多少钱？寄到这里还能加办回执吗？加起来一共多少钱？",
+            "lang": "zh-CN"
+          },
+          {
+            "zh": "听不清金额时，请柜员把每件金额和总数写下来。二维码支付要看网点条件，带境外银行卡时先问能否刷卡，再决定怎么付。",
+            "en": "“Please write down the postage per item and the total. Can I pay with this foreign card? If not, can I use cash or scan a QR code?” Payment options vary by branch.",
+            "local": "麻烦写一下每件邮费和总价。这张境外银行卡能刷吗？不行的话，可以付现金或扫码吗？",
+            "lang": "zh-CN"
+          },
+          {
+            "zh": "寄挂号离开前，把收据上的号码和交寄日期找出来。",
+            "en": "“Could I have the registration receipt? Please point out the item number and posting date.”",
+            "local": "麻烦给我挂号收据，指一下邮件号码和交寄日期，谢谢。",
+            "lang": "zh-CN"
+          }
+        ],
+        "sources": [
+          {
+            "label": "中国邮政 · 第34条（支付）",
+            "url": "https://www.chinapost.com.cn/cn/report/2107/2960-1.html"
+          },
+          {
+            "label": "中国邮政 · 国际函件资费表",
+            "url": "https://www.chinapost.com.cn/cn/report/1910/11959-1.html"
+          },
+          {
+            "label": "UPU · Art. 18-101",
+            "url": "https://www.upu.int/UPU/media/upu/files/aboutUpu/acts/06-manualsInThreeVolumes/actInThreeVolumesConventionManual202606_En.pdf#page=282"
+          },
+          {
+            "label": "邮政法 · 第41、44、49、84条",
+            "url": "https://www.chinapost.com.cn/cn/report/1813/134208-1.htm"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "MY",
+    "checked": "2026-12-13",
+    "review": "reviewed",
+    "sections": [
+      {
+        "id": "office",
+        "title": "先找能办函件的柜台，周日去哪里？",
+        "enTitle": "Find a mail counter, including on Sunday",
+        "steps": [
+          {
+            "zh": "在 Outlet Finder 搜网点名，点地址旁的箭头。先看 Services available 有没有 Mail，再看 Operating hours。下面是 2026 年 12 月 13 日查到的吉隆坡常规时间，节假日出发前再查一次。",
+            "en": "In Outlet Finder, search the branch name and open the arrow beside the address. Check for Mail under Services available, then Operating hours. These are normal Kuala Lumpur hours checked on 13 Dec 2026. Recheck before a holiday visit."
+          },
+          {
+            "zh": "在市中心：搜 Kuala Lumpur，认准 Jalan Tan Cheng Lock, 50670。周一至周五 08:30–17:30，周六 08:30–13:00，周日休。",
+            "en": "In the centre, search Kuala Lumpur and match Jalan Tan Cheng Lock, 50670. Mon–Fri 08:30–17:30, Sat 08:30–13:00, closed Sun."
+          },
+          {
+            "zh": "在武吉免登：Sungai Wang Plaza，Jalan Sultan Ismail，3 楼 T54–56、T37。周一至周五 10:00–18:00，周六 10:00–15:00，周日休。",
+            "en": "In Bukit Bintang, use Sungai Wang Plaza on Jalan Sultan Ismail, Level 3, T54–56 and T37. Mon–Fri 10:00–18:00, Sat 10:00–15:00, closed Sun."
+          },
+          {
+            "zh": "周日或周六下午：查 Mid Valley，去 Mid Valley Megamall 的 LG 层 AT3，通常每天 10:00–18:00。三处都列出 Mail；邮局关门时间和最后收信时间要分开问。",
+            "en": "On Sunday or late Saturday, look up Mid Valley at Mid Valley Megamall, LG floor, AT3, normally 10:00–18:00 daily. All three list Mail. Check the last collection separately from closing time."
+          }
+        ],
+        "sources": [
+          {
+            "label": "营业时间 · Outlet Finder",
+            "url": "https://www.pos.com.my/pos-outlet-finder"
+          }
+        ]
+      },
+      {
+        "id": "card",
+        "title": "一张风景片：先量尺寸，再写地址",
+        "enTitle": "One picture postcard: measure, then address it",
+        "steps": [
+          {
+            "zh": "想直接在卡片背面写地址、贴邮票寄出，就选 International Postcards。比如一张 15 × 10 厘米的纸片，换成毫米是 150 × 100，在尺寸范围内；13 × 9 厘米则短了 10 毫米。",
+            "en": "Use International Postcards for a card posted on its own. A 15 × 10 cm card is 150 × 100 mm and fits the size limits. A 13 × 9 cm card is 10 mm too short."
+          },
+          {
+            "zh": "官方列出的长边范围是 140–235 毫米，宽 90–120 毫米（宽度容差 2 毫米），重量不超过 50 克。方形卡、异形卡或厚卡先让柜员判断；别为了凑尺寸粘上硬物。",
+            "en": "The published length is 140–235 mm and width 90–120 mm, with 2 mm tolerance on width. Maximum weight is 50 g. Show square, die-cut or thick cards to the clerk before buying stamps. Do not bulk them up."
+          },
+          {
+            "zh": "建议左边写留言，右边照收件人给的格式抄姓名、门牌街道、城市和邮编，末行单写英文目的地（如 CHINA），右上角留足贴票位置。不同国家的卡分堆，先拿每堆一张询价。",
+            "en": "A practical layout: message on the left, name, street, city and postcode on the right in the recipient’s format. Put the destination alone on the last line, e.g. CHINA, and save the upper right for stamps. Sort by country and show one of each group first."
+          },
+          {
+            "zh": "这张不装信封，能按国际普通明信片寄到这个地址吗？",
+            "en": "Can I post this card to the address shown by ordinary international mail without an envelope?",
+            "local": "Boleh saya hantar poskad ini ke alamat ini tanpa sampul melalui pos biasa?",
+            "lang": "ms"
+          }
+        ],
+        "sources": [
+          {
+            "label": "裸片规格 · Postcards",
+            "url": "https://www.pos.com.my/send/mail/international/postcards"
+          },
+          {
+            "label": "服务与挂号 · International Mail",
+            "url": "https://www.pos.com.my/send/mail/international"
+          }
+        ]
+      },
+      {
+        "id": "cost",
+        "title": "跨年寄件：该看哪张价目表？",
+        "enTitle": "Posting in January: which rate applies?",
+        "steps": [
+          {
+            "zh": "2026 年 12 月 13 日查看 International Postcards，单张标价 RM0.90（90 仙）。这是查阅当天的裸片标价，不是 2027 年 1 月的锁定价。交寄当天先看目的地收寄情况，再问每张总价。",
+            "en": "On 13 Dec 2026, International Postcards listed RM0.90 (90 sen) per unenclosed card. That is a dated listing, not a guaranteed January 2027 price. Check service to your destination and the per-card total on posting day."
+          },
+          {
+            "zh": "2027 年 1 月 1 日起生效的调价公告列的是大宗邮件、批量邮资机处理以及商业信箱、专袋和窗口取件证。没有列个人国际明信片。另一则停办公告点名的是 Sea Parcel 和 Arrow Mail，不能据此认定寄信的 Surface Mail 也停了。",
+            "en": "The rate notice effective 1 Jan 2027 covers bulk mail, bulk franking processing and commercial PO boxes, locked bags and window delivery tickets. It does not list individual international postcards. A separate notice ends Sea Parcel and Arrow Mail on that date. This does not establish whether Surface Mail letters are available."
+          },
+          {
+            "zh": "看清附加费名称。官方 FAQ 说寄往国外的明信片和信件免收这里的燃油附加费（Fuel Surcharge）。但 Air Mail 产品页另列分区附加费；不要把它加到裸片上，也别把免燃油费理解成航空信一律只付基础价。",
+            "en": "Read the fee name. The fuel FAQ exempts international postcards and letters from that fuel surcharge. The Air Mail page lists a separate zone surcharge. Do not add it to the postcard price or assume that an air letter costs only the base rate."
+          },
+          {
+            "zh": "今天寄一张到这个地址，算上所有费用一共多少？",
+            "en": "What is the total for one card to this address today, including all charges?",
+            "local": "Berapakah jumlah bayaran untuk satu poskad ke alamat ini hari ini, termasuk semua caj?",
+            "lang": "ms"
+          }
+        ],
+        "sources": [
+          {
+            "label": "裸片规格 · Postcards",
+            "url": "https://www.pos.com.my/send/mail/international/postcards"
+          },
+          {
+            "label": "调价范围 · 1 Jan 2027",
+            "url": "https://www.pos.com.my/post-list/detail?postDetailId=Revised%20Mail%20Service%20Rates%20Effective%201%20January%202027&sidemenuName=Service%20Update"
+          },
+          {
+            "label": "停办项目 · Sea Parcel & Arrow Mail",
+            "url": "https://www.pos.com.my/post-list/detail?postDetailId=Discontinuation%20of%20Sea%20Parcel%20and%20Arrow%20Mail%20Services%20Effective%201%20January%202027&sidemenuName=Service%20Update"
+          },
+          {
+            "label": "燃油费豁免 · Fuel surcharge",
+            "url": "https://www.pos.com.my/faq/articles/fuel-surcharge-for-international-outbound-services/does-the-surcharge-apply-to-postcards-sent-to-international-destinations/69b8af64fe329b224897ef9e"
+          },
+          {
+            "label": "航空函件 · Air Mail",
+            "url": "https://www.pos.com.my/send/mail/international/air-mail"
+          }
+        ]
+      },
+      {
+        "id": "stamps",
+        "title": "买能直接贴用的邮票，不必买整套",
+        "enTitle": "Buy usable postage, not a whole collector’s set",
+        "steps": [
+          {
+            "zh": "先给柜员看写好地址的卡，指一下目的地和张数。要自己贴票就问 setem pos（邮票）；要选图案可问 kaunter filateli（集邮柜台）。先核对一张卡需要的面值组合，确认后再按张数买。",
+            "en": "Show the addressed card, destination and number of cards. Ask for setem pos to affix yourself or kaunter filateli if you want a choice of designs. Confirm the combination needed for one card before buying for the whole batch."
+          },
+          {
+            "zh": "例如 2026 年 6 月 8 日发行的 Visit Malaysia 2026 套册含邮票、小型张、首日封和明信片，在指定网点及网店限量发售。套册售价不是单张邮资；只想寄片就先问散票。",
+            "en": "For example, the Visit Malaysia 2026 folder released on 8 Jun 2026 included stamps, a miniature sheet, a first-day cover and postcards. It was sold at selected outlets and online while stocks lasted. A folder price is not the postage for one card. Ask for individual stamps first."
+          },
+          {
+            "zh": "我只想买能贴在这张明信片上的邮票，不买整套。有不同图案吗？",
+            "en": "I just want stamps to use on this postcard, not a full set. Are there different designs?",
+            "local": "Saya cuma nak beli setem untuk ditampal pada poskad ini, bukan satu set. Ada pilihan corak lain?",
+            "lang": "ms"
+          },
+          {
+            "zh": "买邮票可以付现金吗？这里收国外发行的卡吗？",
+            "en": "Can I pay cash for stamps? Do you accept cards issued overseas?",
+            "local": "Boleh saya bayar setem secara tunai? Boleh guna kad yang dikeluarkan di luar negara?",
+            "lang": "ms"
+          }
+        ],
+        "sources": [
+          {
+            "label": "营业时间 · Outlet Finder",
+            "url": "https://www.pos.com.my/pos-outlet-finder"
+          },
+          {
+            "label": "集邮商店 · Stamps & Philately",
+            "url": "https://shop.pos.com.my/"
+          },
+          {
+            "label": "Pos Malaysia · Visit Malaysia 2026",
+            "url": "https://www.linkedin.com/posts/pos-malaysia-berhad_posmalaysia-vm2026-visitmalaysia2026-activity-7469629311818432512-7HF8"
+          }
+        ]
+      },
+      {
+        "id": "post",
+        "title": "贴好后交给谁？别把关门当末次收信",
+        "enTitle": "Counter or postbox? Check the last collection",
+        "steps": [
+          {
+            "zh": "核对每张卡的邮资，不要把几张卡的邮票都贴到同一张上。邮票平贴，不盖住邮编和地址。若买的是已付邮资卡，先请柜员辨认能否寄到目的地、是否需要补差。",
+            "en": "Check the postage on each card separately. Affix stamps flat, clear of the postcode and address. If the card has a prepaid imprint, ask whether it covers your destination or needs a top-up."
+          },
+          {
+            "zh": "普通裸片先在柜台确认收寄。若柜员让你投筒，请对方指出收国际函件的投口，核对今天的收信时间再投。不要只认颜色。赶飞机或已过末次收信时间，先问下一班收信日期。",
+            "en": "For an ordinary card, first confirm acceptance at the counter. If directed to a box, ask which slot takes international mail and check today’s collection time. Do not rely on box colour. If leaving town or past the last collection, ask when the next one is."
+          },
+          {
+            "zh": "挂号、带物品或想拿收寄凭证，请走柜台。国际经济小包明确不能投入红色或黄色邮筒。想留纪念可先拍张卡面照片；购买邮票的收据不是逐件跟踪号。",
+            "en": "For registration, goods or evidence of posting, use a counter. Red and yellow posting boxes explicitly exclude International Economy Small Packet. Photograph the card before posting if you like. A stamp purchase receipt is not a tracking number for each card."
+          },
+          {
+            "zh": "可以直接交给您吗？如果要投筒，哪个口收国际件？今天最后几点收？",
+            "en": "Can I hand it to you? If I need to post it myself, which slot takes international mail and when is the last collection today?",
+            "local": "Boleh saya serahkan di sini? Kalau perlu masukkan ke dalam peti pos, lubang mana untuk mel antarabangsa? Pukul berapa kutipan terakhir hari ini?",
+            "lang": "ms"
+          }
+        ],
+        "sources": [
+          {
+            "label": "服务与挂号 · International Mail",
+            "url": "https://www.pos.com.my/send/mail/international"
+          },
+          {
+            "label": "投筒限制 · Posting boxes",
+            "url": "https://www.pos.com.my/faq/articles/international-economy-small-packet/is-posting-at-yellow-or-red-posting-box-allowed-for-international-economy-small-packet/695f6d2536edd63261e03479"
+          },
+          {
+            "label": "小包交寄 · Where to post",
+            "url": "https://www.pos.com.my/faq/articles/international-economy-small-packet/where-can-the-posting-of-items-using-international-economy-small-packet-be-done/695f6d2536edd63261e0347d"
+          }
+        ]
+      },
+      {
+        "id": "letter",
+        "title": "装进信封，或想要挂号",
+        "enTitle": "If you use an envelope or want registration",
+        "steps": [
+          {
+            "zh": "只有纸质贺卡或信件？装好后连信封一起称重，问 Air Mail。官网按目的地区和重量计费，首档 20 克，之后每 10 克一档。中国在第 2 区，新加坡在第 1 区。官网两处对 150 克是否含在内写法不同，接近或正好 150 克时先让柜员确认。",
+            "en": "Paper greeting card or letter only? Weigh it with its envelope and ask for Air Mail. Pricing depends on the destination zone, with the first 20 g followed by 10 g steps. China is in Zone 2 and Singapore in Zone 1. The two official pages differ on whether exactly 150 g qualifies. Ask if close to or at that weight."
+          },
+          {
+            "zh": "比如单张卡 18 克，加信封后称出 22 克，就不能只看首档。请柜员分开写出基础邮资、续重费和附加费；再决定是否加挂号。",
+            "en": "For example, an 18 g card weighing 22 g in its envelope is over the first band. Ask for the base postage, extra weight and surcharge separately before deciding on registration."
+          },
+          {
+            "zh": "官网将 Registered Label 列为 International Economy Air Mail 文件类的另购服务。先问内容是否合格。挂号信封应完好无拆封重封痕迹，用拉丁字母写清收件人全名和完整地址，柜台办理后留好编号和收据。",
+            "en": "The Registered Label is a paid add-on for documents sent by International Economy Air Mail. Check eligibility first. Use a sound envelope with no signs of reopening or resealing and give the full name and address in Roman letters. Keep the receipt and number after posting at the counter."
+          },
+          {
+            "zh": "里面只有一封信。可以挂号吗？普通和挂号各要多少钱？",
+            "en": "There is just a letter inside. Can I register it? How much is it with and without registration?",
+            "local": "Dalam sampul ini hanya ada surat. Boleh saya hantar secara berdaftar? Berapa caj untuk pos biasa dan pos berdaftar?",
+            "lang": "ms"
+          }
+        ],
+        "sources": [
+          {
+            "label": "航空函件 · Air Mail",
+            "url": "https://www.pos.com.my/send/mail/international/air-mail"
+          },
+          {
+            "label": "服务与挂号 · International Mail",
+            "url": "https://www.pos.com.my/send/mail/international"
+          },
+          {
+            "label": "挂号书写 · Registered Mail",
+            "url": "https://www.pos.com.my/faq/articles/registered-label/what-are-the-posting-requirements-for-international-registered-service/6965e7a3c3d7cb0d9659efeb"
+          },
+          {
+            "label": "挂号标签 · Label sales",
+            "url": "https://www.pos.com.my/faq/articles/registered-label/where-can-i-buy-international-registered-label/6965e797c3d7cb0d9659eeb6"
+          }
+        ]
+      },
+      {
+        "id": "goods",
+        "title": "信封里想放小礼物？改问国际小包",
+        "enTitle": "Adding a small gift? Ask about a small packet",
+        "steps": [
+          {
+            "zh": "比如要加一只布袋，先出示物品、包装和目的地，让柜员确认准寄和可用服务。重量即使比明信片上限轻，也别直接按纸片贴票。可问 International Economy Small Packet，这种航空小包上限 500 克。",
+            "en": "For example, when adding a cloth pouch, show the item, packaging and destination for an eligibility check. Even below the postcard weight limit, do not use postcard postage for goods. Ask about International Economy Small Packet, an air service up to 500 g."
+          },
+          {
+            "zh": "按 R&P24 运单要求备齐寄收双方姓名、完整地址、城市、邮编、国家和电话，填物品类别、品名、重量和价值。交到邮局柜台或 Pos-on-Wheels 流动邮局。需要追踪时先问目的地是否支持 Tracked Label。",
+            "en": "For the R&P24 consignment note, prepare both parties’ names, full addresses, cities, postcodes, countries and phone numbers, plus item category, description, weight and value. Use a post office counter or Pos-on-Wheels. Ask if a Tracked Label is offered for the destination."
+          },
+          {
+            "zh": "此项小包接受现金及非现金付款，但不能用邮票抵付。若手里有剩余邮票，先留着，不要粘在包裹上。具体哪些银行卡或电子钱包可用，请在付款前确认。",
+            "en": "This small-packet service takes cash and cashless payment, not postage stamps. Save any spare stamps. Confirm which cards or wallets the counter accepts before paying."
+          },
+          {
+            "zh": "里面有个布袋。能寄这个地址吗？加追踪一共多少？",
+            "en": "There is a cloth pouch inside. Can I send it to this address? What is the total with tracking?",
+            "local": "Di dalamnya ada satu beg kain kecil. Boleh hantar ke alamat ini? Berapa jumlahnya termasuk perkhidmatan penjejakan?",
+            "lang": "ms"
+          }
+        ],
+        "sources": [
+          {
+            "label": "小包规格 · Small Packet",
+            "url": "https://www.pos.com.my/faq/articles/international-economy-small-packet/what-is-international-economy-small-packet/695f6d2536edd63261e0349a"
+          },
+          {
+            "label": "小包填单 · Packet details",
+            "url": "https://www.pos.com.my/faq/articles/international-economy-small-packet/what-is-the-information-i-need-to-fill-in-when-posting-international-economy-small-packet/695f6d2536edd63261e03461"
+          },
+          {
+            "label": "小包交寄 · Where to post",
+            "url": "https://www.pos.com.my/faq/articles/international-economy-small-packet/where-can-the-posting-of-items-using-international-economy-small-packet-be-done/695f6d2536edd63261e0347d"
+          },
+          {
+            "label": "小包付款 · Payment",
+            "url": "https://www.pos.com.my/faq/articles/international-economy-small-packet/what-is-the-method-of-payment-for-purchase-of-international-economy-small-packet/695f6d2536edd63261e03473"
+          },
+          {
+            "label": "小包邮票限制 · No stamps",
+            "url": "https://www.pos.com.my/faq/articles/international-economy-small-packet/is-stamp-allowed-for-payment-on-international-economy-small-packet-postage/695f6d2536edd63261e0346c"
+          },
+          {
+            "label": "服务与挂号 · International Mail",
+            "url": "https://www.pos.com.my/send/mail/international"
+          }
+        ]
+      },
+      {
+        "id": "customs",
+        "title": "包裹、EMS 怎么报关？可以写中文吗？",
+        "enTitle": "Customs and EMS: what to declare and in which script",
+        "steps": [
+          {
+            "zh": "官方要求 EMS 和国际包裹报关。寄实物先按所选服务填单。礼物可在类别栏选 Gift，品名要另写清楚。例如 Cotton pouch（棉布袋），数量 1 件，填实际价值和币种，不能只写 Gift。",
+            "en": "Pos Malaysia lists EMS and international parcels as requiring customs declarations. Complete the form for the chosen service. Gift can be a category, but the description should identify the item, e.g. Cotton pouch, quantity 1, with actual value and currency. Gift alone is not a description."
+          },
+          {
+            "zh": "不同物品分行写，按要求填净重、原产国、HS 编码（海关商品分类号），整包另填含包装的毛重。原产国指物品的制造来源，未必是你这次交寄的地方。拿不准就带包装标签和购物单请柜员核对。",
+            "en": "List different items separately with net weight, origin and the HS customs classification code as required. Give the gross weight including packaging for the shipment. The country of origin may differ from the posting country. Bring labels and purchase details if unsure."
+          },
+          {
+            "zh": "运单的姓名和地址栏可以使用中文等非拉丁文字，其他信息用拉丁字母填写。别把这条套用到前面的挂号信封：挂号指引明确要求收件人全名和地址用拉丁字母写。",
+            "en": "On consignment notes, non-Roman script such as Chinese is permitted only in name and address fields. Use Roman letters elsewhere. Registered envelopes have a separate rule: the recipient’s full name and address must be in Roman letters."
+          },
+          {
+            "zh": "这件物品需要填哪种报关单？请帮我检查品名。",
+            "en": "Which customs form does this item need? Could you check the description?",
+            "local": "Borang pengisytiharan kastam yang mana perlu saya isi untuk barang ini? Boleh semak keterangan barang ini?",
+            "lang": "ms"
+          }
+        ],
+        "sources": [
+          {
+            "label": "报关项目 · Customs",
+            "url": "https://www.pos.com.my/faq/articles/customs-declaration/what-product-requires-customs-declaration/68897728102e6128c4ee234c"
+          },
+          {
+            "label": "报关字段 · Declaration fields",
+            "url": "https://www.pos.com.my/faq/articles/customs-declaration/what-is-customs-declaration/688976f002910756ab1ee3b8"
+          },
+          {
+            "label": "品名示例 · Descriptions",
+            "url": "https://www.pos.com.my/faq/articles/international-shipping-guide/how-should-i-describe-my-item/6a98e6fac850b1edc55c694c"
+          },
+          {
+            "label": "非拉丁文字 · Script rules",
+            "url": "https://www.pos.com.my/faq/articles/customs-declaration/is-the-sender-allowed-to-use-nonroman-texts-when-filling-in-the-consignment-notes/688976f84dd6491036c606a9"
+          },
+          {
+            "label": "挂号书写 · Registered Mail",
+            "url": "https://www.pos.com.my/faq/articles/registered-label/what-are-the-posting-requirements-for-international-registered-service/6965e7a3c3d7cb0d9659efeb"
+          }
+        ]
+      },
+      {
+        "id": "express",
+        "title": "赶时间寄国际快递：算体积、填单、留底",
+        "enTitle": "International Express: measure, fill in the form and keep proof",
+        "steps": [
+          {
+            "zh": "先问该目的地今天能办哪种快递。官网 International Express 列文件最高 1 千克、包裹最高 30 千克，有追踪和妥投证明；寄国际包裹需备商业发票或形式发票。不要直接套用别的服务条款。",
+            "en": "Ask which express service is available today for the destination. International Express lists documents up to 1 kg and parcels up to 30 kg, with tracking and proof of delivery. Prepare a commercial or pro forma invoice for a parcel. Do not transfer these terms to other services."
+          },
+          {
+            "zh": "这个产品在实重和体积重中取较大值。量外箱长、宽、高（厘米），三数相乘再除以 5000。比如 30 × 20 × 10 厘米算出 1.2 千克，哪怕实际只有 0.6 千克，也按较大的重量核价，再核对适用附加费。",
+            "en": "This service uses the greater of actual and volumetric weight. Multiply packed length × width × height in centimetres and divide by 5,000. A 30 × 20 × 10 cm box gives 1.2 kg even when the scale reads 0.6 kg. Ask for the quote using the higher weight, plus any applicable charges."
+          },
+          {
+            "zh": "可提前填 e-Connote（电子运单），也可到柜台填。柜员核对运单、内容和报关资料后称重报价。付款后核对收据、追踪号和目的地，拍照留存。",
+            "en": "Prepare the e-Connote online or create it at the counter. Staff check the note, parcel and declaration, weigh it and quote postage. Check the destination and tracking number on the receipt, then keep a photo."
+          },
+          {
+            "zh": "我可以在这里填电子运单吗？报价已包含所有附加费吗？",
+            "en": "Can I complete the e-Connote here? Does this quote include all surcharges?",
+            "local": "Boleh saya isi e-Connote di sini? Adakah harga ini termasuk semua caj tambahan?",
+            "lang": "ms"
+          }
+        ],
+        "sources": [
+          {
+            "label": "国际快递 · International Express",
+            "url": "https://www.pos.com.my/parcel/international/express"
+          },
+          {
+            "label": "现场填单 · e-Connote",
+            "url": "https://www.pos.com.my/faq/articles/international-shipping-guide/can-i-create-my-econnote-at-the-counter/6a98e7a2d9ac647e2c2c9aa3"
+          },
+          {
+            "label": "柜台步骤 · Acceptance",
+            "url": "https://www.pos.com.my/faq/articles/international-shipping-guide/what-happens-at-the-pos-malaysia-counter/6a98e79bd9ac647e2c2c9a4d"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "code": "SG",
+    "checked": "2026-12-13",
+    "review": "reviewed",
+    "sections": [
+      {
+        "id": "prep",
+        "title": "第一次去邮局：先看哪里开门、能不能寄",
+        "enTitle": "Find an open branch and check the route",
+        "steps": [
+          {
+            "zh": "打开 Locate Us，输入酒店邮编或街区名，在 Location type 选 Post Office 再点 Search。点开网点，记下楼层、铺号和当天营业时间。POPStation 是包裹柜，买邮票别往那里跑。",
+            "en": "In Locate Us, enter your hotel’s postcode or neighbourhood. Under Location type choose Post Office and tap Search. Check the floor, unit and opening hours for the day. A POPStation is a parcel locker, not a stamp counter."
+          },
+          {
+            "zh": "在 International Service Status 搜目的地英文名，如 China，按要寄的服务看状态。Available 才表示该服务开放；Limited to documents only 只收文件，明信片先问柜员；Suspended 是暂停，横杠表示不提供。",
+            "en": "Search for the destination, e.g. China, in International Service Status. Check your particular service. Available means it operates; for Limited to documents only, ask about postcards and leave out goods. Suspended means paused; a dash means not offered."
+          },
+          {
+            "zh": "周末或节日前再查 Service Announcements，核对临时营业安排和邮路延误。邮局还开着，不等于当天的信还没收走。",
+            "en": "Before weekends or holidays, check Service Announcements for temporary hours and route delays. A branch can still be open after its last collection."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Locate Us · 查邮局、邮筒和营业时间",
+            "url": "https://www.singpost.com/locate-us"
+          },
+          {
+            "label": "Service Updates · 目的地与假日公告",
+            "url": "https://www.singpost.com/support/service-updates"
+          }
+        ]
+      },
+      {
+        "id": "choose",
+        "title": "寄往中国大陆：一张卡、一个信封、一个小礼物",
+        "enTitle": "To mainland China: a card, a letter or a gift?",
+        "steps": [
+          {
+            "zh": "先拿尺量，再看里面装了什么。以下是 2026 年 1 月航空价目表第 3 页第 2 区的算例，单位是新元。寄件当天从官网打开 Calculate Postage 核对现价。",
+            "en": "Measure the item and check what’s inside. These examples use Zone 2 on page 3 of the January 2026 airmail tariff, in Singapore dollars. Recheck Calculate Postage on the day you post."
+          },
+          {
+            "zh": "直接在 148 × 105 毫米的卡上写地址、不装信封：按明信片每张 S$0.85。国际明信片上限是 235 × 120 毫米，148 × 148 毫米的方卡短边超了，要按信函或印刷品计费。",
+            "en": "An unenclosed 148 × 105 mm postcard costs S$0.85 per piece. The overseas card limit is 235 × 120 mm. A square 148 × 148 mm card exceeds the shorter side and takes letter or printed-paper rates."
+          },
+          {
+            "zh": "把同一张卡装进信封，只夹纸质留言：连封称重，20 克以内按信函 S$0.95。若重 27 克，超出的 7 克进入下一档，多 S$0.25，合计 S$1.20。",
+            "en": "Put the same card and a paper note in an envelope and weigh the whole letter. Up to 20 g costs S$0.95. At 27 g the extra 7 g falls in the next 10 g band: add S$0.25 for a total of S$1.20."
+          },
+          {
+            "zh": "再塞一枚钥匙扣，就算是赠品也属于物品。先确认可以寄，改查 Basic Package；连包装不超过 250 克的算例是 S$5.70，要另做电子申报。",
+            "en": "Add a key ring and you are sending goods, even if it’s a gift. Check that it is permitted and ask about Basic Package. The example price up to 250 g including packaging is S$5.70, with an electronic declaration required."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Delivery Rates & Mailing Guidelines · 2026 年表第 3、6、9 页",
+            "url": "https://www.singpost.com/dam/files/documents/2026-01/Delivery_Rates_and_Mailing_Guidelines_V202601_for_website.pdf"
+          },
+          {
+            "label": "Service Updates · 目的地与假日公告",
+            "url": "https://www.singpost.com/support/service-updates"
+          }
+        ]
+      },
+      {
+        "id": "stamps",
+        "title": "买邮票：柜台实物、机器标签、手机代码怎么选",
+        "enTitle": "Choose between stamps, printed labels and app codes",
+        "steps": [
+          {
+            "zh": "想挑图案可去 SingPost Centre 的总局集邮柜台（10 Eunos Road 8，Singapore 408600），官网列工作日 10:30–19:00，周六 10:30–14:00，周日和公共假日休。也可查淡滨尼窗口。到访前看当天公告；柜台库存会变。",
+            "en": "For picture stamps, try the General Post Office philatelic counter at SingPost Centre, 10 Eunos Road 8, Singapore 408600. Its published hours are weekdays 10:30–19:00 and Saturday 10:30–14:00; closed Sundays and public holidays. Tampines is an alternative. Check current hours and stock before visiting."
+          },
+          {
+            "zh": "想留图案邮票，先把写好的卡递给柜员，指出目的地，说想寄 ordinary airmail，再问有没有合适面值的 picture stamps。拿到几枚邮票时，先按每张卡分好再贴。",
+            "en": "For picture stamps, show the card and destination, ask for ordinary airmail, then ask for picture stamps in the right denominations. If given several stamps, group them by card before sticking them on."
+          },
+          {
+            "zh": "不挑图案可找 POPDrop 或 Self-Service Kiosk 买邮资标签。付款前看屏幕上的目的地、品类、重量档；只有本地选项或看不准时，回柜台确认。手机上买的 Digital Stamp 手写代码只供新加坡境内 Basic Mail 使用。",
+            "en": "POPDrop and Self-Service Kiosk machines sell postage labels. Check destination, item type and weight band before paying. If you see only local options or are unsure, ask at a counter. A handwritten Digital Stamp code from the app is only for domestic Basic Mail."
+          },
+          {
+            "zh": "自助机列出的付款方式有 NETS、信用卡和借记卡。用境外发行的卡，先问这台机或这个柜台能否受理；如果支付状态不明，先查交易记录再重试。",
+            "en": "Self-service machines list NETS, credit and debit cards. For a card issued abroad, check acceptance at the specific machine or counter. If payment is unclear, check the transaction before trying again."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Delivery Rates & Mailing Guidelines · 2026 年表第 3、6、9 页",
+            "url": "https://www.singpost.com/dam/files/documents/2026-01/Delivery_Rates_and_Mailing_Guidelines_V202601_for_website.pdf"
+          },
+          {
+            "label": "Drop-off points · 自助机购签与支付",
+            "url": "https://www.singpost.com/support/sending-an-item/dropoff-locations"
+          },
+          {
+            "label": "Digital Stamp · 本地适用范围及收信时间",
+            "url": "https://www.singpost.com/sending-within-singapore/digital-stamp"
+          },
+          {
+            "label": "Philatelic Stores · 总局和淡滨尼窗口",
+            "url": "https://philately.singpost.com/en/support"
+          }
+        ]
+      },
+      {
+        "id": "write",
+        "title": "地址怎么排、邮票贴哪里",
+        "enTitle": "Write the address and place the stamps",
+        "steps": [
+          {
+            "zh": "常见分栏明信片左边写留言，右边写收件地址，右上留给邮票。先按收件人提供的地址抄完整，尤其是房号、邮编和目的地。",
+            "en": "On a divided postcard, use the left for your message and the right for the address, leaving the top right for postage. Copy the recipient’s full address, especially the unit, postcode and destination."
+          },
+          {
+            "zh": "寄往中国大陆可按这个顺序分行写，斜线表示换行，不用照抄：姓名 / 房号、楼栋、街道门牌 / 邮编、城市、省份 / P. R. CHINA。",
+            "en": "For mainland China, write each part on a separate line, replacing the placeholders and omitting slashes: NAME / UNIT, BUILDING, STREET / POSTCODE, CITY, PROVINCE / P. R. CHINA."
+          },
+          {
+            "zh": "寄信可用白色或浅色信封。正面中间写收件地址，右上贴足邮票，多枚横向并排。背面上方写可收退信的寄件地址，正反面底部各留 20 毫米空白。封口用胶粘，不用订书钉。",
+            "en": "Use a white or light envelope. Put the recipient’s address in the centre of the front and stamps side by side at the top right. Write a usable return address at the top of the back. Keep the bottom 20 mm of both sides clear. Glue the flap; do not staple it."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Delivery Rates & Mailing Guidelines · 2026 年表第 3、6、9 页",
+            "url": "https://www.singpost.com/dam/files/documents/2026-01/Delivery_Rates_and_Mailing_Guidelines_V202601_for_website.pdf"
+          }
+        ]
+      },
+      {
+        "id": "post",
+        "title": "投邮筒还是交柜台？看投口和当天收信时间",
+        "enTitle": "Choose a slot and check collection times",
+        "steps": [
+          {
+            "zh": "邮资已贴足的普通国际明信片或信函，在 Locate Us 找 Posting Box。若投口区分本地和海外，就选标有 Overseas 或明确收海外信件的投口。不要按颜色或左右猜；不确定就拿回邮局问。",
+            "en": "For stamped ordinary overseas cards or letters, find a Posting Box in Locate Us. If slots are separate, use the one marked Overseas or explicitly accepting overseas mail. Go by the wording, not colour or position. If unclear, ask at a post office."
+          },
+          {
+            "zh": "新加坡当地时间周一至周五（公共假日除外），想赶上当天收信，街头邮筒和 SingPost@MyBlock 要在 10:00 前投，邮局要在 17:00 前交。先核实网点是否提前关门。",
+            "en": "For same-day collection, post before 10:00 at street boxes or SingPost@MyBlock, or before 17:00 at a post office, Singapore time, Monday–Friday excluding public holidays. Check whether the branch closes earlier."
+          },
+          {
+            "zh": "例如周五 10:15 才写完，街头邮筒已过当天截点。若当天不是假日，可找仍营业的邮局在 17:00 前交。当天收信指邮件被收走，不是当天就飞离新加坡。",
+            "en": "Finished at 10:15 on Friday? The street-box cutoff has passed. If it’s not a public holiday, try an open post office before 17:00. Same-day collection does not mean a same-day flight."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Locate Us · 查邮局、邮筒和营业时间",
+            "url": "https://www.singpost.com/locate-us"
+          },
+          {
+            "label": "Digital Stamp · 本地适用范围及收信时间",
+            "url": "https://www.singpost.com/sending-within-singapore/digital-stamp"
+          },
+          {
+            "label": "Service Updates · 目的地与假日公告",
+            "url": "https://www.singpost.com/support/service-updates"
+          },
+          {
+            "label": "Quality of Service Standards · 收信截点",
+            "url": "https://www.singpost.com/publications/quality-service-standards"
+          }
+        ]
+      },
+      {
+        "id": "registered",
+        "title": "要交寄凭证：先办挂号再交信",
+        "enTitle": "Need proof of posting? Register before handing over the letter",
+        "steps": [
+          {
+            "zh": "不要先投邮筒。把纯纸质信件拿到柜台，问目的地能否办 Registered Service (International)。自 2026 年 1 月 1 日起，国际挂号信只收文件类邮件，包括没有商业价值的印刷品。",
+            "en": "Do not post the letter first. Take paper documents to a counter and ask if Registered Service (International) is available to your destination. Since 1 January 2026 this service has been limited to documents, including printed papers of no commercial value."
+          },
+          {
+            "zh": "以 2026 年价目表、新加坡寄往中国大陆、20 克以内的航空信为例，挂号费 S$3.60 另加在邮资上，合计 S$4.55。厚信或超过 500 克的文件先让柜员核对尺寸和重量上限，别直接照表加价。",
+            "en": "In the 2026 example of a letter up to 20 g sent from Singapore to mainland China, the S$3.60 registration fee brings the example total to S$4.55. For thick documents or items over 500 g, have staff check the size and weight limits before calculating postage."
+          },
+          {
+            "zh": "付款前问能否查到目的地投递结果。只有部分目的地支持全程追踪。办完核对收据上的编号，拍照留存，别只留银行卡扣款记录。",
+            "en": "Ask whether tracking covers final delivery. End-to-end tracking is available only for selected destinations. Check and photograph the receipt with the item number; a bank transaction alone is not a posting record."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Delivery Rates & Mailing Guidelines · 2026 年表第 3、6、9 页",
+            "url": "https://www.singpost.com/dam/files/documents/2026-01/Delivery_Rates_and_Mailing_Guidelines_V202601_for_website.pdf"
+          },
+          {
+            "label": "Service Updates · 目的地与假日公告",
+            "url": "https://www.singpost.com/support/service-updates"
+          }
+        ]
+      },
+      {
+        "id": "goods",
+        "title": "有实物：申报、打印、交件",
+        "enTitle": "Sending goods: declare, print and lodge",
+        "steps": [
+          {
+            "zh": "先向柜员说明是什么物品和寄往哪里，核对禁限寄及目的地是否接收。航空小包 Basic Package 和 Speedpost International 都要电子申报。普通非卷筒小包最多 2 千克，最长边不超过 600 毫米，三边合计不超过 900 毫米。",
+            "en": "Tell the clerk what you’re sending and where. Check restrictions and destination acceptance. Airmail Basic Package and Speedpost International require electronic declarations. For a non-roll Basic Package, the limits are 2 kg, 600 mm on the longest side and 900 mm across all three sides combined."
+          },
+          {
+            "zh": "从 Customs declaration 进入 ezy2ship 创建寄件，填双方姓名、完整地址、联系电话和物品的实际重量、价值。品名写具体，例如 1 acrylic key ring（一个亚克力钥匙扣），别只写 gift。",
+            "en": "Open ezy2ship through Customs declaration and create a shipment. Enter both parties’ names, full addresses and phone numbers, plus the actual weight and value. Describe the item precisely, e.g. 1 acrylic key ring, not just gift."
+          },
+          {
+            "zh": "申报页列出 Visa、Mastercard、Amex 信用卡或借记卡，也可到 POPDrop 或邮局付款。没有打印机就到 POPDrop 打印面单，贴牢后检查条码完整可读。",
+            "en": "The declaration page lists Visa, Mastercard and Amex credit or debit cards. Payment is also available at POPDrop or a post office. No printer? Print the shipping label at POPDrop, attach it securely and check that the barcode is intact."
+          },
+          {
+            "zh": "Basic Package 的面单编号以 U 开头且包裹能顺利放入时，可投邮筒。Speedpost 交邮局或 POPDrop。拿不准服务或包裹放不下，就到柜台交，不要硬塞。",
+            "en": "A Basic Package with a U-prefixed label can go in a posting box if it fits easily. Lodge Speedpost at a post office or POPDrop. If the service is unclear or the parcel won’t fit, use the counter."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Customs declaration · 申报、付款与交件",
+            "url": "https://www.singpost.com/sending-overseas/custom-declaration"
+          },
+          {
+            "label": "Delivery Rates & Mailing Guidelines · 2026 年表第 3、6、9 页",
+            "url": "https://www.singpost.com/dam/files/documents/2026-01/Delivery_Rates_and_Mailing_Guidelines_V202601_for_website.pdf"
+          },
+          {
+            "label": "Service Updates · 目的地与假日公告",
+            "url": "https://www.singpost.com/support/service-updates"
+          }
+        ]
+      },
+      {
+        "id": "phrases",
+        "title": "在柜台直接出示这几句",
+        "enTitle": "Show these questions at the counter",
+        "steps": [
+          {
+            "zh": "这张明信片寄这个地址，普通航空多少钱？有图案邮票吗？我想贴邮票，不想贴打印标签。",
+            "en": "How much is ordinary airmail to this address for this postcard? Could I have picture stamps instead of a printed label?",
+            "local": "How much is ordinary airmail to this address for this postcard? Could I have picture stamps instead of a printed label?",
+            "lang": "en"
+          },
+          {
+            "zh": "这张卡是在国外办的，能用吗？如果不行，还能怎么付？",
+            "en": "Can I pay with this card issued overseas? If not, what other payment methods do you take?",
+            "local": "Can I pay with this card issued overseas? If not, what other payment methods do you take?",
+            "lang": "en"
+          },
+          {
+            "zh": "需要贴航空标签吗？我该投哪个口？还赶得上今天收信吗？",
+            "en": "Do I need an air mail sticker? Which slot should I use? Am I in time for today’s collection?",
+            "local": "Do I need an air mail sticker? Which slot should I use? Am I in time for today’s collection?",
+            "lang": "en"
+          },
+          {
+            "zh": "信封里只有纸质文件。可以挂号吗？能查到对方签收吗？",
+            "en": "There are only documents in this envelope. Can I send it by registered mail? Will I be able to see when it’s signed for?",
+            "local": "There are only documents in this envelope. Can I send it by registered mail? Will I be able to see when it’s signed for?",
+            "lang": "en"
+          },
+          {
+            "zh": "这里面还有一个钥匙扣。可以用什么服务寄？在哪里申报？",
+            "en": "There’s a key ring in here too. Which service can I use, and where do I declare it?",
+            "local": "There’s a key ring in here too. Which service can I use, and where do I declare it?",
+            "lang": "en"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Drop-off points · 自助机购签与支付",
+            "url": "https://www.singpost.com/support/sending-an-item/dropoff-locations"
+          },
+          {
+            "label": "Delivery Rates & Mailing Guidelines · 2026 年表第 3、6、9 页",
+            "url": "https://www.singpost.com/dam/files/documents/2026-01/Delivery_Rates_and_Mailing_Guidelines_V202601_for_website.pdf"
+          },
+          {
+            "label": "Customs declaration · 申报、付款与交件",
+            "url": "https://www.singpost.com/sending-overseas/custom-declaration"
+          }
+        ]
+      }
+    ]
+  }
+]

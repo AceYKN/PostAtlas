@@ -28,7 +28,11 @@ for (const file of [
 // Rotate a bounded slice of official procedural sources per scheduled run.
 // Never promote anecdotes into the official change monitor or fetch personal data.
 const guidePages = new Set()
-for (const guide of read('packages/ui/guide-data.json'))
+const guides = read('packages/ui/guide-data.json')
+const chapters = read('packages/ui/detailed-guides.json')
+  .filter((g) => g.review === 'reviewed')
+  .flatMap((g) => g.sections)
+for (const guide of [...guides, ...chapters])
   for (const { url } of guide.sources) {
     const page = new URL(url)
     page.hash = ''
