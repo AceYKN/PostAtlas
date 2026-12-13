@@ -3,6 +3,7 @@ import { useRates } from '../../../packages/ui/useRates'
 import { currencies, exchange } from '../../../packages/calculator/fx'
 import Envelope from '../../../packages/ui/Envelope'
 import CounterCard from '../../../packages/ui/CounterCard'
+import ChinaGuide from '../../../packages/ui/ChinaGuide'
 import JapanGuide from '../../../packages/ui/JapanGuide'
 import availability from '../../../packages/postal-data/availability.json'
 import cnGuide from '../../../packages/postal-data/CN-guide.json'
@@ -759,6 +760,15 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                     expand('')
                     go('rates')
                   }}
+                />
+              )}
+              {from === 'CN' && (
+                <ChinaGuide
+                  lang={lang}
+                  to={to}
+                  kind={kind}
+                  suspended={result.error === 'suspended'}
+                  onRates={() => go('rates')}
                 />
               )}
               <CounterCard
