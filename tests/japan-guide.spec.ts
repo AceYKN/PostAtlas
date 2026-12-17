@@ -92,3 +92,45 @@ test('JP guide · missing, suspended, surface-only and expired quotes do not lea
     await expect(guide).toHaveCount(0)
   }
 })
+
+test('JP letter · measure once; greeting eligibility changes at 25 g in rates and tools', async ({
+  page,
+}) => {
+  await page.clock.setFixedTime(new Date('2026-12-17T03:00Z'))
+  await page.setViewportSize({ width: 320, height: 760 })
+  await page.goto('/zh-cn/?from=JP&to=DE&kind=letter&w=25')
+  const editor = page.locator('.jp-letter-size')
+  await editor.locator('summary').click()
+  await editor.getByRole('button', { name: /150×150/ }).click()
+  const prices = page.locator('.amount')
+  await expect(prices.nth(1)).toContainText('280')
+  await editor.getByRole('checkbox').check()
+  await expect(prices).toHaveCount(2)
+  await expect(prices.first()).toContainText('140')
+  await page.locator('.weight input').fill('26')
+  await expect(prices.nth(1)).toContainText('280')
+  await expect(prices.last()).toContainText('740')
+  await expect(page.locator('.row').nth(1)).toContainText('定形外')
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true)
+  await page.reload()
+  await expect(prices.nth(1)).toContainText('280')
+  await page.locator('.weight input').fill('25')
+  await expect(prices.first()).toContainText('140')
+  await page.locator('nav button').last().click()
+  await editor.locator('summary').click()
+  await expect(editor.getByRole('checkbox')).toBeChecked()
+  await editor.getByRole('checkbox').uncheck()
+  await page.locator('nav button').first().click()
+  await expect(prices.nth(1)).toContainText('280')
+})
+
+test('JP letter · a measured greeting tier does not appear under the postbox filter', async ({
+  page,
+}) => {
+  await page.clock.setFixedTime(new Date('2026-12-17T03:00Z'))
+  await page.goto('/zh-cn/?from=JP&to=DE&kind=letter&w=&mm=220,110,3&greeting=1')
+  await expect(page.locator('tbody tr').filter({ hasText: '25 g' })).toHaveCount(1)
+  await page.getByRole('button', { name: '可投筒', exact: true }).click()
+  await expect(page.locator('tbody tr').filter({ hasText: '25 g' })).toHaveCount(0)
+  await expect(page.locator('tbody tr').filter({ hasText: '50 g' }).first()).toBeVisible()
+})

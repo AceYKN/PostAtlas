@@ -515,6 +515,11 @@
       5520
     ]
   ],
+  "airEnvelope": {
+    "checked": "2026-12-17",
+    "nonstandard50": [230, 230, 280, 280, 320],
+    "greeting": "https://www.post.japanpost.jp/service/send/oversea/list/mail/greeting.html"
+  },
   "standardLimit": 50,
   "weights": [
     25,

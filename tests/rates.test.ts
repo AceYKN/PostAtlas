@@ -226,3 +226,55 @@ describe('China Post · domestic printed matter only', () => {
       ).toBe(false)
   })
 })
+
+describe('Japan Post measured international paper envelopes', () => {
+  const observed = new Date('2026-12-17T03:00Z')
+  const square = { length: 150, width: 150, thickness: 2, greeting: true }
+  const price = (grams: number, env = square, to = 'DE') =>
+    liveQuote('JP', to, 'letter', grams, undefined, observed, env).rows
+  const air = (grams: number, env = square, to = 'DE') =>
+    price(grams, env, to).find((row) => row.service === 'air')
+  it('uses the greeting exception only through 25 g; surface never uses the greeting tariff', () => {
+    expect(price(25).map((r) => r.price)).toEqual([140, 600])
+    expect(air(25)).toMatchObject({ limit: 25, method: 'branch' })
+    for (const grams of [25, 26, 51]) {
+      expect(price(grams).some((r) => r.method === 'box')).toBe(false)
+      expect(price(grams).find((r) => r.service === 'registered')?.method).toBe('desk')
+    }
+    expect(air(26, { ...square, width: 100 })).toMatchObject({ method: 'box' })
+    for (const grams of [25.001, 26, 50]) {
+      expect(price(grams).map((r) => r.price)).toEqual([190, 280, 740])
+      expect(air(grams)).toMatchObject({ limit: 50 })
+    }
+    expect(air(50.01)).toMatchObject({ price: 420, limit: 100 })
+    const ordinary = { ...square, greeting: false }
+    expect(air(25, ordinary)).toMatchObject({ price: 280, limit: 50 })
+    expect(price(25, ordinary).find((r) => r.service === 'sea')).toMatchObject({ price: 120, limit: 25 })
+    expect(air(26, { ...square, length: 120, width: 235, thickness: 10 })).toMatchObject({ price: 220 })
+    expect(air(26, { ...square, length: 120, width: 235, thickness: 10.1 })).toMatchObject({
+      price: 280,
+    })
+  })
+  it('honours all five air zones and refuses malformed or out-of-scope measurements', () => {
+    expect(['CN', 'SG', 'DE', 'US', 'BR'].map((to) => air(26, square, to)?.price)).toEqual([
+      230, 230, 280, 280, 320,
+    ])
+    for (const bad of [
+      { length: 0 },
+      { width: NaN },
+      { length: 601 },
+      { length: 600, width: 300 },
+      { width: 89 },
+      { thickness: 0 },
+    ]) {
+      expect(price(25, { ...square, ...bad })).toEqual([])
+    }
+    expect(price(25, square, 'JP')).toEqual([])
+    expect(liveQuote('JP', 'DE', 'card', 25, undefined, observed, square).rows).toEqual([])
+    expect(liveQuote('JP', 'DE', 'letter', 25, undefined, snapshotClock, square).rows).toEqual([])
+    expect(liveQuote('JP', 'DE', 'letter', 26, '2027-02-01', observed, square).rows).toEqual([])
+    expect(
+      liveQuote('JP', 'DE', 'letter', 26, undefined, new Date('2027-01-31T15:00Z'), square).rows,
+    ).toEqual([])
+  })
+})

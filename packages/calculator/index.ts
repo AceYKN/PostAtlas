@@ -148,6 +148,15 @@ export function serviceInterruption(periods: typeof gbSuspensions, destination: 
   // without claiming the suspension was already in effect on a specific day.
   return day.slice(0, 7) === stop.since ? 'unpriced' : 'suspended'
 }
+// A rectangular paper envelope, not a bare postcard. The sender must explicitly
+// confirm greeting-only contents, sealing and identification at posting.
+export type JapanEnvelope = {
+  length: number
+  width: number
+  thickness: number
+  greeting: boolean
+}
+
 export function quote(
   from: string,
   to: string,
@@ -155,6 +164,7 @@ export function quote(
   grams: number,
   date?: string,
   now = new Date(),
+  envelope?: JapanEnvelope,
 ): Result {
   const rows: Row[] = []
   const reject = (error: Result['error']): Result => ({ rows: [], error })
@@ -163,6 +173,8 @@ export function quote(
   if (kind === 'printed') {
     if (from !== 'CN' || to !== from) return reject('unpriced')
   } else if (kind !== 'letter' && kind !== 'card') return reject('unpriced')
+  if (envelope !== undefined && (from !== 'JP' || to === from || kind !== 'letter'))
+    return reject('unpriced')
   const local = from === to,
     card = kind === 'card'
   if (!card && (!Number.isFinite(grams) || grams <= 0)) return reject('invalid')
@@ -216,6 +228,7 @@ export function quote(
     extra = 0,
     extraSource?: string,
     days?: string,
+    bandLimit = limit,
   ) {
     rows.push({
       service,
@@ -226,13 +239,13 @@ export function quote(
       proof,
       source,
       format,
-      limit,
+      limit: bandLimit,
       extraSource,
       days,
     })
   }
   if (from === 'JP') {
-    const format = card
+    let format = card
       ? local
         ? '140–154 × 90–107 mm · 2–6 g'
         : ''
@@ -279,9 +292,45 @@ export function quote(
       const zone = jp.zones[to]
       if (!zone) return reject('unpriced')
       const source = jp.home + 'send/oversea/charge/list-normal/zone' + zone + '_en.html'
+      let greeting = false
+      let nonstandard50 = false
+      if (envelope !== undefined) {
+        if (!envelope || typeof envelope.greeting !== 'boolean') return reject('invalid')
+        const { length, width, thickness } = envelope
+        if (![length, width, thickness].every((x) => Number.isFinite(x) && x > 0))
+          return reject('invalid')
+        const long = Math.max(length, width)
+        const short = Math.min(length, width)
+        if (
+          long < 140 ||
+          short < 90 ||
+          Math.max(long, thickness) > 600 ||
+          long + short + thickness > 900
+        )
+          return reject('outside')
+        if (timing.postingDay < jp.airEnvelope.checked) return reject('unpriced')
+        greeting = envelope.greeting && grams <= 25
+        nonstandard50 =
+          !greeting && grams <= jp.standardLimit && (long > 235 || short > 120 || thickness > 10)
+        if (greeting || nonstandard50) format = 'L ≤ 600 mm · L + W + H ≤ 900 mm'
+      }
+      // A declaration may be verbal, and a nonstandard envelope may not fit
+      // a street box. Recommend a branch; this is not a counter-only rule.
+      const handover =
+        greeting || nonstandard50 || (!card && grams > jp.standardLimit) ? 'branch' : 'box'
       if (jp.air.includes(to)) {
-        const cost = card ? jp.airCard : jp.prices[zone - 1][i]
-        add('air', '航空便', cost, 'box', 'none', source, format)
+        const cost = card
+          ? jp.airCard
+          : nonstandard50
+            ? jp.airEnvelope.nonstandard50[zone - 1]
+            : jp.prices[zone - 1][i]
+        const airLimit = nonstandard50 ? jp.standardLimit : limit
+        const airName = greeting
+          ? '航空便・グリーティングカード'
+          : nonstandard50
+            ? '航空便・定形外'
+            : '航空便'
+        add('air', airName, cost, handover, 'none', source, format, 0, undefined, undefined, airLimit)
         if (!card)
           add(
             'registered',
@@ -293,11 +342,15 @@ export function quote(
             format,
             jp.foreignFee,
             jp.foreignRegistered,
+            undefined,
+            airLimit,
           )
       }
-      if (jp.surface.includes(to))
-        add('sea', '船便', card ? jp.surfaceCard : jp.seaPrices[i], 'box', 'none', source, format)
-      if (!rows.length) return reject('suspended')
+      // The greeting product is air only. Surface letters retain the original
+      // 25/50 g weight breaks irrespective of their standard/nonstandard size.
+      if (!greeting && jp.surface.includes(to))
+        add('sea', '船便', card ? jp.surfaceCard : jp.seaPrices[i], handover, 'none', source, format)
+      if (!rows.length) return reject(greeting ? 'unpriced' : 'suspended')
     }
   }
   if (from === 'DE') {

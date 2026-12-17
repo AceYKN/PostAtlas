@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { ArrowUpRight, Check, Download, LocateFixed, MapPin, Plus, Trash2, Upload } from 'lucide-react'
-import type { Kind } from '../calculator'
+import { operators, type Kind } from '../calculator'
+import type { ReactNode } from 'react'
 import { majorAmount, minorFactor, tariffAmount, toMinor } from '../calculator/money'
 import { commonDenominations, solveStamps, type StampStock } from '../calculator/stamps'
 import type { Locale } from '../i18n'
@@ -79,6 +80,27 @@ const copy = {
     'Stock short by',
     '手持ち合計が不足：残り',
     'Bestand reicht nicht, es fehlen',
+  ),
+  jpSize: line(
+    '方封或贺卡？按实际信封尺寸计价',
+    '方封或賀卡？按實際信封尺寸計價',
+    'Square envelope or greeting card? Check your dimensions',
+    '正方形の封筒・グリーティングカードの寸法を確認',
+    'Quadratischer Umschlag oder Grußkarte? Maße prüfen',
+  ),
+  jpOrdinary: line(
+    '未填尺寸时，50 g 以内按定形信封计算。仅适用矩形纸质信封（含正方形）。',
+    '未填尺寸時，50 g 以內按定形信封計算。僅適用矩形紙質信封（含正方形）。',
+    'Without measurements, letters up to 50 g assume standard size. Rectangular paper envelopes only, including squares.',
+    '未入力の場合は50 gまで定形扱いです。紙の長方形（正方形を含む）の封筒が対象です。',
+    'Ohne Maße gilt bis 50 g das Standardformat. Nur rechteckige Papierumschläge, auch quadratische.',
+  ),
+  jpGreeting: line(
+    '只装贺卡，已封口，并在封面注明 Greeting Card 或交寄时向柜员说明。航空函件含信封 ≤25 g 才享贺卡价；超过后按普通信件尺寸计费。',
+    '只裝賀卡，已封口，並在封面註明 Greeting Card 或交寄時向櫃員說明。航空函件含信封 ≤25 g 才享賀卡價；超過後按普通信件尺寸計費。',
+    'Only a greeting card, sealed and marked “Greeting Card” or declared at the counter. Airmail up to 25 g including the envelope. Above 25 g, ordinary letter sizes apply.',
+    '慶弔カードのみを密封し、Greeting Card と表示するか窓口で申し出ます。封筒込み25 gまでは航空扱い。超える場合は通常の書状の寸法で計算します。',
+    'Nur Grußkarte, verschlossen und mit „Greeting Card“ markiert oder am Schalter angegeben. Luftpost bis 25 g inkl. Umschlag, darüber gilt das normale Briefformat.',
   ),
   sizeTitle: line(
     '尺寸、厚度与内容物自检',
@@ -240,6 +262,98 @@ function loadStockBook(): StockBook {
   }
 }
 
+type Size = { length: string; width: string; thickness: string }
+export type EnvelopeForm = Size & { greeting: boolean }
+
+function SizeFields({
+  lang,
+  size,
+  setSize,
+}: {
+  lang: Locale
+  size: Size
+  setSize: (size: Size) => void
+}) {
+  return (
+    <>
+      <div className="quick preset-row">
+        {presets.map((p) => (
+          <button
+            key={p.id}
+            type="button"
+            onClick={() => {
+              setSize({ length: String(p.l), width: String(p.w), thickness: String(p.t) })
+            }}
+          >
+            {p.label}
+          </button>
+        ))}
+      </div>
+      <div className="calc">
+        {(['length', 'width', 'thickness'] as const).map((key) => (
+          <label className="field" key={key}>
+            <span className="caption">{copy[key][lang]}</span>
+            <input
+              type="number"
+              min="0"
+              step="any"
+              value={size[key]}
+              onChange={(e) => setSize({ ...size, [key]: e.target.value })}
+            />
+          </label>
+        ))}
+      </div>
+    </>
+  )
+}
+
+export function JapanLetterSize({
+  lang,
+  value,
+  onChange,
+}: {
+  lang: Locale
+  value?: EnvelopeForm
+  onChange: (next: EnvelopeForm) => void
+}) {
+  const size = value ?? { length: '220', width: '110', thickness: '3', greeting: false }
+  return (
+    <details className="tool-details jp-letter-size">
+      <summary>
+        {copy.jpSize[lang]} ·{' '}
+        {value
+          ? [size.length, size.width, size.thickness].join(' × ') + ' mm'
+          : '140–235 × 90–120 × ≤10 mm'}
+        {size.greeting && ' · Greeting Card ≤25 g'}
+      </summary>
+      <p>{copy.jpOrdinary[lang]}</p>
+      <SizeFields
+        lang={lang}
+        size={size}
+        setSize={(next) => onChange({ ...next, greeting: size.greeting })}
+      />
+      <div className="check-options">
+        <label>
+          <input
+            type="checkbox"
+            checked={size.greeting}
+            onChange={(e) => onChange({ ...size, greeting: e.target.checked })}
+          />
+          <span>{copy.jpGreeting[lang]}</span>
+        </label>
+      </div>
+      <div className="sources">
+        <a href={operators.JP.international} target="_blank" rel="noreferrer">
+          日本郵便 · 手紙
+        </a>
+        <a href={operators.JP.airEnvelope.greeting} target="_blank" rel="noreferrer">
+          日本郵便 · Greeting Card · {operators.JP.airEnvelope.checked}
+        </a>
+      </div>
+    </details>
+  )
+}
+
 export default function ToolsPanel({
   lang,
   from,
@@ -247,6 +361,7 @@ export default function ToolsPanel({
   kind,
   currency,
   quotedMinor,
+  jpEditor,
 }: {
   lang: Locale
   from: string
@@ -254,6 +369,7 @@ export default function ToolsPanel({
   kind: Kind
   currency: string
   quotedMinor?: number
+  jpEditor?: ReactNode
 }) {
   const factor = minorFactor(currency)
   const stepStr = factor === 1 ? '1' : factor === 1000 ? '0.001' : '0.01'
@@ -268,9 +384,12 @@ export default function ToolsPanel({
   const fileRef = useRef<HTMLInputElement>(null)
 
   // Size checker state
-  const [len, setLen] = useState(kind === 'card' ? '148' : '220')
-  const [wid, setWid] = useState(kind === 'card' ? '100' : '110')
-  const [thk, setThk] = useState(kind === 'card' ? '1' : '3')
+  const [size, setSize] = useState<Size>(
+    kind === 'card'
+      ? { length: '148', width: '100', thickness: '1' }
+      : { length: '220', width: '110', thickness: '3' },
+  )
+  const { length: len, width: wid, thickness: thk } = size
   const [rigid, setRigid] = useState(false)
   const [hasGoods, setHasGoods] = useState(false)
 
@@ -288,6 +407,7 @@ export default function ToolsPanel({
 
   useEffect(() => {
     if (quotedMinor !== undefined) setTargetMajor(String(majorAmount(quotedMinor, currency)))
+    else setTargetMajor('')
   }, [quotedMinor, currency])
 
   const stock = stockBook[currency] || []
@@ -647,35 +767,7 @@ export default function ToolsPanel({
 
       <section className="tool-section" aria-label={copy.sizeTitle[lang]}>
         <h2>{copy.sizeTitle[lang]}</h2>
-        <div className="quick preset-row">
-          {presets.map((p) => (
-            <button
-              key={p.id}
-              type="button"
-              onClick={() => {
-                setLen(String(p.l))
-                setWid(String(p.w))
-                setThk(String(p.t))
-              }}
-            >
-              {p.label}
-            </button>
-          ))}
-        </div>
-        <div className="calc">
-          <label className="field">
-            <span className="caption">{copy.length[lang]}</span>
-            <input type="number" min="0" value={len} onChange={(e) => setLen(e.target.value)} />
-          </label>
-          <label className="field">
-            <span className="caption">{copy.width[lang]}</span>
-            <input type="number" min="0" value={wid} onChange={(e) => setWid(e.target.value)} />
-          </label>
-          <label className="field">
-            <span className="caption">{copy.thickness[lang]}</span>
-            <input type="number" min="0" value={thk} onChange={(e) => setThk(e.target.value)} />
-          </label>
-        </div>
+        {jpEditor ?? <SizeFields lang={lang} size={size} setSize={setSize} />}
         <div className="check-options">
           <label>
             <input type="checkbox" checked={rigid} onChange={(e) => setRigid(e.target.checked)} />
@@ -688,9 +780,11 @@ export default function ToolsPanel({
         </div>
         <div className="tool-result" role="status">
           {warnings.length === 0 ? (
-            <p className="ok-line">
-              <Check size={16} aria-hidden /> {copy.sizeOk[lang]}
-            </p>
+            jpEditor ? null : (
+              <p className="ok-line">
+                <Check size={16} aria-hidden /> {copy.sizeOk[lang]}
+              </p>
+            )
           ) : (
             <ul className="warn-list">
               {warnings.map((msg) => (

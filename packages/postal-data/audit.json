@@ -159,7 +159,7 @@
     "JP": {
       "date": "2026-12-13",
       "recheck": "2027-01-12",
-      "digest": "e5dc67b1ea3097800a27a66b30fc914bd748256154afeea3ffe6d9f89299e1cc"
+      "digest": "88dcb575dc42170731ff8fff4d8cb59141b2596662617102c1db62f7da453ca0"
     },
     "DE": {
       "date": "2026-12-13",
@@ -570,6 +570,18 @@
         "locator": "Envoi ordinaire / Envoi recommandé → Taxe perçue; operator tariff FAQ → Catalogue 2024 §1.1, Documents p.5, 20 g, Intérieur / Pays frontaliers. Product minima and registration additions only; observation, not an official effective date."
       },
       "digest": "f8b1afed6f1ba33b8410c4cb2d736ff96b5a5035ee39d7b48183995c72fcfb22"
+    },
+    "NA": {
+      "date": "2026-12-17",
+      "recheck": "2027-01-16",
+      "period": {
+        "observedAt": "2026-12-17T02:09:58.562Z",
+        "source": "https://www.nampost.com.na/postal/postal-tariffs",
+        "locator": "Postal Tariffs → 1 October 2026 to 30 September 2027 → Download PDF, p. 1: Domestic Postal Tariffs, Letter Mail, Standard; International Postal Tariffs, Airmail Tariffs, Letter per 10g and Aerogram and Postcard.",
+        "effectiveFrom": "2026-10-01",
+        "effectiveThrough": "2027-09-30"
+      },
+      "digest": "9990779450a71c3c10d7eaf13ddfdcd73ecb0fa2ae19a78161bd88c94c5fe961"
     }
   }
 }

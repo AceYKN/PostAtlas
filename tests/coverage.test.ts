@@ -20,8 +20,9 @@ const ISO = Object.keys(getAlpha2Codes())
   .sort()
 const snapshot = '2026-12-13'
 const forRelease = process.env.VERIFY_RELEASE === 'yes'
-const date = forRelease ? undefined : snapshot
-const clock = forRelease ? new Date(process.env.VERIFY_AT ?? Date.now()) : snapshotClock
+// The full catalogue includes new observations after the fixed 13 December regression cases.
+const date = forRelease ? undefined : '2026-12-17'
+const clock = forRelease ? new Date(process.env.VERIFY_AT ?? Date.now()) : new Date(date + 'T10:00:00Z')
 it('covers each ISO area with a sourced operator or a specific special-territory disposition', () => {
   expect(ISO.length).toBeGreaterThanOrEqual(249)
   for (const dataset of [areas, directory.entries, address])

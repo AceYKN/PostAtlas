@@ -2059,6 +2059,56 @@
     }
   },
   {
+    "code": "NA",
+    "operator": "NamPost",
+    "language": "英语",
+    "lang": "en",
+    "phrase": "Could you weigh this letter and sell me the stamps I need for ordinary mail to this address?",
+    "meaning": "请帮我称一下这封信，按这个地址配好寄平信的邮票，可以吗？",
+    "stamp": "用 Find a Post Office 搜城镇名，核对营业时间。例如搜 Windhoek，可找到 Reginald Walker Street 上的 Olympia 邮局。NamPost 邮局出售邮票和预付邮资信封。寄国外时别直接按境内预付信封上的邮资寄，先请柜员核价。",
+    "mail": "出示写好地址的信或明信片，说明寄往哪个国家。明信片不装信封就先问能否裸寄。需要对方签收，付款前问能否办 Registered Letter（挂号信）及加收多少。办挂号交柜台；普通件贴好票后问交给柜员还是可以投邮筒。",
+    "tips": "写纳米比亚地址时，照抄收件人给的 PO Box（邮政信箱）、Private Bag（专用邮袋）或街道门牌。末三行依次写投递邮局或邮区名、单独一行的五位邮编、NAMIBIA。寄往国外则按目的地格式写收件地址。",
+    "en": {
+      "language": "English",
+      "meaning": "Could you weigh this letter and sell me the stamps I need for ordinary mail to this address?",
+      "stamp": "Search by town in Find a Post Office and check opening hours. For example, Windhoek lists Olympia on Reginald Walker Street. NamPost post offices sell stamps and prepaid envelopes. Before sending abroad, ask for a quote rather than assuming a domestic prepaid envelope covers international postage.",
+      "mail": "Show the addressed letter or postcard and name the destination country. Ask whether a postcard can go without an envelope. For a signature on delivery, check Registered Letter availability and the extra cost before paying. Hand registered letters to staff. For ordinary mail, affix the stamps and ask whether to hand it in or use a posting box.",
+      "tips": "For a Namibian address, copy the recipient’s PO Box, Private Bag or street address as supplied. End with the delivery post office or postal area, the five-digit postcode on its own line, then NAMIBIA. For mail abroad, use the destination country’s address format."
+    },
+    "phrases": [
+      {
+        "phrase": "Can I send this postcard abroad without an envelope? How much postage does it need?",
+        "meaning": "这张明信片能不装信封寄到国外吗？要贴多少邮资？",
+        "enMeaning": "Can I send this postcard abroad without an envelope? How much postage does it need?"
+      },
+      {
+        "phrase": "Does this prepaid envelope cover this destination, or do I need extra postage?",
+        "meaning": "这个预付信封寄到这里够邮资吗，还是需要补邮资？",
+        "enMeaning": "Does this prepaid envelope cover this destination, or do I need extra postage?"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NamPost · Find a Post Office",
+        "url": "https://www.nampost.com.na/contact-us/post-offices"
+      },
+      {
+        "label": "NamPost · Mail services, stamps and prepaid envelopes",
+        "url": "https://nampost.com.na/mail-and-logistics/mail-logistics/mail-services"
+      },
+      {
+        "label": "NamPost · Postal tariffs 2026/27",
+        "url": "https://www.nampost.com.na/postal/postal-tariffs"
+      },
+      {
+        "label": "UPU · Namibia address formats, pp. 1–2",
+        "url": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/namEn.pdf#page=1"
+      }
+    ],
+    "checked": "2026-12-17",
+    "review": "reviewed"
+  },
+  {
     "code": "NG",
     "operator": "NIPOST",
     "language": "英语",

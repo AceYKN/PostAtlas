@@ -1,0 +1,30 @@
+{
+  "code": "NA",
+  "operator": "Namibia Post Ltd (NamPost)",
+  "currency": "NAD",
+  "period": {
+    "observedAt": "2026-12-17T02:09:58.562Z",
+    "source": "https://www.nampost.com.na/postal/postal-tariffs",
+    "locator": "Postal Tariffs → 1 October 2026 to 30 September 2027 → Download PDF, p. 1: Domestic Postal Tariffs, Letter Mail, Standard; International Postal Tariffs, Airmail Tariffs, Letter per 10g and Aerogram and Postcard.",
+    "effectiveFrom": "2026-10-01",
+    "effectiveThrough": "2027-09-30"
+  },
+  "recheck": "2027-01-16",
+  "sources": {
+    "tariff": "https://www.nampost.com.na/uploads/documents/fc486a8979a235b22de77d461f266489c373729d.pdf#page=1",
+    "sha256": "c15f175431d121010975b49a35a5b84ae6776be2f45e951a00f1ce2bd249130a",
+    "services": "https://www.nampost.com.na/mail-and-logistics/mail-logistics/mail-services",
+    "offices": "https://www.nampost.com.na/contact-us/post-offices",
+    "sadc": "https://www.sadc.int/member-states",
+    "geography": "https://unstats.un.org/unsd/methodology/m49/"
+  },
+  "domestic": "Standard letter in a sender-supplied DL maxi envelope, up to 120 × 235 mm and 50 g inclusive: N$8.00. The separate prepaid envelope price, household circular restrictions and non-standard envelope price are not applied. Format displayed, dimensions not automatically checked.",
+  "airmail": "The first 10 g of letter postage: A N$13.50, B N$16.70, C N$19.40. Ordinary postcards, per item: A N$15.10, B and C N$16.40. The table says per 10 g; partial additional increments and the upper weight limit are not specified, so letters over 10 g have no quote here.",
+  "geography": "Zone A uses the SADC membership roster less the domestic origin and the explicit exception Madagascar. Zone B is the rest of Africa (including Madagascar) and Europe, not the EMS West Africa heading. Zone C covers the rest of the world. Explicit, non-exhaustive country lists use UN M49 geography, not a worldwide wildcard or a route acceptance list.",
+  "zones": {
+    "A": "AO BW CD KM LS MU MW MZ SC SZ TZ ZA ZM ZW",
+    "B": "AD AL AT BA BE BF BG BI BJ CG CH CI CM CV CZ DE DK DZ EE ES ET FI FR GB GH GR HR HU IE IS IT KE LI LT LU LV MA MC MD ME MG MK ML MT NG NL NO PL PT RO RS RW SE SI SK SM SN TN UG",
+    "C": "AR AU BD BR BT CA CL CN CO CR ID IN JM JP KH KR LK MX MY NP NZ PE PH PK SG TH US UY VN"
+  },
+  "limits": "No domestic postcard price, registration fee combination, goods, delivery time, acceptance, payment method, tracking or box deposit inferred. Confirm service and postage at a branch. The recheck cutoff is internal; the operator publishes the full validity period separately."
+}

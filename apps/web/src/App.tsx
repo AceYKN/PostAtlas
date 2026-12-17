@@ -8,7 +8,7 @@ import CounterCard from '../../../packages/ui/CounterCard'
 import ChinaGuide from '../../../packages/ui/ChinaGuide'
 import JapanGuide from '../../../packages/ui/JapanGuide'
 import SenderNotes from '../../../packages/ui/SenderNotes'
-import ToolsPanel from '../../../packages/ui/ToolsPanel'
+import ToolsPanel, { JapanLetterSize, type EnvelopeForm } from '../../../packages/ui/ToolsPanel'
 import TrackingPanel from '../../../packages/ui/TrackingPanel'
 import availability from '../../../packages/postal-data/availability.json'
 import cnGuide from '../../../packages/postal-data/CN-guide.json'
@@ -135,8 +135,25 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
   // Do not use a 1 g placeholder to discover services with a higher quote floor.
   const ngLetter = from === 'NG' && kind === 'letter'
   const cnPrinted = from === 'CN' && to === 'CN' && kind === 'printed'
-  const tableProbe = ngLetter && to !== from ? 20 : 1
-  const result = quote(from, to, kind, tiered ? tableProbe : grams, undefined, now)
+  const [jpSize, setJpSize] = useState<EnvelopeForm>()
+  const isJapanLetter = from === 'JP' && to !== 'JP' && kind === 'letter'
+  const measured =
+    isJapanLetter && jpSize
+      ? {
+          length: Number(jpSize.length),
+          width: Number(jpSize.width),
+          thickness: Number(jpSize.thickness),
+          greeting: jpSize.greeting,
+        }
+      : undefined
+  const jpEditor = isJapanLetter ? (
+    <JapanLetterSize lang={lang} value={jpSize} onChange={setJpSize} />
+  ) : undefined
+  const ratesFor = (g: number) => quote(from, to, kind, g, undefined, now, measured)
+  // A qualifying greeting is airmail only. Probe the first ordinary letter
+  // tier too, so a table can show surface service above 25 g, but never below.
+  const tableProbe = ngLetter && to !== from ? 20 : measured?.greeting ? 26 : 1
+  const result = ratesFor(tiered ? tableProbe : grams)
   const printedGap = cnPrinted && !result.timing && result.error === 'unpriced'
   const ngWindow = ngLetter && bands(from, to, undefined, now).length > 0
   const ngWeightGap = ngWindow && !result.timing && result.error === 'unpriced'
@@ -163,6 +180,10 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
   const area = postal.entries[from as keyof typeof postal.entries]
 
   const params = new URLSearchParams({ from, to, kind, w: weight, unit, tab })
+  if (isJapanLetter && jpSize) {
+    params.set('mm', [jpSize.length, jpSize.width, jpSize.thickness].join(','))
+    if (jpSize.greeting) params.set('greeting', '1')
+  }
   useEffect(() => {
     theme(document.documentElement.dataset.theme === 'dark')
     try {
@@ -181,6 +202,14 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
     if (Object.hasOwn(areas, a)) setFrom(a)
     if (Object.hasOwn(areas, b)) setTo(b)
     if (type === 'card' || type === 'printed') setKind(type)
+    if (a === 'JP' && b !== 'JP' && type === 'letter' && p.has('mm')) {
+      const parts = p.get('mm')!.split(',')
+      const [length = '', width = '', thickness = ''] =
+        parts.length === 3
+          ? parts.map((s) => (/^(?:[0-9]+(?:[.][0-9]+)?|[.][0-9]+)$/.test(s) ? s : ''))
+          : []
+      setJpSize({ length, width, thickness, greeting: p.get('greeting') === '1' })
+    }
     // Missing weights use the default 20 g, never 20 kg/oz/lb. Keep an
     // unsupported explicit unit unresolved until the sender chooses one.
     if (w !== null) {
@@ -438,6 +467,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                 </div>
               )}
             </div>
+            {ready && jpEditor}
             {(!ready || !result.error) && (
               <div className="filters">
                 {filters.map((f) => (
@@ -509,10 +539,9 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                   <tbody>
                     {bands(from, to, undefined, now, kind).map((g) => {
                       const prices = new Map(
-                        quote(from, to, kind, g, undefined, now).rows.map((row) => [
-                          row.service,
-                          row.price,
-                        ]),
+                        ratesFor(g)
+                          .rows.filter((row) => matches(row, filter))
+                          .map((row) => [row.service, row.price]),
                       )
                       if (!rows.some((row) => prices.has(row.service))) return null
                       const cap = displayBand(from, g, lang)
@@ -890,7 +919,12 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
               to={to}
               kind={kind}
               currency={op?.currency || 'USD'}
-              quotedMinor={rows.find((r) => r.service === detail)?.price ?? rows[0]?.price}
+              jpEditor={jpEditor}
+              quotedMinor={
+                isJapanLetter && tiered
+                  ? undefined
+                  : (rows.find((r) => r.service === detail)?.price ?? rows[0]?.price)
+              }
             />
           </>
         )}

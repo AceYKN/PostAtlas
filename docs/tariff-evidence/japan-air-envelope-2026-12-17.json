@@ -1,0 +1,24 @@
+{
+  "code": "JP",
+  "checked": "2026-12-17",
+  "recheck": "2027-01-12",
+  "scope": "Measured, rectangular paper envelopes sent abroad. This check does not refresh the base tariff, destination availability or special-service audit.",
+  "sources": {
+    "format": "https://www.post.japanpost.jp/service/send/oversea/list/mail/letter.html",
+    "greeting": "https://www.post.japanpost.jp/service/send/oversea/list/mail/greeting.html",
+    "current": "https://www.post.japanpost.jp/assets/docs/service/send/oversea/charges_en.pdf#page=3",
+    "zones": [
+      "https://www.post.japanpost.jp/send/oversea/charge/list-normal/zone1_en.html",
+      "https://www.post.japanpost.jp/send/oversea/charge/list-normal/zone2_en.html",
+      "https://www.post.japanpost.jp/send/oversea/charge/list-normal/zone3_en.html",
+      "https://www.post.japanpost.jp/send/oversea/charge/list-normal/zone4_en.html",
+      "https://www.post.japanpost.jp/send/oversea/charge/list-normal/zone5_en.html"
+    ],
+    "germany": "https://www.post.japanpost.jp/send/oversea/charge/list-normal/zone3-list_en.html",
+    "announced": "https://www.post.japanpost.jp/service/send/oversea/information/fee_revision_2027/charges.pdf#page=6"
+  },
+  "comparison": "Current PDF p.3, Airmail, nonstandard up to 50 g (JPY 230/230/280/280/320) and greetings up to 25 g (120/120/140/140/160), checked against the five zone tables. Surface rates use distinct weight breaks common to both letter shapes.",
+  "eligibility": "Count envelope weight. Only a sealed social greeting, identified on the envelope or at the counter, qualifies for the airmail exception up to 25 g, including square envelopes. Larger weights use ordinary letter rules. Nominal dimensions only; do not assume tolerances, rolls, goods or guarantees of acceptance.",
+  "example": "Zone 3 (DE) 150 x 150 x 2 mm: qualifying greeting 25 g JPY 140; ordinary 25 g or 26 g JPY 280. A standard 26 g letter is JPY 220.",
+  "announcedOnly": "From 2027-02-01 the same German examples are JPY 190, 390 and 300 respectively. Not an active quotation: new breaks, add-ons and availability must be reviewed before enabling the next edition."
+}

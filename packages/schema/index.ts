@@ -26,6 +26,11 @@ export const japan = base.extend({
   surface: region.array(),
   prices: money.array().length(7).array().length(5),
   weights: money.array().length(7),
+  airEnvelope: z.object({
+    checked: z.iso.date(),
+    nonstandard50: money.array().length(5),
+    greeting: website,
+  }),
   standardLimit: money,
   airCard: money,
   surfaceCard: money,

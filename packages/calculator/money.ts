@@ -18,7 +18,8 @@ export function tariffAmount(value: number, currency: string, lang: string) {
   return new Intl.NumberFormat(lang, {
     style: 'currency',
     currency,
-    currencyDisplay: 'narrowSymbol',
+    // Name the Namibian dollar explicitly rather than displaying the same '$' as USD.
+    currencyDisplay: currency === 'NAD' ? 'code' : 'narrowSymbol',
     ...(currency === 'TWD' ? { maximumFractionDigits: 0, minimumFractionDigits: 0 } : {}),
   }).format(majorAmount(value, currency))
 }

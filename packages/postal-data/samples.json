@@ -1562,5 +1562,22 @@
       "minor": 195000,
       "reference": "https://laposte.bj/wp-content/uploads/2024/04/CATALOGUE-DES-OFFRES-LPB-2024.pdf#page=5"
     }
+  },
+  "NA": {
+    "currency": "NAD",
+    "domestic": {
+      "to": "NA",
+      "service": "plain",
+      "grams": 50,
+      "minor": 800,
+      "reference": "https://www.nampost.com.na/uploads/documents/fc486a8979a235b22de77d461f266489c373729d.pdf#page=1"
+    },
+    "international": {
+      "to": "ZA",
+      "service": "air",
+      "grams": 10,
+      "minor": 1350,
+      "reference": "https://www.nampost.com.na/uploads/documents/fc486a8979a235b22de77d461f266489c373729d.pdf#page=1"
+    }
   }
 }

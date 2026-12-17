@@ -185,3 +185,7 @@ The expanded ordinary letter lists include 192 destinations matched against the 
 ## La Poste du Bénin · 2026-12-13
 
 - [Official document grids, current product minima and border list](../../docs/tariff-evidence/benin-2026-12-13.json): ordinary and registered letters through 20 g domestically and to Burkina Faso, Niger, Nigeria and Togo. The operator's 2023 and 2024 itemized tables agree with the live product page on the two starting prices and both surcharges. See the evidence for conflicting summaries and the old zone page. Heavier letters and other destinations remain unpriced, not suspended.
+
+## NamPost · 2026-12-17
+
+- [NamPost 2026/27 tariffs, SADC membership and geographic assignments](../../docs/tariff-evidence/namibia-2026-12-17.json): standard domestic DL maxi letters through 50 g, selected airmail letters through 10 g and international postcards. Madagascar is in B, not A. The per-10-g row does not establish how to round additional grams. The extra services and EMS schedules are separate.

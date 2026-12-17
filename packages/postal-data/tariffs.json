@@ -40239,5 +40239,84 @@
         "extraSource": "https://laposte.bj/poste-aux-lettres/"
       }
     ]
+  },
+  "NA": {
+    "code": "NA",
+    "operator": "NamPost",
+    "currency": "NAD",
+    "zone": "Africa/Windhoek",
+    "checked": "2026-12-17",
+    "validFrom": "2026-10-01",
+    "expiry": "2027-09-30",
+    "domestic": "https://www.nampost.com.na/uploads/documents/fc486a8979a235b22de77d461f266489c373729d.pdf#page=1",
+    "international": "https://www.nampost.com.na/uploads/documents/fc486a8979a235b22de77d461f266489c373729d.pdf#page=1",
+    "rules": [
+      {
+        "to": "domestic",
+        "service": "plain",
+        "method": "branch",
+        "name": "Standard · DL maxi",
+        "format": "DL maxi · ≤ 235 × 120 mm",
+        "bands": [
+          [
+            50,
+            800
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "source": "https://www.nampost.com.na/uploads/documents/fc486a8979a235b22de77d461f266489c373729d.pdf#page=1"
+      },
+      {
+        "to": "AO BW CD KM LS MU MW MZ SC SZ TZ ZA ZM ZW",
+        "service": "air",
+        "method": "branch",
+        "name": "Airmail · Zone A",
+        "bands": [
+          [
+            10,
+            1350
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "source": "https://www.nampost.com.na/uploads/documents/fc486a8979a235b22de77d461f266489c373729d.pdf#page=1",
+        "card": 1510,
+        "cardService": "air",
+        "cardSource": "https://www.nampost.com.na/uploads/documents/fc486a8979a235b22de77d461f266489c373729d.pdf#page=1"
+      },
+      {
+        "to": "AD AL AT BA BE BF BG BI BJ CG CH CI CM CV CZ DE DK DZ EE ES ET FI FR GB GH GR HR HU IE IS IT KE LI LT LU LV MA MC MD ME MG MK ML MT NG NL NO PL PT RO RS RW SE SI SK SM SN TN UG",
+        "service": "air",
+        "method": "branch",
+        "name": "Airmail · Zone B",
+        "bands": [
+          [
+            10,
+            1670
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "source": "https://www.nampost.com.na/uploads/documents/fc486a8979a235b22de77d461f266489c373729d.pdf#page=1",
+        "card": 1640,
+        "cardService": "air",
+        "cardSource": "https://www.nampost.com.na/uploads/documents/fc486a8979a235b22de77d461f266489c373729d.pdf#page=1"
+      },
+      {
+        "to": "AR AU BD BR BT CA CL CN CO CR ID IN JM JP KH KR LK MX MY NP NZ PE PH PK SG TH US UY VN",
+        "service": "air",
+        "method": "branch",
+        "name": "Airmail · Zone C",
+        "bands": [
+          [
+            10,
+            1940
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "source": "https://www.nampost.com.na/uploads/documents/fc486a8979a235b22de77d461f266489c373729d.pdf#page=1",
+        "card": 1640,
+        "cardService": "air",
+        "cardSource": "https://www.nampost.com.na/uploads/documents/fc486a8979a235b22de77d461f266489c373729d.pdf#page=1"
+      }
+    ]
   }
 }
