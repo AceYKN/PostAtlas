@@ -524,6 +524,37 @@
             "url": "https://www.chinapost.com.cn/cn/report/1813/134208-1.htm"
           }
         ]
+      },
+      {
+        "id": "printed-air-reference",
+        "title": "国际航空印刷品：资费表参考",
+        "enTitle": "International printed papers by air: tariff reference",
+        "steps": [
+          {
+            "zh": "中国邮政在 2019 年 10 月 29 日刊出这份资费表，未标注有效期。下列金额是表中的普通航空基础邮资，未含挂号等费用。当前收寄和柜台实付待核实。",
+            "en": "China Post posted this tariff on 29 October 2019 without stating a validity period. These figures are listed base rates for ordinary air mail, excluding extras such as registration. Confirm acceptance and the current price at the counter."
+          },
+          {
+            "zh": "寄新加坡或马来西亚：20 克印刷品 ¥4.50、信函 ¥5.50；超过 20 克至 30 克为 ¥6.70、¥7.00；超过 30 克至 40 克为 ¥8.90、¥8.50。",
+            "en": "Singapore or Malaysia: at 20 g, CNY 4.50 for printed papers and CNY 5.50 for a letter. Over 20 g through 30 g: CNY 6.70 and 7.00. Over 30 g through 40 g: CNY 8.90 and 8.50."
+          },
+          {
+            "zh": "寄美国：20 克印刷品 ¥5.00、信函 ¥6.00；超过 20 克至 30 克为 ¥7.50、¥7.80；超过 30 克至 40 克为 ¥10.00、¥9.60。印刷品不总比信函便宜。两种邮件用不同的目的地分组，续重不足 10 克也按一档算。",
+            "en": "United States: at 20 g, CNY 5.00 for printed papers and CNY 6.00 for a letter. Over 20 g through 30 g: CNY 7.50 and 7.80. Over 30 g through 40 g: CNY 10.00 and 9.60. Printed papers are not always cheaper. The two products use different destination groups, and every started 10 g of additional weight counts as a full step."
+          },
+          {
+            "zh": "带实物到办理国际邮件的柜台，先别贴票投筒。空白明信片也要由柜台确认分类。问清是否收寄、如何封装、是否申报，以及实付金额。",
+            "en": "Take the item to an international-mail counter before buying postage or using a mailbox. Ask the clerk to classify blank postcards too, and confirm acceptance, packing, any declaration and the price.",
+            "local": "您好，我想把这份材料寄到〔国家〕。能帮我确认是否可按国际航空印刷品收寄、怎么包装、需不需要申报，以及实际邮资吗？",
+            "lang": "zh-CN"
+          }
+        ],
+        "sources": [
+          {
+            "label": "中国邮政 · 国际函件资费表（航空／印刷品、信函）",
+            "url": "https://www.chinapost.com.cn/cn/report/1910/11959-1.htm"
+          }
+        ]
       }
     ]
   },

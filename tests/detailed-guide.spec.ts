@@ -98,3 +98,24 @@ test('no stale steps on unrelated routes; unpriced does not bypass counter check
     await expect(page).not.toHaveURL(/#mail-/)
   }
 })
+
+test('China printed-papers guide compares bands without enabling international quotes', async ({
+  page,
+}) => {
+  await page.goto('/zh-cn/?from=CN&to=US&kind=letter&tab=guide')
+  const article = page.locator('[data-detailed=CN]')
+  const counterCheck = article.locator('[data-check-service] > summary')
+  if (await counterCheck.count()) await counterCheck.click()
+  await article.locator('#mail-CN-printed-air-reference').click()
+  const reference = article.locator('#mail-CN-printed-air-reference-body')
+  await expect(reference).toContainText('当前收寄和柜台实付待核实')
+  await expect(reference).toContainText('¥8.90、¥8.50')
+  await expect(reference).toContainText('¥10.00、¥9.60')
+  await expect(reference.getByRole('link')).toHaveAttribute(
+    'href',
+    'https://www.chinapost.com.cn/cn/report/1910/11959-1.htm',
+  )
+  await page.goto('/zh-cn/?from=CN&to=US&kind=printed&w=31&tab=rates')
+  await expect(page.locator('.missing')).toBeVisible()
+  await expect(page.locator('.amount,.tariff-reference')).toHaveCount(0)
+})
