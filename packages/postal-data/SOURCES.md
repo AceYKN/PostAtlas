@@ -189,3 +189,5 @@ The expanded ordinary letter lists include 192 destinations matched against the 
 ## NamPost · 2026-12-17
 
 - [NamPost 2026/27 tariffs, SADC membership and geographic assignments](../../docs/tariff-evidence/namibia-2026-12-17.json): standard domestic DL maxi letters through 50 g, selected airmail letters through 10 g and international postcards. Madagascar is in B, not A. The per-10-g row does not establish how to round additional grams. The extra services and EMS schedules are separate.
+
+- **KM / La Poste Comores:** [official rates](https://www.postecomores.com/tarifs), effective 2026-06-19, taxes included. Ordinary letters only, domestic plus the five named destinations. No inferred zones, transport type, postcard format limits, upper-band supplements or live acceptance.

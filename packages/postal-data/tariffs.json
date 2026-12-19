@@ -1,4 +1,130 @@
 {
+  "KM": {
+    "code": "KM",
+    "operator": "La Poste Comores",
+    "currency": "KMF",
+    "zone": "Indian/Comoro",
+    "checked": "2026-12-19",
+    "validFrom": "2026-06-19",
+    "domestic": "https://www.postecomores.com/tarifs",
+    "international": "https://www.postecomores.com/tarifs",
+    "rules": [
+      {
+        "to": "domestic",
+        "service": "plain",
+        "method": "branch",
+        "name": "Courrier ordinaire · Domestic",
+        "bands": [
+          [
+            20,
+            250
+          ],
+          [
+            50,
+            350
+          ],
+          [
+            100,
+            650
+          ],
+          [
+            250,
+            1400
+          ],
+          [
+            500,
+            2800
+          ],
+          [
+            1000,
+            5600
+          ],
+          [
+            2000,
+            8400
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "source": "https://www.postecomores.com/tarifs"
+      },
+      {
+        "to": "RE MG SC MU",
+        "service": "plain",
+        "method": "branch",
+        "name": "Courrier ordinaire · Zone 1",
+        "bands": [
+          [
+            20,
+            450
+          ],
+          [
+            50,
+            800
+          ],
+          [
+            100,
+            1200
+          ],
+          [
+            250,
+            2550
+          ],
+          [
+            500,
+            4900
+          ],
+          [
+            1000,
+            9800
+          ],
+          [
+            2000,
+            15400
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "source": "https://www.postecomores.com/tarifs"
+      },
+      {
+        "to": "FR",
+        "service": "plain",
+        "method": "branch",
+        "name": "Courrier ordinaire · Zone 2",
+        "bands": [
+          [
+            20,
+            500
+          ],
+          [
+            50,
+            950
+          ],
+          [
+            100,
+            1600
+          ],
+          [
+            250,
+            2900
+          ],
+          [
+            500,
+            6500
+          ],
+          [
+            1000,
+            12700
+          ],
+          [
+            2000,
+            21150
+          ]
+        ],
+        "afterLastBand": "unpriced",
+        "source": "https://www.postecomores.com/tarifs"
+      }
+    ]
+  },
   "US": {
     "code": "US",
     "currency": "USD",

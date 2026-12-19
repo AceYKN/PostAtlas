@@ -1,7 +1,7 @@
 // Tariffs store integer minor units. Preserve existing table scales; Intl's display
 // precision is a separate concern (for example, TWD displays whole units).
 export function minorFactor(currency: string) {
-  if (['JPY', 'ISK', 'KRW'].includes(currency)) return 1
+  if (['JPY', 'ISK', 'KRW', 'KMF'].includes(currency)) return 1
   if (['BHD', 'JOD', 'KWD', 'OMR'].includes(currency)) return 1000
   return 100
 }

@@ -1,4 +1,21 @@
 {
+  "KM": {
+    "currency": "KMF",
+    "domestic": {
+      "to": "KM",
+      "service": "plain",
+      "grams": 20,
+      "minor": 250,
+      "reference": "https://www.postecomores.com/tarifs"
+    },
+    "international": {
+      "to": "FR",
+      "service": "plain",
+      "grams": 20,
+      "minor": 500,
+      "reference": "https://www.postecomores.com/tarifs"
+    }
+  },
   "JP": {
     "currency": "JPY",
     "domestic": {

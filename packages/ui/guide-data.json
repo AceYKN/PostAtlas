@@ -371,6 +371,48 @@
     }
   },
   {
+    "code": "BF",
+    "operator": "La Poste Burkina Faso",
+    "language": "法语",
+    "lang": "fr",
+    "phrase": "Bonjour, je voudrais envoyer cette carte postale sans enveloppe (ou cette lettre) à destination de [pays], en courrier ordinaire. Pouvez-vous la peser et me dire quels timbres-poste il me faut ? Quels moyens de paiement acceptez-vous ? Puis-je la déposer dans une boîte aux lettres ou dois-je la remettre au guichet ?",
+    "meaning": "您好，我想往［国家］寄这张裸寄明信片（或这封信）。请帮我称重并告诉我该买哪些邮票。怎么付款？可以投邮筒还是必须交柜台？",
+    "stamp": "到邮局先称重核价，再问能否买到合适面值的 timbres-poste（邮票）。也可在地图上搜索 Ouaga Philatélie，先确认营业、库存及可否交寄。偶尔寄件的用户在交件时付费；具体支付方式以网点为准。",
+    "mail": "普通信装结实的信封；明信片可以不装封。第一次寄国际件先带去邮局柜台，核对当日邮资和目的地，只有确认可投的才用寄出邮筒。BP 是收件用的邮政信箱，不是投信口。",
+    "tips": "寄往布基纳法索时，按收件人提供的格式，把五位邮编写在城市前；从布基纳法索寄外国则按目的地规则写。想查件，先问挂号并保留凭证。含物品另问 Paquet Poste（不超过 2 kg）和所需申报材料。",
+    "en": {
+      "language": "French",
+      "meaning": "I would like to send this unenveloped postcard or letter to [country] by ordinary mail. Could you weigh it, tell me which stamps I need and how I can pay? Can I use a posting box or must I hand it in at the counter?",
+      "stamp": "Have the post office weigh and quote the item; ask which postage denominations are in stock. Ouaga Philatélie is listed on the agency map; confirm hours, stamp stock and whether it takes mail. Occasional senders pay on deposit; ask what payment is accepted.",
+      "mail": "Use a sturdy envelope for a letter; an ordinary postcard can be unenveloped. Take a first international item to the counter and ask before using any posting box. A BP is a receiving PO box, not a posting slot.",
+      "tips": "For an address in Burkina Faso, use the supplied five-digit code before the locality. For mail abroad, follow the destination format. Ask about registration for tracking and retain the receipt. Goods may need Paquet Poste (up to 2 kg) and a customs declaration."
+    },
+    "sources": [
+      {
+        "label": "Letters, postcards and deposit",
+        "url": "https://laposte.bf/envoie-de-lettres-et-de-cartes-postales/"
+      },
+      {
+        "label": "Agency map",
+        "url": "https://laposte.bf/nos-agences/"
+      },
+      {
+        "label": "Postage stamps",
+        "url": "https://laposte.bf/philatelie/"
+      },
+      {
+        "label": "UPU addressing",
+        "url": "https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/bfaFr.pdf#page=1"
+      },
+      {
+        "label": "Small packets and customs",
+        "url": "https://laposte.bf/envoi-de-paquet-poste/"
+      }
+    ],
+    "checked": "2026-12-19",
+    "review": "reviewed"
+  },
+  {
     "code": "BG",
     "operator": "Български пощи",
     "language": "保加利亚语",
@@ -1543,6 +1585,44 @@
       }
     ],
     "checked": "2026-12-13",
+    "review": "reviewed"
+  },
+  {
+    "code": "KM",
+    "operator": "La Poste Comores",
+    "language": "法语",
+    "lang": "fr",
+    "phrase": "Bonjour, je voudrais envoyer cette lettre (ou cette carte postale) à [pays], en courrier ordinaire. Pouvez-vous la peser et me dire quels timbres-poste il me faut ? Quels moyens de paiement acceptez-vous ?",
+    "meaning": "您好，我想往［国家］寄这封普通信（或这张明信片）。能帮我称重、告诉我要用哪些邮票吗？可以怎么付款？",
+    "stamp": "先带已写好地址的信件或明信片到柜台，请柜员确认邮资，再问可买哪些邮票、能否当场贴票，以及接受什么付款方式。集邮网页上的面值不等于网点现货。",
+    "mail": "使用官网网点表查 Moroni Port 等邮局，并确认当天营业。按目的地规则写全地址，带到柜台称重、确认邮区和交寄。需要挂号时，先问目的地是否能办、费用和凭证，再付款。",
+    "tips": "本计算器仅核对了科摩罗国内、法国、留尼汪、马达加斯加、塞舌尔和毛里求斯的普通信件。明信片尺寸、是否可投筒及外卡付款请现场确认。",
+    "en": {
+      "language": "French",
+      "meaning": "I would like to send this ordinary letter or postcard to [country]. Could you weigh it and tell me which postage stamps I need and how I can pay?",
+      "stamp": "Present the addressed item for weighing first. Ask for the stamps in stock, whether staff can apply them there and how you can pay. Stamp denominations on the philately page are not a stock list.",
+      "mail": "Find a branch such as Moroni Port in the official directory and confirm its hours. Follow the destination address format and take the item to the counter for the zone and price. For registration ask about availability and proof before paying.",
+      "tips": "The calculator currently covers ordinary letters only, within Comoros and to France, Réunion, Madagascar, Seychelles and Mauritius. Ask in person about postcard dimensions, letterboxes and foreign cards."
+    },
+    "sources": [
+      {
+        "label": "Tariffs and named zones",
+        "url": "https://www.postecomores.com/tarifs"
+      },
+      {
+        "label": "Mail and counter deposit",
+        "url": "https://www.postecomores.com/services/courrier-colis"
+      },
+      {
+        "label": "Branch directory",
+        "url": "https://www.postecomores.com/agences"
+      },
+      {
+        "label": "Philately",
+        "url": "https://www.postecomores.com/services/philatelie"
+      }
+    ],
+    "checked": "2026-12-19",
     "review": "reviewed"
   },
   {

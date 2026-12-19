@@ -1,0 +1,69 @@
+{
+  "code": "KM",
+  "currency": "KMF",
+  "period": {
+    "observedAt": "2026-12-19T02:07:08.289Z",
+    "source": "https://www.postecomores.com/tarifs",
+    "locator": "Courrier → Zones de destination; Lettres et cartes postales, Poids jusqu’à",
+    "effectiveFrom": "2026-06-19"
+  },
+  "recheck": "2027-01-18",
+  "tariffHtmlSha256": "67dde87e22cdf13f0da15bf4bd236120676f17557f4cd95f6cfe697cd21c9551",
+  "sources": {
+    "tariff": "https://www.postecomores.com/tarifs",
+    "service": "https://www.postecomores.com/services/courrier-colis",
+    "offices": "https://www.postecomores.com/agences",
+    "stamps": "https://www.postecomores.com/services/philatelie"
+  },
+  "weights": [
+    20,
+    50,
+    100,
+    250,
+    500,
+    1000,
+    2000
+  ],
+  "zones": [
+    [
+      "domestic",
+      "Domestic",
+      [
+        250,
+        350,
+        650,
+        1400,
+        2800,
+        5600,
+        8400
+      ]
+    ],
+    [
+      "RE MG SC MU",
+      "Zone 1",
+      [
+        450,
+        800,
+        1200,
+        2550,
+        4900,
+        9800,
+        15400
+      ]
+    ],
+    [
+      "FR",
+      "Zone 2",
+      [
+        500,
+        950,
+        1600,
+        2900,
+        6500,
+        12700,
+        21150
+      ]
+    ]
+  ],
+  "scope": "Ordinary paper letters. Explicitly named destinations only; no automatic airmail, card weight assumptions, >2 kg surcharge, registration or route acceptance."
+}

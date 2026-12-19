@@ -4,6 +4,17 @@
   "directoryDigest": "6e485a06411a53b244c05d41398789147e68e7de3ec0d561364b5c6ee8a9b5ee",
   "chinaReferenceDigest": "f091378973f66e3129c183882a3166234871f57117057dd37b3ad4a341d725d1",
   "origins": {
+    "KM": {
+      "date": "2026-12-19",
+      "recheck": "2027-01-18",
+      "period": {
+        "observedAt": "2026-12-19T02:07:08.289Z",
+        "source": "https://www.postecomores.com/tarifs",
+        "locator": "Courrier → Zones de destination; Lettres et cartes postales, Poids jusqu’à",
+        "effectiveFrom": "2026-06-19"
+      },
+      "digest": "af2ab328d56717a4e09d0dde75a849497ed351ad2cdaa37cc4b18ddedde49e61"
+    },
     "US": {
       "date": "2026-12-13",
       "recheck": "2027-01-12",
