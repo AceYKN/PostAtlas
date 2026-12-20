@@ -1,0 +1,164 @@
+{
+  "code": "VU",
+  "currency": "VUV",
+  "status": "international-evidence-only-not-counted",
+  "period": {
+    "effectiveFrom": "2024-10-10",
+    "observedDate": "2026-12-20",
+    "effectiveEnd": null,
+    "source": "https://www.vanuatupost.vu/index.php/services/postal-services/postage-rate"
+  },
+  "table": {
+    "url": "https://www.vanuatupost.vu/images/stories/rates/Register-Letter2024Final2.jpg",
+    "sha256": "dc2e4b5cbe6f42495bd8e7852b977e4c7dd5e3690639f19d524439acfea17e43",
+    "locator": "POSTAGE RATES FOR INTERNATION LETTER AND SMALL PACKET, Letters/Rate VT column and right-side ZONES FOR LETTERS/PACKETS",
+    "vatIncluded": true,
+    "weightNormalization": "Zones 1 and 2 publish 0–50 g; stored as 1–50 g for positive whole-gram evidence checks. No zero-weight or fractional prescription."
+  },
+  "letterFormat": {
+    "rectangular": true,
+    "maxWidthMm": 260,
+    "maxLengthMm": 360,
+    "maxThicknessMm": 20,
+    "maxGrams": 500
+  },
+  "verifiedPilotZones": [
+    {
+      "zone": 1,
+      "destinations": [
+        "AU",
+        "NZ",
+        "FJ",
+        "SB",
+        "NC"
+      ],
+      "bands": [
+        [
+          1,
+          50,
+          300
+        ],
+        [
+          51,
+          100,
+          410
+        ],
+        [
+          101,
+          250,
+          550
+        ],
+        [
+          251,
+          500,
+          920
+        ]
+      ]
+    },
+    {
+      "zone": 2,
+      "destinations": [
+        "US",
+        "SG",
+        "PH",
+        "PG",
+        "TO"
+      ],
+      "bands": [
+        [
+          1,
+          50,
+          350
+        ],
+        [
+          51,
+          100,
+          490
+        ],
+        [
+          101,
+          250,
+          740
+        ],
+        [
+          251,
+          500,
+          1500
+        ]
+      ]
+    },
+    {
+      "zone": 3,
+      "destinations": [
+        "CN",
+        "JP",
+        "HK",
+        "MY",
+        "TW"
+      ],
+      "bands": [
+        [
+          21,
+          50,
+          510
+        ],
+        [
+          51,
+          100,
+          700
+        ],
+        [
+          101,
+          250,
+          1300
+        ],
+        [
+          251,
+          500,
+          2300
+        ]
+      ]
+    },
+    {
+      "zone": 4,
+      "destinations": [
+        "CA",
+        "GB"
+      ],
+      "bands": [
+        [
+          21,
+          50,
+          580
+        ],
+        [
+          51,
+          100,
+          800
+        ],
+        [
+          101,
+          250,
+          1600
+        ],
+        [
+          251,
+          500,
+          2200
+        ]
+      ]
+    }
+  ],
+  "sources": {
+    "international": "https://www.vanuatupost.vu/index.php/services/postal-services/internationnal",
+    "domestic": "https://www.vanuatupost.vu/index.php/services/postal-services/send-mail-domestic",
+    "counter": "https://www.vanuatupost.vu/index.php/component/content/article/postal-services-?Itemid=101&catid=8",
+    "office": "https://www.vanuatupost.vu/index.php/contact"
+  },
+  "holds": [
+    "Domestic ordinary standard service is described but no numerical domestic standard tariff was found; do not add to coverage or quote fixtures.",
+    "Zone 3 and zone 4 start at 21g in the source; do not interpolate or quote at 20g or lighter.",
+    "Operator narrative says three letter zones; the dated tariff explicitly has four. The selected named destinations use the dated tariff only.",
+    "Not evidence of air, SAL, surface route, live counter acceptance, postcard or registration total, or foreign-card acceptance."
+  ]
+}

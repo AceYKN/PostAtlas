@@ -3249,5 +3249,43 @@
     ],
     "checked": "2026-12-13",
     "review": "reviewed"
+  },
+  {
+    "code": "VU",
+    "operator": "Vanuatu Post",
+    "language": "英语（柜台可先试用，非保证）",
+    "lang": "en",
+    "phrase": "I would like to send this paper letter to another country. Could you weigh it, check the postage, and tell me which stamps to buy and where to hand it in?",
+    "meaning": "我想把这封纸质信寄往国外。请帮我称重、确认邮资，并告诉我该买哪些邮票、在哪里交件。",
+    "stamp": "普通国际纸质信使用封好的长方形信封，最大 360×260×20 毫米、500 克；写清收件人及目的国，再带到邮局或邮政代理柜台核对现价；不确定邮票面值或库存时，先请柜员核对再买票或交件。",
+    "mail": "瓦努阿图邮政说明可在邮局或代理点寄国际信。已贴足邮资且柜员确认可投递再用信箱；首次跨境寄件、邮资不明或需凭证时优先交柜台。",
+    "tips": "维拉港是主要邮件交换点。官网联络地址：Stade, Teouma Street, Port Vila；列出的时间为周一至周五 08:00–17:00，电话 +678 22000。它是联络地址，不保证有寄件柜台；出发前确认实际办理网点、营业时间及付款方式。普通信的公开资费不等于明信片、挂号或实时收寄保证。",
+    "en": {
+      "language": "English (try at the counter; availability is not guaranteed)",
+      "meaning": "Please weigh my paper letter, confirm postage, and tell me what stamps to buy and where to hand it in.",
+      "stamp": "For an ordinary international paper letter, bring a sealed rectangular envelope no larger than 360 × 260 × 20 mm and no heavier than 500 g, with a complete recipient address and destination country, to a post office or postal agent. Confirm postage and stamp stock at the counter.",
+      "mail": "Use a mailbox only after confirming the item may be dropped there and your postage is sufficient. For a first international letter, uncertain postage or proof of posting, start at the counter.",
+      "tips": "Port Vila is the main mail exchange office. The contact page lists Stade, Teouma Street, Port Vila, weekdays 08:00–17:00, phone +678 22000. This is a contact listing, not confirmed retail counter hours; check the actual service point and payment options before visiting. Letter tariffs do not guarantee postcard rates or live acceptance."
+    },
+    "sources": [
+      {
+        "label": "Vanuatu Post international letter service",
+        "url": "https://www.vanuatupost.vu/index.php/services/postal-services/internationnal"
+      },
+      {
+        "label": "Stamps, counter acceptance and mailboxes",
+        "url": "https://www.vanuatupost.vu/index.php/component/content/article/postal-services-?Itemid=101&catid=8"
+      },
+      {
+        "label": "Port Vila and postal network",
+        "url": "https://www.vanuatupost.vu/index.php/services/postal-services/send-mail-domestic"
+      },
+      {
+        "label": "Vanuatu Post contact",
+        "url": "https://www.vanuatupost.vu/index.php/contact"
+      }
+    ],
+    "checked": "2026-12-20",
+    "review": "reviewed"
   }
 ]
