@@ -3287,5 +3287,51 @@
     ],
     "checked": "2026-12-20",
     "review": "reviewed"
+  },
+  {
+    "code": "UA",
+    "operator": "Ukrposhta",
+    "language": "乌克兰语",
+    "lang": "uk",
+    "phrase": "Добрий день! Хочу надіслати цю листівку за кордон. Чи приймаєте ви пошту до цієї країни? Скільки коштує пересилання і які марки потрібні?",
+    "meaning": "您好！我想把这张明信片寄往国外。现在收寄到这个国家的邮件吗？邮资多少，需要哪些邮票？",
+    "stamp": "先用官网网点查询找营业中的邮局。明信片尺寸为 90×140 至 120×235 毫米；信封仅装纸质信件或文件。国际收件人姓名、地址用拉丁字母和阿拉伯数字书写，收件地址写右下、寄件地址写左上，目的国建议同时用拉丁字母和大写乌克兰语标明。带件到柜台确认目的地及应付邮资。邮局和官方 Postmark 网店出售邮票；把有效邮票贴在地址面右上角。国际资费以美元标示，按交寄当日乌克兰国家银行汇率折算格里夫纳；柜台确认实付金额及支付方式。",
+    "mail": "先确认目的地当天收寄和邮资已贴足；能放入邮筒投递口的普通纸质信件或明信片可以投筒，也可以交给邮局柜员；超大件和挂号邮件走柜台。普通贴票邮件无追踪号；需要追踪时向柜员询问挂号服务、适用范围和费用，办理后留存凭证和单号。首寄、金额不明或需要凭证时优先到柜台。",
+    "tips": "勿用已经销戳、撤回或损坏的邮票；海外银行卡受理情况请在付款前询问柜员。运营商网点查询可核实实际营业时间，国际资费表不代表当日所有路线可收寄。",
+    "en": {
+      "language": "Ukrainian",
+      "meaning": "Hello! I would like to send this postcard abroad. Are you accepting mail to this country today? How much is postage and which stamps do I need?",
+      "stamp": "Find an open post office using the official locator. A postcard measures 90 × 140 to 120 × 235 mm; enclose paper correspondence or documents only in a letter. For international mail, write the recipient’s name and address in Latin script and Arabic numerals, placing the recipient at lower right and sender at upper left. Write the destination country in Latin letters and in uppercase Ukrainian. Confirm destination and postage at the counter. Buy stamps at a post office or the official Postmark shop and attach valid stamps at the upper right of the address side. International rates are expressed in USD and converted to hryvnias at the National Bank of Ukraine rate on the posting date; confirm the amount payable and payment method.",
+      "mail": "Once destination acceptance and sufficient postage are confirmed, hand ordinary paper letters or postcards to a postal clerk or use a postal mailbox if the item fits the opening. Oversized or registered items go to a counter. Ordinary stamped mail has no tracking number. Ask about registered service, its coverage and fees if tracking matters, then retain the receipt and reference number. Use a counter for a first dispatch, uncertain postage or proof of posting.",
+      "tips": "Do not use cancelled, withdrawn or damaged stamps. Ask the clerk whether foreign cards are accepted before paying. Check opening hours with the office locator; the tariff does not confirm each route is accepting mail today."
+    },
+    "sources": [
+      {
+        "label": "Letters, postcards, stamps and addressing",
+        "url": "https://www.ukrposhta.ua/en/lysty-ta-poshtovi-kartky"
+      },
+      {
+        "label": "Official office locator",
+        "url": "https://offices.ukrposhta.ua/"
+      },
+      {
+        "label": "Official postal market",
+        "url": "https://postmark.ukrposhta.ua/"
+      },
+      {
+        "label": "International rates and currency conversion",
+        "url": "https://www.ukrposhta.ua/en/taryfy"
+      },
+      {
+        "label": "Stamp validity and placement",
+        "url": "https://www.ukrposhta.ua/en/faq-oplata-posluhi"
+      },
+      {
+        "label": "29 October 2026 postal regulations, p. 44 §§3.17–3.20",
+        "url": "https://www.ukrposhta.ua/content/doc/kutochok-spozhyvacha/rehlament_z_nadannia_posluh_z_peresylannia_vidpravlen_29102026.pdf#page=44"
+      }
+    ],
+    "checked": "2026-12-23",
+    "review": "reviewed"
   }
 ]
