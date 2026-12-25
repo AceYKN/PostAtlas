@@ -417,10 +417,10 @@
     "operator": "Български пощи",
     "language": "保加利亚语",
     "lang": "bg",
-    "phrase": "Какви марки са ми нужни? Мога ли да го изпратя оттук?",
-    "meaning": "我需要哪些邮票？能从这里寄出吗？",
-    "stamp": "找 Български пощи 网点，带上实物问 пощенски марки（邮票）。在售有效邮票按面值出售；先确认这项业务能否贴票，不能贴票就请柜员直接计费。",
-    "mail": "先分清 P 档的小型信件和明信片。小型信件上限为 16.5 × 24.5 厘米、厚 5 毫米、重 50 克；明信片标称上限为 12 × 23.5 厘米。临界或异形件交柜台量，不要按信封尺寸给裸片贴票。",
+    "phrase": "Искам да изпратя това писмо до Румъния без предимство и без препоръка. Може ли да го претеглите? Имате ли пощенски марки за тази сума?",
+    "meaning": "我想寄这封普通非优先、非挂号信到罗马尼亚。可以帮我称重吗？有足额邮票吗？",
+    "stamp": "通过官网 Post Offices 查找网点和实际营业时间，带实物到 Български пощи 柜台称重。邮政法规定在售有效邮票按面值销售；国内及国际优先、非优先信函基本费以及挂号附加费均可按规定用邮票支付，也可询问现金、非现金计费方式；外国银行卡适用情况请到柜台核实。官网现有国内、国际价表注明 2027 年 1 月 1 日生效，之前寄件请柜员核对当日费率。",
+    "mail": "信件先分清 P 档小型信封和明信片：小型信件上限 16.5 × 24.5 厘米、厚 5 毫米、重 50 克；明信片上限 12 × 23.5 厘米，异形或临界件交柜台量。国内地址用西里尔文字，国际地址用拉丁字母和阿拉伯数字，写清邮编、城市和目的国；收件人地址右下、寄件人左上或背面顶部。纯纸件确认目的地收寄且足资后可投官方信筒或交柜台；挂号要交柜台并保存收据、单号。",
     "sources": [
       {
         "label": "规格 §31 · Size limits",
@@ -433,16 +433,42 @@
       {
         "label": "付费 §35 · Payment",
         "url": "https://bgpost.bg/cms/static/%D0%9E%D0%A3_%D0%9F%D0%BE%D1%89%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8_EN.pdf#page=11"
+      },
+      {
+        "label": "Post offices and branch locator",
+        "url": "https://bgpost.bg/en/offices"
+      },
+      {
+        "label": "Letter preparation and addressing",
+        "url": "https://bgpost.bg/en/postal-services/letters"
+      },
+      {
+        "label": "Access and counter / mailbox rules §§12–13",
+        "url": "https://www.bgpost.bg/cms/static/%D0%9E%D0%A3_%D0%9F%D0%BE%D1%89%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8_EN.pdf#page=3"
+      },
+      {
+        "label": "Domestic tariff effective 1 January 2027",
+        "url": "https://bgpost.bg/prices/internal-letters"
+      },
+      {
+        "label": "International tariff effective 1 January 2027",
+        "url": "https://bgpost.bg/prices/international-letters"
+      },
+      {
+        "label": "Customer contacts and hours",
+        "url": "https://www.bgpost.bg/en/contacts"
       }
     ],
     "en": {
       "language": "Bulgarian",
-      "meaning": "Which stamps do I need? Can I send this from here?",
-      "stamp": "At a Български пощи branch, show the item and ask for пощенски марки. Valid stamps are sold at face value. Check whether the service accepts stamps or requires another payment method.",
-      "mail": "Format P covers both letters and cards but with different limits. A small letter is at most 16.5 × 24.5 cm, 5 mm thick and 50 g. The nominal card maximum is 12 × 23.5 cm. Have borderline or unusual items measured at the counter."
+      "meaning": "I would like to send this non-priority, unregistered letter to Romania. Could you weigh it? Do you have postage stamps for this amount?",
+      "stamp": "Find a branch and its opening hours through the official Post Offices directory. Bring the item to a Български пощи counter for weighing. Valid stamps are sold at face value; permitted stamp payments cover domestic and international priority and non-priority letter postage and the registration surcharge. Ask about cash or cashless payment and confirm foreign-card acceptance. The current domestic and international tariff pages state an effective date of 1 January 2027; before that date, ask staff for the rate applicable on the posting date.",
+      "mail": "Distinguish Format P small letters and postcards: a small letter is at most 16.5 × 24.5 cm, 5 mm thick and 50 g; a postcard is no larger than 12 × 23.5 cm. Have unusual or borderline items measured at the counter. Use Cyrillic for domestic addresses, Latin script and Arabic numerals for international addresses, and include the postcode, locality and destination country. Place the recipient at lower right and the sender at upper left or on the upper back flap. Once the route and postage are confirmed, ordinary paper mail can go in an official posting box or to the counter. Lodge registered mail at the counter and keep the receipt and identifier.",
+      "tips": "Underpaid ordinary items with a legible return address are returned for additional postage. If mailing goods, ask about small packets and customs requirements separately. Customer support (+359 2 962 50 50) lists working-day hours 08:00–17:30; individual branch hours vary."
     },
-    "checked": "2026-12-13",
-    "review": "reviewed"
+    "checked": "2026-12-24",
+    "review": "reviewed",
+    "tips": "不足额的普通邮函如果有可读的寄件地址，会退回要求补差；夹带商品改问小包和申报要求，不按普通纸质信件办理。客服 +359 2 962 50 50 的公布服务时间为工作日 08:00–17:30，不等于所有网点的开门时间。"
   },
   {
     "code": "BJ",
@@ -682,27 +708,53 @@
     "operator": "Correos de Costa Rica",
     "lang": "es",
     "language": "西班牙语",
-    "phrase": "¿Puedo usar estas estampillas para correo básico internacional?",
-    "meaning": "这些邮票能用来寄国际普通件吗？",
-    "stamp": "想买图案邮票可到 Correo Central（中央邮局）集邮窗口。先给寄件柜台看实物，确定国际文件的目的地分区和重量档，再询问哪几枚能付足邮资。",
-    "mail": "在信封上清楚写好寄件人和收件人地址，标签要贴牢。Correo Básico Internacional 仅收不超过 2 千克的文件，不能追踪；非优先档不能加挂号。有此需求先问别的服务。",
+    "phrase": "Buenos días. Quisiera enviar esta carta al extranjero por correo básico. ¿Puede pesarla y decirme el total con IVA? ¿Puedo pagar con estampillas?",
+    "meaning": "您好，我想用国际普通邮政寄这封信。能帮我称重并告诉我含税总价吗？能用邮票付款吗？",
+    "stamp": "在官网 Sucursales 查找网点，或拨 2257-8888 确认普通寄件柜台的营业时间。想现场买图案邮票，可到圣何塞 Correo Central 一楼集邮博物馆内的集邮窗口；博物馆公布工作日 8:00–12:00、13:00–16:00，节假日及窗口营业时间另确认。也可向集邮部门订购后在指定分局付款取票。寄件当天先让柜员称重并报价，再确认所需面值及可用邮票。官网费率为税前价，另加 13% IVA；柜台实际含税金额及外卡受理需确认。",
+    "mail": "Correo Básico Internacional 是不超过 2 千克的文件邮件，普通件无追踪、无赔偿。准备好信封，在正面左上写寄件人、右侧中部写收件人，写全目的国与邮编并牢固粘贴标签。到柜台说明目的地及纯文件内件，确认收寄及优先或非优先服务；需要挂号先询问其他适用服务，非优先不支持挂号。确认含税总额和投递方式后再付邮资并交件。夹带物品改问小包或其他邮政产品与海关申报。",
+    "tips": "自助投递柜 Buzón de Autoservicio 是带电子寄件标签的包裹流程，不作为普通贴票信件的投递地点。首次寄普通信直接询问寄件柜台；投筒条件和现金、境外卡受理未核实。",
     "sources": [
       {
         "label": "Correos · Comprá Estampillas",
         "url": "https://correos.go.cr/compra-estampillas/"
       },
       {
+        "label": "Correos · Museo Filatélico",
+        "url": "https://correos.go.cr/museo-filatelico/"
+      },
+      {
         "label": "Correos · Correo Básico Internacional",
         "url": "https://correos.go.cr/correo-basico-internacional/"
+      },
+      {
+        "label": "Correos · Oficinas",
+        "url": "https://correos.go.cr/oficinas/"
+      },
+      {
+        "label": "Correos · Atención al cliente",
+        "url": "https://correos.go.cr/contactenos/"
+      },
+      {
+        "label": "Correos · Embalaje y dirección",
+        "url": "https://correos.go.cr/embalaje/"
+      },
+      {
+        "label": "Correos · Tarifas e IVA",
+        "url": "https://correos.go.cr/tarifas/"
+      },
+      {
+        "label": "Correos · Buzones de autoservicio para paquetes",
+        "url": "https://correos.go.cr/correos-instala-buzones-de-autoservicio-para-envio-de-paquetes/"
       }
     ],
     "en": {
       "language": "Spanish",
-      "meaning": "Can I use these stamps for basic international mail?",
-      "stamp": "Try the philatelic counter at Correo Central for illustrated stamps. Show the actual item to the mailing clerk to confirm the destination zone, weight band and which stamps cover the total.",
-      "mail": "Write both addresses clearly and secure any label. Correo Básico Internacional is for documents up to 2 kg without tracking; the non-priority option cannot be registered. Ask for another service if needed."
+      "meaning": "Good morning. I would like to send this letter abroad by basic mail. Could you weigh it and tell me the total including VAT? Can I pay with stamps?",
+      "stamp": "Find a branch via Sucursales or call 2257-8888 to check its mail-counter hours. For illustrated stamps, visit the philatelic counter in the museum on the ground floor of Correo Central in San José. Published museum hours are weekdays 08:00–12:00 and 13:00–16:00; check holiday and counter hours separately. The philatelic department can also arrange orders for payment and collection at a selected branch. Have the clerk weigh the item and confirm the charge and usable stamps before buying. Published rates exclude 13% VAT; confirm the payable total and foreign-card acceptance at the counter.",
+      "mail": "Correo Básico Internacional handles documents up to 2 kg. Ordinary mail has no tracking or compensation. On the front of the envelope, place the sender at upper left and the recipient at centre right, with destination country and postcode; secure any label. At the counter, specify the destination and that the contents are documents only. Confirm acceptance and priority or non-priority service. If you need registration, ask about an applicable service before paying; the non-priority option cannot be registered. Confirm the VAT-inclusive charge and lodgment method before handing it in. For goods, ask about a packet or other service and customs declarations.",
+      "tips": "The Buzón de Autoservicio is a parcel drop-off workflow for electronically labelled consignments, not an identified posting box for ordinary stamped letters. Use the mailing counter for your first letter; ordinary mailbox availability, cash and foreign-card acceptance remain unverified."
     },
-    "checked": "2026-12-13",
+    "checked": "2026-12-25",
     "review": "reviewed"
   },
   {
@@ -3332,6 +3384,106 @@
       }
     ],
     "checked": "2026-12-23",
+    "review": "reviewed"
+  },
+  {
+    "code": "WS",
+    "operator": "Samoa Post",
+    "language": "萨摩亚语",
+    "lang": "sm",
+    "phrase": "Talofa. E fia lafo la’u tusi i ’Ausetālia. E fia la le aofa’i?",
+    "meaning": "您好，我想把这封信寄往澳大利亚。总共多少钱？",
+    "stamp": "首次寄信先到阿皮亚 Matafele 主邮局（Post Office Rd）。普通信封不超过普通航空信封大小，厚度不超过 5 毫米，重量不超过 250 克。写清收件人、街号或邮政信箱、城市、目的国及适用邮编，左上角或信封背面注明退件地址。柜台称重后确认目的地收寄及现价，再问有哪些当天可使用的正式邮票及付款方式。Samoa Post 集邮页面可查看票品、联系邮政订票；集邮品不一定等同于当日所需邮资。",
+    "mail": "先请柜员确认当前邮资和是否可交寄；首次跨境寄信建议直接走柜台。需要寄件凭证时，须在 Matafele 主分局或 Savai’i 的 Salelologa、Fagamalo、Siliua、Asau 指定邮局办理挂号并保留收据与单号。街边邮筒投递的挂号邮件无法取得寄件收据，也可能延迟处理；普通信邮筒投递前先核实足资与收寄条件。",
+    "tips": "邮政公布营业时间为工作日 08:30–16:00，周六及公共假日关闭；电话 +685 27640，出发前核实实际网点营业情况。海外银行卡、普通邮票库存及目的国逐站追踪待柜台确认。2022 年资费页包含不同的国内信件金额，目前需问柜员核实现行价。",
+    "en": {
+      "language": "Samoan",
+      "meaning": "Hello. I would like to send my letter to Australia. How much is it in total?",
+      "stamp": "Start at the Matafele main post office on Post Office Rd in Apia. An ordinary letter must fit an ordinary airmail envelope, be no thicker than 5 mm and weigh no more than 250 g. Write the recipient, street number or PO box, locality, destination country and applicable postcode clearly. Add a return address at the upper left or on the back flap. Ask the counter clerk to weigh the item, confirm route acceptance and the current charge, then ask for valid postage stamps and payment options. Samoa Post offers stamp issue information and ordering enquiries on its philately page; a collectible item is not necessarily the postage needed today.",
+      "mail": "Confirm current postage and acceptance with the clerk. For a first international letter, use the counter. For proof of posting, lodge registered mail at Matafele or the Savai’i district offices in Salelologa, Fagamalo, Siliua or Asau and retain the receipt and tracking identifier. Street box lodgment of registered articles provides no proof of posting receipt and may cause delays; confirm adequate postage and acceptance before using a box for ordinary mail.",
+      "tips": "Published opening hours are weekdays 08:30–16:00, closed Saturdays and public holidays; phone +685 27640. Check the actual branch hours before visiting. Ask about foreign card acceptance, ordinary stamp stock and destination tracking coverage. The 2022 tariff page lists different domestic letter charges; confirm the current charge at the counter."
+    },
+    "sources": [
+      {
+        "label": "Samoa Post office and hours",
+        "url": "https://samoapost.ws/contacts/"
+      },
+      {
+        "label": "Ordinary mail product limits",
+        "url": "https://samoapost.ws/ordinary-mail-and-standard-delivery/"
+      },
+      {
+        "label": "Addressing guidelines",
+        "url": "https://samoapost.ws/addressing-guidelines/"
+      },
+      {
+        "label": "Postal stamp issues and orders",
+        "url": "https://samoapost.ws/philately-services/"
+      },
+      {
+        "label": "Registered mail lodgment and tracking",
+        "url": "https://samoapost.ws/registered-mail-service/"
+      },
+      {
+        "label": "Published 2022 tariff table",
+        "url": "https://samoapost.ws/outward-postal-tariff-2022/"
+      },
+      {
+        "label": "Samoan phrase source, Say it in Samoan §13.5",
+        "url": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/49e6fe56-dcc9-4d54-81ce-3a73db2ce6ce/content#page=121"
+      }
+    ],
+    "checked": "2026-12-24",
+    "review": "reviewed"
+  },
+  {
+    "code": "BZ",
+    "operator": "Belize Postal Service",
+    "language": "英语",
+    "lang": "en",
+    "phrase": "Hello. I would like to send this letter to Mexico by ordinary air mail. Could you weigh it and tell me which stamps I need, and how I can pay?",
+    "meaning": "您好，我想用普通航空邮件寄这封信到墨西哥。可以称重、告诉我贴哪些邮票以及如何付款吗？",
+    "stamp": "到 Belize Postal Service 邮局买邮票。官网公布 Belize City 办公地点为 120 N Front St，电话 +501 223 7381；其他网点与电话见 Contact Us。先把成品交柜员称重，确认目的国是否收寄、普通航空信件适用档位及总价，购买足额邮票。现金、外国银行卡及具体票面库存先问柜台。",
+    "mail": "在信封正面写清收件人姓名、完整地址、邮编（如适用）及目的国；背面写能退回的寄件人地址。邮票贴正面右上，勿夹带现金和贵重物。首次国际寄件建议柜台交寄；需挂号时，先询问目的地的服务、凭证与追踪范围，再办理并保留收据、单号。官网也列有日常清空的邮筒，如 Belize City 的 4 Albert St Brodies Supermarket；普通件确认足资与收寄后再投筒。",
+    "tips": "官网分局清单列工作日 8:00–17:00；出发前向具体网点核对当日营业。夹带物品需改询小包/包裹及海关表单。现行普通件航空资费原表有待直接核验，先问柜员，不用旧价购买邮票。",
+    "en": {
+      "language": "English",
+      "meaning": "Hello. I would like to send this letter to Mexico by ordinary air mail. Could you weigh it and tell me which stamps I need, and how I can pay?",
+      "stamp": "Buy postage at a Belize Postal Service branch. Its website lists 120 N Front St, Belize City, phone +501 223 7381; see Contact Us for other branches. Have the prepared item weighed, confirm destination acceptance, the ordinary air-mail band and total cost, and buy stamps for the amount. Ask the clerk about cash, foreign cards and available denominations.",
+      "mail": "Print the recipient’s name, full address, postcode where applicable and destination country on the front. Put your return address on the back and postage at the front upper right. Do not enclose cash or valuables. Use a counter for your first international letter; if you need registration, ask about service, receipt and tracking coverage for your destination and keep the receipt and identifier. Official drop boxes include Brodies Supermarket, 4 Albert St, Belize City, and are listed as cleared daily; check acceptance and postage before using one for ordinary mail.",
+      "tips": "The operator’s branch list shows weekdays 08:00–17:00; confirm the specific branch’s hours before travelling. For goods, ask about packets/parcels and customs forms. Direct verification of the current ordinary air-mail table is pending; ask the clerk instead of buying stamps at an old rate."
+    },
+    "sources": [
+      {
+        "label": "Belize Postal Service · International regular mail",
+        "url": "https://www.belizepostalservice.gov.bz/internal-mail"
+      },
+      {
+        "label": "Belize Postal Service · Domestic regular mail",
+        "url": "https://www.belizepostalservice.gov.bz/regular-mail"
+      },
+      {
+        "label": "Belize Postal Service · Branch contacts",
+        "url": "https://www.belizepostalservice.gov.bz/contact-us"
+      },
+      {
+        "label": "Belize Postal Service · Branch hours",
+        "url": "https://www.belizepostalservice.gov.bz/careers"
+      },
+      {
+        "label": "Belize Postal Service · Drop boxes",
+        "url": "https://www.belizepostalservice.gov.bz/drop-box"
+      },
+      {
+        "label": "Belize Postal Service · International registered mail",
+        "url": "https://www.belizepostalservice.gov.bz/international-register-letter"
+      },
+      {
+        "label": "Belize Postal Service · International parcel and customs",
+        "url": "https://www.belizepostalservice.gov.bz/international-parcel"
+      }
+    ],
+    "checked": "2026-12-25",
     "review": "reviewed"
   }
 ]
