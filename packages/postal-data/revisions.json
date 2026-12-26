@@ -648,5 +648,681 @@
         "digest": "c8b67201d26b5e7421209fac914565495877d628d69911d02f4768f7b8be8b88"
       }
     }
+  ],
+  "LI": [
+    {
+      "book": {
+        "code": "LI",
+        "operator": "Liechtensteinische Post",
+        "currency": "CHF",
+        "zone": "Europe/Vaduz",
+        "checked": "2026-12-26",
+        "validFrom": "2027-01-01",
+        "domestic": "https://www.philatelie.li/shop/resources/cms/Anpassungen-der-Dienstleistungen-der-Liechtensteinischen-Post-per-01.01.2027.pdf#page=3",
+        "international": "https://www.philatelie.li/shop/resources/cms/Anpassungen-der-Dienstleistungen-der-Liechtensteinischen-Post-per-01.01.2027.pdf#page=5",
+        "rules": [
+          {
+            "to": "domestic",
+            "name": "A-Post",
+            "service": "priority",
+            "method": "branch",
+            "bands": [
+              [
+                50,
+                140
+              ],
+              [
+                500,
+                170
+              ]
+            ],
+            "format": "B5 · ≤250 × 176 × 20 mm",
+            "afterLastBand": "unpriced",
+            "source": "https://www.philatelie.li/shop/resources/cms/Anpassungen-der-Dienstleistungen-der-Liechtensteinischen-Post-per-01.01.2027.pdf#page=3"
+          },
+          {
+            "to": "domestic",
+            "name": "B-Post",
+            "service": "economy",
+            "method": "branch",
+            "bands": [
+              [
+                50,
+                110
+              ],
+              [
+                500,
+                135
+              ]
+            ],
+            "format": "B5 · ≤250 × 176 × 20 mm",
+            "afterLastBand": "unpriced",
+            "source": "https://www.philatelie.li/shop/resources/cms/Anpassungen-der-Dienstleistungen-der-Liechtensteinischen-Post-per-01.01.2027.pdf#page=3"
+          },
+          {
+            "to": "domestic",
+            "name": "Einschreiben",
+            "service": "registered",
+            "method": "branch",
+            "bands": [
+              [
+                500,
+                700
+              ]
+            ],
+            "format": "B5 · ≤250 × 176 × 20 mm",
+            "afterLastBand": "unpriced",
+            "source": "https://www.philatelie.li/shop/resources/cms/Anpassungen-der-Dienstleistungen-der-Liechtensteinischen-Post-per-01.01.2027.pdf#page=4"
+          },
+          {
+            "to": "AT BE CZ DE DK ES FI FR GB GR HU IE IS IT LT LU LV NL NO PL PT RO SE",
+            "name": "Dokumente International",
+            "service": "priority",
+            "method": "branch",
+            "bands": [
+              [
+                20,
+                200
+              ],
+              [
+                50,
+                320
+              ],
+              [
+                100,
+                450
+              ]
+            ],
+            "format": "Documents · B5 · ≤250 × 176 × 5 mm",
+            "afterLastBand": "unpriced",
+            "source": "https://www.philatelie.li/shop/resources/cms/Anpassungen-der-Dienstleistungen-der-Liechtensteinischen-Post-per-01.01.2027.pdf#page=5"
+          },
+          {
+            "to": "AT BE CZ DE DK ES FI FR GB GR HU IE IS IT LT LU LV NL NO PL PT RO SE",
+            "name": "Einschreiben International",
+            "service": "registered",
+            "method": "branch",
+            "bands": [
+              [
+                20,
+                200
+              ],
+              [
+                50,
+                320
+              ],
+              [
+                100,
+                450
+              ]
+            ],
+            "format": "Documents · B5 · ≤250 × 176 × 5 mm",
+            "extra": 680,
+            "extraSource": "https://www.philatelie.li/shop/resources/cms/Anpassungen-der-Dienstleistungen-der-Liechtensteinischen-Post-per-01.01.2027.pdf#page=6",
+            "afterLastBand": "unpriced",
+            "source": "https://www.philatelie.li/shop/resources/cms/Anpassungen-der-Dienstleistungen-der-Liechtensteinischen-Post-per-01.01.2027.pdf#page=5"
+          },
+          {
+            "to": "AU BR CA CN HK IN JP KR MX MY NZ SG TH TW US VN",
+            "name": "Dokumente International",
+            "service": "priority",
+            "method": "branch",
+            "bands": [
+              [
+                20,
+                260
+              ],
+              [
+                50,
+                430
+              ],
+              [
+                100,
+                570
+              ]
+            ],
+            "format": "Documents · B5 · ≤250 × 176 × 5 mm",
+            "afterLastBand": "unpriced",
+            "source": "https://www.philatelie.li/shop/resources/cms/Anpassungen-der-Dienstleistungen-der-Liechtensteinischen-Post-per-01.01.2027.pdf#page=5"
+          },
+          {
+            "to": "AU BR CA CN HK IN JP KR MX MY NZ SG TH TW US VN",
+            "name": "Einschreiben International",
+            "service": "registered",
+            "method": "branch",
+            "bands": [
+              [
+                20,
+                260
+              ],
+              [
+                50,
+                430
+              ],
+              [
+                100,
+                570
+              ]
+            ],
+            "format": "Documents · B5 · ≤250 × 176 × 5 mm",
+            "extra": 680,
+            "extraSource": "https://www.philatelie.li/shop/resources/cms/Anpassungen-der-Dienstleistungen-der-Liechtensteinischen-Post-per-01.01.2027.pdf#page=6",
+            "afterLastBand": "unpriced",
+            "source": "https://www.philatelie.li/shop/resources/cms/Anpassungen-der-Dienstleistungen-der-Liechtensteinischen-Post-per-01.01.2027.pdf#page=5"
+          }
+        ]
+      },
+      "fixture": {
+        "currency": "CHF",
+        "domestic": {
+          "to": "LI",
+          "service": "economy",
+          "grams": 50,
+          "minor": 110,
+          "reference": "https://www.philatelie.li/shop/resources/cms/Anpassungen-der-Dienstleistungen-der-Liechtensteinischen-Post-per-01.01.2027.pdf#page=3"
+        },
+        "international": {
+          "to": "CN",
+          "service": "priority",
+          "grams": 20,
+          "minor": 260,
+          "reference": "https://www.philatelie.li/shop/resources/cms/Anpassungen-der-Dienstleistungen-der-Liechtensteinischen-Post-per-01.01.2027.pdf#page=5"
+        }
+      },
+      "review": {
+        "date": "2026-12-26",
+        "recheck": "2027-01-25",
+        "period": {
+          "observedAt": "2026-12-26T02:07:02.669Z",
+          "source": "https://www.philatelie.li/shop/resources/cms/Anpassungen-der-Dienstleistungen-der-Liechtensteinischen-Post-per-01.01.2027.pdf",
+          "locator": "Official 2027 changes pp.3–6: retail A/B B5 and registered, standard mail Europe/other and registration; existing bounded zones only. Larger formats not quoted.",
+          "effectiveFrom": "2027-01-01"
+        },
+        "digest": "a7552a1cd13832e1013304b11ebfed5787c1fb044664475d8aa6d614a8f66fe0"
+      }
+    }
+  ],
+  "PL": [
+    {
+      "book": {
+        "code": "PL",
+        "operator": "Poczta Polska",
+        "currency": "PLN",
+        "zone": "Europe/Warsaw",
+        "checked": "2026-12-26",
+        "validFrom": "2027-01-01",
+        "domestic": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=2",
+        "international": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=6",
+        "rules": [
+          {
+            "to": "domestic",
+            "name": "Ekonomiczna",
+            "service": "economy",
+            "method": "branch",
+            "bands": [
+              [
+                500,
+                490
+              ]
+            ],
+            "card": 490,
+            "format": "S · 140 × 90 – 230 × 160 × 20 mm",
+            "source": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=2",
+            "afterLastBand": "unpriced",
+            "cardFormat": "140 × 90 – 235 × 120 mm",
+            "cardSource": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=4"
+          },
+          {
+            "to": "domestic",
+            "name": "Priorytetowa",
+            "service": "priority",
+            "method": "branch",
+            "bands": [
+              [
+                500,
+                580
+              ]
+            ],
+            "card": 580,
+            "format": "S · 140 × 90 – 230 × 160 × 20 mm",
+            "source": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=2",
+            "afterLastBand": "unpriced",
+            "cardFormat": "140 × 90 – 235 × 120 mm",
+            "cardSource": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=4"
+          },
+          {
+            "to": "domestic",
+            "name": "Polecona ekonomiczna",
+            "service": "registered",
+            "method": "branch",
+            "bands": [
+              [
+                500,
+                780
+              ]
+            ],
+            "format": "S · 140 × 90 – 230 × 160 × 20 mm",
+            "source": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=3",
+            "afterLastBand": "unpriced"
+          },
+          {
+            "to": "AT BE CH CY CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LI LT LV ME NL NO PT RO RS SE SI SK SM TR",
+            "name": "Priorytetowa",
+            "service": "priority",
+            "method": "branch",
+            "bands": [
+              [
+                50,
+                1000
+              ],
+              [
+                100,
+                1350
+              ],
+              [
+                350,
+                1500
+              ],
+              [
+                500,
+                1850
+              ],
+              [
+                1000,
+                3300
+              ]
+            ],
+            "card": 1000,
+            "format": "Documents · ≥140 × 90 mm · ≤381 × 305 × 30 mm",
+            "source": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=6",
+            "cardFormat": "140 × 90 – 235 × 120 mm",
+            "cardSource": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=6"
+          },
+          {
+            "to": "AT BE CH CY CZ DE DK EE ES FI FR GB GR HR HU IE IS IT LI LT LV ME NL NO PT RO RS SE SI SK SM TR",
+            "name": "Polecona priorytetowa",
+            "service": "registered",
+            "method": "branch",
+            "bands": [
+              [
+                50,
+                2200
+              ],
+              [
+                100,
+                2400
+              ],
+              [
+                350,
+                2600
+              ],
+              [
+                500,
+                2800
+              ],
+              [
+                1000,
+                3800
+              ]
+            ],
+            "format": "Documents · ≥140 × 90 mm · ≤381 × 305 × 30 mm",
+            "source": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=8"
+          },
+          {
+            "to": "CA EG MA MX US ZA",
+            "name": "Priorytetowa",
+            "service": "priority",
+            "method": "branch",
+            "bands": [
+              [
+                50,
+                1100
+              ],
+              [
+                100,
+                1450
+              ],
+              [
+                350,
+                1600
+              ],
+              [
+                500,
+                2250
+              ],
+              [
+                1000,
+                4100
+              ]
+            ],
+            "card": 1100,
+            "format": "Documents · ≥140 × 90 mm · ≤381 × 305 × 30 mm",
+            "source": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=6",
+            "cardFormat": "140 × 90 – 235 × 120 mm",
+            "cardSource": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=6"
+          },
+          {
+            "to": "CA EG MA MX US ZA",
+            "name": "Polecona priorytetowa",
+            "service": "registered",
+            "method": "branch",
+            "bands": [
+              [
+                50,
+                2300
+              ],
+              [
+                100,
+                2500
+              ],
+              [
+                350,
+                2700
+              ],
+              [
+                500,
+                2900
+              ],
+              [
+                1000,
+                4700
+              ]
+            ],
+            "format": "Documents · ≥140 × 90 mm · ≤381 × 305 × 30 mm",
+            "source": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=8"
+          },
+          {
+            "to": "AE AR BR CL CN CR HK ID IN JP KR LK MO MY PH SG TH TW VN",
+            "name": "Priorytetowa",
+            "service": "priority",
+            "method": "branch",
+            "bands": [
+              [
+                50,
+                1200
+              ],
+              [
+                100,
+                1550
+              ],
+              [
+                350,
+                1700
+              ],
+              [
+                500,
+                2700
+              ],
+              [
+                1000,
+                4800
+              ]
+            ],
+            "card": 1200,
+            "format": "Documents · ≥140 × 90 mm · ≤381 × 305 × 30 mm",
+            "source": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=6",
+            "cardFormat": "140 × 90 – 235 × 120 mm",
+            "cardSource": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=6"
+          },
+          {
+            "to": "AE AR BR CL CN CR HK ID IN JP KR LK MO MY PH SG TH TW VN",
+            "name": "Polecona priorytetowa",
+            "service": "registered",
+            "method": "branch",
+            "bands": [
+              [
+                50,
+                2300
+              ],
+              [
+                100,
+                2500
+              ],
+              [
+                350,
+                2700
+              ],
+              [
+                500,
+                3300
+              ],
+              [
+                1000,
+                5400
+              ]
+            ],
+            "format": "Documents · ≥140 × 90 mm · ≤381 × 305 × 30 mm",
+            "source": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=8"
+          },
+          {
+            "to": "AU NZ",
+            "name": "Priorytetowa",
+            "service": "priority",
+            "method": "branch",
+            "bands": [
+              [
+                50,
+                1300
+              ],
+              [
+                100,
+                1650
+              ],
+              [
+                350,
+                1800
+              ],
+              [
+                500,
+                3750
+              ],
+              [
+                1000,
+                7100
+              ]
+            ],
+            "card": 1300,
+            "format": "Documents · ≥140 × 90 mm · ≤381 × 305 × 30 mm",
+            "source": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=6",
+            "cardFormat": "140 × 90 – 235 × 120 mm",
+            "cardSource": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=6"
+          },
+          {
+            "to": "AU NZ",
+            "name": "Polecona priorytetowa",
+            "service": "registered",
+            "method": "branch",
+            "bands": [
+              [
+                50,
+                2300
+              ],
+              [
+                100,
+                2500
+              ],
+              [
+                350,
+                2700
+              ],
+              [
+                500,
+                4400
+              ],
+              [
+                1000,
+                7700
+              ]
+            ],
+            "format": "Documents · ≥140 × 90 mm · ≤381 × 305 × 30 mm",
+            "source": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=8"
+          },
+          {
+            "to": "AD AL BA BG BY GI IL LU MD MK MT UA VA",
+            "name": "List priorytetowy · A",
+            "service": "priority",
+            "method": "branch",
+            "bands": [
+              [
+                50,
+                1000
+              ],
+              [
+                100,
+                1350
+              ],
+              [
+                350,
+                1500
+              ],
+              [
+                500,
+                1850
+              ],
+              [
+                1000,
+                3300
+              ]
+            ],
+            "card": 1000,
+            "extraSource": "https://www.poczta-polska.pl/wp-content/uploads/2026/08/lista-krajow-do-ktorych-swiadczone-sa-uslugi-poczty-polskiej_2026-11-19_argentyna_wznowienie.pdf",
+            "format": "Documents · ≥140 × 90 mm · ≤381 × 305 × 30 mm",
+            "source": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=6",
+            "cardFormat": "140 × 90 – 235 × 120 mm",
+            "cardSource": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=6"
+          },
+          {
+            "to": "AO BF BI BJ BM BW CD CF CG CI CM CV DJ DZ ER ET GA GH GM GN GQ GW KE KM LR LS LY MG ML MR MU MW MZ NA NE NG RE RW SC SH SL SN ST SZ TD TG TN TZ UG YT ZM ZW",
+            "name": "List priorytetowy · B",
+            "service": "priority",
+            "method": "branch",
+            "bands": [
+              [
+                50,
+                1100
+              ],
+              [
+                100,
+                1450
+              ],
+              [
+                350,
+                1600
+              ],
+              [
+                500,
+                2250
+              ],
+              [
+                1000,
+                4100
+              ]
+            ],
+            "card": 1100,
+            "extraSource": "https://www.poczta-polska.pl/wp-content/uploads/2026/08/lista-krajow-do-ktorych-swiadczone-sa-uslugi-poczty-polskiej_2026-11-19_argentyna_wznowienie.pdf",
+            "format": "Documents · ≥140 × 90 mm · ≤381 × 305 × 30 mm",
+            "source": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=6",
+            "cardFormat": "140 × 90 – 235 × 120 mm",
+            "cardSource": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=6"
+          },
+          {
+            "to": "AF AG AI AM AW AZ BB BD BH BN BO BQ BS BT BZ CO CW DM DO EC FK GD GE GF GP GT GY HN IQ JM JO KG KH KN KW KY KZ LA LB LC MM MN MQ NI NP OM PA PE PK PY QA SA SR SV TJ TM TT UY UZ VC VE VG",
+            "name": "List priorytetowy · C",
+            "service": "priority",
+            "method": "branch",
+            "bands": [
+              [
+                50,
+                1200
+              ],
+              [
+                100,
+                1550
+              ],
+              [
+                350,
+                1700
+              ],
+              [
+                500,
+                2700
+              ],
+              [
+                1000,
+                4800
+              ]
+            ],
+            "card": 1200,
+            "extraSource": "https://www.poczta-polska.pl/wp-content/uploads/2026/08/lista-krajow-do-ktorych-swiadczone-sa-uslugi-poczty-polskiej_2026-11-19_argentyna_wznowienie.pdf",
+            "format": "Documents · ≥140 × 90 mm · ≤381 × 305 × 30 mm",
+            "source": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=6",
+            "cardFormat": "140 × 90 – 235 × 120 mm",
+            "cardSource": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=6"
+          },
+          {
+            "to": "FJ KI NC NR PF PG VU",
+            "name": "List priorytetowy · D",
+            "service": "priority",
+            "method": "branch",
+            "bands": [
+              [
+                50,
+                1300
+              ],
+              [
+                100,
+                1650
+              ],
+              [
+                350,
+                1800
+              ],
+              [
+                500,
+                3750
+              ],
+              [
+                1000,
+                7100
+              ]
+            ],
+            "card": 1300,
+            "extraSource": "https://www.poczta-polska.pl/wp-content/uploads/2026/08/lista-krajow-do-ktorych-swiadczone-sa-uslugi-poczty-polskiej_2026-11-19_argentyna_wznowienie.pdf",
+            "format": "Documents · ≥140 × 90 mm · ≤381 × 305 × 30 mm",
+            "source": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=6",
+            "cardFormat": "140 × 90 – 235 × 120 mm",
+            "cardSource": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=6"
+          }
+        ]
+      },
+      "fixture": {
+        "currency": "PLN",
+        "domestic": {
+          "to": "PL",
+          "service": "economy",
+          "grams": 20,
+          "minor": 490,
+          "reference": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=2"
+        },
+        "international": {
+          "to": "CN",
+          "service": "priority",
+          "grams": 50,
+          "minor": 1200,
+          "reference": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf#page=6"
+        }
+      },
+      "review": {
+        "date": "2026-12-26",
+        "recheck": "2027-01-25",
+        "period": {
+          "observedAt": "2026-12-26T02:07:02.675Z",
+          "source": "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf",
+          "locator": "Official 2027 public tariff pp.2–4 domestic format S; pp.6–8 ordinary and registered priority documents (1 kg maximum, 2 kg ordinary band goods only), postcard first tier. Chapter XVIII zone cross-reference; existing bounded destinations only.",
+          "effectiveFrom": "2027-01-01"
+        },
+        "digest": "45c7fec36e64191fc4f2600154c14a69fad202b3d70aac2c375c290b2ada482b"
+      }
+    }
   ]
 }
