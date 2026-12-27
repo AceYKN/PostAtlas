@@ -1,0 +1,61 @@
+{
+  "code": "KN",
+  "currency": "XCD",
+  "status": "reference-only-not-counted",
+  "observedDate": "2026-12-27",
+  "effectiveFrom": "1998-01-01",
+  "sources": {
+    "operatorIndex": "https://post.kn/rates/",
+    "publishedAirmailSchedule": "https://post.kn/wp-content/uploads/2021/08/Postage-Rates..pdf",
+    "domesticOperatorPage": "https://post.kn/domestic-mail/"
+  },
+  "nominalPublishedRates": {
+    "zoneOrder": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "letterPriorityPer10g": [
+      0.6,
+      0.9,
+      1.2,
+      1.6
+    ],
+    "secondClassNonPriorityPer10g": [
+      0.5,
+      0.6,
+      0.9,
+      0.9
+    ],
+    "postcard": [
+      0.5,
+      0.8,
+      1.0,
+      1.2
+    ],
+    "aerogramme": [
+      0.6,
+      0.9,
+      1.2,
+      1.6
+    ],
+    "explicitExamples": {
+      "CN": "D",
+      "JP": "D",
+      "US": "B",
+      "CA": "B",
+      "GB": "C",
+      "AU": "D",
+      "BB": "A",
+      "FR": "C"
+    },
+    "notationCaveat": "The schedule prints decimal values below one dollar with a cent sign (e.g. .60¢). These decimal-dollar transcriptions are reference-only; confirm the intended retail denomination with the operator before enabling a quote."
+  },
+  "holds": [
+    "The current operator-linked schedule is reference evidence; the domestic page does not corroborate a current domestic numerical rate.",
+    "No independently verified fractional weight rounding or maximum for per-10g rates; do not extrapolate the published denomination.",
+    "Older statutory rates conflict with the operator international table; current tax scope not independently established. Do not represent these figures as total payable or live calculator quotes.",
+    "No calculator data, counted tariff origin, domestic quote or acceptance inference."
+  ]
+}

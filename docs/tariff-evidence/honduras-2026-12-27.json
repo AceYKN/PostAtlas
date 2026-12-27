@@ -1,0 +1,53 @@
+{
+  "code": "HN",
+  "currency": "HNL",
+  "status": "reference-only-not-counted",
+  "period": {
+    "published": "2026-04-24",
+    "effectiveFrom": "2026-04-24",
+    "observedDate": "2026-12-27",
+    "source": "https://enag.gob.hn/index.php/gaceta-digital/2026/abril/20260424-37125"
+  },
+  "table": {
+    "archive": "https://tzibalnaah.unah.edu.hn/bitstream/handle/123456789/20605/20260424.pdf?isAllowed=y&sequence=1#page=15",
+    "locator": "La Gaceta no. 37,125, newspaper p. 15, international letter and postcard rate rows 1–20 g",
+    "operatorIndex": "https://portalunico.iaip.gob.hn/372/83/",
+    "values": "Nominal published HNL figures only, not final retail pricing.",
+    "zoneLabelsEnglish": [
+      "Central America",
+      "North America",
+      "South America and Caribbean",
+      "Europe",
+      "Rest of world"
+    ],
+    "firstBandWholeGrams": [
+      1,
+      20
+    ],
+    "internationalLetterHNL": [
+      100,
+      130,
+      160,
+      225,
+      315
+    ],
+    "internationalPostcardHNL": [
+      75,
+      100,
+      120,
+      150,
+      180
+    ]
+  },
+  "holds": [
+    "No operator-confirmed per-destination zone table. Do not assign countries by a generic geographic classification.",
+    "Later tax-law language remains ambiguous for international postal services; do not treat nominal published values as total payable.",
+    "No verified reproducible domestic/international price pair suitable for live quotation. No calculator data, fixtures, counted tariff origin or acceptance inference.",
+    "Do not infer additional services, tracking, formats or heavier rate boundaries."
+  ],
+  "taxReview": {
+    "document": "Decreto 100-2026, La Gaceta 37,181, 30 June 2026, Article 2",
+    "officialIndex": "https://portalunico.iaip.gob.hn/450/24/",
+    "scope": "The phrase servicios de correo nacional does not independently establish whether this covers international postal services. Tax-inclusive total remains unverified."
+  }
+}

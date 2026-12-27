@@ -3485,5 +3485,89 @@
     ],
     "checked": "2026-12-25",
     "review": "reviewed"
+  },
+  {
+    "code": "HN",
+    "operator": "HONDUCOR (Empresa de Correos de Honduras)",
+    "language": "西班牙语",
+    "lang": "es",
+    "phrase": "Hola, quisiera enviar esta carta o tarjeta postal al extranjero por correo ordinario. ¿Podría pesarla y decirme qué estampillas necesito y cómo puedo pagar?",
+    "meaning": "您好，我想用普通邮件把这封信或明信片寄到国外。可以称重、告诉我需要哪些邮票以及如何付款吗？",
+    "stamp": "到 HONDUCOR 的 despacho público（对外营业柜台）购买邮票。运营商的服务清单规定，普通信件和明信片按重量与目的地确定邮资，以贴在邮件上的 estampillas（邮票）体现付款。邮票在全国邮政网点销售；先让柜员核对收寄和总价，再购买足额邮票。现金、外国银行卡及邮票库存先问柜员。",
+    "mail": "准备好纸质信件或明信片、收件人和寄件人的完整地址（含国家及适用邮编）及双方电话号码，这是服务清单所列要求。交柜员称重，说明是 correo ordinario o tradicional。未核实公共邮筒规则，首次寄件走柜台。若需要挂号或签收，问 correo certificado 和 acuse de recibo 是否适用于目的地并保留柜台提供的凭证。后者要求挂号信件或 EMS；小包和 EMS 是独立服务，含物品时先问其申报与表单要求。",
+    "tips": "HONDUCOR 官方公布的联系地址在 Tegucigalpa 的 Aeropuerto Toncontín、City Mall 对面的 Centro de Clasificación Postal，电话 2234-9828；先询问可办理国际普通信件的营业网点和时间。2026-04-24 公报列价，但目前尚未独立核实国际分区与税费规则，柜台报价前不要使用旧价。",
+    "en": {
+      "language": "Spanish",
+      "meaning": "Hello, I would like to send this letter or postcard abroad by ordinary mail. Could you weigh it and tell me which stamps I need and how I can pay?",
+      "stamp": "Buy stamps at an HONDUCOR public-service counter (despacho público). The service list says ordinary letters and postcards are priced by weight and destination, with payment reflected in stamps affixed to the item. Stamps are sold at postal agencies nationwide. Ask the clerk to confirm acceptance and the total before buying postage; ask about cash, foreign cards and available denominations.",
+      "mail": "Prepare a paper letter or postcard, the complete sender and recipient addresses (including the country and postcode where applicable), and both parties’ telephone numbers, as specified by the service list. Take it to the clerk for weighing and ask for correo ordinario o tradicional. For a first international letter use the counter; public drop-box conditions are unverified. For registration or a return receipt, ask about correo certificado and acuse de recibo for the destination and keep any receipt provided. The latter requires a registered letter or EMS. Small packets and EMS are separate services; if enclosing goods, ask about declarations and required forms.",
+      "tips": "The official contact address is the Centro de Clasificación Postal opposite City Mall at Aeropuerto Toncontín, Tegucigalpa, telephone 2234-9828; ask which branch accepts ordinary international letters and its hours. The 24 April 2026 gazette publishes rates, but international zones and tax treatment still need independent verification. Ask for the current counter total rather than using old prices."
+    },
+    "sources": [
+      {
+        "label": "HONDUCOR · official ordinary letter, postcard, EMS and receipt procedures",
+        "url": "https://portalunico.iaip.gob.hn/ver_archivo/MTE1MTI2NQ%3D%3D#page=1"
+      },
+      {
+        "label": "HONDUCOR · agency services and stamp sales (pp.12–13)",
+        "url": "https://honducor.gob.hn/wp-content/uploads/2023/11/Induccion-RECURSOS-HUMANOS.pdf#page=13"
+      },
+      {
+        "label": "HONDUCOR · contact and public transparency portal",
+        "url": "https://portalunico.iaip.gob.hn/372/"
+      },
+      {
+        "label": "ENAG · 24 April 2026 postal tariff decision",
+        "url": "https://enag.gob.hn/index.php/gaceta-digital/2026/abril/20260424-37125"
+      }
+    ],
+    "checked": "2026-12-27",
+    "review": "reviewed"
+  },
+  {
+    "code": "KN",
+    "operator": "St. Kitts & Nevis Postal Service",
+    "language": "English（英语）",
+    "lang": "en",
+    "phrase": "Hello, I would like to send this letter or postcard by ordinary airmail. Could you check the destination, weigh it, and tell me how much postage I need? If registered mail is available, could I have a receipt?",
+    "meaning": "您好，我想用普通航空邮件寄送这封信或明信片。能帮我核对目的地、称重并告知邮资吗？若可挂号，可以给我凭证吗？",
+    "stamp": "Basseterre 总邮局在 Bay Road。官方公布周一至周五邮票营业时间 8:00–15:30，cashier 柜台 8:30–14:30；Nevis 可先联系 Charlestown 邮局。营业时间因网点而异，出发前核实。邮票亦可从展示 Licence to Sell Stamps 的持证商家购买，两岛邮票互相认可。先请柜员确认所需邮资；支付方式及邮票库存需现场询问。",
+    "mail": "封好纸质私人信件或准备明信片，在邮件上清楚写收件人地址、目的国及寄件人回邮地址。航空邮件在回邮地址下标注 AIR MAIL / PAR AVION，或向柜台索取航空标签。第一次寄国外邮件，建议走柜台，核实收寄及邮资后再贴票；如想挂号、需要凭证或寄物品，先询问柜员适用服务、申报及追踪是否覆盖目的地。只有确认普通邮件符合要求且邮资足额后才使用邮筒。",
+    "tips": "官方公布 Basseterre 总邮局邮票销售电话 +1 869 467 1071，Charlestown 支局 +1 869 469 7719。官方 Rates 页仍链接 1998 年起的分区航空资费表；国内现行资费和部分重量边界未确认，不能视为实时报价。运营商公布机场等地的投递箱清单。",
+    "en": {
+      "language": "English",
+      "meaning": "Ask the clerk to check the address, weigh your item, confirm the ordinary airmail postage and, if applicable, registered-mail receipt.",
+      "stamp": "The Basseterre General Post Office is on Bay Road. Published weekday stamp-sales hours are 8:00–15:30, cashier hours 8:30–14:30. For Nevis, check with Charlestown Post Office. Hours vary; confirm before travelling. Stamps are also sold by vendors displaying Licence to Sell Stamps, and the two islands honour each other’s stamps. Ask the clerk to confirm the postage; payment methods and denominations need checking.",
+      "mail": "Seal a paper personal letter or prepare a postcard with the recipient’s full address, destination country and your return address. Mark AIR MAIL / PAR AVION below the return address, or obtain an airmail label at the post office. For a first international item, take it to the counter to confirm acceptance and postage before affixing stamps. Ask the clerk about service availability, declarations and destination tracking if registering or enclosing goods. Use a posting box only once you have confirmed ordinary-mail eligibility and sufficient postage.",
+      "tips": "Published stamp-sales telephone at Basseterre GPO: +1 869 467 1071; Charlestown branch: +1 869 469 7719. The operator still links an airmail schedule effective in 1998, but current domestic rates and some weight boundaries remain unverified, so this is not a live quote. The operator also lists posting boxes, including at the airport."
+    },
+    "sources": [
+      {
+        "label": "Postal Service · office addresses, individual counter hours and contacts",
+        "url": "https://post.kn/contact/"
+      },
+      {
+        "label": "Postal Service · rates and stamps across islands",
+        "url": "https://post.kn/rates/"
+      },
+      {
+        "label": "Postal Service · licensed stamp vendors",
+        "url": "https://post.kn/stamps/"
+      },
+      {
+        "label": "Postal Service · international mail and airmail marking",
+        "url": "https://post.kn/international-mail/"
+      },
+      {
+        "label": "Postal Service · first-class sealed letters",
+        "url": "https://post.kn/first-class-mail/"
+      },
+      {
+        "label": "Postal Service · mail collection and posting boxes",
+        "url": "https://post.kn/mail-collection/"
+      }
+    ],
+    "checked": "2026-12-27",
+    "review": "reviewed"
   }
 ]
