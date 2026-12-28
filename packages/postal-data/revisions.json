@@ -1324,5 +1324,365 @@
         "digest": "45c7fec36e64191fc4f2600154c14a69fad202b3d70aac2c375c290b2ada482b"
       }
     }
+  ],
+  "CZ": [
+    {
+      "book": {
+        "code": "CZ",
+        "currency": "CZK",
+        "zone": "Europe/Prague",
+        "operator": "Česká pošta",
+        "checked": "2026-12-28",
+        "domestic": "https://www.ceskaposta.cz/documents/d/guest/cenik_01_01_2027_final_cistopis-pdf?download=true#page=5",
+        "international": "https://www.ceskaposta.cz/documents/d/guest/cenik_01_01_2027_final_cistopis-pdf?download=true#page=35",
+        "rules": [
+          {
+            "to": "domestic",
+            "name": "B · ekonomické",
+            "bands": [
+              [
+                50,
+                3100
+              ]
+            ],
+            "service": "economy",
+            "method": "branch",
+            "afterLastBand": "unpriced",
+            "format": "Standard · 140 × 90 to 231 × 164 × 5 mm"
+          },
+          {
+            "to": "domestic",
+            "name": "A · prioritní",
+            "bands": [
+              [
+                50,
+                3600
+              ]
+            ],
+            "service": "priority",
+            "method": "branch",
+            "afterLastBand": "unpriced",
+            "format": "Standard · 140 × 90 to 231 × 164 × 5 mm"
+          },
+          {
+            "to": "europe",
+            "name": "E · Evropa",
+            "bands": [
+              [
+                50,
+                4800
+              ]
+            ],
+            "service": "plain",
+            "method": "branch",
+            "afterLastBand": "unpriced",
+            "format": "Documents · mark address side D"
+          },
+          {
+            "to": "overseas",
+            "name": "Z · mimo Evropu",
+            "bands": [
+              [
+                50,
+                5400
+              ]
+            ],
+            "service": "plain",
+            "method": "branch",
+            "afterLastBand": "unpriced",
+            "format": "Documents · mark address side D"
+          }
+        ],
+        "validFrom": "2027-01-01"
+      },
+      "fixture": {
+        "currency": "CZK",
+        "domestic": {
+          "to": "CZ",
+          "service": "economy",
+          "grams": 50,
+          "minor": 3100,
+          "reference": "https://www.ceskaposta.cz/documents/d/guest/cenik_01_01_2027_final_cistopis-pdf?download=true#page=5"
+        },
+        "international": {
+          "to": "CN",
+          "service": "plain",
+          "grams": 50,
+          "minor": 5400,
+          "reference": "https://www.ceskaposta.cz/documents/d/guest/cenik_01_01_2027_final_cistopis-pdf?download=true#page=35"
+        }
+      },
+      "review": {
+        "date": "2026-12-28",
+        "recheck": "2027-01-27",
+        "period": {
+          "observedAt": "2026-12-28T02:08:55.500Z",
+          "source": "https://www.ceskaposta.cz/documents/d/guest/cenik_01_01_2027_final_cistopis-pdf?download=true#page=35",
+          "locator": "Česká pošta 1 Jan 2027 retail list pp.5, 35 and 59: B/A standard domestic; E/Z ordinary international documents to existing supported destinations. Both European columns coincide through 50 g. VAT exempt; no contract or postage-machine discount.",
+          "effectiveFrom": "2027-01-01"
+        },
+        "digest": "e5cccb486fe176341599a4a466aa6f5ab5b3c6738c93172228dddbb6b9d39989"
+      }
+    }
+  ],
+  "SI": [
+    {
+      "book": {
+        "code": "SI",
+        "currency": "EUR",
+        "zone": "Europe/Ljubljana",
+        "operator": "Pošta Slovenije",
+        "checked": "2026-12-28",
+        "domestic": "https://www.posta.si/zasebno-site/Documents/Ceniki/Novi-ceniki/Sprememba-cen-USO-storitev-v-notranjem-prometu-1-1-2027.pdf#page=1",
+        "international": "https://www.posta.si/zasebno-site/Documents/Ceniki/Novi-ceniki/Sprememba-cen-USO-storitev-v-mednarodnem-prometu-1-1-2027.pdf#page=1",
+        "rules": [
+          {
+            "to": "domestic",
+            "name": "Navadno pismo",
+            "bands": [
+              [
+                50,
+                141
+              ],
+              [
+                100,
+                167
+              ]
+            ],
+            "service": "plain",
+            "method": "branch",
+            "card": 141,
+            "afterLastBand": "unpriced",
+            "cardMaxGrams": 20,
+            "cardFormat": "Rectangular card · 140 × 90 to 235 × 120 mm",
+            "format": "Rectangular letter · ≥ 140 × 90 mm · longest side ≤ 600 mm · L + W + H ≤ 900 mm"
+          },
+          {
+            "to": "international",
+            "name": "Navadno pismo",
+            "bands": [
+              [
+                50,
+                234
+              ],
+              [
+                100,
+                315
+              ],
+              [
+                350,
+                509
+              ]
+            ],
+            "service": "plain",
+            "method": "branch",
+            "card": 234,
+            "afterLastBand": "unpriced",
+            "cardMaxGrams": 20,
+            "cardFormat": "Rectangular card · 140 × 90 to 235 × 120 mm",
+            "format": "Documents · 140 × 90 to 381 × 305 × 30 mm"
+          }
+        ],
+        "validFrom": "2027-01-01"
+      },
+      "fixture": {
+        "currency": "EUR",
+        "domestic": {
+          "to": "SI",
+          "service": "plain",
+          "grams": 100,
+          "minor": 167,
+          "reference": "https://en.posta.si/Documents/Price%20lists/Domestic-rates-1-1-2027.pdf#page=1"
+        },
+        "international": {
+          "to": "DE",
+          "service": "plain",
+          "grams": 350,
+          "minor": 509,
+          "reference": "https://www.posta.si/zasebno-site/Documents/Ceniki/Novi-ceniki/Cenik-postnih-storitev-v-mednarodnem-prometu-1-1-2027.pdf#page=1"
+        }
+      },
+      "review": {
+        "date": "2026-12-28",
+        "recheck": "2027-01-27",
+        "period": {
+          "observedAt": "2026-12-28T02:08:55.500Z",
+          "source": "https://www.posta.si/zasebno-site/Documents/Ceniki/Novi-ceniki/Sprememba-cen-USO-storitev-v-mednarodnem-prometu-1-1-2027.pdf#page=1",
+          "locator": "1 Jan 2027 universal-service notices (domestic and international), p.1: ordinary letter bands and postcard, no add-on. VAT exempt under ZDDV-1 art.42(17). Standard letters and commercial goods are different products.",
+          "effectiveFrom": "2027-01-01"
+        },
+        "digest": "44f7a06bc250eb6fc071a118f639f5556c2f7457a27832eb9de306f8b437f316"
+      }
+    }
+  ],
+  "GL": [
+    {
+      "book": {
+        "code": "GL",
+        "operator": "Tusass",
+        "currency": "DKK",
+        "zone": "America/Nuuk",
+        "checked": "2026-12-28",
+        "validFrom": "2027-01-01",
+        "domestic": "https://www.tusass.gl/assets/logistics/prices/poortukkanut_akigititat-2027.pdf#page=2",
+        "international": "https://www.tusass.gl/assets/logistics/prices/poortukkanut_akigititat-2027.pdf#page=2",
+        "rules": [
+          {
+            "to": "domestic",
+            "name": "Økonomibrev (B)",
+            "service": "economy",
+            "method": "branch",
+            "bands": [
+              [
+                20,
+                2100
+              ],
+              [
+                100,
+                2200
+              ],
+              [
+                250,
+                3800
+              ],
+              [
+                500,
+                5600
+              ],
+              [
+                1000,
+                9300
+              ],
+              [
+                2000,
+                10000
+              ]
+            ],
+            "format": "Documents · rectangular envelope ≥140 × 90 mm · L ≤600 mm; L + W + H ≤900 mm · local mail defaults to B"
+          },
+          {
+            "to": "domestic",
+            "name": "A Prioritaire (between towns)",
+            "service": "priority",
+            "method": "branch",
+            "bands": [
+              [
+                20,
+                2800
+              ],
+              [
+                100,
+                4200
+              ],
+              [
+                250,
+                6300
+              ],
+              [
+                500,
+                11500
+              ],
+              [
+                1000,
+                18700
+              ],
+              [
+                2000,
+                24500
+              ]
+            ],
+            "format": "Documents · rectangular envelope ≥140 × 90 mm · L ≤600 mm; L + W + H ≤900 mm"
+          },
+          {
+            "to": "DK",
+            "name": "A Prioritaire — Europa",
+            "service": "priority",
+            "method": "branch",
+            "bands": [
+              [
+                20,
+                3100
+              ],
+              [
+                100,
+                4800
+              ],
+              [
+                250,
+                8200
+              ],
+              [
+                500,
+                14800
+              ],
+              [
+                1000,
+                21000
+              ]
+            ],
+            "format": "Documents · rectangular envelope ≥140 × 90 mm, ≤381 × 305 × 30 mm; ≤1000 g",
+            "afterLastBand": "unpriced"
+          },
+          {
+            "to": "CN US",
+            "name": "A Prioritaire — øvrige udland",
+            "service": "priority",
+            "method": "branch",
+            "bands": [
+              [
+                20,
+                4100
+              ],
+              [
+                100,
+                8700
+              ],
+              [
+                250,
+                18000
+              ],
+              [
+                500,
+                29200
+              ],
+              [
+                1000,
+                36400
+              ]
+            ],
+            "format": "Documents · rectangular envelope ≥140 × 90 mm, ≤381 × 305 × 30 mm; ≤1000 g",
+            "afterLastBand": "unpriced"
+          }
+        ]
+      },
+      "fixture": {
+        "currency": "DKK",
+        "domestic": {
+          "to": "GL",
+          "service": "economy",
+          "grams": 20,
+          "minor": 2100,
+          "reference": "https://www.tusass.gl/en/press/article/?id=213"
+        },
+        "international": {
+          "to": "CN",
+          "service": "priority",
+          "grams": 100,
+          "minor": 8700,
+          "reference": "https://www.tusass.gl/assets/logistics/prices/poortukkanut_akigititat-2027.pdf#page=2"
+        }
+      },
+      "review": {
+        "date": "2026-12-28",
+        "recheck": "2027-01-27",
+        "period": {
+          "observedAt": "2026-12-28T02:10:24.441Z",
+          "source": "https://www.tusass.gl/en/letters-stamps/",
+          "locator": "Tusass letter tariffs PDF p.2: Greenland, Europe, other countries; effective dates on letter-price hub. Nuuk local date. See GL evidence for audit of document and destination bounds.",
+          "effectiveFrom": "2027-01-01"
+        },
+        "digest": "ca98d7ca1f74634b5eb89482e1f3e423820352c0e21efee70efe98db58f32b20"
+      }
+    }
   ]
 }

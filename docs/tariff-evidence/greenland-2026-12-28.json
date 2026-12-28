@@ -1,0 +1,104 @@
+{
+  "code": "GL",
+  "operator": "Tusass",
+  "entity": "Greenland postal area, not an additional UN member",
+  "currency": "DKK",
+  "observedAt": "2026-12-28T02:10:24.441Z",
+  "sources": {
+    "index": "https://www.tusass.gl/en/letters-stamps/",
+    "current": "https://www.tusass.gl/assets/packages/TS00431-TS-posttakster-for-2025.pdf#page=2",
+    "future": "https://www.tusass.gl/assets/logistics/prices/poortukkanut_akigititat-2027.pdf#page=2",
+    "separateTable": "https://www.tusass.gl/assets/Prisbog-Breve-2025.pdf#page=1",
+    "retained2026": "https://www.tusass.gl/en/press/article/?id=177",
+    "notice2027": "https://www.tusass.gl/en/press/article/?id=213",
+    "sizes": "https://www.tusass.gl/en/letters-stamps/sendletter/",
+    "conditions": "https://www.tusass.gl/en/support/private/pakker-og-breve-kl/forretningsbetingelser/",
+    "noVAT": "https://aka.gl/en/individuals/duties/vat-refund",
+    "upu2027": "https://www.upu.int/UPU/media/upu/files/aboutUpu/acts/05-actsRegulationsConventionAndPostalPayment/CIRC-2024-186.pdf#page=6",
+    "upuDimensions": "https://www.upu.int/UPU/media/upu/files/aboutUpu/acts/06-manualsInThreeVolumes/actInThreeVolumesConventionManual202503En.pdf"
+  },
+  "inclusiveWeightGrams": [
+    20,
+    100,
+    250,
+    500,
+    1000,
+    2000
+  ],
+  "operatorPublishedWholeDKK": {
+    "2025-01-01_to_2026-12-31": {
+      "domesticA": [
+        25,
+        38,
+        57,
+        104,
+        170,
+        224
+      ],
+      "domesticB": [
+        19,
+        20,
+        34,
+        51,
+        85,
+        91
+      ],
+      "europeA": [
+        28,
+        44,
+        75,
+        135,
+        191,
+        279
+      ],
+      "restA": [
+        37,
+        79,
+        164,
+        266,
+        331,
+        453
+      ]
+    },
+    "2027-01-01": {
+      "domesticA": [
+        28,
+        42,
+        63,
+        115,
+        187,
+        245
+      ],
+      "domesticB": [
+        21,
+        22,
+        38,
+        56,
+        93,
+        100
+      ],
+      "europeA": [
+        31,
+        48,
+        82,
+        148,
+        210,
+        308
+      ],
+      "restA": [
+        41,
+        87,
+        180,
+        292,
+        364,
+        498
+      ]
+    }
+  },
+  "scope": [
+    "Retail single paper document letters posted in Greenland. Nuuk is the origin-local clock; verify the cutover locally in Greenland locations using a different time zone. No VAT is levied in Greenland. No route-acceptance, transit-time, duty, tracking or availability claims.",
+    "Only DK uses the Europe column here (the separate Greenland price book explicitly includes Denmark); CN and US are unambiguous non-European destinations. No extrapolation to other postal areas; no foreign Economy B price in the schedules. Local same-town letters default to B; the domestic A quote describes inter-town service.",
+    "Tusass Send letters: rectangular envelope minimum 140 x 90 mm, longest side <=600 mm, sum of dimensions <=900 mm; 2000g including packaging. These quotes do not cover rolls, goods, postcards, registration, insurance or extra services.",
+    "From 2027, international documents are quoted only within UPU P/G limits: 381 x 305 x 30 mm and 1000g; see Art.17-105 and Circular 186. The Tusass generic 2000g international row is transcribed for audit, not offered as a document price. Domestic terms are unaffected."
+  ]
+}

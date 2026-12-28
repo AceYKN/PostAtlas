@@ -40444,5 +40444,150 @@
         "cardSource": "https://www.nampost.com.na/uploads/documents/fc486a8979a235b22de77d461f266489c373729d.pdf#page=1"
       }
     ]
+  },
+  "GL": {
+    "code": "GL",
+    "operator": "Tusass",
+    "currency": "DKK",
+    "zone": "America/Nuuk",
+    "checked": "2026-12-28",
+    "validFrom": "2025-01-01",
+    "expiry": "2026-12-31",
+    "domestic": "https://www.tusass.gl/assets/packages/TS00431-TS-posttakster-for-2025.pdf#page=2",
+    "international": "https://www.tusass.gl/assets/packages/TS00431-TS-posttakster-for-2025.pdf#page=2",
+    "rules": [
+      {
+        "to": "domestic",
+        "name": "Økonomibrev (B)",
+        "service": "economy",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            1900
+          ],
+          [
+            100,
+            2000
+          ],
+          [
+            250,
+            3400
+          ],
+          [
+            500,
+            5100
+          ],
+          [
+            1000,
+            8500
+          ],
+          [
+            2000,
+            9100
+          ]
+        ],
+        "format": "Documents · rectangular envelope ≥140 × 90 mm · L ≤600 mm; L + W + H ≤900 mm · local mail defaults to B"
+      },
+      {
+        "to": "domestic",
+        "name": "A Prioritaire (between towns)",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            2500
+          ],
+          [
+            100,
+            3800
+          ],
+          [
+            250,
+            5700
+          ],
+          [
+            500,
+            10400
+          ],
+          [
+            1000,
+            17000
+          ],
+          [
+            2000,
+            22400
+          ]
+        ],
+        "format": "Documents · rectangular envelope ≥140 × 90 mm · L ≤600 mm; L + W + H ≤900 mm"
+      },
+      {
+        "to": "DK",
+        "name": "A Prioritaire — Europa",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            2800
+          ],
+          [
+            100,
+            4400
+          ],
+          [
+            250,
+            7500
+          ],
+          [
+            500,
+            13500
+          ],
+          [
+            1000,
+            19100
+          ],
+          [
+            2000,
+            27900
+          ]
+        ],
+        "format": "Documents · rectangular envelope ≥140 × 90 mm · L ≤600 mm; L + W + H ≤900 mm"
+      },
+      {
+        "to": "CN US",
+        "name": "A Prioritaire — øvrige udland",
+        "service": "priority",
+        "method": "branch",
+        "bands": [
+          [
+            20,
+            3700
+          ],
+          [
+            100,
+            7900
+          ],
+          [
+            250,
+            16400
+          ],
+          [
+            500,
+            26600
+          ],
+          [
+            1000,
+            33100
+          ],
+          [
+            2000,
+            45300
+          ]
+        ],
+        "format": "Documents · rectangular envelope ≥140 × 90 mm · L ≤600 mm; L + W + H ≤900 mm"
+      }
+    ]
   }
 }

@@ -119,3 +119,32 @@ test('China printed-papers guide compares bands without enabling international q
   await expect(page.locator('.missing')).toBeVisible()
   await expect(page.locator('.amount,.tariff-reference')).toHaveCount(0)
 })
+
+test('Japan letter: goods guidance keeps the letter route; restricted routes do not grant acceptance', async ({
+  page,
+}) => {
+  await page.clock.setFixedTime(new Date('2026-12-28T00:00:00Z'))
+  const anchor = '#mail-JP-small-packet'
+  const path = '/en/?from=JP&to=DE&kind=letter&w=18&unit=g&tab=guide'
+  await page.goto(path + anchor)
+  const article = page.locator('[data-detailed=JP]')
+  const body = article.locator(anchor + '-body')
+  await expect(body).toBeVisible()
+  await expect(body).toContainText('without a signature or compensation')
+  await expect(body).toContainText('31 December 2025')
+  await expect(body.getByRole('link', { name: /International Air Packet/ })).toBeVisible()
+  await page.locator('nav button').first().click()
+  await expect(page).toHaveURL(new URL(path.replace('tab=guide', 'tab=rates'), page.url()).href)
+  await expect(page.locator('.amount').first()).toBeVisible()
+  await expect(page.locator('[data-detailed]')).toHaveCount(0)
+
+  await page.goto('/en/?from=JP&to=AQ&kind=card&tab=guide' + anchor)
+  await expect(article.locator('details[data-check-service] > summary')).toBeVisible()
+  await expect(body).not.toBeVisible()
+  for (const query of ['to=JP&kind=letter', 'to=KP&kind=card', 'to=DE&kind=printed']) {
+    await page.goto('/en/?from=JP&' + query + '&tab=guide' + anchor)
+    await expect(page.locator('.country-guide')).toBeVisible()
+    await expect(article).toHaveCount(0)
+    await expect(page).not.toHaveURL(/#mail-JP-/)
+  }
+})

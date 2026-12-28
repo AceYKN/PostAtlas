@@ -1,0 +1,27 @@
+{
+  "observedAt": "2026-12-28T02:08:55.500Z",
+  "effectiveFrom": "2027-01-01",
+  "effectiveThrough": null,
+  "scope": "Announced retail editions only. Their 30-day recheck deadline is not an operator expiry. Destinations and sample weight coverage do not expand beyond the existing ordinary-letter books. No confirmation of route availability.",
+  "sources": {
+    "CZ": {
+      "domestic": "https://www.ceskaposta.cz/documents/d/guest/cenik_01_01_2027_final_cistopis-pdf?download=true#page=5",
+      "international": "https://www.ceskaposta.cz/documents/d/guest/cenik_01_01_2027_final_cistopis-pdf?download=true#page=35",
+      "zones": "https://www.ceskaposta.cz/documents/d/guest/cenik_01_01_2027_final_cistopis-pdf?download=true#page=59",
+      "conditions": "https://www.ceskaposta.cz/documents/d/guest/souhrnny-prehled-zmen_na_www-_1_1_2027_final-pdf#page=2"
+    },
+    "SI": {
+      "domestic": "https://www.posta.si/zasebno-site/Documents/Ceniki/Novi-ceniki/Sprememba-cen-USO-storitev-v-notranjem-prometu-1-1-2027.pdf#page=1",
+      "international": "https://www.posta.si/zasebno-site/Documents/Ceniki/Novi-ceniki/Sprememba-cen-USO-storitev-v-mednarodnem-prometu-1-1-2027.pdf#page=1",
+      "comparisonDomestic": "https://en.posta.si/Documents/Price%20lists/Domestic-rates-1-1-2027.pdf#page=1",
+      "comparisonInternational": "https://www.posta.si/zasebno-site/Documents/Ceniki/Novi-ceniki/Cenik-postnih-storitev-v-mednarodnem-prometu-1-1-2027.pdf#page=1",
+      "conditions": "https://www.posta.si/Documents/Zakoni%20in%20splo%C5%A1ni%20pogoji/Splosni-pogoji-izvajanja-univerzalne-postne-storitve-1-1-2027.pdf#page=7"
+    }
+  },
+  "CZ": {
+    "note": "The consumer basic tables (printed pages 5 and 35) are VAT-exempt. A/B prices refer to standard-size envelopes up to 50 g; p.59 provides the operator European country list; at this weight European EU and non-EU coincide. CZK 31/36 domestic and 48 Europe/54 outside Europe were reread in the new publication, not extended from 2026. International letters marked D are distinct from ordinary items marked M. Higher weight tiers, postcards and registration are not quoted by this edition."
+  },
+  "SI": {
+    "note": "Use universal service (USO/UPS) without add-ons; do not apply the separate taxable price for a letter with a supplementary service. The document-letter tariff has a single foreign schedule; merchandise has distinct zones. Ordinary letter is not the cheaper standard letter. Domestic capacity 2 kg and international 1 kg exceed our 100/350 g quoted ceilings. Terms art.5 separates domestic and foreign formats; art.11 specifies the rectangular postcard (maximum 20 g). Only rectangular formats shown."
+  }
+}

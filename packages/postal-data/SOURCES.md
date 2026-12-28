@@ -191,3 +191,9 @@ The expanded ordinary letter lists include 192 destinations matched against the 
 - [NamPost 2026/27 tariffs, SADC membership and geographic assignments](../../docs/tariff-evidence/namibia-2026-12-17.json): standard domestic DL maxi letters through 50 g, selected airmail letters through 10 g and international postcards. Madagascar is in B, not A. The per-10-g row does not establish how to round additional grams. The extra services and EMS schedules are separate.
 
 - **KM / La Poste Comores:** [official rates](https://www.postecomores.com/tarifs), effective 2026-06-19, taxes included. Ordinary letters only, domestic plus the five named destinations. No inferred zones, transport type, postcard format limits, upper-band supplements or live acceptance.
+
+- [Czechia and Slovenia, 1 January 2027](../../docs/tariff-evidence/cz-si-2027-01-01.json): confirmed retail document letters, and Slovenian postcards. The two editions take over at posting-origin midnight. Narrow coverage cutoffs are not operator weight limits; commercial discounts and additional services are not included.
+
+## Greenland · Tusass · 2026-12-28
+
+- [Two operator schedules, format limits, rates and date evidence](../../docs/tariff-evidence/greenland-2026-12-28.json). Domestic document letters A/B and outbound A to Denmark, China and the US. DKK, no VAT. Quoted on the Nuuk calendar. From 2027, international document letters are capped at 1 kg; the higher generic row is not treated as a document rate. This is a postal area, not another UN member.

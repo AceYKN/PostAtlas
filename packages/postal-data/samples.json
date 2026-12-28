@@ -1596,5 +1596,22 @@
       "minor": 1350,
       "reference": "https://www.nampost.com.na/uploads/documents/fc486a8979a235b22de77d461f266489c373729d.pdf#page=1"
     }
+  },
+  "GL": {
+    "currency": "DKK",
+    "domestic": {
+      "to": "GL",
+      "service": "economy",
+      "grams": 20,
+      "minor": 1900,
+      "reference": "https://www.tusass.gl/assets/Prisbog-Breve-2025.pdf#page=1"
+    },
+    "international": {
+      "to": "CN",
+      "service": "priority",
+      "grams": 100,
+      "minor": 7900,
+      "reference": "https://www.tusass.gl/assets/Prisbog-Breve-2025.pdf#page=1"
+    }
   }
 }

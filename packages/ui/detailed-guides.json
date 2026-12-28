@@ -1224,5 +1224,208 @@
         ]
       }
     ]
+  },
+  {
+    "code": "JP",
+    "checked": "2026-12-28",
+    "review": "reviewed",
+    "sections": [
+      {
+        "id": "office",
+        "title": "出门前，查对目的地和邮政窗口",
+        "enTitle": "Check the destination and find a postal counter",
+        "steps": [
+          {
+            "zh": "在收寄表找到目的地，再看准备使用的那一栏：航空信函看 Letter-post 的 Air，特快看 EMS。星号表示只收部分邮件或部分地区，须打开备注；不能拿一栏的勾代替另一栏。",
+            "en": "Find the destination in the availability table. For an airmail letter read Letter-post → Air; for express read EMS. An asterisk limits acceptance to certain items or areas: open the notes. A tick in one column does not apply to the others."
+          },
+          {
+            "zh": "用邮局查询按住址或邮编找网点，看「郵便窓口」的营业时间，不要看 ATM 或银行柜台的时间。周末先查当天的服务，再带邮件去。",
+            "en": "Search for an office near your address or postcode. Read the hours for 郵便窓口 (postal counter), not the bank or ATM. Check the day you intend to visit, especially on weekends."
+          },
+          {
+            "zh": "“这个窗口今天能收寄往这个国家的航空信吗？”",
+            "en": "“Can I post an airmail letter to this country at this counter today?”",
+            "local": "この国あての航空便の手紙は、今日この窓口から出せますか。",
+            "lang": "ja"
+          }
+        ],
+        "sources": [
+          {
+            "label": "日本郵便 · Service availability: legend, destination and notes",
+            "url": "https://www.post.japanpost.jp/service/send/oversea/information/overview_en.html"
+          },
+          {
+            "label": "日本郵便 · 郵便局・ATM・ポストをさがす",
+            "url": "https://www.post.japanpost.jp/service/search/office/"
+          }
+        ]
+      },
+      {
+        "id": "contents",
+        "title": "信封里是信，还是带了一件礼物？",
+        "enTitle": "Does the envelope contain a letter or a gift?",
+        "steps": [
+          {
+            "zh": "只有一封私人信件：装好后称整封重量，量长、宽和厚度，再按信函询价。普通纸质通信不用因为跨国就制作货物报关标签。",
+            "en": "For a personal letter containing only correspondence, weigh the filled envelope and measure its length, width and thickness before checking the letter rate. Crossing a border alone does not turn correspondence into goods that need a customs label."
+          },
+          {
+            "zh": "如果还放了钥匙扣等物品，不要因为能塞进信封就按普通纸信贴票。向柜员说明具体内件，查目的地限制，再选物品服务；书籍和日历也可能遇到海关查验。",
+            "en": "A key ring that fits in an envelope is still an object. Tell the clerk what is inside, check the destination restrictions and choose a service for goods. Books and calendars can also be subject to customs inspection."
+          },
+          {
+            "zh": "“里面是一封信和一个钥匙扣。这两样应该怎么寄？”",
+            "en": "“There’s a letter and a key ring. How should I send them?”",
+            "local": "手紙とキーホルダーがあります。それぞれどう送ればいいですか。",
+            "lang": "ja"
+          }
+        ],
+        "sources": [
+          {
+            "label": "日本郵便 · Letters: eligible contents and customs requirements",
+            "url": "https://www.post.japanpost.jp/service/send/oversea/list/mail/letter_en.html"
+          },
+          {
+            "label": "日本郵便 · 通関電子データの対象となる郵便種別",
+            "url": "https://www.post.japanpost.jp/question/oversea/153.html"
+          }
+        ]
+      },
+      {
+        "id": "payment",
+        "title": "想贴自己的邮票？先问要补多少",
+        "enTitle": "Use stamps you already have, or pay at the counter",
+        "steps": [
+          {
+            "zh": "想贴邮票，可带上整封信和已有的未使用邮票，先不要贴。说清目的地、航空还是其他寄法、要不要挂号；等柜员确认总额，再买差额面值。邮票用来付邮资，不能替代物品的电子报关资料。",
+            "en": "If you want to use stamps, bring the filled envelope and your unused stamps loose. Tell the clerk the destination, mail class and whether you want registration before buying any extra postage. Stamps pay postage; they do not replace electronic customs data for goods."
+          },
+          {
+            "zh": "如果想刷卡，先在网点查询里勾「キャッシュレス」。普通邮局的可用支付项目和「簡易郵便局」不同：后者只接受部分手机支付品牌购买邮票等商品，不接受信用卡或电子储值卡。出发前确认网点，不要只凭信用卡标识推断一定可用。",
+            "en": "Filter the branch search by キャッシュレス (cashless). A 簡易郵便局 (postal agency) has narrower rules than a regular office: only certain smartphone payments for retail items such as stamps, not credit cards or stored-value e-money. Check the individual branch before relying on a card."
+          },
+          {
+            "zh": "“我想用这几枚邮票。还差多少钱？”",
+            "en": "“I’d like to use these stamps. How much more postage do I need?”",
+            "local": "この切手を使いたいのですが、あといくら分必要ですか。",
+            "lang": "ja"
+          }
+        ],
+        "sources": [
+          {
+            "label": "日本郵便 · 郵便窓口におけるキャッシュレス決済：対象商品と簡易郵便局",
+            "url": "https://www.post.japanpost.jp/service/life/purchase/cashless/"
+          },
+          {
+            "label": "日本郵便 · 切手を買う",
+            "url": "https://www.post.japanpost.jp/enjoy/culture/stamp/"
+          },
+          {
+            "label": "日本郵便 · Beginner’s guide: preparing labels and customs data",
+            "url": "https://www.post.japanpost.jp/service/send/oversea/use/howto/index_en.html"
+          }
+        ]
+      },
+      {
+        "id": "registered",
+        "title": "纸信要挂号，到窗口交寄",
+        "enTitle": "Hand a registered letter to the clerk",
+        "steps": [
+          {
+            "zh": "想留交寄凭据，带信到邮政窗口，要求「国際書留」。普通航空信函可申请挂号，但要核对目的地；水陆路信函不提供这项附加服务。不要把想挂号的信当普通信投入邮筒。",
+            "en": "For proof of posting, take the letter to the postal counter and ask for 国際書留 (international registered mail). Check eligibility for the destination. Registration can be added to an eligible airmail letter, not a surface letter. Do not drop a letter you want registered into a postbox."
+          },
+          {
+            "zh": "收好回执和邮件号码。境外能查到哪些追踪记录因目的地而异；不要把日本一端显示「引受」当成对方已经签收。",
+            "en": "Keep the acceptance receipt and item number. The events visible overseas depend on the destination. 引受 means the item was accepted for mailing, not that the recipient has received it."
+          },
+          {
+            "zh": "“我想寄国际挂号。到这个目的地能追踪吗？”",
+            "en": "“I’d like to send this registered. Can it be tracked at this destination?”",
+            "local": "国際書留でお願いします。この国まで追跡できますか。",
+            "lang": "ja"
+          }
+        ],
+        "sources": [
+          {
+            "label": "日本郵便 · Registered Mail: eligible articles and transport restrictions",
+            "url": "https://www.post.japanpost.jp/service/send/oversea/list/option/registered_en.html"
+          },
+          {
+            "label": "国際郵便約款 · 第52条（郵便物の差出し）",
+            "url": "https://www.post.japanpost.jp/assets/docs/about/disclosure/yakkan/3-1.pdf"
+          }
+        ]
+      },
+      {
+        "id": "small-packet",
+        "title": "寄小礼物：普通小包与可追踪航空小包",
+        "enTitle": "Posting a small gift: ordinary or tracked?",
+        "steps": [
+          {
+            "zh": "以寄一个钥匙扣为例：包装后若不超过 2 千克，可先查小形包装物的尺寸和目的地条件。日本邮政已于 2025 年 12 月 31 日结束小形包装物的挂号服务；普通小包不是可加挂号的纸信。",
+            "en": "For a key ring weighing up to 2 kg with its packaging, check the small-packet dimensions and destination conditions. Japan Post ended registration for small packets on 31 December 2025; do not use the registered-letter option for them."
+          },
+          {
+            "zh": "需要追踪时，另查「国際エアパケット」（International Air Packet）。这是航空物品服务，须制作专用标签；通常投递到收件箱，不要求签收，不提供赔偿。部分境外追踪信息可能不可查，和纸信挂号不是一回事。",
+            "en": "If you need tracking, check International Air Packet separately. This airmail service for goods requires its own label. It normally goes into the recipient’s mailbox, without a signature or compensation. Some overseas tracking events may be unavailable. It is not registered letter post."
+          }
+        ],
+        "sources": [
+          {
+            "label": "日本郵便 · Small Packets: articles, weight and difference from parcels",
+            "url": "https://www.post.japanpost.jp/service/send/oversea/list/delivery/small_packing_en.html"
+          },
+          {
+            "label": "日本郵便 · Registered Mail: eligible articles and transport restrictions",
+            "url": "https://www.post.japanpost.jp/service/send/oversea/list/option/registered_en.html"
+          },
+          {
+            "label": "日本郵便 · International Air Packet: tracking, signature and compensation",
+            "url": "https://www.post.japanpost.jp/service/send/oversea/list/delivery/airpacket_en.html"
+          }
+        ]
+      },
+      {
+        "id": "labels",
+        "title": "没有打印机，怎么打标签、办理 EMS？",
+        "enTitle": "Print a label without a printer; check EMS separately",
+        "steps": [
+          {
+            "zh": "寄物品时，在「国際郵便マイページサービス」选目的地和实际使用的服务；逐项填写具体品名、数量、价值，不能只写「Gift」。如需加快，查看收寄表里的 EMS 和目的地所需单据；不要因为航空信可寄就推断 EMS 也能寄。",
+            "en": "For goods, select the destination and actual service in International Mail My Page. List each item by name, quantity and value instead of just writing “Gift”. For an urgent shipment, check the EMS column and its destination-specific paperwork rather than assuming that airmail availability extends to EMS."
+          },
+          {
+            "zh": "用手机填好后，到配有「ゆうプリタッチ」的邮局扫二维码打印；若网点没有机器，或页面只显示打印编号，把编号交给柜员。收到标签不代表已收寄，还要把实物和单据交给邮局。",
+            "en": "After entering the details on your phone, scan the code at a Yu-pri Touch printer in a post office. If there is no machine or the site gives you a print reference instead, show that number to the clerk. Printing a label is not acceptance: bring the item and its paperwork to the counter."
+          },
+          {
+            "zh": "“我用手机做了运单，这是打印编号。麻烦帮我打印。”",
+            "en": "“I prepared the shipping label on my phone. Here’s the print reference; could you print it for me?”",
+            "local": "スマホで送り状を作りました。印刷用番号はこちらです。印刷していただけますか。",
+            "lang": "ja"
+          }
+        ],
+        "sources": [
+          {
+            "label": "日本郵便 · スマートフォン版の使い方：印刷・発送",
+            "url": "https://www.post.japanpost.jp/service/send/oversea/mypage/howto_sp.html"
+          },
+          {
+            "label": "日本郵便 · Shipping Flow (EMS)",
+            "url": "https://www.post.japanpost.jp/service/send/oversea/use/flow/ems_en.html"
+          },
+          {
+            "label": "日本郵便 · Accurate description of contents",
+            "url": "https://www.post.japanpost.jp/service/send/oversea/use/label/accurate-input_en.html"
+          },
+          {
+            "label": "日本郵便 · Service availability: legend, destination and notes",
+            "url": "https://www.post.japanpost.jp/service/send/oversea/information/overview_en.html"
+          }
+        ]
+      }
+    ]
   }
 ]

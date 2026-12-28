@@ -593,6 +593,18 @@
         "effectiveThrough": "2027-09-30"
       },
       "digest": "9990779450a71c3c10d7eaf13ddfdcd73ecb0fa2ae19a78161bd88c94c5fe961"
+    },
+    "GL": {
+      "date": "2026-12-28",
+      "recheck": "2026-12-31",
+      "period": {
+        "observedAt": "2026-12-28T02:10:24.441Z",
+        "source": "https://www.tusass.gl/en/letters-stamps/",
+        "locator": "Tusass letter tariffs PDF p.2: Greenland, Europe, other countries; effective dates on letter-price hub. Nuuk local date. See GL evidence for audit of document and destination bounds.",
+        "effectiveFrom": "2025-01-01",
+        "effectiveThrough": "2026-12-31"
+      },
+      "digest": "caacff7cf1203798d3afba14fbf6c132748670626488976b743bddd11b15781b"
     }
   }
 }
