@@ -8,7 +8,12 @@ import CounterCard from '../../../packages/ui/CounterCard'
 import ChinaGuide from '../../../packages/ui/ChinaGuide'
 import JapanGuide from '../../../packages/ui/JapanGuide'
 import SenderNotes from '../../../packages/ui/SenderNotes'
-import ToolsPanel, { JapanLetterSize, type EnvelopeForm } from '../../../packages/ui/ToolsPanel'
+import ToolsPanel, {
+  JapanLetterSize,
+  GermanLetterSize,
+  type EnvelopeForm,
+  type Size,
+} from '../../../packages/ui/ToolsPanel'
 import TrackingPanel from '../../../packages/ui/TrackingPanel'
 import availability from '../../../packages/postal-data/availability.json'
 import cnGuide from '../../../packages/postal-data/CN-guide.json'
@@ -136,6 +141,8 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
   const ngLetter = from === 'NG' && kind === 'letter'
   const cnPrinted = from === 'CN' && to === 'CN' && kind === 'printed'
   const [jpSize, setJpSize] = useState<EnvelopeForm>()
+  const [deSize, setDeSize] = useState<Size>()
+  const isGermanLetter = !!op && 'localFormats' in op && kind === 'letter'
   const isJapanLetter = from === 'JP' && to !== 'JP' && kind === 'letter'
   const measured =
     isJapanLetter && jpSize
@@ -145,15 +152,33 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
           thickness: Number(jpSize.thickness),
           greeting: jpSize.greeting,
         }
-      : undefined
+      : isGermanLetter && deSize
+        ? {
+            length: Number(deSize.length),
+            width: Number(deSize.width),
+            thickness: Number(deSize.thickness),
+            documents: true as const,
+          }
+        : undefined
   const jpEditor = isJapanLetter ? (
     <JapanLetterSize lang={lang} value={jpSize} onChange={setJpSize} />
+  ) : isGermanLetter ? (
+    <GermanLetterSize
+      lang={lang}
+      value={deSize}
+      onChange={setDeSize}
+      international={to !== from}
+      approval={op.approval}
+    />
   ) : undefined
   const ratesFor = (g: number) => quote(from, to, kind, g, undefined, now, measured)
   // A qualifying greeting is airmail only. Probe the first ordinary letter
   // tier too, so a table can show surface service above 25 g, but never below.
   const tableProbe = ngLetter && to !== from ? 20 : measured?.greeting ? 26 : 1
   const result = ratesFor(tiered ? tableProbe : grams)
+  const incompleteEnvelope =
+    measured &&
+    [measured.length, measured.width, measured.thickness].some((n) => !Number.isFinite(n) || n <= 0)
   const printedGap = cnPrinted && !result.timing && result.error === 'unpriced'
   const ngWindow = ngLetter && bands(from, to, undefined, now).length > 0
   const ngWeightGap = ngWindow && !result.timing && result.error === 'unpriced'
@@ -183,6 +208,8 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
   if (isJapanLetter && jpSize) {
     params.set('mm', [jpSize.length, jpSize.width, jpSize.thickness].join(','))
     if (jpSize.greeting) params.set('greeting', '1')
+  } else if (isGermanLetter && deSize) {
+    params.set('mm', [deSize.length, deSize.width, deSize.thickness].join(','))
   }
   useEffect(() => {
     theme(document.documentElement.dataset.theme === 'dark')
@@ -202,13 +229,14 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
     if (Object.hasOwn(areas, a)) setFrom(a)
     if (Object.hasOwn(areas, b)) setTo(b)
     if (type === 'card' || type === 'printed') setKind(type)
-    if (a === 'JP' && b !== 'JP' && type === 'letter' && p.has('mm')) {
+    if (((a === 'JP' && b !== 'JP') || a === 'DE') && type === 'letter' && p.has('mm')) {
       const parts = p.get('mm')!.split(',')
       const [length = '', width = '', thickness = ''] =
         parts.length === 3
           ? parts.map((s) => (/^(?:[0-9]+(?:[.][0-9]+)?|[.][0-9]+)$/.test(s) ? s : ''))
           : []
-      setJpSize({ length, width, thickness, greeting: p.get('greeting') === '1' })
+      if (a === 'DE') setDeSize({ length, width, thickness })
+      else setJpSize({ length, width, thickness, greeting: p.get('greeting') === '1' })
     }
     // Missing weights use the default 20 g, never 20 kg/oz/lb. Keep an
     // unsupported explicit unit unresolved until the sender chooses one.
@@ -508,7 +536,9 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
                         ? 'cnPrintedWindow'
                         : ngWeightGap
                           ? 'ngWeightGap'
-                          : result.error || 'empty',
+                          : result.error === 'invalid' && incompleteEnvelope
+                            ? 'invalidEnvelope'
+                            : result.error || 'empty',
                   )}
                 </h2>
                 {reviewDue && op && (
@@ -921,7 +951,7 @@ export default function App({ lang, base }: { lang: Locale; base: string }) {
               currency={op?.currency || 'USD'}
               jpEditor={jpEditor}
               quotedMinor={
-                isJapanLetter && tiered
+                (isJapanLetter || isGermanLetter) && tiered
                   ? undefined
                   : (rows.find((r) => r.service === detail)?.price ?? rows[0]?.price)
               }

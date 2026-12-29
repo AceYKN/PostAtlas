@@ -4,7 +4,7 @@ import audit from '../packages/postal-data/audit.json'
 import cn from '../packages/postal-data/CN-reference.json'
 import { fixtureQuote as quote, snapshotClock } from './fixtureClock'
 import { tariffFor, quote as liveQuote } from '../packages/calculator'
-import { standardRevisions } from '../packages/schema'
+import { revisionSchema } from '../packages/schema'
 import { revisionIssue, type TariffReviewDates } from '../packages/calculator/tariffWindow'
 import successors from '../packages/postal-data/revisions.json'
 import { operators, origin, bands, referenceTariffs } from '../packages/calculator'
@@ -68,8 +68,9 @@ describe('Independent domestic and cross-border tariff examples', () => {
 // path even when a document is archived or has not reached its cutover yet.
 const replays: { from: string; day: string; at: Date }[] = []
 for (const [from, raw] of Object.entries(successors)) {
-  if (!origin(from) || !('rules' in operators[from])) throw new Error('Unknown standard origin ' + from)
-  const chain = standardRevisions.parse(raw)
+  if (!origin(from) || (from !== 'DE' && !('rules' in operators[from])))
+    throw new Error('Unknown revision origin ' + from)
+  const chain = revisionSchema(from).parse(raw)
   const base = { book: operators[from], review: audit.origins[from], fixture: samples[from] }
   const issue = revisionIssue(base, chain)
   if (issue) throw new Error(from + ': ' + issue)

@@ -1,7 +1,7 @@
 import audit from '../postal-data/audit.json'
 import { selectRevision, type TariffReviewDates, type tariffWindow } from './tariffWindow'
 import revisions from '../postal-data/revisions.json'
-import { standardRevisions } from '../schema'
+import { standardRevisions, germanyRevisions, revisionSchema } from '../schema'
 import type { z } from 'zod'
 import { chinaTariff } from './chinaReference'
 import { books, limits, standardQuote } from './standard'
@@ -72,14 +72,14 @@ export function origin(value: string): value is Origin {
   return Object.hasOwn(operators, value)
 }
 type Edition = {
-  book: (typeof operators)[Origin]
+  book: (typeof operators)[Origin] | z.infer<typeof germanyRevisions>[number]['book']
   review: TariffReviewDates
   fixture?: z.infer<typeof standardRevisions>[number]['fixture']
 }
 // Isolate a malformed chain to its own origin. Never silently skip a bad entry.
 const chains = new Map(
   Object.entries(revisions).map(([code, raw]) => {
-    const parsed = standardRevisions.safeParse(raw)
+    const parsed = revisionSchema(code).safeParse(raw)
     return [code, parsed.success ? parsed.data : null] as const
   }),
 )
@@ -111,7 +111,13 @@ export function bands(
       edition: { book },
       timing,
     } = tariffFor(from, date, now)
-    return timing.kind !== 'unavailable' && 'rules' in book ? limits(book, to) : []
+    if (timing.kind === 'unavailable') return []
+    if ('localFormats' in book)
+      return regularDestination(to)
+        ? (to === from ? book.localFormats : book.foreignFormats).map((f) => f.grams)
+        : []
+    if (book.code === 'DE' && 'weights' in book) return book.weights
+    return 'rules' in book ? limits(book, to) : []
   }
   if (origin(from)) {
     const book = operators[from]
@@ -157,6 +163,8 @@ export type JapanEnvelope = {
   greeting: boolean
 }
 
+export type GermanEnvelope = { length: number; width: number; thickness: number; documents: true }
+
 export function quote(
   from: string,
   to: string,
@@ -164,7 +172,7 @@ export function quote(
   grams: number,
   date?: string,
   now = new Date(),
-  envelope?: JapanEnvelope,
+  envelope?: JapanEnvelope | GermanEnvelope,
 ): Result {
   const rows: Row[] = []
   const reject = (error: Result['error']): Result => ({ rows: [], error })
@@ -173,7 +181,15 @@ export function quote(
   if (kind === 'printed') {
     if (from !== 'CN' || to !== from) return reject('unpriced')
   } else if (kind !== 'letter' && kind !== 'card') return reject('unpriced')
-  if (envelope !== undefined && (from !== 'JP' || to === from || kind !== 'letter'))
+  if (
+    envelope !== undefined &&
+    (!envelope ||
+      kind !== 'letter' ||
+      !(
+        (from === 'JP' && to !== from && 'greeting' in envelope) ||
+        (from === 'DE' && 'documents' in envelope && envelope.documents === true)
+      ))
+  )
     return reject('unpriced')
   const local = from === to,
     card = kind === 'card'
@@ -216,6 +232,7 @@ export function quote(
   const weights = bands(from, to, date, now)
   const i = card ? 0 : weights.findIndex((limit) => grams <= limit)
   if (i < 0) return reject('outside')
+  if (from === 'DE' && envelope && !('localFormats' in book)) return reject('unpriced')
   const limit = card ? null : weights[i]
   function add(
     service: Service,
@@ -294,7 +311,7 @@ export function quote(
       const source = jp.home + 'send/oversea/charge/list-normal/zone' + zone + '_en.html'
       let greeting = false
       let nonstandard50 = false
-      if (envelope !== undefined) {
+      if (envelope !== undefined && 'greeting' in envelope) {
         if (!envelope || typeof envelope.greeting !== 'boolean') return reject('invalid')
         const { length, width, thickness } = envelope
         if (![length, width, thickness].every((x) => Number.isFinite(x) && x > 0))
@@ -353,7 +370,80 @@ export function quote(
       if (!rows.length) return reject(greeting ? 'unpriced' : 'suspended')
     }
   }
-  if (from === 'DE') {
+  if ('localFormats' in book) {
+    const forms = local ? book.localFormats : book.foreignFormats
+    let pos = i
+    if (envelope && 'documents' in envelope) {
+      const { length, width, thickness } = envelope
+      if (![length, width, thickness].every((n) => Number.isFinite(n) && n > 0)) return reject('invalid')
+      const l = Math.max(length, width),
+        w = Math.min(length, width)
+      pos = forms.findIndex(
+        (f) =>
+          grams <= f.grams &&
+          l >= f.length[0] &&
+          l <= f.length[1] &&
+          w >= f.width[0] &&
+          w <= f.width[1] &&
+          thickness <= f.thickness &&
+          (!f.ratio || 10 * l >= 14 * w),
+      )
+      if (pos < 0) return reject('outside')
+    }
+    const f = forms[pos]
+    const source = local ? book.domestic : book.international
+    const cost = card ? (local ? book.localCard : book.foreignCard) : f.minor
+    const format = card
+      ? '140–235 × 90–125 mm · L ≥ 1.4 W · 150–500 g/m²'
+      : f.length.join('–') +
+        ' × ' +
+        f.width.join('–') +
+        ' × ≤' +
+        f.thickness +
+        ' mm' +
+        (f.ratio ? ' · L ≥ 1.4 W' : '')
+    const bandLimit = card ? null : f.grams
+    add(
+      'plain',
+      card ? 'Postkarte' : f.name,
+      cost,
+      'box',
+      'partial',
+      source,
+      format,
+      0,
+      undefined,
+      undefined,
+      bandLimit,
+    )
+    if (local)
+      add(
+        'drop',
+        'Einschreiben Einwurf',
+        cost,
+        'label',
+        'tracked',
+        source,
+        format,
+        book.dropFee,
+        de.registered,
+        undefined,
+        bandLimit,
+      )
+    add(
+      'registered',
+      local ? 'Einschreiben' : 'Einschreiben International',
+      cost,
+      'label',
+      local ? 'signed' : 'depends',
+      source,
+      format,
+      local ? book.registerFee : book.foreignFee,
+      local ? de.registered : book.international,
+      undefined,
+      bandLimit,
+    )
+  } else if (from === 'DE') {
     const cost = (local ? de.local : de.abroad)[i]
     const source = local ? de.domestic : de.international
     const format = card

@@ -1684,5 +1684,181 @@
         "digest": "ca98d7ca1f74634b5eb89482e1f3e423820352c0e21efee70efe98db58f32b20"
       }
     }
+  ],
+  "DE": [
+    {
+      "book": {
+        "code": "DE",
+        "operator": "Deutsche Post",
+        "currency": "EUR",
+        "home": "https://www.deutschepost.de/",
+        "tracking": "https://www.deutschepost.de/de/s/sendungsverfolgung.html?init=true&local=de",
+        "buy": "https://shop.deutschepost.de/briefversand/briefmarken/briefmarken-international",
+        "review": "reviewed",
+        "checked": "2026-12-29",
+        "zone": "Europe/Berlin",
+        "validFrom": "2027-01-01",
+        "domestic": "https://www.deutschepost.de/de/a/aenderungen2027.html",
+        "international": "https://www.deutschepost.de/dam/jcr:658a5eed-300c-40e3-805b-7dedfb0667af/dp-preise-brief-international-2027.pdf",
+        "approval": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_Porto.html",
+        "dropFee": 235,
+        "registerFee": 265,
+        "foreignFee": 395,
+        "localCard": 115,
+        "foreignCard": 145,
+        "localFormats": [
+          {
+            "name": "Standardbrief",
+            "grams": 20,
+            "minor": 115,
+            "length": [
+              140,
+              235
+            ],
+            "width": [
+              90,
+              125
+            ],
+            "thickness": 5,
+            "ratio": true
+          },
+          {
+            "name": "Kompaktbrief",
+            "grams": 50,
+            "minor": 125,
+            "length": [
+              100,
+              235
+            ],
+            "width": [
+              70,
+              125
+            ],
+            "thickness": 10,
+            "ratio": true
+          },
+          {
+            "name": "Großbrief",
+            "grams": 1000,
+            "minor": 235,
+            "length": [
+              100,
+              353
+            ],
+            "width": [
+              70,
+              250
+            ],
+            "thickness": 30,
+            "ratio": false
+          },
+          {
+            "name": "Maxibrief",
+            "grams": 2000,
+            "minor": 500,
+            "length": [
+              100,
+              381
+            ],
+            "width": [
+              70,
+              305
+            ],
+            "thickness": 30,
+            "ratio": false
+          }
+        ],
+        "foreignFormats": [
+          {
+            "name": "Standardbrief",
+            "grams": 20,
+            "minor": 145,
+            "length": [
+              140,
+              235
+            ],
+            "width": [
+              90,
+              125
+            ],
+            "thickness": 5,
+            "ratio": true
+          },
+          {
+            "name": "Kompaktbrief",
+            "grams": 50,
+            "minor": 210,
+            "length": [
+              140,
+              235
+            ],
+            "width": [
+              90,
+              125
+            ],
+            "thickness": 10,
+            "ratio": true
+          },
+          {
+            "name": "Midibrief",
+            "grams": 500,
+            "minor": 380,
+            "length": [
+              140,
+              381
+            ],
+            "width": [
+              90,
+              305
+            ],
+            "thickness": 20,
+            "ratio": false
+          },
+          {
+            "name": "Großbrief",
+            "grams": 1000,
+            "minor": 680,
+            "length": [
+              140,
+              381
+            ],
+            "width": [
+              90,
+              305
+            ],
+            "thickness": 30,
+            "ratio": false
+          }
+        ]
+      },
+      "fixture": {
+        "currency": "EUR",
+        "domestic": {
+          "to": "DE",
+          "service": "plain",
+          "grams": 800,
+          "minor": 235,
+          "reference": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_Porto.html"
+        },
+        "international": {
+          "to": "CN",
+          "service": "registered",
+          "grams": 500,
+          "minor": 775,
+          "reference": "https://www.deutschepost.de/dam/jcr:658a5eed-300c-40e3-805b-7dedfb0667af/dp-preise-brief-international-2027.pdf"
+        }
+      },
+      "review": {
+        "date": "2026-12-29",
+        "recheck": "2027-01-28",
+        "period": {
+          "observedAt": "2026-12-29T03:51:05Z",
+          "source": "https://www.deutschepost.de/de/a/aenderungen2027.html",
+          "locator": "Brief National and Brief International, private single-piece rates. Bundesnetzagentur provisionally approved the new postage on 18 December 2026; final decision expected in spring. International letters carry documents only. The separate international PDF confirms dimensions, tax-free totals and the registration supplement.",
+          "effectiveFrom": "2027-01-01"
+        },
+        "digest": "5280540e76d5b3ac2df46d48e8e25822d2e355428b45dfebac4d217ac2e9c832"
+      }
+    }
   ]
 }

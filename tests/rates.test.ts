@@ -278,3 +278,89 @@ describe('Japan Post measured international paper envelopes', () => {
     ).toEqual([])
   })
 })
+
+describe('Deutsche Post consumer format change at Berlin midnight', () => {
+  const midnight = new Date('2026-12-31T23:00:00.000Z')
+  const before = new Date(+midnight - 1)
+  const letter = (to: string, g: number, dims?: [number, number, number]) =>
+    liveQuote(
+      'DE',
+      to,
+      'letter',
+      g,
+      undefined,
+      midnight,
+      dims && { length: dims[0], width: dims[1], thickness: dims[2], documents: true },
+    )
+  it('selects the observed edition, separates product names, and retains the December replay', () => {
+    expect(liveQuote('DE', 'CN', 'letter', 501, undefined, before).rows[0]).toMatchObject({
+      price: 650,
+      original: 'Maxibrief',
+    })
+    expect(liveQuote('DE', 'CN', 'letter', 501, '2027-01-01', before).timing?.kind).toBe('scheduled')
+    expect(liveQuote('DE', 'CN', 'letter', 501, '2026-12-31', midnight).rows[0].price).toBe(650)
+    expect(liveQuote('DE', 'CN', 'letter', 20, '2027-01-29', midnight).rows).toEqual([])
+    expect(bands('DE', 'DE', undefined, midnight)).toEqual([20, 50, 1000, 2000])
+    expect(bands('DE', 'CN', undefined, midnight)).toEqual([20, 50, 500, 1000])
+    for (const [grams, domestic, abroad] of [
+      [20, 115, 145],
+      [20.01, 125, 210],
+      [50, 125, 210],
+      [50.01, 235, 380],
+      [500, 235, 380],
+      [500.01, 235, 680],
+      [1000, 235, 680],
+    ]) {
+      expect(letter('DE', grams).rows.map((r) => r.price)).toEqual([
+        domestic,
+        domestic + 235,
+        domestic + 265,
+      ])
+      expect(letter('CN', grams).rows.map((r) => r.price)).toEqual([abroad, abroad + 395])
+    }
+    expect(letter('CN', 1000.01).rows).toEqual([])
+    expect(letter('DE', 2000).rows[0]).toMatchObject({ original: 'Maxibrief', price: 500 })
+    expect(letter('DE', 2000.01).rows).toEqual([])
+    for (const [to, expected] of [
+      ['DE', 115],
+      ['CN', 145],
+    ] as const)
+      expect(liveQuote('DE', to, 'card', 0, undefined, midnight).rows[0]).toMatchObject({
+        original: 'Postkarte',
+        price: expected,
+        limit: null,
+      })
+  })
+  it('uses the cheapest format that fits; rotates envelopes, checks minima, thickness and proportions', () => {
+    for (const [to, dims, name, minor] of [
+      ['CN', [140, 100, 5], 'Standardbrief', 145],
+      ['CN', [90, 140, 5.01], 'Kompaktbrief', 210],
+      ['CN', [140, 101, 5], 'Midibrief', 380],
+      ['CN', [381, 305, 20], 'Midibrief', 380],
+      ['CN', [381, 305, 20.001], 'Großbrief', 680],
+      ['CN', [381, 305, 30], 'Großbrief', 680],
+      ['DE', [100, 70, 1], 'Kompaktbrief', 125],
+      ['DE', [353, 250, 30], 'Großbrief', 235],
+      ['DE', [354, 250, 30], 'Maxibrief', 500],
+    ] as [string, [number, number, number], string, number][]) {
+      expect(letter(to, 20, dims).rows[0]).toMatchObject({ original: name, price: minor })
+    }
+    for (const [to, dims] of [
+      ['CN', [139, 99, 1]],
+      ['CN', [381.01, 305, 1]],
+      ['DE', [100, 69, 5]],
+      ['DE', [381, 305, 30.01]],
+    ] as [string, [number, number, number]][])
+      expect(letter(to, 20, dims).error).toBe('outside')
+    expect(letter('CN', 20, [NaN, 90, 10]).error).toBe('invalid')
+    expect(letter('CN', 20, [140, 90, 0]).error).toBe('invalid')
+    expect(
+      liveQuote('DE', 'CN', 'letter', 20, undefined, before, {
+        length: 140,
+        width: 90,
+        thickness: 1,
+        documents: true,
+      }).rows,
+    ).toEqual([])
+  })
+})

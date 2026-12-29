@@ -224,3 +224,42 @@ export const standardRevisions = z
     }),
   )
   .min(1)
+
+const mmRange = z.tuple([money, money]).refine(([min, max]) => min <= max)
+const formatList = z
+  .array(
+    z.strictObject({
+      name: z.string().min(1),
+      grams: money,
+      minor: money,
+      length: mmRange,
+      width: mmRange,
+      thickness: money,
+      ratio: z.boolean(),
+    }),
+  )
+  .min(1)
+  .refine((items) =>
+    items.every(
+      (item, i) => i === 0 || (items[i - 1].grams < item.grams && items[i - 1].minor <= item.minor),
+    ),
+  )
+const germanEdition = base
+  .extend({
+    code: z.literal('DE'),
+    zone: z.literal('Europe/Berlin'),
+    validFrom: z.iso.date(),
+    approval: website,
+    localFormats: formatList,
+    foreignFormats: formatList,
+    localCard: money,
+    foreignCard: money,
+    dropFee: money,
+    registerFee: money,
+    foreignFee: money,
+  })
+  .strict()
+export const germanyRevisions = z.array(standardRevisions.element.extend({ book: germanEdition })).min(1)
+export function revisionSchema(code: string) {
+  return code === 'DE' ? germanyRevisions : standardRevisions
+}

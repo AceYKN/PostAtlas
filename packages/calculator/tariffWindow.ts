@@ -172,11 +172,12 @@ export function revisionIssue(base: Edition, editions: readonly Edition[]) {
     if (
       !book ||
       !day(start) ||
-      !base.book.zone ||
+      !(base.book.zone ?? dedicatedZones[base.book.code]) ||
       book.code !== base.book.code ||
-      book.zone !== base.book.zone ||
+      book.zone !== (base.book.zone ?? dedicatedZones[base.book.code]) ||
       book.currency !== base.book.currency ||
-      Object.hasOwn(dedicatedZones, book.code)
+      (Object.hasOwn(dedicatedZones, book.code) &&
+        !(book.code === 'DE' && 'localFormats' in book && 'foreignFormats' in book))
     )
       return 'invalid-revision'
     const prior = previous.review?.period
@@ -208,7 +209,10 @@ export function selectRevision<T extends Edition>(
     if (!Number.isFinite(now.getTime())) return unavailableSelection('invalid-review')
     let postingDay
     try {
-      postingDay = requestedDay === undefined ? localDay(now, base.book.zone!) : requestedDay
+      postingDay =
+        requestedDay === undefined
+          ? localDay(now, base.book.zone ?? dedicatedZones[base.book.code])
+          : requestedDay
     } catch {
       return unavailableSelection('invalid-zone')
     }

@@ -26,6 +26,13 @@ const strings = {
     'Inlandsbriefe in den grünen Briefkasten einwerfen.',
   ],
 
+  invalidEnvelope: [
+    '请填写信封的长、宽、厚度，均须大于零',
+    '請填寫信封的長、寬、厚度，均須大於零',
+    'Enter a positive length, width and thickness for the envelope',
+    '封筒の縦・横・厚さに正の値を入力してください',
+    'Länge, Breite und Dicke des Umschlags müssen größer als null sein',
+  ],
   ngWeightGap: [
     '这个重量暂无报价',
     '此重量暫無報價',

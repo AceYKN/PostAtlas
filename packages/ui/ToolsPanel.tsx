@@ -262,7 +262,7 @@ function loadStockBook(): StockBook {
   }
 }
 
-type Size = { length: string; width: string; thickness: string }
+export type Size = { length: string; width: string; thickness: string }
 export type EnvelopeForm = Size & { greeting: boolean }
 
 function SizeFields({
@@ -307,6 +307,78 @@ function SizeFields({
   )
 }
 
+// Weight-only searches show the smallest eligible format at that weight.
+export function GermanLetterSize({
+  lang,
+  value,
+  onChange,
+  international,
+  approval,
+}: {
+  lang: Locale
+  value?: Size
+  onChange: (next: Size | undefined) => void
+  international: boolean
+  approval: string
+}) {
+  const title = line(
+    '量一下信封',
+    '量一下信封',
+    'Measure your envelope',
+    '封筒の寸法',
+    'Umschlag messen',
+  )[lang]
+  const hint = line(
+    '不填尺寸时显示该重量下最小规格的价格。',
+    '不填尺寸時顯示該重量下最小規格的價格。',
+    'Without measurements, prices assume the smallest format for this weight.',
+    '未入力の場合、その重量で最小の規格の料金を表示します。',
+    'Ohne Maße gilt das kleinste Format für dieses Gewicht.',
+  )[lang]
+  const docs = line(
+    '国际信件仅限文件。',
+    '國際信件僅限文件。',
+    'International letters carry documents only.',
+    '国際書状は書類に限ります。',
+    'Internationale Briefe dürfen nur Dokumente enthalten.',
+  )[lang]
+  const status = line(
+    '德国联邦网络局：临时批准',
+    '德國聯邦網路局：暫行核准',
+    'Provisional approval by Bundesnetzagentur',
+    '連邦ネットワーク庁の暫定認可',
+    'Vorläufige Genehmigung der Bundesnetzagentur',
+  )[lang]
+  const reset = line('清除尺寸', '清除尺寸', 'Clear measurements', '寸法をクリア', 'Maße löschen')[lang]
+  return (
+    <>
+      <p>
+        {!value && hint} {international && docs}
+      </p>
+      <details className="tool-details de-letter-size">
+        <summary>
+          {title}
+          {value ? ' · ' + [value.length, value.width, value.thickness].join(' × ') + ' mm' : ''}
+        </summary>
+        <SizeFields
+          lang={lang}
+          size={value ?? { length: '', width: '', thickness: '' }}
+          setSize={onChange}
+        />
+        {value && (
+          <button type="button" onClick={() => onChange(undefined)}>
+            {reset}
+          </button>
+        )}
+        <div className="sources">
+          <a href={approval} target="_blank" rel="noreferrer">
+            {status}
+          </a>
+        </div>
+      </details>
+    </>
+  )
+}
 export function JapanLetterSize({
   lang,
   value,
